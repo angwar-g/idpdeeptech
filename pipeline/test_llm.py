@@ -26,7 +26,7 @@ async def main() -> int:
     provider = _provider()
     model = _model_for(provider)
     prompt = sys.argv[1] if len(sys.argv) > 1 else (
-        "Reply with exactly: hello from cloudflare. No other words."
+        f"Reply with exactly: hello from {provider}. No other words."
     )
 
     print(f"Provider: {provider}")

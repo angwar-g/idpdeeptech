@@ -200,7 +200,8 @@ playwright install chromium
 The pipeline also needs access to an AI model. It supports:
 
 - **Ollama** for a model running on the same computer;
-- **Cloudflare Workers AI** to call a remote model.
+- **Cloudflare Workers AI** to call a remote model;
+- **Anthropic (Claude API)** to call a Claude model such as `claude-haiku-5-5`.
 
 The connection settings belong in a private `.env` file in the main project
 folder. Do not commit this file because it may contain an API token.
