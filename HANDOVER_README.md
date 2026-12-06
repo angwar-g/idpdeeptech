@@ -216,6 +216,14 @@ cd pipeline
 python test_llm.py
 ```
 
+Each AI step writes one `LLM usage: provider=... calls=... input_tokens=...
+output_tokens=...` line to the document's `run.log` when it finishes
+(set `LLM_USAGE_LOG=0` to turn it off). List them with
+`grep -h "LLM usage:" pipeline/*_outputs/*/run.log`, or total them (with an
+optional cost estimate) with
+`python pipeline/tools/sum_llm_usage.py pipeline/pdf_outputs --price-in 1 --price-out 5`
+(prices in USD per million tokens).
+
 ## Processing one PDF
 
 1. Put the PDF in `pipeline/pdf_input/`.

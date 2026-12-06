@@ -49,6 +49,17 @@ Errors:
 Ollama-only:
     OLLAMA_BASE_URL      Defaults to http://localhost:11434.
 
+Token usage:
+    Every successful call is added to a per-process tally (get_usage()). At
+    process exit one line is printed to stdout (so it lands in run.log):
+        LLM usage: provider=<p> model=<m> calls=<n> input_tokens=<n> output_tokens=<n> cache_read_tokens=<n> cache_write_tokens=<n>
+    Optional trailing fields, only when non-zero: failed_attempts=<n> (calls
+    that raised; the Anthropic SDK's own internal retries are not visible
+    here) and calls_without_usage=<n> (responses that carried no token
+    counts, so the token totals undercount). Nothing is printed when no call
+    succeeded.
+    LLM_USAGE_LOG=0      Disables the line.
+
 Anthropic-only:
     ANTHROPIC_API_KEY    Claude API key; read by the SDK itself (never passed
                          through this module).
@@ -74,6 +85,7 @@ Usage:
 from __future__ import annotations
 
 import asyncio
+import atexit
 import json
 import os
 import random
@@ -96,6 +108,124 @@ class LLMFatalError(RuntimeError):
 
 class LLMTransientError(RuntimeError):
     """Transient provider error that persisted through the retries."""
+
+
+# ---------------------------------------------------------------------------
+# Token-usage accounting. One tally per process: each pipeline step runs as
+# its own subprocess, so the exit summary is that step's usage.
+# ---------------------------------------------------------------------------
+
+_USAGE_KEYS = (
+    "calls",
+    "input_tokens",
+    "output_tokens",
+    "cache_creation_input_tokens",
+    "cache_read_input_tokens",
+    "calls_without_usage",
+    "failed_attempts",
+)
+_usage: dict = {k: 0 for k in _USAGE_KEYS}
+_usage_providers: list = []
+_usage_models: list = []
+
+
+def _as_int(value) -> int:
+    """Token counts may be missing or None; treat those (and junk) as 0."""
+    try:
+        return int(value or 0)
+    except (TypeError, ValueError):
+        return 0
+
+
+def _note_target(provider: str, model: str) -> None:
+    if provider not in _usage_providers:
+        _usage_providers.append(provider)
+    if model not in _usage_models:
+        _usage_models.append(model)
+
+
+def _record_call(
+    provider: str,
+    model: str,
+    *,
+    input_tokens=None,
+    output_tokens=None,
+    cache_creation_input_tokens=None,
+    cache_read_input_tokens=None,
+    has_usage: bool = True,
+) -> None:
+    """Count one successful call (a response was received)."""
+    _note_target(provider, model)
+    _usage["calls"] += 1
+    if not has_usage:
+        _usage["calls_without_usage"] += 1
+        return
+    _usage["input_tokens"] += _as_int(input_tokens)
+    _usage["output_tokens"] += _as_int(output_tokens)
+    _usage["cache_creation_input_tokens"] += _as_int(cache_creation_input_tokens)
+    _usage["cache_read_input_tokens"] += _as_int(cache_read_input_tokens)
+
+
+def _record_failed_attempt(provider: str, model: str) -> None:
+    _note_target(provider, model)
+    _usage["failed_attempts"] += 1
+
+
+def get_usage() -> dict:
+    """Copy of this process's totals, plus the provider(s)/model(s) used."""
+    out = dict(_usage)
+    out["provider"] = ",".join(_usage_providers)
+    out["model"] = ",".join(_usage_models)
+    return out
+
+
+def reset_usage() -> None:
+    """Zero the totals (for tests)."""
+    for k in _USAGE_KEYS:
+        _usage[k] = 0
+    _usage_providers.clear()
+    _usage_models.clear()
+
+
+def format_usage_line(usage: dict | None = None) -> str:
+    u = usage if usage is not None else get_usage()
+    line = (
+        f"LLM usage: provider={u['provider'] or '?'} model={u['model'] or '?'} "
+        f"calls={u['calls']} input_tokens={u['input_tokens']} "
+        f"output_tokens={u['output_tokens']} "
+        f"cache_read_tokens={u['cache_read_input_tokens']} "
+        f"cache_write_tokens={u['cache_creation_input_tokens']}"
+    )
+    if u["failed_attempts"]:
+        line += f" failed_attempts={u['failed_attempts']}"
+    if u["calls_without_usage"]:
+        line += f" calls_without_usage={u['calls_without_usage']}"
+    return line
+
+
+def _print_usage_summary() -> None:
+    """atexit hook: print the summary line. Never raises."""
+    try:
+        if os.environ.get("LLM_USAGE_LOG", "").strip() == "0":
+            return
+        if _usage["calls"] <= 0:
+            return
+        print(format_usage_line(), flush=True)
+    except Exception:
+        pass
+
+
+_usage_hook_registered = False
+
+
+def _register_usage_hook() -> None:
+    global _usage_hook_registered
+    if not _usage_hook_registered:
+        atexit.register(_print_usage_summary)
+        _usage_hook_registered = True
+
+
+_register_usage_hook()
 
 
 def _provider() -> str:
@@ -193,6 +323,7 @@ async def _complete_cloudflare(prompt: str, model: str, max_tokens: int | None) 
                     status = resp.status
                     raw = await resp.text()
         except (aiohttp.ClientError, asyncio.TimeoutError) as e:
+            _record_failed_attempt("cloudflare", model)
             last_error = f"Cloudflare connection error ({type(e).__name__}): {e}"
             if attempt < max_retries:
                 print(f"{last_error}; retry {attempt + 1}/{max_retries}")
@@ -206,7 +337,10 @@ async def _complete_cloudflare(prompt: str, model: str, max_tokens: int | None) 
             data = None
 
         if isinstance(data, dict) and data.get("success", False):
+            _cf_record_usage(data, model)
             return _cf_response_text(data)
+
+        _record_failed_attempt("cloudflare", model)
 
         if isinstance(data, dict):
             errors = data.get("errors", []) or []
@@ -236,6 +370,23 @@ async def _complete_cloudflare(prompt: str, model: str, max_tokens: int | None) 
         raise RuntimeError(last_error)
 
     raise LLMTransientError(last_error or "Cloudflare call failed")  # pragma: no cover
+
+
+def _cf_record_usage(data: dict, model: str) -> None:
+    """Workers AI text models may return result.usage with prompt_tokens /
+    completion_tokens. When it is absent the call is counted without tokens."""
+    result = data.get("result")
+    usage = result.get("usage") if isinstance(result, dict) else None
+    if isinstance(usage, dict) and (
+        "prompt_tokens" in usage or "completion_tokens" in usage
+    ):
+        _record_call(
+            "cloudflare", model,
+            input_tokens=usage.get("prompt_tokens"),
+            output_tokens=usage.get("completion_tokens"),
+        )
+    else:
+        _record_call("cloudflare", model, has_usage=False)
 
 
 def _cf_response_text(data: dict) -> str:
@@ -270,6 +421,14 @@ async def _complete_ollama(prompt: str, model: str, max_tokens: int | None, temp
         kwargs["num_predict"] = max_tokens
 
     response = await acompletion(**kwargs)
+    # litellm returns an OpenAI-shaped response whose `usage` may be absent.
+    usage = getattr(response, "usage", None)
+    prompt_t = getattr(usage, "prompt_tokens", None) if usage is not None else None
+    completion_t = getattr(usage, "completion_tokens", None) if usage is not None else None
+    if prompt_t is not None or completion_t is not None:
+        _record_call("ollama", model, input_tokens=prompt_t, output_tokens=completion_t)
+    else:
+        _record_call("ollama", model, has_usage=False)
     return response.choices[0].message.content  # type: ignore
 
 
@@ -310,6 +469,32 @@ def _get_anthropic_client():
         )
         _anthropic_client_loop = loop
     return _anthropic_client
+
+
+async def _anthropic_create_counted(client, kwargs: dict, model: str):
+    """client.messages.create(**kwargs) plus usage accounting.
+
+    A returned response counts as one call (refusals and max_tokens stops are
+    billed too); an exception counts as one failed attempt. The SDK's own
+    internal retries happen inside create() and are not visible here.
+    """
+    try:
+        response = await client.messages.create(**kwargs)
+    except Exception:
+        _record_failed_attempt("anthropic", model)
+        raise
+    usage = getattr(response, "usage", None)
+    if usage is None:
+        _record_call("anthropic", model, has_usage=False)
+    else:
+        _record_call(
+            "anthropic", model,
+            input_tokens=getattr(usage, "input_tokens", None),
+            output_tokens=getattr(usage, "output_tokens", None),
+            cache_creation_input_tokens=getattr(usage, "cache_creation_input_tokens", None),
+            cache_read_input_tokens=getattr(usage, "cache_read_input_tokens", None),
+        )
+    return response
 
 
 async def _complete_anthropic(prompt: str, model: str, max_tokens: int | None) -> str:
@@ -356,7 +541,7 @@ async def _complete_anthropic(prompt: str, model: str, max_tokens: int | None) -
 
     client = _get_anthropic_client()
     try:
-        response = await client.messages.create(**kwargs)
+        response = await _anthropic_create_counted(client, kwargs, model)
     except anthropic.AuthenticationError as e:
         raise LLMFatalError(
             f"Anthropic authentication failed (HTTP {e.status_code}): "
