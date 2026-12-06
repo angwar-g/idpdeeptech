@@ -5,6 +5,7 @@ Run either way (from the repo root or pipeline/):
     python pipeline/tests/test_merge_phase1.py
 """
 import sys
+import tempfile
 from pathlib import Path
 
 PIPELINE = Path(__file__).resolve().parents[1]
@@ -205,6 +206,117 @@ def test_cctld_only_where_unambiguous():
     assert TAGGER.tld_country("qn.ag") is None      # vanity TLD
     assert TAGGER.tld_country("iqm.tech") is None
     assert TAGGER.tld_country("quantum.eu") is None
+
+
+# ---------------------------------------------------------------------------
+# E. PDF source names match configs case-insensitively
+# ---------------------------------------------------------------------------
+
+CASE_REWRITES = {
+    "Japan25.pdf": [
+        {"match": "^we$", "replace": "Japan"},
+        {"match": "^(the )?government$", "replace": "Japan Government"},
+    ],
+    "https://Example.com/About": [{"match": "^we$", "replace": "Example Corp"}],
+    "*": [{"match": "^(the )?government$", "drop_if_unmapped": True}],
+}
+
+
+def test_per_source_rewrite_matches_pdf_name_case_insensitively():
+    assert M.apply_rewrite("government", "japan25.pdf", CASE_REWRITES) == (
+        "Japan Government", "per-source rewrite chain")
+    assert M.apply_rewrite("We", "JAPAN25.PDF", CASE_REWRITES)[0] == "Japan"
+    # Exact-case source still works.
+    assert M.apply_rewrite("We", "Japan25.pdf", CASE_REWRITES)[0] == "Japan"
+    # A different document is untouched by Japan25's rules.
+    assert M.apply_rewrite("We", "japan24.pdf", CASE_REWRITES) == ("We", None)
+    assert M.apply_rewrite("government", "other.pdf", CASE_REWRITES)[0] is None
+
+
+def test_exact_case_rewrite_key_wins():
+    rewrites = {
+        "Japan25.pdf": [{"match": "^we$", "replace": "Upper"}],
+        "japan25.pdf": [{"match": "^we$", "replace": "Lower"}],
+    }
+    assert M.apply_rewrite("we", "japan25.pdf", rewrites)[0] == "Lower"
+    assert M.apply_rewrite("we", "Japan25.pdf", rewrites)[0] == "Upper"
+    # No exact key -> first case-insensitive key in file order.
+    assert M.apply_rewrite("we", "JAPAN25.pdf", rewrites)[0] == "Upper"
+
+
+def test_url_rewrite_keys_stay_exact():
+    # Site/news sources keep exact-key lookup: no case-insensitive fallback.
+    assert M.apply_rewrite("We", "https://Example.com/About", CASE_REWRITES)[0] == "Example Corp"
+    assert M.apply_rewrite("We", "https://example.com/about", CASE_REWRITES) == ("We", None)
+    assert M.match_source_key("https://example.com/about", CASE_REWRITES) is None
+    assert M.match_source_key("*", CASE_REWRITES) is None
+
+
+def test_merge_with_lowercase_pdf_name_uses_capitalised_rules():
+    nodes = [_node("government", "japan25.pdf"), _node("We", "japan25.pdf"),
+             _node("RIKEN", "japan25.pdf")]
+    edges = [_edge("government", "RIKEN", "japan25.pdf"), _edge("We", "RIKEN", "japan25.pdf")]
+    merged_nodes, diag = M.merge_nodes(nodes, CASE_REWRITES)
+    keys = {n["canonical_actor_key"] for n in merged_nodes}
+    assert keys == {"japan government", "japan", "riken"}
+    assert diag["rewrites_applied"]["per-source rewrite chain"] == 2
+    merged = M.merge_edges(edges, CASE_REWRITES, merged_nodes,
+                           dropped_keys=diag["_dropped_keys"])
+    assert {(e["source_actor_key"], e["target_actor_key"]) for e in merged} == {
+        ("japan government", "riken"), ("japan", "riken")}
+
+
+def test_dropped_keys_are_scoped_to_the_same_pdf_whatever_the_case():
+    # "government" is dropped in other.pdf (no per-source rule). Its edges in
+    # Other.PDF (same document, different case) go too; japan25.pdf keeps its
+    # renamed endpoint.
+    nodes = [_node("The Government", "other.pdf"), _node("Acme", "other.pdf"),
+             _node("government", "japan25.pdf"), _node("RIKEN", "japan25.pdf")]
+    _, diag = M.merge_nodes(nodes, CASE_REWRITES)
+    assert ("other.pdf", "government") in diag["_dropped_keys"]
+    assert not any(src == "japan25.pdf" for src, _ in diag["_dropped_keys"])
+    merged_nodes, _ = M.merge_nodes(nodes, CASE_REWRITES)
+    edges = [_edge("Government.", "Acme", "Other.PDF"),
+             _edge("government", "RIKEN", "japan25.pdf"),
+             _edge("Government.", "Acme", "unrelated.pdf")]
+    merged = M.merge_edges(edges, CASE_REWRITES, merged_nodes,
+                           dropped_keys=diag["_dropped_keys"])
+    docs = sorted(d for e in merged for d in e["source_documents"])
+    assert docs == ["japan25.pdf", "unrelated.pdf"]
+
+
+def test_source_scope_key_folds_pdf_names_only():
+    assert M.source_scope_key("Japan25.pdf") == M.source_scope_key("japan25.pdf")
+    url = "https://Example.com/About"
+    assert M.source_scope_key(url) == url
+
+
+def test_countries_for_source_pdf_case_fallback():
+    raw = {"docs": {"Japan25.pdf": {"countries": ["JP"]},
+                    "https://Ex.com/A": {"countries": ["US"]}}, "hosts": {}}
+    assert M.countries_for_source("japan25.pdf", raw) == ["JP"]
+    # URLs keep their normalisation: an un-normalised raw key is not matched
+    # case-insensitively (load_source_countries adds the normalized keys).
+    assert M.countries_for_source("https://ex.com/a", raw) == []
+
+
+def test_load_source_countries_joins_lowercase_pdf_name():
+    with tempfile.TemporaryDirectory() as tmp:
+        f = Path(tmp) / "source_countries.json"
+        f.write_text('{"docs": {"Japan25.pdf": {"countries": ["JP"]}}, "hosts": {}}',
+                     encoding="utf-8")
+        lookup = M.load_source_countries(f)
+    assert M.countries_for_source("japan25.pdf", lookup) == ["JP"]
+    assert M.countries_for_source("Japan25.pdf", lookup) == ["JP"]
+
+
+def test_missing_pdf_metadata_ignores_case_only_differences():
+    docs = {"Japan25.pdf": {}, "China25.pdf": {}, "https://ex.com/a": {}}
+    merged = {"japan25.pdf", "CHINA25.PDF", "Unknown.pdf", "https://ex.com/a",
+              "https://ex.com/b.pdf"}
+    # https://...pdf URLs are still reported if absent (existing behaviour:
+    # the check is on the .pdf suffix), but case-only matches are not.
+    assert T.missing_pdf_metadata(merged, docs) == ["Unknown.pdf", "https://ex.com/b.pdf"]
 
 
 if __name__ == "__main__":

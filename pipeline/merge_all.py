@@ -107,7 +107,8 @@ COUNTRY_GOVERNMENT_ACTORS: frozenset[str] = frozenset({
 DEFAULT_REWRITES = {
     "_comment": (
         "Per-source actor rewrites applied BEFORE cross-document merging. "
-        "Keys are source_document values exactly as they appear in 5_nodes.json. "
+        "Keys are source_document values as they appear in 5_nodes.json "
+        "(PDF file names match case-insensitively; an exact-case key wins). "
         "Each rewrite has a 'match' (case-insensitive regex on the full entity name) "
         "and 'replace' (the new entity name). "
         "Wildcards: use 'source_document' '*' to apply to every source."
@@ -141,6 +142,46 @@ def load_rewrites(path: Path) -> dict:
     return raw.get("rewrites", {})
 
 
+_URL_SCHEME_RE = re.compile(r"^[a-z][a-z0-9+.-]*://", re.I)
+
+
+def is_url_source(source: str) -> bool:
+    """True for site/news sources (http(s)://...), False for PDF file names."""
+    return bool(_URL_SCHEME_RE.match((source or "").strip()))
+
+
+def source_scope_key(source: str) -> str:
+    """Identity of a source document for per-source scoping.
+
+    PDF file names are case-insensitive ("japan25.pdf" and "Japan25.pdf" are
+    the same document -- the input file was renamed between runs, config
+    files key it with a capital). URLs are returned unchanged so site/news
+    behaviour does not move.
+    """
+    source = source or ""
+    return source if is_url_source(source) else source.casefold()
+
+
+def match_source_key(source: str, mapping: dict) -> str | None:
+    """Key of `mapping` that holds the config for `source`, or None.
+
+    Exact-case key wins. Otherwise, for PDF names only (not URLs), fall back
+    to a case-insensitive match; if several keys differ only by case, the
+    first one in file order is used. The wildcard key "*" is never returned.
+    """
+    if not source or source == "*" or not mapping:
+        return None
+    if source in mapping:
+        return source
+    if is_url_source(source):
+        return None
+    folded = source.casefold()
+    for key in mapping:
+        if key != "*" and isinstance(key, str) and key.casefold() == folded:
+            return key
+    return None
+
+
 def apply_rewrite(entity: str, source: str, rewrites: dict) -> tuple[str | None, str | None]:
     """Apply per-source rewrites to entity.
 
@@ -164,15 +205,20 @@ def apply_rewrite(entity: str, source: str, rewrites: dict) -> tuple[str | None,
         { "match": "<regex>", "drop_if_unmapped": true }
 
     Matching order: per-source rules first, then "*" (wildcard) rules. First
-    match within either group wins. The "drop_if_unmapped" flag is checked at
-    the * stage and only fires if no per-source rule already produced a name
-    change.
+    match within either group wins. The per-source key is looked up with
+    match_source_key(): exact case first, then case-insensitively for PDF
+    file names (so "Japan25.pdf" rules apply to "japan25.pdf" records). The
+    "drop_if_unmapped" flag is checked at the * stage and only fires if no
+    per-source rule already produced a name change.
     """
     # Track whether an earlier (per-source) rule already changed the name.
     already_mapped = False
     current = entity
 
-    for source_key in [source, "*"]:
+    source_rule_key = match_source_key(source, rewrites)
+    for source_key in [source_rule_key, "*"]:
+        if source_key is None:
+            continue
         for rule in rewrites.get(source_key, []):
             match_re = rule.get("match", "")
             if not match_re:
@@ -291,13 +337,20 @@ def load_source_countries(path: Path) -> dict:
 def countries_for_source(source_document: str, lookup: dict) -> list[str]:
     """ISO alpha-2 codes for a source document ([] if unknown).
 
-    Exact document first (PDF file name or article URL), then the site's
-    hostname (company sites are tagged per host, not per page).
+    Exact document first (PDF file name or article URL), then the
+    normalized (lower-cased) form, then -- PDF names only -- any key that
+    differs only by case, then the site's hostname (company sites are
+    tagged per host, not per page).
     """
     if not source_document or not lookup:
         return []
     docs = lookup.get("docs") or {}
     entry = docs.get(source_document) or docs.get(normalize_source_url(source_document))
+    if entry is None and not is_url_source(source_document):
+        # PDF names: case-insensitive fallback (load_source_countries already
+        # adds lower-cased keys; this covers lookups built without them).
+        key = match_source_key(source_document, docs)
+        entry = docs.get(key) if key is not None else None
     if entry is None:
         # Host, then parent domains (docs.riverlane.com -> riverlane.com).
         hosts = lookup.get("hosts") or {}
@@ -434,7 +487,9 @@ def merge_nodes(
     # because drop rules are source-dependent: "government" is dropped in a
     # doc with no per-source rule but renamed (e.g. to a country government)
     # in a doc that has one, and a drop in one source must never remove the
-    # correctly rewritten edges of another.
+    # correctly rewritten edges of another. The source part is
+    # source_scope_key(src): PDF names compare case-insensitively (same
+    # document), URLs exactly.
     rewritten: list[tuple[dict, str]] = []
     dropped_keys: set[tuple[str, str]] = set()
     for node, label in all_nodes:
@@ -448,7 +503,7 @@ def merge_nodes(
             # can prune edges touching it.
             if rule_used:
                 dropped_log[rule_used] += 1
-            dropped_keys.add((src, canonical_key(original)))
+            dropped_keys.add((source_scope_key(src), canonical_key(original)))
             continue
 
         if rule_used and new_entity != original:
@@ -599,8 +654,9 @@ def merge_edges(
     Also resolves source/target actor names to merged canonical keys.
     Edges touching an actor in `dropped_keys` (returned from merge_nodes) are
     removed -- these are the actors a drop rule removed. `dropped_keys` holds
-    (source_document, canonical_key) pairs, so the check only applies to
-    edges from the same source document that dropped the actor.
+    (source_scope_key(source_document), canonical_key) pairs, so the check
+    only applies to edges from the same source document that dropped the
+    actor (PDF names compared case-insensitively, URLs exactly).
     """
     dropped_keys = dropped_keys or set()
     # Build alias -> canonical_actor_key lookup from merged nodes.
@@ -624,6 +680,7 @@ def merge_edges(
     for edge, _label in all_edges:
         edge = dict(edge)
         src = edge.get("source_document", "")
+        scope = source_scope_key(src)
         endpoint_dropped = False
         for field in ("source_actor", "target_actor"):
             original = edge.get(field, "")
@@ -638,7 +695,7 @@ def merge_edges(
             # didn't match (e.g. node "The Government" dropped, edge endpoint
             # "Government." kept). Scoped to this edge's source document: a
             # drop elsewhere must not discard an endpoint this source renamed.
-            if (src, canonical_key(original)) in dropped_keys:
+            if (scope, canonical_key(original)) in dropped_keys:
                 endpoint_dropped = True
                 break
         if endpoint_dropped:
@@ -651,8 +708,8 @@ def merge_edges(
         # dropped_keys (covers the case where both an edge endpoint and a
         # node share the same canonical name but the drop rule only matched
         # via the node pass).
-        if ((src, edge["source_actor_key"]) in dropped_keys or
-                (src, edge["target_actor_key"]) in dropped_keys):
+        if ((scope, edge["source_actor_key"]) in dropped_keys or
+                (scope, edge["target_actor_key"]) in dropped_keys):
             continue
 
         # Drop edges that would self-loop after rewriting (e.g. "We" + "Japan"

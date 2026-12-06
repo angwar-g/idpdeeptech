@@ -39,7 +39,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from merge_all import (countries_for_source, find_output_pairs,
-                       normalize_source_url, source_hostname)
+                       match_source_key, normalize_source_url, source_hostname)
 
 ROOT = Path(__file__).parent.resolve()
 KEYWORDS_FILE = ROOT / "country_keywords.json"
@@ -221,6 +221,17 @@ def merged_source_documents() -> set[str]:
     return docs
 
 
+def missing_pdf_metadata(merged_docs, docs: dict) -> list[str]:
+    """Merged PDF source documents with no pdf_metadata.json entry.
+
+    `docs` is keyed "<stem>.pdf" as in pdf_metadata.json. A PDF whose name
+    differs only by case ("japan25.pdf" vs "Japan25") counts as covered --
+    merge_all.countries_for_source joins it the same way.
+    """
+    return sorted(d for d in merged_docs
+                  if d.lower().endswith(".pdf") and match_source_key(d, docs) is None)
+
+
 def _read_json(path: Path, default):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
 
@@ -255,7 +266,7 @@ def build(dry_run: bool = False) -> dict:
             if k in meta:
                 entry[k] = meta[k]
         docs[f"{stem}.pdf"] = entry
-    missing_pdfs = sorted(d for d in merged_docs if d.lower().endswith(".pdf") and d not in docs)
+    missing_pdfs = missing_pdf_metadata(merged_docs, docs)
 
     # News ---------------------------------------------------------------
     news = _read_json(ROOT / "site_input" / "news.json", {})
