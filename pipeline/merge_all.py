@@ -5,7 +5,8 @@ Walks pdf_outputs/*/, site_outputs/*/, and news_outputs/*/ for 5_nodes.json +
 5_edges.json pairs, applies document-relative rewrites (e.g. "We" -> "Japan"
 in japan25.pdf), deduplicates actors across sources, collapses edges into
 logical edges with occurrence lists, joins news article dates from the news
-manifest, and writes:
+manifest (URL /YYYY/MM/DD/ preferred) and source countries from
+source_countries.json (written by tag_countries.py), and writes:
 
     pipeline/merged_outputs/
       combined_nodes.json       <- one record per canonical actor
@@ -33,6 +34,7 @@ Usage:
     python3 merge_all.py --no-publish             # don't copy to docs/data/
     python3 merge_all.py --publish-to <dir>       # copy to a different dir
     python3 merge_all.py --rewrites custom.json   # use a non-default rewrite file
+    python3 merge_all.py --source-countries x.json # use a non-default country lookup
 """
 from __future__ import annotations
 
@@ -221,6 +223,93 @@ def apply_rewrite(entity: str, source: str, rewrites: dict) -> tuple[str | None,
 
 
 # --------------------------------------------------------------------------
+# Source metadata joins (news dates, source countries)
+# --------------------------------------------------------------------------
+
+_URL_DATE_RE = re.compile(r"/((?:19|20)\d{2})/(\d{1,2})/(\d{1,2})(?=/|$)")
+_KEY_DATE_RE = re.compile(r"^\s*(\d{4}-\d{2}-\d{2})\b")
+DEFAULT_SOURCE_COUNTRIES_FILE = "source_countries.json"
+
+
+def normalize_source_url(url: str) -> str:
+    """Join key for URLs: trimmed, no trailing slash, lowercase.
+
+    news.json / manifest.json URLs end in '/', while the crawler records
+    source_document without it, so an exact-string join matches nothing.
+    """
+    return (url or "").strip().rstrip("/").lower()
+
+
+def news_article_date(url: str, key_or_date: str = "") -> str:
+    """Publication date of a news article as YYYY-MM-DD ("" if unknown).
+
+    Prefers a /YYYY/MM/DD/ path segment in the URL (thequantuminsider.com),
+    because the "YYYY-MM-DD - Title [hash]" prefix of news.json keys is a
+    sitemap *modified* date there and is often years off. Falls back to the
+    date prefix of `key_or_date` (a news.json key or a bare date), which is
+    what insidequantumtechnology.com URLs (no date in the path) rely on.
+    """
+    m = _URL_DATE_RE.search(url or "")
+    if m:
+        year, month, day = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        if 1 <= month <= 12 and 1 <= day <= 31:
+            return f"{year:04d}-{month:02d}-{day:02d}"
+    k = _KEY_DATE_RE.match(key_or_date or "")
+    return k.group(1) if k else ""
+
+
+def source_hostname(url: str) -> str:
+    """'https://www.Example.co.uk/x' -> 'example.co.uk' ('' for non-URLs)."""
+    m = re.match(r"^[a-z][a-z0-9+.-]*://([^/?#:]+)", (url or "").strip(), re.I)
+    if not m:
+        return ""
+    host = m.group(1).lower()
+    return host[4:] if host.startswith("www.") else host
+
+
+def load_source_countries(path: Path) -> dict:
+    """Load source_countries.json (written by tag_countries.py).
+
+    Returns a lookup with "docs" (source document / normalized URL -> entry)
+    and "hosts" (hostname -> entry). Missing file -> empty lookup.
+    """
+    path = Path(path)
+    if not path.exists():
+        return {"docs": {}, "hosts": {}}
+    try:
+        raw = json.loads(path.read_text(encoding="utf-8"))
+    except Exception as exc:
+        print(f"WARNING: could not parse {path}: {exc}")
+        return {"docs": {}, "hosts": {}}
+    docs = {}
+    for k, v in (raw.get("docs") or {}).items():
+        docs[k] = v
+        docs[normalize_source_url(k)] = v
+    return {"docs": docs, "hosts": dict(raw.get("hosts") or {})}
+
+
+def countries_for_source(source_document: str, lookup: dict) -> list[str]:
+    """ISO alpha-2 codes for a source document ([] if unknown).
+
+    Exact document first (PDF file name or article URL), then the site's
+    hostname (company sites are tagged per host, not per page).
+    """
+    if not source_document or not lookup:
+        return []
+    docs = lookup.get("docs") or {}
+    entry = docs.get(source_document) or docs.get(normalize_source_url(source_document))
+    if entry is None:
+        # Host, then parent domains (docs.riverlane.com -> riverlane.com).
+        hosts = lookup.get("hosts") or {}
+        labels = source_hostname(source_document).split(".")
+        for i in range(len(labels) - 1):
+            entry = hosts.get(".".join(labels[i:]))
+            if entry and entry.get("countries"):
+                break
+    return list((entry or {}).get("countries") or [])
+
+
+# --------------------------------------------------------------------------
 # Discovery
 # --------------------------------------------------------------------------
 
@@ -326,8 +415,13 @@ def choose_better_actor(a: dict, b: dict) -> dict:
 def merge_nodes(
     all_nodes: list[tuple[dict, str]],   # (node, source_label)
     rewrites: dict,
+    country_lookup: dict | None = None,
 ) -> tuple[list[dict], dict]:
-    """Merge nodes across sources. Returns (merged_nodes, diagnostics)."""
+    """Merge nodes across sources. Returns (merged_nodes, diagnostics).
+
+    `country_lookup` (from load_source_countries) adds `source_countries`:
+    the union of the ISO country codes of every source the actor appears in.
+    """
     rewrite_log: Counter = Counter()
     helix_conflicts: list[dict] = []
     helix_overrides_applied: list[dict] = []
@@ -336,9 +430,13 @@ def merge_nodes(
     # First pass: apply rewrites in place (on a copy). Some rewrites are
     # drops (apply_rewrite returns None); those actors are removed entirely
     # and their canonical keys recorded so we can also drop edges touching
-    # them later.
+    # them later. Dropped keys are SOURCE-SCOPED -- (source_document, key) --
+    # because drop rules are source-dependent: "government" is dropped in a
+    # doc with no per-source rule but renamed (e.g. to a country government)
+    # in a doc that has one, and a drop in one source must never remove the
+    # correctly rewritten edges of another.
     rewritten: list[tuple[dict, str]] = []
-    dropped_keys: set[str] = set()
+    dropped_keys: set[tuple[str, str]] = set()
     for node, label in all_nodes:
         node = dict(node)
         src = node.get("source_document", "")
@@ -350,7 +448,7 @@ def merge_nodes(
             # can prune edges touching it.
             if rule_used:
                 dropped_log[rule_used] += 1
-            dropped_keys.add(canonical_key(original))
+            dropped_keys.add((src, canonical_key(original)))
             continue
 
         if rule_used and new_entity != original:
@@ -384,12 +482,15 @@ def merge_nodes(
         source_documents: set[str] = set()
         source_labels: set[str] = set()
         helixes_seen: set[str] = set()
+        countries: set[str] = set()
 
         for node, label in members:
             source_labels.add(label)
             sd = node.get("source_document")
             if sd:
                 source_documents.add(sd)
+                if country_lookup:
+                    countries.update(countries_for_source(sd, country_lookup))
             for a in node.get("aliases", []) or []:
                 if a:
                     all_aliases.add(a)
@@ -444,6 +545,8 @@ def merge_nodes(
         base["pages"] = sorted(all_pages, key=lambda x: (isinstance(x, str), x))
         base["mentions"] = all_mentions
         base["source_documents"] = sorted(source_documents)
+        if country_lookup is not None:
+            base["source_countries"] = sorted(countries)
         base["_source_labels"] = sorted(source_labels)
         merged.append(base)
 
@@ -478,7 +581,7 @@ def merge_edges(
     all_edges: list[tuple[dict, str]],
     rewrites: dict,
     merged_nodes: list[dict],
-    dropped_keys: set[str] | None = None,
+    dropped_keys: set[tuple[str, str]] | None = None,
 ) -> list[dict]:
     """Collapse all edge mentions into one logical edge per
     (source_actor, target_actor, relation_label, directional) tuple.
@@ -494,8 +597,10 @@ def merge_edges(
     preserved.
 
     Also resolves source/target actor names to merged canonical keys.
-    Edges touching any actor in `dropped_keys` (returned from merge_nodes) are
-    removed -- these are the actors a drop rule removed.
+    Edges touching an actor in `dropped_keys` (returned from merge_nodes) are
+    removed -- these are the actors a drop rule removed. `dropped_keys` holds
+    (source_document, canonical_key) pairs, so the check only applies to
+    edges from the same source document that dropped the actor.
     """
     dropped_keys = dropped_keys or set()
     # Build alias -> canonical_actor_key lookup from merged nodes.
@@ -528,11 +633,12 @@ def merge_edges(
                 endpoint_dropped = True
                 break
             edge[field] = new_name
-            # Also defend against the node pass having dropped this key by a
-            # rule that the edge's source_document didn't match (e.g. node
-            # rewrite came from a different doc). If the *original* canonical
-            # key was dropped, drop this edge too.
-            if canonical_key(original) in dropped_keys:
+            # Also defend against the node pass having dropped this key in
+            # the SAME source document under a spelling the edge-side regex
+            # didn't match (e.g. node "The Government" dropped, edge endpoint
+            # "Government." kept). Scoped to this edge's source document: a
+            # drop elsewhere must not discard an endpoint this source renamed.
+            if (src, canonical_key(original)) in dropped_keys:
                 endpoint_dropped = True
                 break
         if endpoint_dropped:
@@ -545,8 +651,8 @@ def merge_edges(
         # dropped_keys (covers the case where both an edge endpoint and a
         # node share the same canonical name but the drop rule only matched
         # via the node pass).
-        if (edge["source_actor_key"] in dropped_keys or
-                edge["target_actor_key"] in dropped_keys):
+        if ((src, edge["source_actor_key"]) in dropped_keys or
+                (src, edge["target_actor_key"]) in dropped_keys):
             continue
 
         # Drop edges that would self-loop after rewriting (e.g. "We" + "Japan"
@@ -615,6 +721,10 @@ def merge_edges(
                 "functional_space_review_reason", ""
             ),
         }
+        # Country of the source document (joined in main() from
+        # source_countries.json); only present when that join ran.
+        if "source_country" in edge:
+            occurrence["source_country"] = edge["source_country"]
 
         if group_key in grouped:
             grouped[group_key]["occurrences"].append(occurrence)
@@ -653,7 +763,12 @@ def merge_edges(
         srcs_seen: list[str] = []
         seen_set: set = set()
         dates: list[str] = []
+        countries: set[str] = set()
+        has_country_join = False
         for occ in unique:
+            if "source_country" in occ:
+                has_country_join = True
+                countries.update(occ["source_country"])
             sd = occ.get("source_document", "")
             if sd and sd not in seen_set:
                 seen_set.add(sd)
@@ -662,6 +777,8 @@ def merge_edges(
             if d:
                 dates.append(d)
         edge["source_documents"] = srcs_seen
+        if has_country_join:
+            edge["source_countries"] = sorted(countries)
         edge["occurrence_count"] = len(unique)
         if dates:
             edge["first_seen"] = min(dates)
@@ -1166,6 +1283,12 @@ def main():
         "--no-fixtures", action="store_true",
         help="Skip loading manual fixtures entirely.",
     )
+    parser.add_argument(
+        "--source-countries", default=DEFAULT_SOURCE_COUNTRIES_FILE,
+        help=f"Source -> country lookup written by tag_countries.py "
+             f"(default: {DEFAULT_SOURCE_COUNTRIES_FILE} next to this script). "
+             f"If missing, no source_country fields are added.",
+    )
     args = parser.parse_args()
 
     root = Path(__file__).parent.resolve()
@@ -1225,17 +1348,37 @@ def main():
         news_manifest = {}
 
     if news_manifest:
+        # Keyed by normalized URL (manifest URLs end in "/", source_document
+        # values don't). The date prefers /YYYY/MM/DD/ in the URL over the
+        # manifest's key-derived date -- see news_article_date().
         url_to_date = {
-            url: meta.get("date", "") for url, meta in news_manifest.items()
+            normalize_source_url(url): news_article_date(url, meta.get("date", ""))
+            for url, meta in news_manifest.items()
         }
         for raw_edge, _label in all_edges:
-            sd = raw_edge.get("source_document", "")
-            if sd in url_to_date and url_to_date[sd]:
-                raw_edge["source_date"] = url_to_date[sd]
+            d = url_to_date.get(normalize_source_url(raw_edge.get("source_document", "")))
+            if d:
+                raw_edge["source_date"] = d
     else:
         url_to_date = {}
 
-    merged_nodes, diagnostics = merge_nodes(all_nodes, rewrites)
+    # Source-country join (source_countries.json, written by tag_countries.py):
+    # every raw edge gets `source_country` (list of ISO alpha-2 codes, possibly
+    # empty) which merge_edges carries into its occurrence; merged nodes and
+    # edges get the union as `source_countries`.
+    country_path = root / args.source_countries
+    country_lookup = None
+    if country_path.exists():
+        country_lookup = load_source_countries(country_path)
+        for raw_edge, _label in all_edges:
+            raw_edge["source_country"] = countries_for_source(
+                raw_edge.get("source_document", ""), country_lookup
+            )
+    else:
+        print(f"NOTE: {country_path.name} not found; skipping source-country join "
+              f"(run tag_countries.py to create it).")
+
+    merged_nodes, diagnostics = merge_nodes(all_nodes, rewrites, country_lookup)
     merged_edges = merge_edges(
         all_edges, rewrites, merged_nodes,
         dropped_keys=diagnostics.get("_dropped_keys", set()),
@@ -1246,7 +1389,7 @@ def main():
     if url_to_date:
         for n in merged_nodes:
             sds = n.get("source_documents") or []
-            dates = sorted({url_to_date[sd] for sd in sds if sd in url_to_date and url_to_date[sd]})
+            dates = sorted({d for d in (url_to_date.get(normalize_source_url(sd)) for sd in sds) if d})
             if dates:
                 n["source_dates"] = dates
                 n["earliest_date"] = dates[0]
@@ -1255,6 +1398,11 @@ def main():
         joined_edges = sum(1 for e in merged_edges if "first_seen" in e)
         print(f"\nJoined article dates from news manifest: "
               f"{joined_nodes} nodes, {joined_edges} edges tagged.")
+    if country_lookup is not None:
+        print(f"Joined source countries: "
+              f"{sum(1 for n in merged_nodes if n.get('source_countries'))} nodes, "
+              f"{sum(1 for e in merged_edges if e.get('source_countries'))} edges "
+              f"with >=1 country.")
 
     print(f"\nAfter merge: {len(merged_nodes)} unique actors, {len(merged_edges)} unique logical edges.")
 

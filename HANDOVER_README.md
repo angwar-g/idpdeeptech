@@ -417,6 +417,51 @@ pipeline/merged_outputs/merge_report.json
 
 It also copies the combined nodes and edges into `docs/data/` for the UI.
 
+News article dates are taken from the `/YYYY/MM/DD/` part of the article URL
+when there is one, otherwise from the date at the start of the `news.json`
+entry name. To re-derive the dates stored in `news_outputs/manifest.json`
+without crawling anything:
+
+```bash
+python site_pipeline_batch.py --fix-manifest-dates
+```
+
+Node layout coordinates (`x`, `y`) change on every merge run, even when the
+input is unchanged, because Python randomises string hashing between runs.
+Prefix the command with `PYTHONHASHSEED=0` if you need identical output.
+
+## Source countries
+
+Every relationship mention carries `source_country` (the country of the PDF,
+article or company site it came from) and every actor and relationship
+carries `source_countries` (all of them combined). Codes are ISO two-letter
+codes; the United Kingdom is `GB`. The lookup is made without AI:
+
+| File | Purpose |
+|---|---|
+| `pipeline/pdf_metadata.json` | Checked by hand: country, level (national, subnational, supranational), region and, where the file name has none, year of each PDF |
+| `pipeline/country_keywords.json` | Country names, demonyms and unambiguous city/agency cues used to tag news articles; display names for the codes |
+| `pipeline/site_countries.json` | Company-site country by hostname; filled only from clear country web endings (`.de`, `.co.uk`, ...); add others by hand with `"method": "manual"` |
+| `pipeline/source_countries.json` | Generated lookup used by the merge; do not edit by hand |
+
+News articles are tagged from their title and, when the article page was
+downloaded, from the country that clearly dominates the article text.
+
+After adding PDFs, articles or companies, or editing one of the first three
+files, regenerate the lookup and rerun the merge:
+
+```bash
+python tag_countries.py
+python merge_all.py --dry-run
+python merge_all.py
+```
+
+The lookup also covers every URL in `site_input/news.json` and the company
+lists, so those lists can be filtered by country before they are processed.
+
+Tests for these steps: `python -m pytest tests/test_merge_phase1.py` (from
+`pipeline/`).
+
 ## Correcting names and adding manual records
 
 `pipeline/merge_rewrites.json` contains source-specific name corrections. Use
@@ -508,6 +553,7 @@ After processing and checking the sources:
 | Add PDFs | `pipeline/pdf_input/` |
 | Change the company/news lists | `pipeline/site_input/` |
 | Correct actor names during merging | `pipeline/merge_rewrites.json` |
+| Correct the country of a PDF or company site | `pipeline/pdf_metadata.json`, `pipeline/site_countries.json` |
 | Add an intentional manual record | `pipeline/merge_fixtures.json` |
 | Review a failed source | Its `run.log` |
 | Review the final data quality | `pipeline/merged_outputs/merge_report.json` |
