@@ -69,14 +69,14 @@
         "source_document": "USA26.pdf"
       }
     ],
-    "needs_review": true,
-    "review_reason": "possible_composite_actor",
+    "needs_review": false,
+    "review_reason": "",
     "helix": "Government",
     "sphere": "Single",
     "r_and_d": "Assessed",
     "classification_rule_source": "category_rule",
-    "classification_needs_review": true,
-    "classification_review_reason": "possible_composite_actor"
+    "classification_needs_review": false,
+    "classification_review_reason": ""
   },
   {
     "entity": "Committee on Science",
@@ -171,6 +171,44 @@
         "page": 30,
         "role_in_text": "recipient of the report",
         "occurrence_sentence": "We are sending copies of this report to the appropriate congressional committees, the Secretary of Energy, the Directors of CISA, NIST, NSA, NSF, and OSTP",
+        "source_document": "USA26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Cybersecurity and Infrastructure Security Agency (CISA)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "Abbreviation",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "CISA",
+    "source_document": "USA26.pdf",
+    "page": 4,
+    "confidence": "high",
+    "canonical_actor_key": "cybersecurity and infrastructure security agency",
+    "aliases": [
+      "CISA",
+      "Cybersecurity and Infrastructure Security Agency",
+      "Cybersecurity and Infrastructure Security Agency (CISA)"
+    ],
+    "pages": [
+      4
+    ],
+    "mentions": [
+      {
+        "entity": "Cybersecurity and Infrastructure Security Agency (CISA)",
+        "page": 4,
+        "role_in_text": "Abbreviation",
+        "occurrence_sentence": "CISA",
         "source_document": "USA26.pdf"
       }
     ],
@@ -519,6 +557,68 @@
     "classification_review_reason": "unmapped_category:individual; individual_requires_role_classification"
   },
   {
+    "entity": "National Institute of Standards and Technology (NIST)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "researchers have investigated technologies used in superconducting qubits",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Federal programs and research initiatives at a range of agencies, including NIST, NSF, DOE, and DOD, have contributed to advancements in quantum computing in recent years.",
+    "source_document": "USA26.pdf",
+    "page": 12,
+    "confidence": "high",
+    "canonical_actor_key": "national institute of standards and technology",
+    "aliases": [
+      "NIST",
+      "National Institute of Standards and Technology",
+      "National Institute of Standards and Technology (NIST)"
+    ],
+    "pages": [
+      7,
+      12,
+      22,
+      31
+    ],
+    "mentions": [
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 7,
+        "role_in_text": "co-chair SCQIS",
+        "occurrence_sentence": "Officials from agencies that co-chair SCQIS, including OSTP, NIST, NSF, and DOE",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 12,
+        "role_in_text": "researchers have investigated technologies used in superconducting qubits",
+        "occurrence_sentence": "Federal programs and research initiatives at a range of agencies, including NIST, NSF, DOE, and DOD, have contributed to advancements in quantum computing in recent years.",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 22,
+        "role_in_text": "commissioned a report on its facility needs",
+        "occurrence_sentence": "For example, NIST commissioned a report on its facility needs, which noted the",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 31,
+        "role_in_text": "co-chair the National Science and Technology Council Subcommittee on Quantum",
+        "occurrence_sentence": "",
+        "source_document": "USA26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
     "entity": "National Quantum Initiative Advisory Committee",
     "status": "entity",
     "excluded_reason": "Null",
@@ -624,6 +724,60 @@
     "classification_review_reason": ""
   },
   {
+    "entity": "National Science & Technology Council",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "Source of the document",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Source: National Science & Technology Council, Committee on Science, Subcommittee on Quantum Information Science, National Strategic Overview for Quantum Information Science (Washington, D.C.: Sept. 2018).",
+    "source_document": "USA26.pdf",
+    "page": 18,
+    "confidence": "high",
+    "canonical_actor_key": "national science technology council",
+    "aliases": [
+      "NSTC",
+      "National Science & Technology Council",
+      "National Science and Technology Council",
+      "National Science and Technology Council (NSTC)"
+    ],
+    "pages": [
+      13,
+      18
+    ],
+    "mentions": [
+      {
+        "entity": "National Science and Technology Council",
+        "page": 13,
+        "role_in_text": "formed SCQIS",
+        "occurrence_sentence": "In June 2018, the National Science and Technology Council formed SCQIS to convey the importance of developing a unified national plan for quantum information science.",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "National Science and Technology Council (NSTC)",
+        "page": 13,
+        "role_in_text": "formed SCQIS",
+        "occurrence_sentence": "In June 2018, the National Science and Technology Council formed SCQIS to convey the importance of developing a unified national plan for quantum information science.",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "National Science & Technology Council",
+        "page": 18,
+        "role_in_text": "Source of the document",
+        "occurrence_sentence": "Source: National Science & Technology Council, Committee on Science, Subcommittee on Quantum Information Science, National Strategic Overview for Quantum Information Science (Washington, D.C.: Sept. 2018).",
+        "source_document": "USA26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
     "entity": "Nicole Catanzarite",
     "status": "entity",
     "excluded_reason": "Null",
@@ -687,6 +841,166 @@
     "helix": "Academia",
     "sphere": "Single",
     "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Office of Science and Technology Policy (OSTP)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "co-chair the National Science and Technology Council Subcommittee on Quantum Information Science (SCQIS)",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "The scope of our review included the agencies that co-chair the National Science and Technology Council Subcommittee on Quantum Information Science (SCQIS), which include the Office of Science and Technology Policy (OSTP), the National Institute of Standards and Technology (NIST), the National Science Foundation (NSF), and the Department of Energy (DOE).",
+    "source_document": "USA26.pdf",
+    "page": 31,
+    "confidence": "high",
+    "canonical_actor_key": "office of science and technology policy",
+    "aliases": [
+      "OSTP",
+      "Office of Science and Technology Policy",
+      "Office of Science and Technology Policy (OSTP)"
+    ],
+    "pages": [
+      2,
+      6,
+      7,
+      14,
+      17,
+      19,
+      25,
+      26,
+      28,
+      31,
+      32
+    ],
+    "mentions": [
+      {
+        "entity": "Office of Science and Technology Policy (OSTP)",
+        "page": 2,
+        "role_in_text": "plays a central role",
+        "occurrence_sentence": "Among these organizations, the Office of Science and Technology Policy (OSTP) plays a central role.",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "Office of Science and Technology Policy (OSTP)",
+        "page": 2,
+        "role_in_text": "augment and update the national quantum strategy",
+        "occurrence_sentence": "GAO recommends that OSTP, in coordination with the SCQIS agencies, augment and update the national quantum strategy, which includes quantum computing, to address the desirable characteristics of a national strategy.",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "Office of Science and Technology Policy (OSTP)",
+        "page": 6,
+        "role_in_text": "provides high-level oversight of federal research and development and leads interagency science and policy coordination",
+        "occurrence_sentence": "The Office of Science and Technology Policy (OSTP), which provides high-level oversight of federal research and development and leads interagency science and policy coordination, plays a central role in",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "Office of Science and Technology Policy (OSTP)",
+        "page": 6,
+        "role_in_text": "provides high-level oversight and leads interagency science and policy coordination",
+        "occurrence_sentence": "The Office of Science and Technology Policy (OSTP), which provides high-level oversight of federal research and development and leads interagency science and policy coordination, plays a central role in SCQ",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "Office of Science and Technology Policy (OSTP)",
+        "page": 7,
+        "role_in_text": "co-chair SCQIS",
+        "occurrence_sentence": "Officials from agencies that co-chair SCQIS, including OSTP, NIST, NSF, and DOE",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "Office of Science and Technology Policy (OSTP)",
+        "page": 14,
+        "role_in_text": "plays a central role in the National Quantum Initiative",
+        "occurrence_sentence": "OSTP plays a central role in the National Quantum Initiative because of its activity as a co-chair of SCQIS and as the entity that houses NQCO.",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "Office of Science and Technology Policy",
+        "page": 17,
+        "role_in_text": "Officials who provided information about the development of the Strategic Overview",
+        "occurrence_sentence": "According to Office of Science and Technology Policy officials, SCQIS developed this document in anticipation of the enactment of the NQI Act, which occurred",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "Office of Science and Technology Policy",
+        "page": 17,
+        "role_in_text": "officials",
+        "occurrence_sentence": "According to Office of Science and Technology Policy officials, Subcommittee for Quantum Information Science (SCQIS) developed this document in anticipation of the enactment of the NQI",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "Office of Science and Technology Policy (OSTP)",
+        "page": 19,
+        "role_in_text": "OSTP official told us that, instead, agencies would establish their own subordinate objectives, or agency-level goals, for quantum computing that align with the agencies' missions.",
+        "occurrence_sentence": "An OSTP official told us that, instead, agencies would establish their own subordinate objectives, or agency-level goals, for quantum computing that align with the agencies' missions.",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "Office of Science and Technology Policy (OSTP)",
+        "page": 25,
+        "role_in_text": "OSTP official",
+        "occurrence_sentence": "For example, the Strategic Overview states that the SCQIS member agencies will develop agency-level plans that will then be integrated into an overall strategic plan to address strategic goals.23 However, an OSTP official told GAO that these agency-level and overall strategic plans have not been completed as of August 2025.",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "Office of Science and Technology Policy (OSTP)",
+        "page": 25,
+        "role_in_text": "OSTP official",
+        "occurrence_sentence": "Furthermore, an OSTP official told GAO",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "Office of Science and Technology Policy (OSTP)",
+        "page": 26,
+        "role_in_text": "created the National Q-12 Education Partnership",
+        "occurrence_sentence": "In 2020, NSF and OSTP created the National Q-12 Education Partnership, a collaboration",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "Office of Science and Technology Policy (OSTP)",
+        "page": 28,
+        "role_in_text": "OSTP official",
+        "occurrence_sentence": "An OSTP official and industry representatives told us about similar challenges.",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "Office of Science and Technology Policy (OSTP)",
+        "page": 28,
+        "role_in_text": "OSTP official",
+        "occurrence_sentence": "An OSTP official and industry representatives told us about similar challenges.",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "Office of Science and Technology Policy (OSTP)",
+        "page": 31,
+        "role_in_text": "co-chair the National Science and Technology Council Subcommittee on Quantum Information Science (SCQIS)",
+        "occurrence_sentence": "The scope of our review included the agencies that co-chair the National Science and Technology Council Subcommittee on Quantum Information Science (SCQIS), which include the Office of Science and Technology Policy (OSTP), the National Institute of Standards and Technology (NIST), the National Science Foundation (NSF), and the Department of Energy (DOE).",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "Office of Science and Technology Policy (OSTP)",
+        "page": 32,
+        "role_in_text": "OSTP officials told us that the Strategic Overview serves",
+        "occurrence_sentence": "",
+        "source_document": "USA26.pdf"
+      },
+      {
+        "entity": "Office of Science and Technology Policy (OSTP)",
+        "page": 32,
+        "role_in_text": "Provided information on the Strategic Overview",
+        "occurrence_sentence": "OSTP officials told",
+        "source_document": "USA26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
     "classification_rule_source": "category_rule",
     "classification_needs_review": false,
     "classification_review_reason": ""
@@ -1165,6 +1479,42 @@
         "page": 29,
         "role_in_text": "conducting a collaborative study",
         "occurrence_sentence": "According to NSF officials, the CU Boulder and RIT study will not fully address the goal of the statutorily required NASEM study, but it could provide a foundation for such a study.",
+        "source_document": "USA26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "University of New Mexico Center for Quantum Information and Control",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "partners with neighboring quantum researchers",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "The University of New Mexico Center for Quantum Information and Control, established in 2009, partners with neighboring quantum researchers from the University of Arizona, Sandia National Laboratories, and Los Alamos National Laboratory to provide students with on-the-job training, financial support, and postdoctoral fellowships.",
+    "source_document": "USA26.pdf",
+    "page": 27,
+    "confidence": "high",
+    "canonical_actor_key": "university of new mexico center for quantum information and control",
+    "aliases": [
+      "University of New Mexico Center for Quantum Information and Control"
+    ],
+    "pages": [
+      27
+    ],
+    "mentions": [
+      {
+        "entity": "University of New Mexico Center for Quantum Information and Control",
+        "page": 27,
+        "role_in_text": "partners with neighboring quantum researchers",
+        "occurrence_sentence": "The University of New Mexico Center for Quantum Information and Control, established in 2009, partners with neighboring quantum researchers from the University of Arizona, Sandia National Laboratories, and Los Alamos National Laboratory to provide students with on-the-job training, financial support, and postdoctoral fellowships.",
         "source_document": "USA26.pdf"
       }
     ],

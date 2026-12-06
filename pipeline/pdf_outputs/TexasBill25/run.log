@@ -39,3 +39,67 @@ RUN FINISHED 2026-06-16 03:32:07  (OK)
 Started:     2026-06-16 03:32:06
 Elapsed:     1s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-06 21:00:47
+pdf_pipeline.py TexasBill25.pdf
+========================================================================
+
+[21:00:47 +0s | TexasBill25] === 1 actor extraction ===
+[21:00:47 +0s | TexasBill25] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[21:00:47 +0s | TexasBill25]   warnings.warn(
+[21:00:47 +0s | TexasBill25] Reading PDF: TexasBill25.pdf
+[21:00:51 +4s | TexasBill25] OCR: TexasBill25.pdf page 1: no text layer, 3034 chars recovered by tesseract.
+[21:00:54 +8s | TexasBill25] OCR: TexasBill25.pdf page 2: no text layer, 3448 chars recovered by tesseract.
+[21:00:56 +10s | TexasBill25] OCR: TexasBill25.pdf page 3: no text layer, 1898 chars recovered by tesseract.
+[21:00:56 +10s | TexasBill25] Extracting actors: TexasBill25.pdf, page 1/3, chunk 1/2
+[21:01:11 +24s | TexasBill25] Extracting actors: TexasBill25.pdf, page 1/3, chunk 2/2
+[21:01:17 +30s | TexasBill25] Extracting actors: TexasBill25.pdf, page 2/3, chunk 1/2
+[21:01:29 +42s | TexasBill25] Extracting actors: TexasBill25.pdf, page 2/3, chunk 2/2
+[21:01:41 +54s | TexasBill25] Extracting actors: TexasBill25.pdf, page 3/3, chunk 1/1
+[21:01:51 +1m 4s | TexasBill25] Saved 1_actor_results.json with 38 raw actor records
+[21:01:51 +1m 4s | TexasBill25] COMPLETE: all pages/URLs processed without failed LLM calls.
+[21:01:51 +1m 4s | TexasBill25] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=5 input_tokens=13482 output_tokens=12831 cache_read_tokens=0 cache_write_tokens=0
+
+[21:01:51 +1m 5s | TexasBill25] === 2 clean actors ===
+[21:01:51 +1m 5s | TexasBill25] Loaded 38 extracted records
+[21:01:51 +1m 5s | TexasBill25] Saved 2_actor_nodes.json with 15 canonical actor nodes
+
+[21:01:51 +1m 5s | TexasBill25] === 3 interaction extraction ===
+[21:01:52 +1m 5s | TexasBill25] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[21:01:52 +1m 5s | TexasBill25]   warnings.warn(
+[21:01:52 +1m 5s | TexasBill25] Processing interactions for: TexasBill25.pdf
+[21:01:55 +1m 8s | TexasBill25] OCR: TexasBill25.pdf page 1: no text layer, 3034 chars recovered by tesseract.
+[21:01:58 +1m 12s | TexasBill25] OCR: TexasBill25.pdf page 2: no text layer, 3448 chars recovered by tesseract.
+[21:02:01 +1m 14s | TexasBill25] OCR: TexasBill25.pdf page 3: no text layer, 1898 chars recovered by tesseract.
+[21:02:01 +1m 14s | TexasBill25] Extracting interactions: TexasBill25.pdf, page 1/3, chunk 1/2
+[21:02:07 +1m 21s | TexasBill25] Extracting interactions: TexasBill25.pdf, page 1/3, chunk 2/2
+[21:02:12 +1m 26s | TexasBill25] Extracting interactions: TexasBill25.pdf, page 2/3, chunk 1/2
+[21:02:18 +1m 31s | TexasBill25] Extracting interactions: TexasBill25.pdf, page 2/3, chunk 2/2
+[21:02:29 +1m 42s | TexasBill25] Extracting interactions: TexasBill25.pdf, page 3/3, chunk 1/2
+[21:02:33 +1m 46s | TexasBill25] Saved 3_interaction_results.json with 13 extracted interactions.
+[21:02:33 +1m 46s | TexasBill25] COMPLETE: all pages/URLs processed without failed LLM calls.
+[21:02:33 +1m 46s | TexasBill25] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=5 input_tokens=7982 output_tokens=6417 cache_read_tokens=0 cache_write_tokens=0
+
+[21:02:33 +1m 46s | TexasBill25] === 4 clean interactions ===
+[21:02:33 +1m 46s | TexasBill25] Saved 4_edges.json with 2 cleaned interactions.
+
+[21:02:33 +1m 46s | TexasBill25] === 5 helix enrichment ===
+[21:02:33 +1m 46s | TexasBill25] Wrote 5_nodes.json (15 actors)
+[21:02:33 +1m 46s | TexasBill25] Wrote 5_edges.json (2 interactions)
+[21:02:33 +1m 46s | TexasBill25] Actor helix counts: {'Academia': 1, 'Government': 6, 'Unknown': 8}
+[21:02:33 +1m 46s | TexasBill25] Functional-space counts: {'Unknown': 2}
+
+[21:02:33 +1m 46s | TexasBill25] === 6 network visualisation ===
+[21:02:33 +1m 47s | TexasBill25] Wrote quantum_network.html
+[21:02:33 +1m 47s | TexasBill25] Nodes: 15
+[21:02:33 +1m 47s | TexasBill25] Edges: 1
+
+[21:02:33 +1m 47s | TexasBill25] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/TexasBill25
+[21:02:33 +1m 47s | TexasBill25] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/TexasBill25/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 21:02:33  (OK)
+Started:     2026-12-06 21:00:47
+Elapsed:     1m 47s
+========================================================================

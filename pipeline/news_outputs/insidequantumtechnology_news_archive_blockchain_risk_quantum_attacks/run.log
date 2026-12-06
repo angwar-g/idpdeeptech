@@ -1,0 +1,50 @@
+
+========================================================================
+RUN STARTED  2026-12-06 20:31:48
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/blockchain-risk-quantum-attacks/ --skip-crawl
+========================================================================
+
+[20:31:48 +0s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] === 0 crawl site (skipped via --skip-crawl, reusing /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks/crawl_output) ===
+
+[20:31:48 +0s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] === 1 actor extraction ===
+[20:31:49 +0s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/blockchain-risk-quantum-attacks: 17067 -> 2214 chars (-87%)
+[20:31:49 +0s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/blockchain-risk-quantum-attacks
+[20:31:49 +0s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] Extracting actors: https://www.insidequantumtechnology.com/news-archive/blockchain-risk-quantum-attacks (1/1), chunk 1/2
+[20:31:58 +10s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] Extracting actors: https://www.insidequantumtechnology.com/news-archive/blockchain-risk-quantum-attacks (1/1), chunk 2/2
+[20:32:03 +15s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] Saved 1_actor_results.json with 7 extracted records
+[20:32:03 +15s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:32:04 +15s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] === 2 clean actors ===
+[20:32:04 +15s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] Loaded 7 extracted records
+[20:32:04 +15s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] Saved 2_actor_nodes.json with 5 canonical actor nodes
+
+[20:32:04 +15s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] === 3 interaction extraction ===
+[20:32:04 +15s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[20:32:04 +15s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks]   warnings.warn(
+[20:32:04 +15s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/blockchain-risk-quantum-attacks: 17067 -> 2214 chars (-87%)
+[20:32:04 +15s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/blockchain-risk-quantum-attacks (1/1), chunk 1/2
+[20:32:09 +21s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] Saved 3_interaction_results.json with 2 extracted interactions.
+[20:32:09 +21s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:32:10 +21s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] === 4 clean interactions ===
+[20:32:10 +21s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] Saved 4_edges.json with 0 cleaned interactions.
+
+[20:32:10 +21s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] === 5 helix enrichment ===
+[20:32:10 +21s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] Wrote 5_nodes.json (5 actors)
+[20:32:10 +21s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] Wrote 5_edges.json (0 interactions)
+[20:32:10 +21s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] Actor helix counts: {'Academia': 2, 'Civil Society': 1, 'Industry': 1, 'Unknown': 1}
+[20:32:10 +21s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] Functional-space counts: {}
+
+[20:32:10 +21s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] === 6 network visualisation ===
+[20:32:10 +21s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] Wrote quantum_network.html
+[20:32:10 +21s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] Nodes: 5
+[20:32:10 +21s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] Edges: 0
+
+[20:32:10 +21s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks
+[20:32:10 +21s | insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 20:32:10  (OK)
+Started:     2026-12-06 20:31:48
+Elapsed:     21s
+========================================================================

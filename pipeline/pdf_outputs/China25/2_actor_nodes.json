@@ -212,6 +212,38 @@
     "review_reason": "list_fragment_context"
   },
   {
+    "entity": "Center for Strategic and International Studies (CSIS)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "non-governmental and non-profit organizations",
+    "role_in_text": "produced by the Center for Strategic and International Studies (CSIS)",
+    "technology_area": "quantum computing | quantum communication | quantum sensing | quantum materials | quantum simulation | quantum cryptography | semiconductors | photonics | AI | robotics | fusion | deep tech general | other | unknown",
+    "occurrence_sentence": "This report is produced by the Center for Strategic and International Studies (CSIS)",
+    "source_document": "china25.pdf",
+    "page": 10,
+    "confidence": "high",
+    "canonical_actor_key": "center for strategic and international studies",
+    "aliases": [
+      "CSIS",
+      "Center for Strategic and International Studies",
+      "Center for Strategic and International Studies (CSIS)"
+    ],
+    "pages": [
+      10
+    ],
+    "mentions": [
+      {
+        "entity": "Center for Strategic and International Studies (CSIS)",
+        "page": 10,
+        "role_in_text": "produced by the Center for Strategic and International Studies (CSIS)",
+        "occurrence_sentence": "This report is produced by the Center for Strategic and International Studies (CSIS)",
+        "source_document": "china25.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+  },
+  {
     "entity": "China Telecom Quantum Group",
     "status": "entity",
     "excluded_reason": "Null",
@@ -415,6 +447,36 @@
     "review_reason": ""
   },
   {
+    "entity": "National Development and Reform Commission",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "mentioned",
+    "technology_area": "quantum technology",
+    "occurrence_sentence": "At a press conference on economic affairs of the third session of the 14th National People's Congress in March 2025, National Development and Reform Commission Director Zheng Jiejie mentioned establishment of a National Venture Guidance Fund.",
+    "source_document": "china25.pdf",
+    "page": 2,
+    "confidence": "high",
+    "canonical_actor_key": "national development and reform commission",
+    "aliases": [
+      "National Development and Reform Commission"
+    ],
+    "pages": [
+      2
+    ],
+    "mentions": [
+      {
+        "entity": "National Development and Reform Commission",
+        "page": 2,
+        "role_in_text": "mentioned",
+        "occurrence_sentence": "At a press conference on economic affairs of the third session of the 14th National People's Congress in March 2025, National Development and Reform Commission Director Zheng Jiejie mentioned establishment of a National Venture Guidance Fund.",
+        "source_document": "china25.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+  },
+  {
     "entity": "National Guidance Venture Fund",
     "status": "entity",
     "excluded_reason": "Null",
@@ -438,6 +500,36 @@
         "page": 3,
         "role_in_text": "plans to facilitate the establishment of over 600 sub-funds in all three regions.",
         "occurrence_sentence": "The PRC's State Council also announced a program in March 2024 to accelerate quantum technology startups. Moving forward, the National Guidance Venture Fund plans to facilitate the establishment of over 600 sub-funds in all three regions.",
+        "source_document": "china25.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+  },
+  {
+    "entity": "National Institute of Standards and Technology",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "requested by the National Institute of Standards and Technology",
+    "technology_area": "quantum computing | quantum communication | quantum sensing | quantum materials | quantum simulation | quantum cryptography | semiconductors | photonics | AI | robotics | fusion | deep tech general | other | unknown",
+    "occurrence_sentence": "requested by the National Institute of Standards and Technology",
+    "source_document": "china25.pdf",
+    "page": 10,
+    "confidence": "high",
+    "canonical_actor_key": "national institute of standards and technology",
+    "aliases": [
+      "National Institute of Standards and Technology"
+    ],
+    "pages": [
+      10
+    ],
+    "mentions": [
+      {
+        "entity": "National Institute of Standards and Technology",
+        "page": 10,
+        "role_in_text": "requested by the National Institute of Standards and Technology",
+        "occurrence_sentence": "requested by the National Institute of Standards and Technology",
         "source_document": "china25.pdf"
       }
     ],
@@ -953,6 +1045,36 @@
     "review_reason": ""
   },
   {
+    "entity": "Shanghai Institute of Microsystem and Information Technology",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "developed a world-class ultrafast PNR detector",
+    "technology_area": "quantum sensing",
+    "occurrence_sentence": "In addition, the Shanghai Institute of Microsystem and Information Technology has developed a world-class ultrafast PNR detector, which can distinguish up to 61 photons arriving simultaneously at a speed of 5 GHz.",
+    "source_document": "china25.pdf",
+    "page": 8,
+    "confidence": "high",
+    "canonical_actor_key": "shanghai institute of microsystem and information technology",
+    "aliases": [
+      "Shanghai Institute of Microsystem and Information Technology"
+    ],
+    "pages": [
+      8
+    ],
+    "mentions": [
+      {
+        "entity": "Shanghai Institute of Microsystem and Information Technology",
+        "page": 8,
+        "role_in_text": "developed a world-class ultrafast PNR detector",
+        "occurrence_sentence": "In addition, the Shanghai Institute of Microsystem and Information Technology has developed a world-class ultrafast PNR detector, which can distinguish up to 61 photons arriving simultaneously at a speed of 5 GHz.",
+        "source_document": "china25.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+  },
+  {
     "entity": "Shanghai Precilasers Technology",
     "status": "entity",
     "excluded_reason": "Null",
@@ -1086,12 +1208,22 @@
     "confidence": "high",
     "canonical_actor_key": "ustc",
     "aliases": [
-      "USTC"
+      "USTC",
+      "University of Science and Technology of China",
+      "University of Science and Technology of China (USTC)"
     ],
     "pages": [
+      4,
       5
     ],
     "mentions": [
+      {
+        "entity": "University of Science and Technology of China (USTC)",
+        "page": 4,
+        "role_in_text": "QuantumCTek and Origin Quantum both spun off from USTC, in 2009 and 2017, respectively.",
+        "occurrence_sentence": "QuantumCTek and Origin Quantum both spun off from USTC, in 2009 and 2017, respectively.",
+        "source_document": "china25.pdf"
+      },
       {
         "entity": "USTC",
         "page": 5,

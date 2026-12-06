@@ -130,3 +130,77 @@ RUN FINISHED 2026-06-16 03:40:30  (OK)
 Started:     2026-06-16 03:34:12
 Elapsed:     5m 46s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-06 20:45:45
+pdf_pipeline.py UK24.pdf --skip-actors
+========================================================================
+
+[20:45:45 +0s | UK24] === 1 actor extraction (skipped, reusing 1_actor_results.json) ===
+
+[20:45:45 +0s | UK24] === 2 clean actors ===
+[20:45:45 +0s | UK24] Loaded 80 extracted records
+[20:45:45 +0s | UK24] Saved 2_actor_nodes.json with 9 canonical actor nodes
+
+[20:45:45 +0s | UK24] === 3 interaction extraction ===
+[20:45:46 +0s | UK24] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[20:45:46 +0s | UK24]   warnings.warn(
+[20:45:46 +0s | UK24] Processing interactions for: UK24.pdf
+[20:45:46 +1s | UK24] Extracting interactions: UK24.pdf, page 2/29, chunk 1/2
+[20:45:49 +4s | UK24] Extracting interactions: UK24.pdf, page 2/29, chunk 2/2
+[20:45:52 +7s | UK24] Extracting interactions: UK24.pdf, page 3/29, chunk 2/2
+[20:45:55 +10s | UK24] Extracting interactions: UK24.pdf, page 4/29, chunk 2/2
+[20:46:03 +17s | UK24] Extracting interactions: UK24.pdf, page 5/29, chunk 2/2
+[20:46:07 +21s | UK24] Extracting interactions: UK24.pdf, page 6/29, chunk 2/2
+[20:46:09 +24s | UK24] Extracting interactions: UK24.pdf, page 7/29, chunk 2/2
+[20:46:14 +28s | UK24] Extracting interactions: UK24.pdf, page 8/29, chunk 2/2
+[20:46:21 +35s | UK24] Extracting interactions: UK24.pdf, page 9/29, chunk 2/2
+[20:46:27 +42s | UK24] Extracting interactions: UK24.pdf, page 10/29, chunk 2/2
+[20:46:34 +49s | UK24] Extracting interactions: UK24.pdf, page 11/29, chunk 2/2
+[20:46:39 +53s | UK24] Extracting interactions: UK24.pdf, page 12/29, chunk 2/2
+[20:46:46 +1m 0s | UK24] Extracting interactions: UK24.pdf, page 13/29, chunk 2/2
+[20:46:50 +1m 4s | UK24] Extracting interactions: UK24.pdf, page 14/29, chunk 2/2
+[20:46:53 +1m 8s | UK24] Extracting interactions: UK24.pdf, page 15/29, chunk 2/2
+[20:47:00 +1m 14s | UK24] Extracting interactions: UK24.pdf, page 16/29, chunk 2/2
+[20:47:06 +1m 20s | UK24] Extracting interactions: UK24.pdf, page 17/29, chunk 2/2
+[20:47:10 +1m 25s | UK24] Extracting interactions: UK24.pdf, page 18/29, chunk 2/2
+[20:47:14 +1m 29s | UK24] Extracting interactions: UK24.pdf, page 19/29, chunk 2/2
+[20:47:19 +1m 33s | UK24] Extracting interactions: UK24.pdf, page 20/29, chunk 2/2
+[20:47:23 +1m 38s | UK24] Extracting interactions: UK24.pdf, page 21/29, chunk 2/2
+[20:47:27 +1m 41s | UK24] Extracting interactions: UK24.pdf, page 22/29, chunk 2/2
+[20:47:31 +1m 45s | UK24] Extracting interactions: UK24.pdf, page 23/29, chunk 1/2
+[20:47:38 +1m 53s | UK24] Extracting interactions: UK24.pdf, page 23/29, chunk 2/2
+[20:47:43 +1m 58s | UK24] Extracting interactions: UK24.pdf, page 24/29, chunk 1/1
+[20:47:47 +2m 2s | UK24] Extracting interactions: UK24.pdf, page 25/29, chunk 1/2
+[20:47:52 +2m 7s | UK24] Extracting interactions: UK24.pdf, page 25/29, chunk 2/2
+[20:47:57 +2m 12s | UK24] Extracting interactions: UK24.pdf, page 26/29, chunk 1/2
+[20:48:01 +2m 15s | UK24] Extracting interactions: UK24.pdf, page 26/29, chunk 2/2
+[20:48:03 +2m 18s | UK24] Extracting interactions: UK24.pdf, page 27/29, chunk 1/1
+[20:48:07 +2m 21s | UK24] Extracting interactions: UK24.pdf, page 28/29, chunk 1/2
+[20:48:09 +2m 24s | UK24] Extracting interactions: UK24.pdf, page 28/29, chunk 2/2
+[20:48:11 +2m 26s | UK24] Extracting interactions: UK24.pdf, page 29/29, chunk 1/1
+[20:48:13 +2m 27s | UK24] Saved 3_interaction_results.json with 10 extracted interactions.
+[20:48:13 +2m 27s | UK24] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:48:13 +2m 27s | UK24] === 4 clean interactions ===
+[20:48:13 +2m 27s | UK24] Saved 4_edges.json with 3 cleaned interactions.
+
+[20:48:13 +2m 27s | UK24] === 5 helix enrichment ===
+[20:48:13 +2m 27s | UK24] Wrote 5_nodes.json (9 actors)
+[20:48:13 +2m 27s | UK24] Wrote 5_edges.json (3 interactions)
+[20:48:13 +2m 27s | UK24] Actor helix counts: {'Academia': 3, 'Government': 5, 'Unknown': 1}
+[20:48:13 +2m 27s | UK24] Functional-space counts: {'Intra-helix / Not classified': 2, 'Knowledge': 1}
+
+[20:48:13 +2m 27s | UK24] === 6 network visualisation ===
+[20:48:13 +2m 28s | UK24] Wrote quantum_network.html
+[20:48:13 +2m 28s | UK24] Nodes: 9
+[20:48:13 +2m 28s | UK24] Edges: 2
+
+[20:48:13 +2m 28s | UK24] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/UK24
+[20:48:13 +2m 28s | UK24] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/UK24/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 20:48:13  (OK)
+Started:     2026-12-06 20:45:45
+Elapsed:     2m 28s
+========================================================================

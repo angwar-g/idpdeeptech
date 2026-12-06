@@ -456,3 +456,80 @@ RUN FINISHED 2026-06-16 01:50:57  (OK)
 Started:     2026-06-16 01:41:53
 Elapsed:     8m 33s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-06 20:27:39
+pdf_pipeline.py Austria24.pdf --skip-actors
+========================================================================
+
+[20:27:39 +0s | Austria24] === 1 actor extraction (skipped, reusing 1_actor_results.json) ===
+
+[20:27:39 +0s | Austria24] === 2 clean actors ===
+[20:27:40 +0s | Austria24] Loaded 92 extracted records
+[20:27:40 +0s | Austria24] Saved 2_actor_nodes.json with 39 canonical actor nodes
+
+[20:27:40 +0s | Austria24] === 3 interaction extraction ===
+[20:27:40 +0s | Austria24] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[20:27:40 +0s | Austria24]   warnings.warn(
+[20:27:40 +0s | Austria24] Processing interactions for: Austria24.pdf
+[20:27:40 +1s | Austria24] Extracting interactions: Austria24.pdf, page 1/32, chunk 1/1
+[20:27:44 +5s | Austria24] Extracting interactions: Austria24.pdf, page 2/32, chunk 1/1
+[20:27:47 +8s | Austria24] Extracting interactions: Austria24.pdf, page 3/32, chunk 1/1
+[20:27:50 +10s | Austria24] Extracting interactions: Austria24.pdf, page 4/32, chunk 1/1
+[20:27:56 +17s | Austria24] Extracting interactions: Austria24.pdf, page 5/32, chunk 1/1
+[20:28:06 +27s | Austria24] Extracting interactions: Austria24.pdf, page 6/32, chunk 1/1
+[20:28:08 +28s | Austria24] Extracting interactions: Austria24.pdf, page 7/32, chunk 1/1
+[20:28:16 +37s | Austria24] Extracting interactions: Austria24.pdf, page 8/32, chunk 1/1
+[20:28:29 +49s | Austria24] Extracting interactions: Austria24.pdf, page 9/32, chunk 1/1
+[20:28:43 +1m 4s | Austria24] Extracting interactions: Austria24.pdf, page 10/32, chunk 1/1
+[20:28:55 +1m 16s | Austria24] Extracting interactions: Austria24.pdf, page 11/32, chunk 1/1
+[20:29:05 +1m 25s | Austria24] Extracting interactions: Austria24.pdf, page 12/32, chunk 1/1
+[20:29:21 +1m 42s | Austria24] Extracting interactions: Austria24.pdf, page 13/32, chunk 1/1
+[20:29:34 +1m 54s | Austria24] Extracting interactions: Austria24.pdf, page 14/32, chunk 1/2
+[20:29:39 +1m 59s | Austria24] Extracting interactions: Austria24.pdf, page 14/32, chunk 2/2
+[20:29:44 +2m 5s | Austria24] Extracting interactions: Austria24.pdf, page 15/32, chunk 1/2
+[20:29:51 +2m 11s | Austria24] Extracting interactions: Austria24.pdf, page 15/32, chunk 2/2
+[20:30:00 +2m 21s | Austria24] Extracting interactions: Austria24.pdf, page 16/32, chunk 1/1
+[20:30:11 +2m 31s | Austria24] Extracting interactions: Austria24.pdf, page 17/32, chunk 1/1
+[20:30:20 +2m 41s | Austria24] Extracting interactions: Austria24.pdf, page 18/32, chunk 1/2
+[20:30:24 +2m 45s | Austria24] Extracting interactions: Austria24.pdf, page 18/32, chunk 2/2
+[20:30:31 +2m 51s | Austria24] Extracting interactions: Austria24.pdf, page 19/32, chunk 1/1
+[20:30:38 +2m 59s | Austria24] Extracting interactions: Austria24.pdf, page 20/32, chunk 1/1
+[20:30:45 +3m 5s | Austria24] Extracting interactions: Austria24.pdf, page 21/32, chunk 1/1
+[20:30:56 +3m 16s | Austria24] Extracting interactions: Austria24.pdf, page 22/32, chunk 1/1
+[20:31:02 +3m 22s | Austria24] Extracting interactions: Austria24.pdf, page 23/32, chunk 1/2
+[20:31:07 +3m 27s | Austria24] Extracting interactions: Austria24.pdf, page 23/32, chunk 2/2
+[20:31:11 +3m 32s | Austria24] Extracting interactions: Austria24.pdf, page 24/32, chunk 1/1
+[20:31:17 +3m 38s | Austria24] Extracting interactions: Austria24.pdf, page 25/32, chunk 2/2
+[20:31:20 +3m 41s | Austria24] Extracting interactions: Austria24.pdf, page 26/32, chunk 1/1
+[20:31:24 +3m 45s | Austria24] Extracting interactions: Austria24.pdf, page 27/32, chunk 1/1
+[20:31:30 +3m 51s | Austria24] Extracting interactions: Austria24.pdf, page 28/32, chunk 1/1
+[20:31:41 +4m 1s | Austria24] Extracting interactions: Austria24.pdf, page 29/32, chunk 1/1
+[20:31:48 +4m 9s | Austria24] Extracting interactions: Austria24.pdf, page 30/32, chunk 1/2
+[20:31:54 +4m 14s | Austria24] Extracting interactions: Austria24.pdf, page 30/32, chunk 2/2
+[20:32:04 +4m 25s | Austria24] Extracting interactions: Austria24.pdf, page 32/32, chunk 1/1
+[20:32:09 +4m 29s | Austria24] Saved 3_interaction_results.json with 102 extracted interactions.
+[20:32:09 +4m 29s | Austria24] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:32:09 +4m 30s | Austria24] === 4 clean interactions ===
+[20:32:09 +4m 30s | Austria24] Saved 4_edges.json with 60 cleaned interactions.
+
+[20:32:09 +4m 30s | Austria24] === 5 helix enrichment ===
+[20:32:09 +4m 30s | Austria24] Wrote 5_nodes.json (39 actors)
+[20:32:09 +4m 30s | Austria24] Wrote 5_edges.json (60 interactions)
+[20:32:09 +4m 30s | Austria24] Actor helix counts: {'Academia': 13, 'Government': 10, 'Industry': 7, 'Intermediary': 3, 'Unknown': 6}
+[20:32:09 +4m 30s | Austria24] Functional-space counts: {'Consensus': 8, 'Innovation': 4, 'Intra-helix / Not classified': 25, 'Knowledge': 22, 'Unknown': 1}
+
+[20:32:09 +4m 30s | Austria24] === 6 network visualisation ===
+[20:32:09 +4m 30s | Austria24] Wrote quantum_network.html
+[20:32:09 +4m 30s | Austria24] Nodes: 39
+[20:32:09 +4m 30s | Austria24] Edges: 29
+
+[20:32:09 +4m 30s | Austria24] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Austria24
+[20:32:09 +4m 30s | Austria24] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Austria24/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 20:32:09  (OK)
+Started:     2026-12-06 20:27:39
+Elapsed:     4m 30s
+========================================================================

@@ -1,0 +1,71 @@
+
+========================================================================
+RUN STARTED  2026-12-06 20:28:55
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/qaicoffee/ --skip-crawl
+========================================================================
+
+[20:28:55 +0s | insidequantumtechnology_news_archive_qaicoffee] === 0 crawl site (skipped via --skip-crawl, reusing /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_qaicoffee/crawl_output) ===
+
+[20:28:55 +0s | insidequantumtechnology_news_archive_qaicoffee] === 1 actor extraction ===
+[20:28:56 +0s | insidequantumtechnology_news_archive_qaicoffee] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/qaicoffee: 31512 -> 13435 chars (-57%)
+[20:28:56 +0s | insidequantumtechnology_news_archive_qaicoffee] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/qaicoffee
+[20:28:56 +0s | insidequantumtechnology_news_archive_qaicoffee] Extracting actors: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 1/12
+[20:29:11 +15s | insidequantumtechnology_news_archive_qaicoffee] Extracting actors: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 2/12
+[20:29:34 +39s | insidequantumtechnology_news_archive_qaicoffee] Extracting actors: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 3/12
+[20:29:53 +58s | insidequantumtechnology_news_archive_qaicoffee] Extracting actors: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 4/12
+[20:30:08 +1m 12s | insidequantumtechnology_news_archive_qaicoffee] Extracting actors: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 5/12
+[20:30:25 +1m 30s | insidequantumtechnology_news_archive_qaicoffee] Extracting actors: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 6/12
+[20:30:49 +1m 54s | insidequantumtechnology_news_archive_qaicoffee] Extracting actors: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 7/12
+[20:31:12 +2m 17s | insidequantumtechnology_news_archive_qaicoffee] Extracting actors: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 8/12
+[20:31:29 +2m 34s | insidequantumtechnology_news_archive_qaicoffee] Extracting actors: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 9/12
+[20:31:45 +2m 50s | insidequantumtechnology_news_archive_qaicoffee] Extracting actors: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 10/12
+[20:31:59 +3m 3s | insidequantumtechnology_news_archive_qaicoffee] Extracting actors: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 11/12
+[20:32:14 +3m 18s | insidequantumtechnology_news_archive_qaicoffee] Extracting actors: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 12/12
+[20:32:22 +3m 27s | insidequantumtechnology_news_archive_qaicoffee] Saved 1_actor_results.json with 139 extracted records
+[20:32:22 +3m 27s | insidequantumtechnology_news_archive_qaicoffee] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:32:22 +3m 27s | insidequantumtechnology_news_archive_qaicoffee] === 2 clean actors ===
+[20:32:22 +3m 27s | insidequantumtechnology_news_archive_qaicoffee] Loaded 139 extracted records
+[20:32:22 +3m 27s | insidequantumtechnology_news_archive_qaicoffee] Saved 2_actor_nodes.json with 49 canonical actor nodes
+
+[20:32:22 +3m 27s | insidequantumtechnology_news_archive_qaicoffee] === 3 interaction extraction ===
+[20:32:22 +3m 27s | insidequantumtechnology_news_archive_qaicoffee] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[20:32:22 +3m 27s | insidequantumtechnology_news_archive_qaicoffee]   warnings.warn(
+[20:32:22 +3m 27s | insidequantumtechnology_news_archive_qaicoffee] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/qaicoffee: 31512 -> 13435 chars (-57%)
+[20:32:22 +3m 27s | insidequantumtechnology_news_archive_qaicoffee] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 1/12
+[20:32:29 +3m 34s | insidequantumtechnology_news_archive_qaicoffee] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 2/12
+[20:32:35 +3m 40s | insidequantumtechnology_news_archive_qaicoffee] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 3/12
+[20:32:38 +3m 43s | insidequantumtechnology_news_archive_qaicoffee] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 4/12
+[20:32:42 +3m 47s | insidequantumtechnology_news_archive_qaicoffee] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 5/12
+[20:32:46 +3m 51s | insidequantumtechnology_news_archive_qaicoffee] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 6/12
+[20:33:03 +4m 7s | insidequantumtechnology_news_archive_qaicoffee] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 7/12
+[20:33:29 +4m 33s | insidequantumtechnology_news_archive_qaicoffee] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 8/12
+[20:33:38 +4m 42s | insidequantumtechnology_news_archive_qaicoffee] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 9/12
+[20:33:43 +4m 47s | insidequantumtechnology_news_archive_qaicoffee] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 10/12
+[20:33:46 +4m 51s | insidequantumtechnology_news_archive_qaicoffee] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 11/12
+[20:33:53 +4m 58s | insidequantumtechnology_news_archive_qaicoffee] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/qaicoffee (1/1), chunk 12/12
+[20:33:58 +5m 3s | insidequantumtechnology_news_archive_qaicoffee] Saved 3_interaction_results.json with 47 extracted interactions.
+[20:33:58 +5m 3s | insidequantumtechnology_news_archive_qaicoffee] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:33:58 +5m 3s | insidequantumtechnology_news_archive_qaicoffee] === 4 clean interactions ===
+[20:33:58 +5m 3s | insidequantumtechnology_news_archive_qaicoffee] Saved 4_edges.json with 34 cleaned interactions.
+
+[20:33:58 +5m 3s | insidequantumtechnology_news_archive_qaicoffee] === 5 helix enrichment ===
+[20:33:58 +5m 3s | insidequantumtechnology_news_archive_qaicoffee] Wrote 5_nodes.json (49 actors)
+[20:33:58 +5m 3s | insidequantumtechnology_news_archive_qaicoffee] Wrote 5_edges.json (34 interactions)
+[20:33:58 +5m 3s | insidequantumtechnology_news_archive_qaicoffee] Actor helix counts: {'Academia': 14, 'Civil Society': 4, 'Government': 1, 'Industry': 12, 'Intermediary': 2, 'Unknown': 16}
+[20:33:58 +5m 3s | insidequantumtechnology_news_archive_qaicoffee] Functional-space counts: {'Innovation': 2, 'Intra-helix / Not classified': 30, 'Public': 2}
+
+[20:33:58 +5m 3s | insidequantumtechnology_news_archive_qaicoffee] === 6 network visualisation ===
+[20:33:58 +5m 3s | insidequantumtechnology_news_archive_qaicoffee] Wrote quantum_network.html
+[20:33:58 +5m 3s | insidequantumtechnology_news_archive_qaicoffee] Nodes: 49
+[20:33:58 +5m 3s | insidequantumtechnology_news_archive_qaicoffee] Edges: 18
+
+[20:33:59 +5m 3s | insidequantumtechnology_news_archive_qaicoffee] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_qaicoffee
+[20:33:59 +5m 3s | insidequantumtechnology_news_archive_qaicoffee] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_qaicoffee/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 20:33:59  (OK)
+Started:     2026-12-06 20:28:55
+Elapsed:     5m 3s
+========================================================================

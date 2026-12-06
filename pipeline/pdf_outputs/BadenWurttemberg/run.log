@@ -317,3 +317,66 @@ RUN FINISHED 2026-06-16 01:46:49  (OK)
 Started:     2026-06-16 01:41:53
 Elapsed:     4m 35s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-06 20:27:39
+pdf_pipeline.py BadenWurttemberg.pdf --skip-actors
+========================================================================
+
+[20:27:39 +0s | BadenWurttemberg] === 1 actor extraction (skipped, reusing 1_actor_results.json) ===
+
+[20:27:39 +0s | BadenWurttemberg] === 2 clean actors ===
+[20:27:39 +0s | BadenWurttemberg] Loaded 70 extracted records
+[20:27:39 +0s | BadenWurttemberg] Saved 2_actor_nodes.json with 24 canonical actor nodes
+
+[20:27:39 +0s | BadenWurttemberg] === 3 interaction extraction ===
+[20:27:40 +0s | BadenWurttemberg] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[20:27:40 +0s | BadenWurttemberg]   warnings.warn(
+[20:27:40 +0s | BadenWurttemberg] Processing interactions for: BadenWurttemberg.pdf
+[20:27:40 +0s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 2/21, chunk 1/1
+[20:27:51 +11s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 4/21, chunk 1/1
+[20:27:56 +17s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 5/21, chunk 1/1
+[20:27:59 +19s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 6/21, chunk 1/1
+[20:28:08 +28s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 7/21, chunk 1/1
+[20:28:17 +37s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 8/21, chunk 1/2
+[20:28:22 +42s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 8/21, chunk 2/2
+[20:28:29 +50s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 9/21, chunk 3/3
+[20:28:32 +52s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 10/21, chunk 2/2
+[20:28:38 +59s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 11/21, chunk 1/1
+[20:28:44 +1m 5s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 12/21, chunk 1/2
+[20:28:48 +1m 8s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 12/21, chunk 2/2
+[20:28:52 +1m 13s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 13/21, chunk 1/3
+[20:28:54 +1m 15s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 13/21, chunk 3/3
+[20:28:57 +1m 18s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 14/21, chunk 2/2
+[20:29:03 +1m 24s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 16/21, chunk 1/2
+[20:29:06 +1m 27s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 16/21, chunk 2/2
+[20:29:10 +1m 30s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 18/21, chunk 1/2
+[20:29:12 +1m 33s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 18/21, chunk 2/2
+[20:29:15 +1m 36s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 19/21, chunk 2/2
+[20:29:21 +1m 41s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 20/21, chunk 2/2
+[20:29:27 +1m 47s | BadenWurttemberg] Extracting interactions: BadenWurttemberg.pdf, page 21/21, chunk 1/1
+[20:29:29 +1m 50s | BadenWurttemberg] Saved 3_interaction_results.json with 23 extracted interactions.
+[20:29:29 +1m 50s | BadenWurttemberg] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:29:30 +1m 50s | BadenWurttemberg] === 4 clean interactions ===
+[20:29:30 +1m 50s | BadenWurttemberg] Saved 4_edges.json with 9 cleaned interactions.
+
+[20:29:30 +1m 50s | BadenWurttemberg] === 5 helix enrichment ===
+[20:29:30 +1m 50s | BadenWurttemberg] Wrote 5_nodes.json (24 actors)
+[20:29:30 +1m 50s | BadenWurttemberg] Wrote 5_edges.json (9 interactions)
+[20:29:30 +1m 50s | BadenWurttemberg] Actor helix counts: {'Academia': 16, 'Civil Society': 1, 'Government': 6, 'Industry': 1}
+[20:29:30 +1m 50s | BadenWurttemberg] Functional-space counts: {'Intra-helix / Not classified': 3, 'Knowledge': 6}
+
+[20:29:30 +1m 50s | BadenWurttemberg] === 6 network visualisation ===
+[20:29:30 +1m 50s | BadenWurttemberg] Wrote quantum_network.html
+[20:29:30 +1m 50s | BadenWurttemberg] Nodes: 24
+[20:29:30 +1m 50s | BadenWurttemberg] Edges: 8
+
+[20:29:30 +1m 50s | BadenWurttemberg] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/BadenWurttemberg
+[20:29:30 +1m 50s | BadenWurttemberg] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/BadenWurttemberg/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 20:29:30  (OK)
+Started:     2026-12-06 20:27:39
+Elapsed:     1m 50s
+========================================================================

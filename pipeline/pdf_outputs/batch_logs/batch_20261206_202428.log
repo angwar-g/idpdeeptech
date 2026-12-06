@@ -1,0 +1,28 @@
+
+========================================================================
+PDF BATCH RUN  2026-12-06 20:24:28
+========================================================================
+  PDF directory:  /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_input
+  Documents:      4
+  Workers:        4
+  Force redo:     True
+  Filter --only:  ['France23.pdf', 'Europe23.pdf', 'Europe25.pdf', 'FrancoGerman25.pdf']
+  Batch log:      /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/batch_logs/batch_20261206_202428.log
+========================================================================
+
+
+Running 4 PDF(s) with 4 workers...
+Note: parallel terminal output interleaves. Each PDF's clean trace is in its own pdf_outputs/<stem>/run.log
+
+  DONE: [4/4] FrancoGerman25.pdf
+  DONE: [2/4] Europe25.pdf
+  DONE: [3/4] France23.pdf
+  DONE: [1/4] Europe23.pdf
+
+============================================================
+BATCH SUMMARY
+============================================================
+Total PDFs (after --only filter):  4
+Succeeded:                          4
+Skipped (already done):             0
+Failed:                             0

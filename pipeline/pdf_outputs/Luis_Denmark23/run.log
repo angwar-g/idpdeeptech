@@ -167,3 +167,80 @@ RUN FINISHED 2026-06-16 02:21:02  (OK)
 Started:     2026-06-16 02:09:51
 Elapsed:     10m 20s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-06 20:30:47
+pdf_pipeline.py Luis_Denmark23.pdf --skip-actors
+========================================================================
+
+[20:30:47 +0s | Luis_Denmark23] === 1 actor extraction (skipped, reusing 1_actor_results.json) ===
+
+[20:30:47 +0s | Luis_Denmark23] === 2 clean actors ===
+[20:30:47 +0s | Luis_Denmark23] Loaded 93 extracted records
+[20:30:47 +0s | Luis_Denmark23] Saved 2_actor_nodes.json with 30 canonical actor nodes
+
+[20:30:47 +0s | Luis_Denmark23] === 3 interaction extraction ===
+[20:30:47 +0s | Luis_Denmark23] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[20:30:47 +0s | Luis_Denmark23]   warnings.warn(
+[20:30:47 +0s | Luis_Denmark23] Processing interactions for: Luis_Denmark23.pdf
+[20:30:47 +0s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 2/48, chunk 1/1
+[20:30:51 +4s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 3/48, chunk 1/1
+[20:30:56 +9s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 4/48, chunk 1/2
+[20:30:58 +11s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 4/48, chunk 2/2
+[20:31:00 +14s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 5/48, chunk 1/1
+[20:31:04 +17s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 6/48, chunk 1/1
+[20:31:13 +26s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 9/48, chunk 1/1
+[20:31:20 +33s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 10/48, chunk 1/1
+[20:31:22 +35s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 11/48, chunk 1/1
+[20:31:26 +40s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 12/48, chunk 1/1
+[20:31:28 +42s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 13/48, chunk 1/1
+[20:31:31 +45s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 14/48, chunk 1/1
+[20:31:34 +47s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 15/48, chunk 1/1
+[20:31:38 +51s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 16/48, chunk 1/1
+[20:31:40 +54s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 17/48, chunk 1/1
+[20:31:45 +59s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 18/48, chunk 1/2
+[20:31:50 +1m 4s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 18/48, chunk 2/2
+[20:31:59 +1m 12s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 19/48, chunk 1/1
+[20:32:07 +1m 21s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 20/48, chunk 1/1
+[20:32:12 +1m 25s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 21/48, chunk 1/1
+[20:32:21 +1m 34s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 22/48, chunk 1/1
+[20:32:28 +1m 41s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 23/48, chunk 1/1
+[20:32:34 +1m 47s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 24/48, chunk 1/1
+[20:32:41 +1m 55s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 26/48, chunk 1/1
+[20:32:43 +1m 57s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 28/48, chunk 1/1
+[20:32:46 +1m 59s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 32/48, chunk 1/1
+[20:32:48 +2m 2s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 33/48, chunk 1/2
+[20:32:51 +2m 4s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 33/48, chunk 2/2
+[20:32:54 +2m 7s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 34/48, chunk 1/1
+[20:32:57 +2m 11s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 35/48, chunk 1/1
+[20:33:05 +2m 19s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 38/48, chunk 1/1
+[20:33:08 +2m 21s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 39/48, chunk 1/1
+[20:33:12 +2m 25s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 40/48, chunk 1/1
+[20:33:16 +2m 29s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 43/48, chunk 1/1
+[20:33:20 +2m 34s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 44/48, chunk 1/1
+[20:33:27 +2m 41s | Luis_Denmark23] Extracting interactions: Luis_Denmark23.pdf, page 45/48, chunk 1/1
+[20:33:35 +2m 49s | Luis_Denmark23] Saved 3_interaction_results.json with 39 extracted interactions.
+[20:33:35 +2m 49s | Luis_Denmark23] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:33:36 +2m 49s | Luis_Denmark23] === 4 clean interactions ===
+[20:33:36 +2m 49s | Luis_Denmark23] Saved 4_edges.json with 21 cleaned interactions.
+
+[20:33:36 +2m 49s | Luis_Denmark23] === 5 helix enrichment ===
+[20:33:36 +2m 49s | Luis_Denmark23] Wrote 5_nodes.json (30 actors)
+[20:33:36 +2m 49s | Luis_Denmark23] Wrote 5_edges.json (21 interactions)
+[20:33:36 +2m 49s | Luis_Denmark23] Actor helix counts: {'Academia': 4, 'Government': 15, 'Industry': 7, 'Intermediary': 3, 'Unknown': 1}
+[20:33:36 +2m 49s | Luis_Denmark23] Functional-space counts: {'Consensus': 7, 'Innovation': 1, 'Intra-helix / Not classified': 12, 'Knowledge': 1}
+
+[20:33:36 +2m 49s | Luis_Denmark23] === 6 network visualisation ===
+[20:33:36 +2m 49s | Luis_Denmark23] Wrote quantum_network.html
+[20:33:36 +2m 49s | Luis_Denmark23] Nodes: 30
+[20:33:36 +2m 49s | Luis_Denmark23] Edges: 15
+
+[20:33:36 +2m 49s | Luis_Denmark23] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Luis_Denmark23
+[20:33:36 +2m 49s | Luis_Denmark23] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Luis_Denmark23/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 20:33:36  (OK)
+Started:     2026-12-06 20:30:47
+Elapsed:     2m 49s
+========================================================================

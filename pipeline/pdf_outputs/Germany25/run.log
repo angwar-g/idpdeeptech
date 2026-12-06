@@ -92,3 +92,53 @@ RUN FINISHED 2026-06-16 01:55:27  (OK)
 Started:     2026-06-16 01:52:48
 Elapsed:     2m 28s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-06 20:27:39
+pdf_pipeline.py Germany25.pdf --skip-actors
+========================================================================
+
+[20:27:39 +0s | Germany25] === 1 actor extraction (skipped, reusing 1_actor_results.json) ===
+
+[20:27:39 +0s | Germany25] === 2 clean actors ===
+[20:27:39 +0s | Germany25] Loaded 20 extracted records
+[20:27:39 +0s | Germany25] Saved 2_actor_nodes.json with 9 canonical actor nodes
+
+[20:27:39 +0s | Germany25] === 3 interaction extraction ===
+[20:27:40 +0s | Germany25] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[20:27:40 +0s | Germany25]   warnings.warn(
+[20:27:40 +0s | Germany25] Processing interactions for: Germany25.pdf
+[20:27:40 +0s | Germany25] Extracting interactions: Germany25.pdf, page 4/13, chunk 1/1
+[20:27:44 +4s | Germany25] Extracting interactions: Germany25.pdf, page 5/13, chunk 1/1
+[20:27:47 +7s | Germany25] Extracting interactions: Germany25.pdf, page 6/13, chunk 1/1
+[20:27:49 +10s | Germany25] Extracting interactions: Germany25.pdf, page 7/13, chunk 1/1
+[20:27:53 +13s | Germany25] Extracting interactions: Germany25.pdf, page 8/13, chunk 1/2
+[20:27:55 +16s | Germany25] Extracting interactions: Germany25.pdf, page 9/13, chunk 2/3
+[20:27:58 +19s | Germany25] Extracting interactions: Germany25.pdf, page 9/13, chunk 3/3
+[20:28:02 +23s | Germany25] Extracting interactions: Germany25.pdf, page 11/13, chunk 1/2
+[20:28:06 +26s | Germany25] Extracting interactions: Germany25.pdf, page 12/13, chunk 1/1
+[20:28:08 +28s | Germany25] Saved 3_interaction_results.json with 1 extracted interactions.
+[20:28:08 +28s | Germany25] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:28:08 +28s | Germany25] === 4 clean interactions ===
+[20:28:08 +28s | Germany25] Saved 4_edges.json with 1 cleaned interactions.
+
+[20:28:08 +28s | Germany25] === 5 helix enrichment ===
+[20:28:08 +28s | Germany25] Wrote 5_nodes.json (9 actors)
+[20:28:08 +28s | Germany25] Wrote 5_edges.json (1 interactions)
+[20:28:08 +28s | Germany25] Actor helix counts: {'Academia': 2, 'Civil Society': 1, 'Government': 4, 'Unknown': 2}
+[20:28:08 +28s | Germany25] Functional-space counts: {'Unknown': 1}
+
+[20:28:08 +28s | Germany25] === 6 network visualisation ===
+[20:28:08 +29s | Germany25] Wrote quantum_network.html
+[20:28:08 +29s | Germany25] Nodes: 9
+[20:28:08 +29s | Germany25] Edges: 1
+
+[20:28:08 +29s | Germany25] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Germany25
+[20:28:08 +29s | Germany25] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Germany25/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 20:28:08  (OK)
+Started:     2026-12-06 20:27:39
+Elapsed:     29s
+========================================================================

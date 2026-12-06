@@ -125,3 +125,75 @@ RUN FINISHED 2026-06-16 02:37:38  (OK)
 Started:     2026-06-16 02:28:39
 Elapsed:     8m 14s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-06 20:33:36
+pdf_pipeline.py Luis_Ireland23.pdf --skip-actors
+========================================================================
+
+[20:33:36 +0s | Luis_Ireland23] === 1 actor extraction (skipped, reusing 1_actor_results.json) ===
+
+[20:33:36 +0s | Luis_Ireland23] === 2 clean actors ===
+[20:33:36 +0s | Luis_Ireland23] Loaded 65 extracted records
+[20:33:36 +0s | Luis_Ireland23] Saved 2_actor_nodes.json with 33 canonical actor nodes
+
+[20:33:36 +0s | Luis_Ireland23] === 3 interaction extraction ===
+[20:33:36 +0s | Luis_Ireland23] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[20:33:36 +0s | Luis_Ireland23]   warnings.warn(
+[20:33:36 +0s | Luis_Ireland23] Processing interactions for: Luis_Ireland23.pdf
+[20:33:36 +0s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 1/36, chunk 1/1
+[20:33:40 +4s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 3/36, chunk 1/1
+[20:33:43 +7s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 4/36, chunk 1/2
+[20:33:46 +10s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 4/36, chunk 2/2
+[20:33:50 +14s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 5/36, chunk 1/1
+[20:33:52 +16s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 6/36, chunk 1/1
+[20:33:54 +18s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 7/36, chunk 1/1
+[20:33:57 +21s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 8/36, chunk 1/1
+[20:33:59 +23s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 9/36, chunk 1/1
+[20:34:02 +26s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 10/36, chunk 1/1
+[20:34:05 +29s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 11/36, chunk 1/1
+[20:34:09 +33s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 12/36, chunk 1/1
+[20:34:16 +40s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 13/36, chunk 1/1
+[20:34:26 +50s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 14/36, chunk 1/2
+[20:34:29 +53s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 14/36, chunk 2/2
+[20:34:32 +56s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 15/36, chunk 1/1
+[20:34:34 +58s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 17/36, chunk 1/1
+[20:34:39 +1m 3s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 18/36, chunk 1/1
+[20:34:44 +1m 8s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 19/36, chunk 1/1
+[20:34:48 +1m 12s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 21/36, chunk 1/1
+[20:34:55 +1m 19s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 22/36, chunk 1/1
+[20:35:00 +1m 24s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 23/36, chunk 1/1
+[20:35:10 +1m 34s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 24/36, chunk 1/1
+[20:35:15 +1m 39s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 25/36, chunk 1/1
+[20:35:20 +1m 44s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 26/36, chunk 1/1
+[20:35:23 +1m 47s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 27/36, chunk 1/1
+[20:35:28 +1m 52s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 28/36, chunk 1/1
+[20:35:30 +1m 54s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 29/36, chunk 1/1
+[20:35:32 +1m 56s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 30/36, chunk 1/1
+[20:35:47 +2m 11s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 31/36, chunk 1/1
+[20:35:53 +2m 17s | Luis_Ireland23] Extracting interactions: Luis_Ireland23.pdf, page 32/36, chunk 1/1
+[20:36:03 +2m 27s | Luis_Ireland23] Saved 3_interaction_results.json with 42 extracted interactions.
+[20:36:03 +2m 27s | Luis_Ireland23] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:36:03 +2m 27s | Luis_Ireland23] === 4 clean interactions ===
+[20:36:03 +2m 27s | Luis_Ireland23] Saved 4_edges.json with 18 cleaned interactions.
+
+[20:36:03 +2m 27s | Luis_Ireland23] === 5 helix enrichment ===
+[20:36:03 +2m 27s | Luis_Ireland23] Wrote 5_nodes.json (33 actors)
+[20:36:03 +2m 27s | Luis_Ireland23] Wrote 5_edges.json (18 interactions)
+[20:36:03 +2m 27s | Luis_Ireland23] Actor helix counts: {'Academia': 7, 'Government': 13, 'Industry': 7, 'Intermediary': 2, 'Unknown': 4}
+[20:36:03 +2m 27s | Luis_Ireland23] Functional-space counts: {'Consensus': 2, 'Innovation': 3, 'Intra-helix / Not classified': 5, 'Knowledge': 2, 'Unknown': 6}
+
+[20:36:03 +2m 27s | Luis_Ireland23] === 6 network visualisation ===
+[20:36:03 +2m 27s | Luis_Ireland23] Wrote quantum_network.html
+[20:36:03 +2m 27s | Luis_Ireland23] Nodes: 33
+[20:36:03 +2m 27s | Luis_Ireland23] Edges: 18
+
+[20:36:03 +2m 27s | Luis_Ireland23] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Luis_Ireland23
+[20:36:03 +2m 27s | Luis_Ireland23] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Luis_Ireland23/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 20:36:03  (OK)
+Started:     2026-12-06 20:33:36
+Elapsed:     2m 27s
+========================================================================

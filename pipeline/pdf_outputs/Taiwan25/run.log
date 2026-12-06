@@ -62,3 +62,50 @@ RUN FINISHED 2026-06-16 03:32:06  (OK)
 Started:     2026-06-16 03:30:18
 Elapsed:     1m 39s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-06 20:45:01
+pdf_pipeline.py Taiwan25.pdf --skip-actors
+========================================================================
+
+[20:45:01 +0s | Taiwan25] === 1 actor extraction (skipped, reusing 1_actor_results.json) ===
+
+[20:45:01 +0s | Taiwan25] === 2 clean actors ===
+[20:45:01 +0s | Taiwan25] Loaded 19 extracted records
+[20:45:01 +0s | Taiwan25] Saved 2_actor_nodes.json with 12 canonical actor nodes
+
+[20:45:01 +0s | Taiwan25] === 3 interaction extraction ===
+[20:45:01 +0s | Taiwan25] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[20:45:01 +0s | Taiwan25]   warnings.warn(
+[20:45:01 +0s | Taiwan25] Processing interactions for: Taiwan25.pdf
+[20:45:02 +0s | Taiwan25] Extracting interactions: Taiwan25.pdf, page 1/11, chunk 1/1
+[20:45:05 +4s | Taiwan25] Extracting interactions: Taiwan25.pdf, page 3/11, chunk 1/1
+[20:45:09 +7s | Taiwan25] Extracting interactions: Taiwan25.pdf, page 4/11, chunk 1/1
+[20:45:12 +11s | Taiwan25] Extracting interactions: Taiwan25.pdf, page 5/11, chunk 1/1
+[20:45:16 +14s | Taiwan25] Extracting interactions: Taiwan25.pdf, page 6/11, chunk 1/1
+[20:45:21 +19s | Taiwan25] Extracting interactions: Taiwan25.pdf, page 7/11, chunk 1/1
+[20:45:23 +22s | Taiwan25] Saved 3_interaction_results.json with 4 extracted interactions.
+[20:45:23 +22s | Taiwan25] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:45:23 +22s | Taiwan25] === 4 clean interactions ===
+[20:45:24 +22s | Taiwan25] Saved 4_edges.json with 2 cleaned interactions.
+
+[20:45:24 +22s | Taiwan25] === 5 helix enrichment ===
+[20:45:24 +22s | Taiwan25] Wrote 5_nodes.json (12 actors)
+[20:45:24 +22s | Taiwan25] Wrote 5_edges.json (2 interactions)
+[20:45:24 +22s | Taiwan25] Actor helix counts: {'Academia': 5, 'Civil Society': 1, 'Government': 1, 'Industry': 3, 'Unknown': 2}
+[20:45:24 +22s | Taiwan25] Functional-space counts: {'Intra-helix / Not classified': 2}
+
+[20:45:24 +22s | Taiwan25] === 6 network visualisation ===
+[20:45:24 +23s | Taiwan25] Wrote quantum_network.html
+[20:45:24 +23s | Taiwan25] Nodes: 12
+[20:45:24 +23s | Taiwan25] Edges: 2
+
+[20:45:24 +23s | Taiwan25] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Taiwan25
+[20:45:24 +23s | Taiwan25] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Taiwan25/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 20:45:24  (OK)
+Started:     2026-12-06 20:45:01
+Elapsed:     23s
+========================================================================

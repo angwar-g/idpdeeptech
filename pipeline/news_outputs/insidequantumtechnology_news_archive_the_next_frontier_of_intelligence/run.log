@@ -1,0 +1,63 @@
+
+========================================================================
+RUN STARTED  2026-12-06 20:33:59
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence/ --skip-crawl
+========================================================================
+
+[20:33:59 +0s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] === 0 crawl site (skipped via --skip-crawl, reusing /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_the_next_frontier_of_intelligence/crawl_output) ===
+
+[20:33:59 +0s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] === 1 actor extraction ===
+[20:33:59 +0s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence: 27560 -> 8971 chars (-67%)
+[20:33:59 +0s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence
+[20:33:59 +0s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Extracting actors: https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence (1/1), chunk 1/8
+[20:34:11 +13s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Extracting actors: https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence (1/1), chunk 2/8
+[20:34:28 +29s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Extracting actors: https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence (1/1), chunk 3/8
+[20:34:44 +45s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Extracting actors: https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence (1/1), chunk 4/8
+[20:35:12 +1m 14s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Extracting actors: https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence (1/1), chunk 5/8
+[20:35:40 +1m 42s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Extracting actors: https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence (1/1), chunk 6/8
+[20:35:53 +1m 55s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Extracting actors: https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence (1/1), chunk 7/8
+[20:36:06 +2m 7s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Extracting actors: https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence (1/1), chunk 8/8
+[20:36:14 +2m 15s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Saved 1_actor_results.json with 99 extracted records
+[20:36:14 +2m 15s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:36:14 +2m 15s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] === 2 clean actors ===
+[20:36:14 +2m 16s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Loaded 99 extracted records
+[20:36:14 +2m 16s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Saved 2_actor_nodes.json with 32 canonical actor nodes
+
+[20:36:14 +2m 16s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] === 3 interaction extraction ===
+[20:36:14 +2m 16s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[20:36:14 +2m 16s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence]   warnings.warn(
+[20:36:14 +2m 16s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence: 27560 -> 8971 chars (-67%)
+[20:36:14 +2m 16s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence (1/1), chunk 1/8
+[20:36:17 +2m 19s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence (1/1), chunk 2/8
+[20:36:20 +2m 21s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence (1/1), chunk 3/8
+[20:36:25 +2m 27s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence (1/1), chunk 4/8
+[20:36:47 +2m 48s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence (1/1), chunk 5/8
+[20:37:08 +3m 9s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence (1/1), chunk 6/8
+[20:37:13 +3m 15s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence (1/1), chunk 7/8
+[20:37:18 +3m 20s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence (1/1), chunk 8/8
+[20:37:22 +3m 24s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Saved 3_interaction_results.json with 41 extracted interactions.
+[20:37:22 +3m 24s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:37:22 +3m 24s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] === 4 clean interactions ===
+[20:37:22 +3m 24s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Saved 4_edges.json with 0 cleaned interactions.
+
+[20:37:22 +3m 24s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] === 5 helix enrichment ===
+[20:37:22 +3m 24s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Wrote 5_nodes.json (32 actors)
+[20:37:22 +3m 24s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Wrote 5_edges.json (0 interactions)
+[20:37:22 +3m 24s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Actor helix counts: {'Academia': 7, 'Civil Society': 3, 'Industry': 10, 'Intermediary': 1, 'Unknown': 11}
+[20:37:22 +3m 24s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Functional-space counts: {}
+
+[20:37:22 +3m 24s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] === 6 network visualisation ===
+[20:37:23 +3m 24s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Wrote quantum_network.html
+[20:37:23 +3m 24s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Nodes: 32
+[20:37:23 +3m 24s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Edges: 0
+
+[20:37:23 +3m 24s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_the_next_frontier_of_intelligence
+[20:37:23 +3m 24s | insidequantumtechnology_news_archive_the_next_frontier_of_intelligence] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_the_next_frontier_of_intelligence/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 20:37:23  (OK)
+Started:     2026-12-06 20:33:59
+Elapsed:     3m 24s
+========================================================================
