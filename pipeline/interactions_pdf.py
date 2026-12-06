@@ -2,16 +2,15 @@ import argparse
 import json
 import re
 import asyncio
+import sys
 from pathlib import Path
 import warnings
 
 import fitz  # type: ignore PyMuPDF
-from llm_client import complete
+from llm_client import complete, LLMFatalError
 from json_repair import repair_json
 
-from pipeline_resume import (
-    load_progress, mark_done, should_skip_page, all_complete_message,
-)
+from pipeline_resume import Progress, all_complete_message
 
 warnings.filterwarnings("ignore", message="Pydantic serializer warnings:*")
 warnings.filterwarnings("ignore", category=UserWarning, module="pydantic")
@@ -46,7 +45,9 @@ def normalize_name(name: str) -> str:
 def clean_json(raw: str) -> str:
     raw = str(raw).strip()
     raw = raw.replace("```json", "").replace("```", "").strip()
-    raw = raw.replace("“", '"').replace("”", '"')
+    # Do NOT replace curly double quotes: they appear inside quoted evidence
+    # sentences, and turning them into straight quotes breaks the JSON
+    # (same rule as feed_pdf.py / feed_site.py).
     raw = raw.replace("‘", "'").replace("’", "'")
 
     start = raw.find("[")
@@ -58,13 +59,16 @@ def clean_json(raw: str) -> str:
     return raw
 
 
-def parse_json_array(raw: str) -> list:
+def parse_json_array(raw: str, where: str = "", progress: Progress | None = None) -> list:
     cleaned = clean_json(raw)
 
     try:
         parsed = json.loads(cleaned)
     except Exception:
         parsed = json.loads(repair_json(cleaned))
+        if progress is not None:
+            progress.repaired_json += 1
+        print(f"Repaired malformed interaction JSON ({where}; {len(str(raw))} chars).")
 
     return parsed if isinstance(parsed, list) else []
 
@@ -358,8 +362,9 @@ async def main():
     actors = json.loads(INPUT_JSON.read_text(encoding="utf-8"))
     short_aliases = build_short_aliases(actors)
 
-    # Auto-resume from progress sidecar.
-    done = load_progress(OUTPUT_EDGES_JSON)
+    # Auto-resume from progress sidecar (done pages + previously failed chunks).
+    progress = Progress(OUTPUT_EDGES_JSON)
+    done = progress.done
 
     if OUTPUT_EDGES_JSON.exists():
         try:
@@ -373,10 +378,11 @@ async def main():
 
     if args.start_page is not None:
         print(f"--start-page {args.start_page}: skipping pages before {args.start_page} (ignoring sidecar).")
-    elif done:
-        print(f"Auto-resume: {len(done)} (source, page) pairs already done, skipping them.")
+    elif done or progress.failures:
+        print(f"Auto-resume: {len(done)} (source, page) pairs already done, skipping them; "
+              f"{progress.failed_chunk_count()} previously failed chunk(s) will be retried.")
 
-    for pdf_path in PDF_DIR.glob("*.pdf"):
+    for pdf_path in sorted(PDF_DIR.glob("*.pdf")):
         pdf_name = pdf_path.name
         print(f"Processing interactions for: {pdf_name}")
 
@@ -400,14 +406,21 @@ async def main():
         for page in pages:
             page_num = page["page"]
 
-            if should_skip_page(pdf_name, page_num, done, args.start_page):
-                print(f"Skipping interactions: {pdf_name}, page {page_num}/{total_pages} (already done)")
-                continue
-
             chunks = paragraph_chunks(page["text"], max_chars=1800, overlap_paragraphs=1)
             total_chunks = len(chunks)
 
-            for chunk_idx, chunk in enumerate(chunks, start=1):
+            todo = progress.chunks_to_run(pdf_name, page_num, total_chunks, args.start_page)
+            if not todo:
+                if total_chunks == 0 and (pdf_name, page_num) not in done and (
+                        args.start_page is None or page_num >= args.start_page):
+                    progress.mark_done(pdf_name, page_num)  # empty page
+                else:
+                    print(f"Skipping interactions: {pdf_name}, page {page_num}/{total_pages} (already done)")
+                continue
+
+            failed: dict[int, dict] = {}
+            for pos, chunk_idx in enumerate(todo):
+                chunk = chunks[chunk_idx - 1]
                 present_actors = get_present_actors(chunk, alias_to_canonical, short_aliases)
                 present_actors = present_actors[:25]
 
@@ -428,14 +441,21 @@ async def main():
                         actor_names=present_actors,
                     )
                 except Exception as e:
-                    print(f"Model call failed on {pdf_name}, page {page_num}: {e}")
+                    print(f"Model call failed on {pdf_name}, page {page_num} chunk {chunk_idx}: {e}")
+                    failed[chunk_idx] = Progress.failure(e)
+                    if isinstance(e, LLMFatalError):
+                        progress.fatal_error = str(e)
+                        for rest in todo[pos + 1:]:
+                            failed[rest] = Progress.failure("run aborted before this chunk", "not_attempted")
+                        break
                     continue
 
                 try:
-                    parsed = parse_json_array(raw)
-                except Exception:
-                    print("Could not parse interaction JSON:")
+                    parsed = parse_json_array(raw, f"page {page_num} chunk {chunk_idx}", progress)
+                except Exception as e:
+                    print(f"Could not parse interaction JSON on page {page_num} chunk {chunk_idx}:")
                     print(str(raw)[:1000])
+                    failed[chunk_idx] = Progress.failure(f"unparseable JSON: {e}", "parse")
                     parsed = []
 
                 for edge in parsed:
@@ -452,9 +472,15 @@ async def main():
 
                 await asyncio.sleep(1)
 
-            # Incremental save + progress sidecar after each fully processed page.
+            # Incremental save, then the progress sidecar (page done only if
+            # every chunk succeeded; failed chunks are recorded for retry).
             save_edges(all_interactions)
-            mark_done(done, pdf_name, page_num, OUTPUT_EDGES_JSON)
+            progress.record_page(pdf_name, page_num, total_chunks, failed)
+
+            if progress.fatal_error:
+                break
+        if progress.fatal_error:
+            break
 
     all_interactions = dedupe_edges(all_interactions)
 
@@ -464,7 +490,11 @@ async def main():
     )
 
     print(f"Saved {OUTPUT_EDGES_JSON} with {len(all_interactions)} extracted interactions.")
+    if progress.repaired_json:
+        print(f"Note: {progress.repaired_json} response(s) needed JSON repair this run.")
+    print(progress.summary())
+    return progress.exit_code()
 
 
 if __name__ == "__main__":
-    asyncio.run(main())
+    sys.exit(asyncio.run(main()))

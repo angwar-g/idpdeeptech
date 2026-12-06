@@ -861,29 +861,34 @@ def compute_layout(
 
     import math
 
-    # Build the graph.
+    # Build the graph. Determinism: spring_layout's seeded initial positions
+    # are assigned in node-iteration order, and networkx subgraph views of a
+    # small component iterate in Python set order (hash-randomised per
+    # process). So everything below is inserted in sorted order, components
+    # are tie-broken by their smallest key, and each component is copied into
+    # a fresh graph built from sorted nodes/edges before it is laid out.
     G = nx.Graph()
-    node_keys = [n["canonical_actor_key"] for n in merged_nodes if n.get("canonical_actor_key")]
+    node_keys = sorted({n["canonical_actor_key"] for n in merged_nodes if n.get("canonical_actor_key")})
     G.add_nodes_from(node_keys)
 
+    pair_weights: dict[tuple[str, str], list[float]] = {}
     for edge in merged_edges:
         s = edge.get("source_actor_key", "")
         t = edge.get("target_actor_key", "")
         if not s or not t or s == t:
             continue
-        weight = math.log(1 + edge.get("occurrence_count", 1))
-        if G.has_edge(s, t):
-            # Multiple logical edges between same pair (e.g. different relation
-            # labels). Sum weights so the spring force adds up.
-            G[s][t]["weight"] += weight
-        else:
-            G.add_edge(s, t, weight=weight)
+        # Multiple logical edges between same pair (e.g. different relation
+        # labels): sum weights so the spring force adds up.
+        pair = (s, t) if s < t else (t, s)
+        pair_weights.setdefault(pair, []).append(math.log(1 + edge.get("occurrence_count", 1)))
+    for (s, t) in sorted(pair_weights):
+        # Sum in sorted order so float addition order is fixed as well.
+        G.add_edge(s, t, weight=sum(sorted(pair_weights[(s, t)])))
 
-    # Sort components by size, largest first.
+    # Sort components by size, largest first; ties by smallest member key.
     components = sorted(
-        nx.connected_components(G),
-        key=len,
-        reverse=True,
+        (sorted(c) for c in nx.connected_components(G)),
+        key=lambda c: (-len(c), c[0]),
     )
 
     positions: dict[str, dict[str, float]] = {}
@@ -895,7 +900,11 @@ def compute_layout(
     # at radius proportional to sqrt of accumulated previous-component sizes.
     cumulative_radius = 0.0
     for i, component in enumerate(connected):
-        subgraph = G.subgraph(component)
+        subgraph = nx.Graph()
+        subgraph.add_nodes_from(component)  # already sorted
+        subgraph.add_edges_from(
+            sorted((min(u, v), max(u, v), d) for u, v, d in G.subgraph(component).edges(data=True))
+        )
         size = len(component)
         # spring_layout: k controls optimal distance between nodes; larger
         # graphs need larger k so the layout doesn't compress.
@@ -943,7 +952,7 @@ def compute_layout(
         cols = max(8, int(math.sqrt(len(singletons))))
         spacing = scale * 0.08
         for i, component in enumerate(singletons):
-            key = next(iter(component))
+            key = component[0]
             # Place in two columns far left and far right, alternating.
             side = -1 if i % 2 == 0 else 1
             row = i // 2

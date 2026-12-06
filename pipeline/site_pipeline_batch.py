@@ -30,8 +30,11 @@ import json
 import re
 import subprocess
 import sys
+import threading
 import time
 from pathlib import Path
+
+from pipeline_resume import EXIT_INCOMPLETE, EXIT_FATAL, pending_failures
 
 # Reuse the URL-based slug helper from the single pipeline. Both entry points
 # (single and batch) now produce the same folder for the same URL.
@@ -131,6 +134,11 @@ def main():
     parser.add_argument(
         "--no-news", dest="news_mode", action="store_false",
         help="Force news mode off (overrides auto-detection).",
+    )
+    parser.add_argument(
+        "--allow-incomplete", action="store_true",
+        help="Forwarded to site_pipeline.py: continue to interactions even if "
+             "some actor chunks failed.",
     )
     parser.add_argument(
         "--fix-manifest-dates", action="store_true",
@@ -358,7 +366,10 @@ def main():
         slug = site_stem(website_url)
         out_dir = root / output_root_name / slug
 
-        if (out_dir / "network.html").exists() and not args.force:
+        # A run with failed chunks still writes network.html; it is only
+        # "done" when no failures are recorded in its progress sidecars.
+        if ((out_dir / "network.html").exists() and not pending_failures(out_dir)
+                and not args.force):
             print(f"[{idx}/{total}] {name}: skipping (already done; pass --force to redo)")
             skipped_existing.append(name)
             continue
@@ -419,8 +430,15 @@ def main():
         )
         print(f"Wrote {manifest_path} ({len(existing)} articles)")
 
+    # Set when a job aborts on a fatal LLM error (quota used up, bad
+    # credentials): every later job would fail the same way, so stop
+    # scheduling new ones.
+    abort_batch = threading.Event()
+
     def run_one(job: dict) -> tuple[str, str | None]:
         """Run site_pipeline.py for one company. Returns (name, error_or_None)."""
+        if abort_batch.is_set():
+            return job["name"], "SKIPPED: batch stopped after a fatal LLM error"
         cmd = [
             sys.executable,
             str(root / "site_pipeline.py"),
@@ -433,10 +451,23 @@ def main():
             cmd.append("--force")
         if is_news_batch:
             cmd.append("--news")
+        if args.allow_incomplete:
+            cmd.append("--allow-incomplete")
         try:
             subprocess.run(cmd, check=True)
             return job["name"], None
         except subprocess.CalledProcessError as e:
+            if e.returncode == EXIT_FATAL:
+                abort_batch.set()
+                return job["name"], (
+                    f"ABORTED: fatal LLM error (quota/auth); "
+                    f"{pending_failures(job['out_dir'])} chunk(s) recorded; batch stopped"
+                )
+            if e.returncode == EXIT_INCOMPLETE:
+                return job["name"], (
+                    f"INCOMPLETE: {pending_failures(job['out_dir'])} failed chunk(s) recorded "
+                    "in the progress sidecars; rerun the batch to retry them"
+                )
             return job["name"], f"site_pipeline exited with code {e.returncode}"
         except Exception as e:
             return job["name"], f"unexpected error: {type(e).__name__}: {e}"
@@ -461,6 +492,9 @@ def main():
                 failed.append((name, err))
                 with failures_log.open("a", encoding="utf-8") as f:
                     f.write(f"{name}\t{job['slug']}\t{job['url']}\t{err}\n")
+                if abort_batch.is_set():
+                    print("\nFatal LLM error (quota/auth): stopping the batch.")
+                    break
     else:
         # Threads, not processes: each task is a subprocess.run() that itself
         # forks a real OS process. Threads here just block waiting on pipes,
@@ -499,6 +533,11 @@ def main():
     print(f"Skipped (LinkedIn in slot): {len(skipped_linkedin_in_website)}")
     print(f"Skipped (no website_link):  {len(skipped_no_website)}")
     print(f"Failed:                     {len(failed)}")
+    n_incomplete = sum(1 for _, r in failed if str(r).startswith("INCOMPLETE"))
+    if n_incomplete:
+        print(f"  of which INCOMPLETE (rerun retries the failed chunks): {n_incomplete}")
+    if abort_batch.is_set():
+        print("Batch stopped early on a fatal LLM error (quota/auth).")
 
     if failed:
         print("\nFailures:")

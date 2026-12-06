@@ -6,8 +6,18 @@ import sys
 from pathlib import Path
 
 from pipeline_logging import open_run_log, close_run_log, log_print, run_subprocess_logged
+from pipeline_resume import EXIT_INCOMPLETE, EXIT_FATAL, pending_failures
 
 # feed - clean - inter - clean - helix - network
+
+
+class StopPipeline(Exception):
+    """Raised to end the run early with a given run.log status and exit code."""
+
+    def __init__(self, status: str, code: int, message: str):
+        super().__init__(message)
+        self.status = status
+        self.code = code
 
 
 def run_step(label, script, cwd, log, extra_args=None):
@@ -20,6 +30,28 @@ def run_step(label, script, cwd, log, extra_args=None):
         cwd=cwd,
         log=log,
     )
+
+
+def run_llm_step(label, script, cwd, log, extra_args=None) -> int:
+    """Run an LLM extraction step; return 0 or EXIT_INCOMPLETE.
+
+    EXIT_FATAL (hard quota/auth error) stops the pipeline; any other non-zero
+    code raises CalledProcessError as before.
+    """
+    log_print(f"\n=== {label} ===", log)
+    cmd = [sys.executable, str(Path(__file__).parent / script)]
+    if extra_args:
+        cmd.extend(extra_args)
+    rc = run_subprocess_logged(cmd, cwd=cwd, log=log, check=False)
+    if rc == EXIT_FATAL:
+        raise StopPipeline(
+            "ABORTED", EXIT_FATAL,
+            f"{label}: aborted on a fatal LLM error (quota/auth). Nothing after it was run; "
+            "rerun once the provider works again -- finished pages are kept.",
+        )
+    if rc not in (0, EXIT_INCOMPLETE):
+        raise subprocess.CalledProcessError(rc, cmd)
+    return rc
 
 
 def main():
@@ -62,6 +94,13 @@ def main():
              "Cannot be combined with --skip-interactions (which skips both LLMs).",
     )
     parser.add_argument(
+        "--allow-incomplete", action="store_true",
+        help="Continue to the interaction step even if some actor-extraction "
+             "chunks failed. By default the pipeline stops after an incomplete "
+             "actor step (exit code 3) so interactions are not extracted against "
+             "a partial actor list; rerunning retries just the failed chunks.",
+    )
+    parser.add_argument(
         "--force", "-f", action="store_true",
         help="Re-run even if pdf_outputs/<stem>/network.html already exists. "
              "Without this flag, an existing network.html triggers an early exit "
@@ -102,7 +141,12 @@ def main():
     # Guard against accidentally redoing a completed run.
     # The skip flags (-s, -i) are explicit re-run intentions, so they bypass this.
     network_html = out_dir / "network.html"
+    n_pending = pending_failures(out_dir)
+    if n_pending and network_html.exists() and not args.force:
+        print(f"{network_html.name} exists but {n_pending} failed chunk(s) are recorded "
+              "in the progress sidecars; resuming to retry them.")
     if (network_html.exists()
+            and not n_pending
             and not args.force
             and not args.skip_actors
             and not args.skip_interactions):
@@ -180,11 +224,23 @@ def main():
             else:
                 actor_extra = ["--start-page", str(args.start_page)]
 
+        incomplete_steps: list[str] = []
+
         # 1. Actor extraction (LLM)
         if skip_actor_llm:
             log_print("\n=== 1 actor extraction (skipped, reusing 1_actor_results.json) ===", log)
         else:
-            run_step("1 actor extraction", "feed_pdf.py", out_dir, log, extra_args=actor_extra)
+            rc = run_llm_step("1 actor extraction", "feed_pdf.py", out_dir, log, extra_args=actor_extra)
+            if rc == EXIT_INCOMPLETE:
+                if not args.allow_incomplete:
+                    raise StopPipeline(
+                        "INCOMPLETE", EXIT_INCOMPLETE,
+                        "Actor extraction is INCOMPLETE (failed chunks recorded in "
+                        "1_actor_results.progress.json). Stopping before interactions; "
+                        "rerun the same command to retry only the failed chunks "
+                        "(or pass --allow-incomplete to continue anyway).",
+                    )
+                incomplete_steps.append("actor extraction")
 
         # 2. Clean actors. Skip when -i is set, because 2_actor_nodes.json must already
         # exist (interactions can't have produced raw results without it).
@@ -204,7 +260,10 @@ def main():
         if skip_interaction_llm:
             log_print("\n=== 3 interaction extraction (skipped, reusing 3_interaction_results.json) ===", log)
         else:
-            run_step("3 interaction extraction", "interactions_pdf.py", out_dir, log, extra_args=interaction_extra)
+            rc = run_llm_step("3 interaction extraction", "interactions_pdf.py", out_dir, log,
+                              extra_args=interaction_extra)
+            if rc == EXIT_INCOMPLETE:
+                incomplete_steps.append("interaction extraction")
 
         # 4. Clean interactions  --- ALWAYS RUNS
         run_step("4 clean interactions", "clean_interactions.py", out_dir, log)
@@ -238,7 +297,18 @@ def main():
 
         log_print(f"\nDone. Outputs written to: {out_dir}", log)
         log_print(f"Log: {out_dir / 'run.log'}", log)
+        if incomplete_steps:
+            raise StopPipeline(
+                "INCOMPLETE", EXIT_INCOMPLETE,
+                f"Outputs written, but {', '.join(incomplete_steps)} is INCOMPLETE "
+                f"({pending_failures(out_dir)} failed chunk(s) recorded in the progress "
+                "sidecars). Rerun the same command to retry them.",
+            )
         close_run_log(log, status="OK")
+    except StopPipeline as stop:
+        log_print(f"\n{stop}", log)
+        close_run_log(log, status=stop.status)
+        sys.exit(stop.code)
     except KeyboardInterrupt:
         close_run_log(log, status="INTERRUPTED")
         raise

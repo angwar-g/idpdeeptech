@@ -28,6 +28,23 @@ Cloudflare-only:
     CLOUDFLARE_ACCOUNT_ID   Your account ID, found in the dashboard URL.
     CLOUDFLARE_API_TOKEN    A Workers AI token (Profile > API Tokens, with
                             "Workers AI Read" permission).
+    CLOUDFLARE_MAX_RETRIES  Optional integer, default 3. Transient failures
+                            (HTTP 429/5xx, Cloudflare capacity/internal
+                            errors, connection errors, timeouts) are retried
+                            this many times with exponential backoff
+                            (2s, 4s, 8s, ... plus jitter).
+    LLM_TIMEOUT             Optional seconds per Cloudflare request
+                            (default 120).
+
+Errors:
+    LLMFatalError       (subclass of RuntimeError) a hard error that will hit
+                        every remaining call too: Cloudflare daily free
+                        allocation used up / auth failure / unknown model,
+                        Anthropic authentication / permission / unknown
+                        model / insufficient credit. Callers abort the run.
+    LLMTransientError   (subclass of RuntimeError) a transient error that was
+                        still failing after the retries.
+    Anything else is a plain RuntimeError (or the provider's exception).
 
 Ollama-only:
     OLLAMA_BASE_URL      Defaults to http://localhost:11434.
@@ -59,6 +76,7 @@ from __future__ import annotations
 import asyncio
 import json
 import os
+import random
 
 # Load .env BEFORE any imports that might read env vars at import time.
 # python-dotenv walks upward from the cwd to find .env, so this works
@@ -70,6 +88,14 @@ except ImportError:
     pass
 
 import aiohttp
+
+
+class LLMFatalError(RuntimeError):
+    """Hard quota/auth/config error: every further call would fail too."""
+
+
+class LLMTransientError(RuntimeError):
+    """Transient provider error that persisted through the retries."""
 
 
 def _provider() -> str:
@@ -95,6 +121,28 @@ def _temperature() -> float:
         return 0.0
 
 
+# Cloudflare error codes / messages that mean "stop the whole run".
+_CF_FATAL_CODES = {4006, 10000}          # daily free allocation used up; authentication error
+_CF_FATAL_MARKERS = ("daily free allocation", "no such model", "authentication error")
+# Cloudflare error codes that are worth retrying even when the HTTP status is
+# not 429/5xx (capacity temporarily exceeded, internal error).
+_CF_TRANSIENT_CODES = {3040, 5030}
+
+
+def _cf_classify(status: int, codes: set[int], message: str) -> str:
+    """Return 'fatal', 'transient' or 'error' for a failed Cloudflare call."""
+    low = message.lower()
+    if codes & _CF_FATAL_CODES or any(m in low for m in _CF_FATAL_MARKERS) or status in (401, 403):
+        return "fatal"
+    if status == 429 or status >= 500 or codes & _CF_TRANSIENT_CODES:
+        return "transient"
+    return "error"
+
+
+async def _cf_backoff(attempt: int) -> None:
+    await asyncio.sleep(2 ** (attempt + 1) + random.uniform(0, 1))
+
+
 async def _complete_cloudflare(prompt: str, model: str, max_tokens: int | None) -> str:
     """Call Cloudflare Workers AI directly. Bypasses litellm.
 
@@ -103,6 +151,10 @@ async def _complete_cloudflare(prompt: str, model: str, max_tokens: int | None) 
         Body: { "messages": [...], "max_tokens": N }
         Response: { "result": { "response": "..." }, "success": true, ... }
         Errors:   { "errors": [{"code": N, "message": "..."}], "success": false }
+
+    Transient failures are retried CLOUDFLARE_MAX_RETRIES times (default 3)
+    with exponential backoff; each request has an LLM_TIMEOUT (default 120 s)
+    total timeout. Hard quota/auth errors raise LLMFatalError immediately.
     """
     account_id = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "").strip()
     api_token = (
@@ -110,7 +162,7 @@ async def _complete_cloudflare(prompt: str, model: str, max_tokens: int | None) 
         or os.environ.get("CLOUDFLARE_API_KEY", "").strip()
     )
     if not account_id or not api_token:
-        raise RuntimeError(
+        raise LLMFatalError(
             "LLM_PROVIDER=cloudflare requires CLOUDFLARE_ACCOUNT_ID and "
             "CLOUDFLARE_API_TOKEN (or CLOUDFLARE_API_KEY) in the environment."
         )
@@ -126,38 +178,82 @@ async def _complete_cloudflare(prompt: str, model: str, max_tokens: int | None) 
     if max_tokens is not None:
         body["max_tokens"] = max_tokens
 
-    async with aiohttp.ClientSession() as session:
-        async with session.post(url, headers=headers, json=body) as resp:
-            raw = await resp.text()
-            try:
-                data = json.loads(raw)
-            except json.JSONDecodeError:
-                raise RuntimeError(
-                    f"Cloudflare returned non-JSON (HTTP {resp.status}): {raw[:300]}"
-                )
+    max_retries = _int_env("CLOUDFLARE_MAX_RETRIES", 3)
+    try:
+        timeout_s = float(os.environ.get("LLM_TIMEOUT", "").strip() or 120)
+    except ValueError:
+        timeout_s = 120.0
+    timeout = aiohttp.ClientTimeout(total=timeout_s)
 
-            if not data.get("success", False):
-                errors = data.get("errors", [])
-                msg = "; ".join(
-                    f"[{e.get('code', '?')}] {e.get('message', '')}" for e in errors
-                ) or raw[:300]
-                raise RuntimeError(f"Cloudflare API error: {msg}")
+    last_error = ""
+    for attempt in range(max_retries + 1):
+        try:
+            async with aiohttp.ClientSession(timeout=timeout) as session:
+                async with session.post(url, headers=headers, json=body) as resp:
+                    status = resp.status
+                    raw = await resp.text()
+        except (aiohttp.ClientError, asyncio.TimeoutError) as e:
+            last_error = f"Cloudflare connection error ({type(e).__name__}): {e}"
+            if attempt < max_retries:
+                print(f"{last_error}; retry {attempt + 1}/{max_retries}")
+                await _cf_backoff(attempt)
+                continue
+            raise LLMTransientError(f"{last_error} (after {max_retries} retries)") from e
 
-            result = data.get("result", {}) or {}
-            # Workers AI text models put the response in result.response.
-            # Caveat: some newer models (e.g. Llama 3.3 70B) auto-parse the
-            # output when it looks like JSON and return result.response as a
-            # list/dict instead of a string. Older models always return a
-            # string. Downstream code expects a string, so we coerce here:
-            # if Cloudflare already parsed it for us, re-serialize back to
-            # JSON text so feed_pdf.py / interactions_pdf.py can json.loads()
-            # it normally.
-            response = result.get("response", "")
-            if response is None:
-                return ""
-            if isinstance(response, (list, dict)):
-                return json.dumps(response, ensure_ascii=False)
-            return str(response)
+        try:
+            data = json.loads(raw)
+        except json.JSONDecodeError:
+            data = None
+
+        if isinstance(data, dict) and data.get("success", False):
+            return _cf_response_text(data)
+
+        if isinstance(data, dict):
+            errors = data.get("errors", []) or []
+            codes = set()
+            for e in errors:
+                try:
+                    codes.add(int(e.get("code")))
+                except (TypeError, ValueError):
+                    pass
+            msg = "; ".join(
+                f"[{e.get('code', '?')}] {e.get('message', '')}" for e in errors
+            ) or raw[:300]
+            last_error = f"Cloudflare API error (HTTP {status}): {msg}"
+        else:
+            codes = set()
+            last_error = f"Cloudflare returned non-JSON (HTTP {status}): {raw[:300]}"
+
+        kind = _cf_classify(status, codes, last_error)
+        if kind == "fatal":
+            raise LLMFatalError(last_error)
+        if kind == "transient" and attempt < max_retries:
+            print(f"{last_error}; retry {attempt + 1}/{max_retries}")
+            await _cf_backoff(attempt)
+            continue
+        if kind == "transient":
+            raise LLMTransientError(f"{last_error} (after {max_retries} retries)")
+        raise RuntimeError(last_error)
+
+    raise LLMTransientError(last_error or "Cloudflare call failed")  # pragma: no cover
+
+
+def _cf_response_text(data: dict) -> str:
+    result = data.get("result", {}) or {}
+    # Workers AI text models put the response in result.response.
+    # Caveat: some newer models (e.g. Llama 3.3 70B) auto-parse the
+    # output when it looks like JSON and return result.response as a
+    # list/dict instead of a string. Older models always return a
+    # string. Downstream code expects a string, so we coerce here:
+    # if Cloudflare already parsed it for us, re-serialize back to
+    # JSON text so feed_pdf.py / interactions_pdf.py can json.loads()
+    # it normally.
+    response = result.get("response", "")
+    if response is None:
+        return ""
+    if isinstance(response, (list, dict)):
+        return json.dumps(response, ensure_ascii=False)
+    return str(response)
 
 
 async def _complete_ollama(prompt: str, model: str, max_tokens: int | None, temperature: float) -> str:
@@ -262,35 +358,39 @@ async def _complete_anthropic(prompt: str, model: str, max_tokens: int | None) -
     try:
         response = await client.messages.create(**kwargs)
     except anthropic.AuthenticationError as e:
-        raise RuntimeError(
+        raise LLMFatalError(
             f"Anthropic authentication failed (HTTP {e.status_code}): "
             "check ANTHROPIC_API_KEY."
         ) from e
     except anthropic.PermissionDeniedError as e:
-        raise RuntimeError(
+        raise LLMFatalError(
             f"Anthropic permission denied (HTTP {e.status_code}) for model "
             f"{model!r}: {e.message}"
         ) from e
     except anthropic.NotFoundError as e:
-        raise RuntimeError(
+        raise LLMFatalError(
             f"Anthropic not found (HTTP {e.status_code}); is LLM_MODEL={model!r} "
             f"a valid model ID? {e.message}"
         ) from e
     except anthropic.RateLimitError as e:
-        raise RuntimeError(
+        raise LLMTransientError(
             f"Anthropic rate limit (HTTP {e.status_code}) still hit after "
             "retries; lower --workers or raise LLM_MAX_RETRIES."
         ) from e
     except anthropic.BadRequestError as e:
-        raise RuntimeError(
+        # "Your credit balance is too low" arrives as HTTP 400 and will hit
+        # every further call, so treat it as fatal.
+        err_cls = LLMFatalError if "credit balance" in str(e.message).lower() else RuntimeError
+        raise err_cls(
             f"Anthropic rejected the request (HTTP {e.status_code}): {e.message}"
         ) from e
     except anthropic.APIStatusError as e:
-        raise RuntimeError(
+        err_cls = LLMTransientError if (e.status_code or 0) >= 500 else RuntimeError
+        raise err_cls(
             f"Anthropic API error (HTTP {e.status_code}): {e.message}"
         ) from e
     except anthropic.APIConnectionError as e:
-        raise RuntimeError(
+        raise LLMTransientError(
             f"Could not reach the Anthropic API ({type(e).__name__}) after retries."
         ) from e
 

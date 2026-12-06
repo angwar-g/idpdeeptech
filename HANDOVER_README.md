@@ -345,8 +345,9 @@ run.log                    Record of what happened during processing
 ```
 
 There are also `.progress.json` files. These allow an interrupted run to
-continue without starting over. Do not delete them unless a full restart is
-intended.
+continue without starting over. They also record every AI call that failed
+(page/URL, chunk, kind of error), so a later run can retry exactly those.
+Do not delete them unless a full restart is intended.
 
 ## Checking a completed source
 
@@ -391,6 +392,67 @@ python pdf_pipeline.py Document.pdf --force --skip-interactions
 ```
 
 If unsure, first copy the source's output folder before using `--force`.
+
+### Incomplete runs (failed AI calls)
+
+A page or URL is only marked as finished when every AI call for it succeeded.
+Failed calls are written to the `.progress.json` files and the run ends with a
+clear status instead of silently skipping them:
+
+| Status in `run.log` | Exit code | Meaning |
+|---|---|---|
+| `OK` | 0 | Everything was processed. |
+| `INCOMPLETE` | 3 | Some calls failed (after automatic retries) or returned unreadable output. Run the same command again: only the failed parts are sent to the AI again. |
+| `ABORTED` | 4 | A hard quota or login error (for example the Cloudflare daily free allocation, or a wrong API key). The run stops at once instead of failing every remaining page. Fix the provider, then run the same command again. |
+
+If actor extraction is incomplete, the pipeline stops before relationship
+extraction, so relationships are not extracted against a partial actor list.
+Pass `--allow-incomplete` to continue anyway. A source that is incomplete
+still gets a `network.html`, but it is not treated as finished: the single and
+batch pipelines resume it on the next run instead of skipping it.
+
+Batch runs write `INCOMPLETE: N failed chunk(s) ...` or `ABORTED: ...` lines to
+`batch_failures.log`. After an `ABORTED` item the batch stops starting new
+items.
+
+Cloudflare calls are retried automatically (3 times, with increasing waits) on
+temporary errors such as rate limits or server errors. Settings:
+`CLOUDFLARE_MAX_RETRIES` and `LLM_TIMEOUT` (seconds per call) in `.env`.
+
+## Website and news boilerplate
+
+Before website and news pages are sent to the AI, repeated page furniture
+(menus, footers, cookie text, "related articles" lists) is removed by
+`pipeline/boilerplate.py`. Actor and relationship extraction use exactly the
+same cleaned text.
+
+- News articles (one page per crawl): the article body is kept; lines known to
+  be site furniture for that website are removed. The list of such lines is
+  stored per website in `pipeline/boilerplate_data/<website>.json` and can be
+  rebuilt from the existing news crawls with
+  `python tools/build_boilerplate_chrome.py`. Websites without such a file get
+  a generic rule.
+- Company websites (several pages per crawl): lines repeated on most pages of
+  the same crawl are kept only once.
+- If removing furniture would leave almost nothing, the original text is used
+  and `run.log` says `FALLBACK`.
+- Set `PIPELINE_STRIP_BOILERPLATE=0` to switch it off.
+
+Do not rebuild the boilerplate files between the actor step and the
+relationship step of the same source.
+
+## Checking cleaning changes without AI calls
+
+The cleaning steps can be replayed on copies of existing outputs, without any
+AI calls, to compare old and new rules:
+
+```bash
+cd pipeline
+python tools/replay_clean.py --out /some/scratch/folder          # all PDFs, 100 news, 20 sites
+python -m pytest -q tests                                        # unit tests, no network
+```
+
+`replay_clean.py` never writes into the `*_outputs` folders.
 
 ## Combining all completed sources
 
@@ -555,7 +617,9 @@ After processing and checking the sources:
 | Correct actor names during merging | `pipeline/merge_rewrites.json` |
 | Correct the country of a PDF or company site | `pipeline/pdf_metadata.json`, `pipeline/site_countries.json` |
 | Add an intentional manual record | `pipeline/merge_fixtures.json` |
-| Review a failed source | Its `run.log` |
+| Review a failed source | Its `run.log` and `*.progress.json` (failed calls) |
+| Website/news furniture lists | `pipeline/boilerplate_data/`, rebuilt by `pipeline/tools/build_boilerplate_chrome.py` |
+| Replay cleaning on existing outputs | `pipeline/tools/replay_clean.py` |
 | Review the final data quality | `pipeline/merged_outputs/merge_report.json` |
 
 ## Contact
