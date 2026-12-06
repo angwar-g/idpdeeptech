@@ -234,6 +234,12 @@ The results will be saved under:
 pipeline/pdf_outputs/China25/
 ```
 
+Pages that have no text layer (scans, or text saved as vector outlines such as
+`TexasBill25.pdf`) are read with OCR instead; `run.log` shows one `OCR:` line
+per such page. This needs the `tesseract` program (macOS:
+`brew install tesseract`); without it the pipeline prints a warning and treats
+those pages as empty. Set `PDF_OCR=0` in `.env` to turn OCR off.
+
 ## Processing several PDFs
 
 From `pipeline/`:

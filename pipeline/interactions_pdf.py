@@ -6,11 +6,11 @@ import sys
 from pathlib import Path
 import warnings
 
-import fitz  # type: ignore PyMuPDF
 from llm_client import complete, LLMFatalError
 from json_repair import repair_json
 
 from pipeline_resume import Progress, all_complete_message
+from pdf_text import extract_pdf_text  # text layer + OCR fallback
 
 warnings.filterwarnings("ignore", message="Pydantic serializer warnings:*")
 warnings.filterwarnings("ignore", category=UserWarning, module="pydantic")
@@ -71,19 +71,6 @@ def parse_json_array(raw: str, where: str = "", progress: Progress | None = None
         print(f"Repaired malformed interaction JSON ({where}; {len(str(raw))} chars).")
 
     return parsed if isinstance(parsed, list) else []
-
-
-def extract_pdf_text(pdf_path: Path) -> list[dict]:
-    doc = fitz.open(pdf_path)
-    pages = []
-
-    for page_num, page in enumerate(doc, start=1):  # type: ignore
-        pages.append({
-            "page": page_num,
-            "text": page.get_text("text"),
-        })
-
-    return pages
 
 
 def paragraph_chunks(text: str, max_chars: int = 2200, overlap_paragraphs: int = 1) -> list[str]:

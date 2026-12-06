@@ -9,11 +9,11 @@ import warnings
 from pathlib import Path
 
 from dotenv import load_dotenv
-import fitz  # PyMuPDF
 from llm_client import complete, LLMFatalError
 from json_repair import repair_json
 
 from pipeline_resume import Progress, all_complete_message
+from pdf_text import extract_pdf_text  # text layer + OCR fallback
 
 load_dotenv()
 
@@ -31,19 +31,6 @@ OUTPUT_JSON = Path("1_actor_results.json")
 # JSON array is cut off mid-object ("UK Research and Innovation (UK").
 # For LLM_PROVIDER=anthropic llm_client raises this to its 16000 floor anyway.
 ACTOR_MAX_TOKENS = 4096
-
-
-def extract_pdf_text(pdf_path: Path) -> list[dict]:
-    doc = fitz.open(pdf_path)
-    pages = []
-
-    for page_num, page in enumerate(doc, start=1):  # type: ignore
-        pages.append({
-            "page": page_num,
-            "text": page.get_text("text"),
-        })
-
-    return pages
 
 
 def paragraph_chunks(text: str, max_chars=1800, overlap_paragraphs=1) -> list[str]:
