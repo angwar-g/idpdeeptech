@@ -27,7 +27,19 @@ def normalize_url(url: str) -> str:
     return urlunparse((parsed.scheme, parsed.netloc, path, "", "", ""))
 
 
+# A file name may have at most 255 bytes on macOS and most Linux file systems.
+# Stay well below that.
+MAX_FILENAME_BYTES = 200
+
+
 def filename_for_url(url: str) -> str:
+    """Return "<md5[:10]>_<readable url>.json", at most MAX_FILENAME_BYTES long.
+
+    Only the readable part is shortened, and only when the name is too long,
+    so names that fit stay as they always were. The md5 prefix is taken from
+    the full URL, so shortened names stay unique. Readers take the URL from
+    the "url" field in the file, never from the name.
+    """
     url = normalize_url(url)
     digest = hashlib.md5(url.encode()).hexdigest()[:10]
     readable = (
@@ -35,6 +47,12 @@ def filename_for_url(url: str) -> str:
            .replace("http://", "")
            .replace("/", "_")
     )
+    name = f"{digest}_{readable}.json"
+    if len(name.encode("utf-8")) <= MAX_FILENAME_BYTES:
+        return name
+    budget = MAX_FILENAME_BYTES - len(f"{digest}_.json".encode("utf-8"))
+    # Cut at a byte limit; "ignore" drops a character that was cut in half.
+    readable = readable.encode("utf-8")[:budget].decode("utf-8", "ignore")
     return f"{digest}_{readable}.json"
 
 
