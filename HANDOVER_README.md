@@ -466,7 +466,56 @@ python tools/replay_clean.py --out /some/scratch/folder          # all PDFs, 100
 python -m pytest -q tests                                        # unit tests, no network
 ```
 
-`replay_clean.py` never writes into the `*_outputs` folders.
+Without `--apply`, `replay_clean.py` never writes into the `*_outputs` folders.
+
+## Applying cleaning changes to existing outputs
+
+After a change to `clean_actors.py`, `clean_interactions.py` or `helix.py`,
+the existing outputs can be re-cleaned in place, again without AI calls, and
+then merged:
+
+```bash
+cd pipeline
+python tools/replay_clean.py --apply     # all PDFs, news and sites; a few minutes
+python merge_all.py
+```
+
+`--apply` rewrites `2_actor_nodes.json`, `4_edges.json`, `5_nodes.json` and
+`5_edges.json` of every document folder that has `1_actor_results.json`
+(the AI results `1_*` and `3_*` are not touched, `network.html` is not
+regenerated) and adds one line to its `run.log`. Do not run it while a
+pipeline run is writing into the same folders.
+
+Note: most news and site outputs were cleaned before the cleaning code was
+hardened in December 2026, so the first `--apply` also brings in those older
+cleaning changes, not only the newest rules. Run `replay_clean.py --out ...`
+first to see the difference per document.
+
+## Cleaning rules (summary)
+
+Besides the older rules (vague endpoints such as "researchers" or "we",
+self-relations, country comparisons, media coverage, composite names):
+
+- **Generic class names** (`clean_actors.generic_class_reason`): names of a
+  class of actors are not actors and edges to them are dropped. Matched: a
+  single plural class noun in any case ("Partners", "SMBs"), an all-lower-case
+  name whose head noun is a plural class noun ("member states", "institutions
+  of higher education") or a singular one without an "of ..." tail ("the
+  office", "the executive committee"), and the phrases in
+  `GENERIC_CLASS_NAMES`. Capitalised multi-word names ("Legislative Budget
+  Board", "EQT Partners") are kept.
+- **Speaker line-ups** (`clean_interactions.is_speaker_list_pair`): two people
+  who are only listed together in a speaker / panel / talk line-up get no
+  edge. Person-to-own-organisation edges from the list stay. Organisations
+  listed as sponsors or attendees are not filtered (no safe rule).
+- **Mirror duplicates** (`clean_interactions.dedupe_edges`): A -> B and B -> A
+  with the same label from the same sentence (same document and page) become
+  one edge. Kept direction: the actor introduced by "by" ("set up by X") is
+  the source; otherwise the actor mentioned first in the sentence.
+- **Aliases** (`clean_actors.extract_aliases`, `should_merge`): a country in
+  brackets ("Kipu Quantum (Germany)") is not an alias of the actor, and
+  aliases in another script ("日本", "대한민국") are compared as written. Both
+  used to merge different actors and countries.
 
 ## Combining all completed sources
 
@@ -633,7 +682,7 @@ After processing and checking the sources:
 | Add an intentional manual record | `pipeline/merge_fixtures.json` |
 | Review a failed source | Its `run.log` and `*.progress.json` (failed calls) |
 | Website/news furniture lists | `pipeline/boilerplate_data/`, rebuilt by `pipeline/tools/build_boilerplate_chrome.py` |
-| Replay cleaning on existing outputs | `pipeline/tools/replay_clean.py` |
+| Replay cleaning on existing outputs (compare, or `--apply` in place) | `pipeline/tools/replay_clean.py` |
 | Review the final data quality | `pipeline/merged_outputs/merge_report.json` |
 
 ## Contact
