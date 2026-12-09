@@ -146,6 +146,63 @@ def test_list_items_keep_affiliation_with_its_person():
     assert len(items) == 3
 
 
+# ---- 2: mirror duplicates ---------------------------------------------------
+
+def test_mirror_pair_same_sentence_keeps_one_edge():
+    s = "SEEQC, the digital quantum computing company, today announced with HQS Quantum Simulations that it has run an algorithm."
+    a = edge("HQS Quantum Simulations", "SEEQC", s, phrase="run an algorithm", label="collaborative_leadership")
+    b = edge("SEEQC", "HQS Quantum Simulations", s, phrase="announced with HQS", label="collaborative_leadership")
+    out = ci.dedupe_edges([a, b])
+    assert len(out) == 1
+    assert out[0]["source_actor"] == "SEEQC"  # mentioned first
+
+
+def test_mirror_pair_keeps_passive_agent_as_source():
+    s = "The ERC, set up by the European Union in 2007, is the premier European funding organisation."
+    a = edge("European Research Council (ERC)", "European Union", s, label="collaborative_leadership")
+    b = edge("European Union", "European Research Council (ERC)", s, label="collaborative_leadership")
+    out = ci.dedupe_edges([a, b])
+    assert [(e["source_actor"], e["target_actor"]) for e in out] == [
+        ("European Union", "European Research Council (ERC)")]
+
+
+def test_mirror_pair_co_led_by_two_investors():
+    s = "Quantum Motion raised $160 million Series C co-led by DCVC and Kembara."
+    a = edge("Quantum Motion", "Kembara", s, label="collaborative_leadership")
+    b = edge("Kembara", "Quantum Motion", s, label="collaborative_leadership")
+    assert ci.dedupe_edges([a, b])[0]["source_actor"] == "Kembara"
+
+
+def test_mirror_symmetric_label_keeps_first():
+    s = "Welinq and OVHCloud Partner on Networked Quantum Computing Architectures"
+    a = edge("Welinq", "OVHcloud", s, label="networking")
+    b = edge("OVHcloud", "Welinq", s, label="networking")
+    out = ci.dedupe_edges([a, b])
+    assert len(out) == 1 and out[0]["source_actor"] == "Welinq"
+
+
+@pytest.mark.parametrize("b_kwargs", [
+    {"sentence": "IonQ announced a collaboration with Amazon Braket to integrate its computers."},  # other sentence
+    {"label": "technology_transfer"},                                                                # other label
+    {"page": 2},                                                                                       # other page
+    {"doc": "other.pdf"},                                                                              # other document
+])
+def test_mirror_rule_needs_same_sentence_label_page_and_document(b_kwargs):
+    s = "IONQ and Amazon Braket announced a collaboration to provide quantum computing services."
+    a = edge("IonQ", "Amazon Braket", s, label="collaborative_leadership")
+    b = edge("Amazon Braket", "IonQ", b_kwargs.get("sentence", s),
+             label=b_kwargs.get("label", "collaborative_leadership"),
+             page=b_kwargs.get("page", 1), doc=b_kwargs.get("doc", "doc.pdf"))
+    assert len(ci.dedupe_edges([a, b])) == 2
+
+
+def test_exact_repeat_with_other_phrase_is_one_edge():
+    s = "Riverlane today announced the appointment of Professor Barbara Terhal as a Riverlane Fellow."
+    a = edge("Riverlane", "Barbara Terhal", s, phrase="appointment of", label="collaborative_leadership")
+    b = edge("Riverlane", "Barbara Terhal", s, phrase="announced the appointment", label="collaborative_leadership")
+    assert len(ci.dedupe_edges([a, b])) == 1
+
+
 # ---- 3: generic class names -------------------------------------------------
 
 @pytest.mark.parametrize("name", [

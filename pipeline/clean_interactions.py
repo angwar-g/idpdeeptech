@@ -1023,9 +1023,65 @@ def infer_relation_label(edge: dict) -> dict:
     return edge
 
 
+def _mention_position(name: str, sentence: str) -> int:
+    """Character offset of the first mention of `name` in `sentence` (-1 if
+    none is found), trying the full name, then the name without its
+    parenthetical, then its abbreviation."""
+    forms = [normalize_text(name), re.sub(r"\s*\([^)]*\)\s*$", "", normalize_text(name)).strip(),
+             _extract_abbreviation(name)]
+    positions = []
+    for form in forms:
+        if len(form) < 2:
+            continue
+        m = re.search(r"(?<![A-Za-z0-9])" + re.escape(form) + r"(?![A-Za-z0-9])", sentence, flags=re.I)
+        if m:
+            positions.append(m.start())
+    return min(positions) if positions else -1
+
+
+def _is_passive_agent(name: str, sentence: str) -> bool:
+    """`name` is introduced by "by" ("set up by the European Union", "co-led
+    by DCVC and Kembara"), i.e. it is the one acting."""
+    for form in {normalize_text(name), re.sub(r"\s*\([^)]*\)\s*$", "", normalize_text(name)).strip()}:
+        if len(form) < 2:
+            continue
+        pattern = (r"\bby\s+(?:the\s+)?(?:[^.;:,()]{0,60}?(?:,|\band\b)\s+(?:the\s+)?)?"
+                   + re.escape(form) + r"(?![A-Za-z0-9])")
+        if re.search(pattern, sentence, flags=re.I):
+            return True
+    return False
+
+
+def pick_mirror_direction(a: dict, b: dict) -> dict:
+    """Which of two mirror edges (A -> B and B -> A, same sentence, same
+    label) to keep: the one whose source is the passive agent ("... by X"),
+    else the one whose source is mentioned first in the sentence (the subject
+    of an active sentence), else the one extracted first (`a`)."""
+    sentence = normalize_text(a.get("occurrence_sentence", ""))
+    agent_a = _is_passive_agent(a.get("source_actor", ""), sentence)
+    agent_b = _is_passive_agent(b.get("source_actor", ""), sentence)
+    if agent_a != agent_b:
+        return a if agent_a else b
+    pos_a = _mention_position(a.get("source_actor", ""), sentence)
+    pos_b = _mention_position(b.get("source_actor", ""), sentence)
+    if pos_a >= 0 and pos_b >= 0 and pos_a != pos_b:
+        return a if pos_a < pos_b else b
+    return a
+
+
 def dedupe_edges(edges: list[dict]) -> list[dict]:
-    seen = set()
-    deduped = []
+    """One edge per relation per sentence.
+
+    Two edges are the same relation when they join the same two actors (in
+    either direction), carry the same relation_label and come from the same
+    sentence of the same document and page. This covers exact repeats and
+    mirror duplicates (A -> B and B -> A extracted from one sentence). For a
+    mirror pair the direction is chosen by pick_mirror_direction(). Edges from
+    different sentences are never merged here: each is separate evidence, and
+    merge_all.py already collapses symmetric labels across directions.
+    """
+    kept: dict[tuple, int] = {}
+    deduped: list[dict] = []
 
     for edge in edges:
         source = normalize_name(edge.get("source_actor", ""))
@@ -1034,17 +1090,20 @@ def dedupe_edges(edges: list[dict]) -> list[dict]:
 
         key = (
             pair,
-            normalize_name(edge.get("interaction_phrase", "")),
+            str(edge.get("relation_label", "")),
             normalize_name(edge.get("occurrence_sentence", "")),
             str(edge.get("source_document", "")).strip(),
             str(edge.get("page", "")).strip(),
         )
 
-        if key in seen:
+        if key not in kept:
+            kept[key] = len(deduped)
+            deduped.append(edge)
             continue
 
-        seen.add(key)
-        deduped.append(edge)
+        first = deduped[kept[key]]
+        if normalize_name(first.get("source_actor", "")) != source:
+            deduped[kept[key]] = pick_mirror_direction(first, edge)
 
     return deduped
 
