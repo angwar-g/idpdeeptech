@@ -103,3 +103,168 @@ RUN FINISHED 2026-06-16 03:22:57  (OK)
 Started:     2026-06-16 03:17:16
 Elapsed:     5m 11s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-06 20:41:44
+pdf_pipeline.py Nordic23.pdf --skip-actors
+========================================================================
+
+[20:41:44 +0s | Nordic23] === 1 actor extraction (skipped, reusing 1_actor_results.json) ===
+
+[20:41:44 +0s | Nordic23] === 2 clean actors ===
+[20:41:44 +0s | Nordic23] Loaded 54 extracted records
+[20:41:44 +0s | Nordic23] Saved 2_actor_nodes.json with 29 canonical actor nodes
+
+[20:41:44 +0s | Nordic23] === 3 interaction extraction ===
+[20:41:44 +0s | Nordic23] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[20:41:44 +0s | Nordic23]   warnings.warn(
+[20:41:45 +0s | Nordic23] Processing interactions for: Nordic23.pdf
+[20:41:45 +0s | Nordic23] Extracting interactions: Nordic23.pdf, page 1/17, chunk 1/2
+[20:41:52 +8s | Nordic23] Extracting interactions: Nordic23.pdf, page 1/17, chunk 2/2
+[20:41:59 +15s | Nordic23] Extracting interactions: Nordic23.pdf, page 2/17, chunk 1/2
+[20:42:04 +20s | Nordic23] Extracting interactions: Nordic23.pdf, page 2/17, chunk 2/2
+[20:42:12 +28s | Nordic23] Extracting interactions: Nordic23.pdf, page 3/17, chunk 1/1
+[20:42:15 +31s | Nordic23] Extracting interactions: Nordic23.pdf, page 4/17, chunk 1/1
+[20:42:19 +34s | Nordic23] Extracting interactions: Nordic23.pdf, page 5/17, chunk 1/1
+[20:42:21 +37s | Nordic23] Extracting interactions: Nordic23.pdf, page 6/17, chunk 1/1
+[20:42:23 +39s | Nordic23] Extracting interactions: Nordic23.pdf, page 7/17, chunk 1/1
+[20:42:27 +43s | Nordic23] Extracting interactions: Nordic23.pdf, page 11/17, chunk 1/3
+[20:42:31 +47s | Nordic23] Extracting interactions: Nordic23.pdf, page 11/17, chunk 2/3
+[20:42:36 +52s | Nordic23] Extracting interactions: Nordic23.pdf, page 11/17, chunk 3/3
+[20:42:38 +54s | Nordic23] Extracting interactions: Nordic23.pdf, page 12/17, chunk 1/3
+[20:42:41 +57s | Nordic23] Extracting interactions: Nordic23.pdf, page 12/17, chunk 2/3
+[20:42:44 +59s | Nordic23] Extracting interactions: Nordic23.pdf, page 12/17, chunk 3/3
+[20:42:46 +1m 1s | Nordic23] Extracting interactions: Nordic23.pdf, page 13/17, chunk 1/3
+[20:42:50 +1m 5s | Nordic23] Extracting interactions: Nordic23.pdf, page 13/17, chunk 2/3
+[20:42:54 +1m 10s | Nordic23] Extracting interactions: Nordic23.pdf, page 14/17, chunk 2/3
+[20:42:56 +1m 12s | Nordic23] Extracting interactions: Nordic23.pdf, page 14/17, chunk 3/3
+[20:42:59 +1m 15s | Nordic23] Extracting interactions: Nordic23.pdf, page 15/17, chunk 1/1
+[20:43:02 +1m 18s | Nordic23] Extracting interactions: Nordic23.pdf, page 17/17, chunk 2/2
+[20:43:06 +1m 21s | Nordic23] Saved 3_interaction_results.json with 12 extracted interactions.
+[20:43:06 +1m 21s | Nordic23] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:43:06 +1m 21s | Nordic23] === 4 clean interactions ===
+[20:43:06 +1m 22s | Nordic23] Saved 4_edges.json with 5 cleaned interactions.
+
+[20:43:06 +1m 22s | Nordic23] === 5 helix enrichment ===
+[20:43:06 +1m 22s | Nordic23] Wrote 5_nodes.json (29 actors)
+[20:43:06 +1m 22s | Nordic23] Wrote 5_edges.json (5 interactions)
+[20:43:06 +1m 22s | Nordic23] Actor helix counts: {'Academia': 15, 'Government': 1, 'Industry': 8, 'Intermediary': 2, 'Unknown': 3}
+[20:43:06 +1m 22s | Nordic23] Functional-space counts: {'Innovation': 2, 'Intra-helix / Not classified': 1, 'Unknown': 2}
+
+[20:43:06 +1m 22s | Nordic23] === 6 network visualisation ===
+[20:43:06 +1m 22s | Nordic23] Wrote quantum_network.html
+[20:43:06 +1m 22s | Nordic23] Nodes: 29
+[20:43:06 +1m 22s | Nordic23] Edges: 3
+
+[20:43:06 +1m 22s | Nordic23] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Nordic23
+[20:43:06 +1m 22s | Nordic23] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Nordic23/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 20:43:06  (OK)
+Started:     2026-12-06 20:41:44
+Elapsed:     1m 22s
+========================================================================
+
+========================================================================
+RUN STARTED  2026-12-06 21:00:47
+pdf_pipeline.py Nordic23.pdf
+========================================================================
+
+[21:00:47 +0s | Nordic23] === 1 actor extraction ===
+[21:00:47 +0s | Nordic23] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[21:00:47 +0s | Nordic23]   warnings.warn(
+[21:00:47 +0s | Nordic23] Reading PDF: Nordic23.pdf
+[21:00:50 +3s | Nordic23] OCR: Nordic23.pdf page 9: no text layer, 2324 chars recovered by tesseract.
+[21:00:51 +5s | Nordic23] OCR: Nordic23.pdf page 10: no text layer, 1077 chars recovered by tesseract.
+[21:00:51 +5s | Nordic23] Extracting actors: Nordic23.pdf, page 1/17, chunk 1/2
+[21:01:07 +21s | Nordic23] Extracting actors: Nordic23.pdf, page 1/17, chunk 2/2
+[21:01:39 +52s | Nordic23] Extracting actors: Nordic23.pdf, page 2/17, chunk 1/2
+[21:01:55 +1m 8s | Nordic23] Extracting actors: Nordic23.pdf, page 2/17, chunk 2/2
+[21:02:15 +1m 29s | Nordic23] Extracting actors: Nordic23.pdf, page 3/17, chunk 1/1
+[21:02:30 +1m 43s | Nordic23] Extracting actors: Nordic23.pdf, page 4/17, chunk 1/1
+[21:02:39 +1m 52s | Nordic23] Extracting actors: Nordic23.pdf, page 5/17, chunk 1/1
+[21:03:06 +2m 20s | Nordic23] Extracting actors: Nordic23.pdf, page 6/17, chunk 1/1
+[21:03:34 +2m 47s | Nordic23] Extracting actors: Nordic23.pdf, page 7/17, chunk 1/1
+[21:03:44 +2m 58s | Nordic23] Extracting actors: Nordic23.pdf, page 8/17, chunk 1/1
+[21:03:47 +3m 0s | Nordic23] Extracting actors: Nordic23.pdf, page 9/17, chunk 1/1
+[21:04:04 +3m 17s | Nordic23] Extracting actors: Nordic23.pdf, page 10/17, chunk 1/1
+[21:04:20 +3m 34s | Nordic23] Extracting actors: Nordic23.pdf, page 11/17, chunk 1/2
+[21:04:36 +3m 50s | Nordic23] Extracting actors: Nordic23.pdf, page 11/17, chunk 2/2
+[21:04:52 +4m 6s | Nordic23] Extracting actors: Nordic23.pdf, page 12/17, chunk 1/3
+[21:05:02 +4m 15s | Nordic23] Extracting actors: Nordic23.pdf, page 12/17, chunk 2/3
+[21:05:11 +4m 24s | Nordic23] Extracting actors: Nordic23.pdf, page 12/17, chunk 3/3
+[21:05:16 +4m 30s | Nordic23] Extracting actors: Nordic23.pdf, page 13/17, chunk 1/2
+[21:05:29 +4m 43s | Nordic23] Extracting actors: Nordic23.pdf, page 13/17, chunk 2/2
+[21:05:37 +4m 51s | Nordic23] Extracting actors: Nordic23.pdf, page 14/17, chunk 1/3
+[21:05:42 +4m 55s | Nordic23] Extracting actors: Nordic23.pdf, page 14/17, chunk 2/3
+[21:05:49 +5m 2s | Nordic23] Extracting actors: Nordic23.pdf, page 14/17, chunk 3/3
+[21:05:56 +5m 9s | Nordic23] Extracting actors: Nordic23.pdf, page 15/17, chunk 1/1
+[21:06:06 +5m 19s | Nordic23] Extracting actors: Nordic23.pdf, page 16/17, chunk 1/1
+[21:06:16 +5m 30s | Nordic23] Extracting actors: Nordic23.pdf, page 17/17, chunk 1/1
+[21:06:49 +6m 2s | Nordic23] Saved 1_actor_results.json with 377 raw actor records
+[21:06:49 +6m 2s | Nordic23] COMPLETE: all pages/URLs processed without failed LLM calls.
+[21:06:49 +6m 2s | Nordic23] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=25 input_tokens=71311 output_tokens=96664 cache_read_tokens=0 cache_write_tokens=0
+
+[21:06:49 +6m 2s | Nordic23] === 2 clean actors ===
+[21:06:49 +6m 3s | Nordic23] Loaded 377 extracted records
+[21:06:49 +6m 3s | Nordic23] Saved 2_actor_nodes.json with 183 canonical actor nodes
+
+[21:06:49 +6m 3s | Nordic23] === 3 interaction extraction ===
+[21:06:49 +6m 3s | Nordic23] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[21:06:49 +6m 3s | Nordic23]   warnings.warn(
+[21:06:49 +6m 3s | Nordic23] Processing interactions for: Nordic23.pdf
+[21:06:52 +6m 5s | Nordic23] OCR: Nordic23.pdf page 9: no text layer, 2324 chars recovered by tesseract.
+[21:06:53 +6m 7s | Nordic23] OCR: Nordic23.pdf page 10: no text layer, 1077 chars recovered by tesseract.
+[21:06:53 +6m 7s | Nordic23] Extracting interactions: Nordic23.pdf, page 1/17, chunk 1/2
+[21:07:02 +6m 15s | Nordic23] Extracting interactions: Nordic23.pdf, page 1/17, chunk 2/2
+[21:07:06 +6m 19s | Nordic23] Extracting interactions: Nordic23.pdf, page 2/17, chunk 1/2
+[21:07:09 +6m 23s | Nordic23] Extracting interactions: Nordic23.pdf, page 2/17, chunk 2/2
+[21:07:19 +6m 32s | Nordic23] Extracting interactions: Nordic23.pdf, page 3/17, chunk 1/1
+[21:07:24 +6m 38s | Nordic23] Extracting interactions: Nordic23.pdf, page 4/17, chunk 1/1
+[21:07:27 +6m 41s | Nordic23] Extracting interactions: Nordic23.pdf, page 5/17, chunk 1/1
+[21:07:29 +6m 42s | Nordic23] Extracting interactions: Nordic23.pdf, page 6/17, chunk 1/1
+[21:07:32 +6m 46s | Nordic23] Extracting interactions: Nordic23.pdf, page 7/17, chunk 1/1
+[21:07:34 +6m 47s | Nordic23] Extracting interactions: Nordic23.pdf, page 9/17, chunk 1/2
+[21:07:39 +6m 53s | Nordic23] Extracting interactions: Nordic23.pdf, page 9/17, chunk 2/2
+[21:07:42 +6m 56s | Nordic23] Extracting interactions: Nordic23.pdf, page 10/17, chunk 1/1
+[21:07:48 +7m 1s | Nordic23] Extracting interactions: Nordic23.pdf, page 11/17, chunk 1/3
+[21:07:51 +7m 5s | Nordic23] Extracting interactions: Nordic23.pdf, page 11/17, chunk 2/3
+[21:08:01 +7m 14s | Nordic23] Extracting interactions: Nordic23.pdf, page 11/17, chunk 3/3
+[21:08:09 +7m 22s | Nordic23] Extracting interactions: Nordic23.pdf, page 12/17, chunk 1/3
+[21:08:13 +7m 27s | Nordic23] Extracting interactions: Nordic23.pdf, page 12/17, chunk 2/3
+[21:08:18 +7m 32s | Nordic23] Extracting interactions: Nordic23.pdf, page 12/17, chunk 3/3
+[21:08:21 +7m 34s | Nordic23] Extracting interactions: Nordic23.pdf, page 13/17, chunk 1/3
+[21:08:29 +7m 42s | Nordic23] Extracting interactions: Nordic23.pdf, page 13/17, chunk 2/3
+[21:08:35 +7m 48s | Nordic23] Extracting interactions: Nordic23.pdf, page 13/17, chunk 3/3
+[21:08:37 +7m 51s | Nordic23] Extracting interactions: Nordic23.pdf, page 14/17, chunk 2/3
+[21:08:40 +7m 54s | Nordic23] Extracting interactions: Nordic23.pdf, page 14/17, chunk 3/3
+[21:08:43 +7m 57s | Nordic23] Extracting interactions: Nordic23.pdf, page 15/17, chunk 1/1
+[21:08:48 +8m 1s | Nordic23] Extracting interactions: Nordic23.pdf, page 16/17, chunk 1/1
+[21:08:51 +8m 4s | Nordic23] Extracting interactions: Nordic23.pdf, page 17/17, chunk 2/2
+[21:08:55 +8m 8s | Nordic23] Saved 3_interaction_results.json with 21 extracted interactions.
+[21:08:55 +8m 8s | Nordic23] COMPLETE: all pages/URLs processed without failed LLM calls.
+[21:08:55 +8m 9s | Nordic23] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=26 input_tokens=47026 output_tokens=20307 cache_read_tokens=0 cache_write_tokens=0
+
+[21:08:55 +8m 9s | Nordic23] === 4 clean interactions ===
+[21:08:55 +8m 9s | Nordic23] Saved 4_edges.json with 12 cleaned interactions.
+
+[21:08:55 +8m 9s | Nordic23] === 5 helix enrichment ===
+[21:08:55 +8m 9s | Nordic23] Wrote 5_nodes.json (183 actors)
+[21:08:55 +8m 9s | Nordic23] Wrote 5_edges.json (12 interactions)
+[21:08:55 +8m 9s | Nordic23] Actor helix counts: {'Academia': 96, 'Government': 3, 'Industry': 58, 'Intermediary': 19, 'Unknown': 7}
+[21:08:55 +8m 9s | Nordic23] Functional-space counts: {'Consensus': 1, 'Innovation': 4, 'Intra-helix / Not classified': 7}
+
+[21:08:55 +8m 9s | Nordic23] === 6 network visualisation ===
+[21:08:56 +8m 9s | Nordic23] Wrote quantum_network.html
+[21:08:56 +8m 9s | Nordic23] Nodes: 183
+[21:08:56 +8m 9s | Nordic23] Edges: 9
+
+[21:08:56 +8m 9s | Nordic23] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Nordic23
+[21:08:56 +8m 9s | Nordic23] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Nordic23/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 21:08:56  (OK)
+Started:     2026-12-06 21:00:47
+Elapsed:     8m 9s
+========================================================================

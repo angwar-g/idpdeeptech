@@ -1,5 +1,43 @@
 [
   {
+    "entity": "Agency for Science, Technology and Research (A*STAR)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "funding",
+    "technology_area": "quantum computing | quantum communication | quantum sensing | quantum materials | quantum simulation | quantum cryptography | semiconductors | photonics | AI",
+    "source_document": "Austria24.pdf",
+    "page": 28,
+    "canonical_actor_key": "agency for science technology and research",
+    "aliases": [
+      "A*STAR",
+      "Agency for Science, Technology and Research",
+      "Agency for Science, Technology and Research (A*STAR)"
+    ],
+    "pages": [
+      15,
+      28
+    ],
+    "mentions": [
+      {
+        "entity": "Agency for Science, Technology and Research (A*STAR)",
+        "page": 15,
+        "role_in_text": "research institutions",
+        "occurrence_sentence": "Due to the excellent scientific quality of the sub­missions, funding was granted to a total of 30 projects worth EUR 22.8 million carried out at research institutions (principal investigator) in Graz, Innsbruck, Linz, and Vien­na, as well as two foreign universities (Erwin Schrödinger Fellowships).",
+        "source_document": "Austria24.pdf"
+      },
+      {
+        "entity": "Agency for Science, Technology and Research (A*STAR)",
+        "page": 28,
+        "role_in_text": "funding",
+        "occurrence_sentence": "",
+        "source_document": "Austria24.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+  },
+  {
     "entity": "Australia",
     "status": "entity",
     "excluded_reason": "Null",
@@ -114,44 +152,6 @@
         "page": 18,
         "role_in_text": "recipient",
         "occurrence_sentence": "The progress of a few projects is presented in the following section, together with indicators that illustrate how Quantum Austria has already helped Austrian quantum companies and start-ups to develop and realise their high quality and innovative power.",
-        "source_document": "Austria24.pdf"
-      }
-    ],
-    "needs_review": false,
-    "review_reason": ""
-  },
-  {
-    "entity": "BMBWF",
-    "status": "entity",
-    "excluded_reason": "Null",
-    "category": "national government institutions",
-    "role_in_text": "made funding decisions for FFG projects",
-    "technology_area": "Null",
-    "occurrence_sentence": "The funding decisions for FFG projects were made by the BMBWF, and for the FWF by the FWF Board.",
-    "source_document": "Austria24.pdf",
-    "page": 11,
-    "confidence": "high",
-    "canonical_actor_key": "bmbwf",
-    "aliases": [
-      "BMBWF"
-    ],
-    "pages": [
-      11,
-      30
-    ],
-    "mentions": [
-      {
-        "entity": "BMBWF",
-        "page": 11,
-        "role_in_text": "made funding decisions for FFG projects",
-        "occurrence_sentence": "The funding decisions for FFG projects were made by the BMBWF, and for the FWF by the FWF Board.",
-        "source_document": "Austria24.pdf"
-      },
-      {
-        "entity": "BMBWF",
-        "page": 30,
-        "role_in_text": "internal auditor",
-        "occurrence_sentence": "Following the audit of the FFG and FWF's internal control system conducted by the BMBWF's internal auditor from mid to late 2022 (reporting date: 19 December 2022),",
         "source_document": "Austria24.pdf"
       }
     ],
@@ -388,6 +388,71 @@
     "review_reason": ""
   },
   {
+    "entity": "Federal Ministry of Education, Science and Research (BMBWF)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "contracting entity",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "The Steering Committee acts as the gateway between the Federal Ministry of Education, Science and Research (BMBWF) as the initiative's contracting entity for the FFG and the supervisory authority for the FWF, and is responsible for operational control of the Quantum Austria funding initiative.",
+    "source_document": "Austria24.pdf",
+    "page": 9,
+    "confidence": "high",
+    "canonical_actor_key": "federal ministry of education science and research",
+    "aliases": [
+      "BMBWF",
+      "BMBWF) (Departments V/3 and V/9",
+      "Federal Ministry of Education, Science and Research",
+      "Federal Ministry of Education, Science and Research (BMBWF)",
+      "Federal Ministry of Education, Science and Research (BMBWF) (Departments V/3 and V/9)"
+    ],
+    "pages": [
+      9,
+      11,
+      12,
+      30
+    ],
+    "mentions": [
+      {
+        "entity": "Federal Ministry of Education, Science and Research (BMBWF)",
+        "page": 9,
+        "role_in_text": "contracting entity",
+        "occurrence_sentence": "The Steering Committee acts as the gateway between the Federal Ministry of Education, Science and Research (BMBWF) as the initiative's contracting entity for the FFG and the supervisory authority for the FWF, and is responsible for operational control of the Quantum Austria funding initiative.",
+        "source_document": "Austria24.pdf"
+      },
+      {
+        "entity": "Federal Ministry of Education, Science and Research (BMBWF) (Departments V/3 and V/9)",
+        "page": 9,
+        "role_in_text": "chairmanship",
+        "occurrence_sentence": "Both FFG and FWF, under the chairmanship of the BMBWF (",
+        "source_document": "Austria24.pdf"
+      },
+      {
+        "entity": "BMBWF",
+        "page": 11,
+        "role_in_text": "made funding decisions for FFG projects",
+        "occurrence_sentence": "The funding decisions for FFG projects were made by the BMBWF, and for the FWF by the FWF Board.",
+        "source_document": "Austria24.pdf"
+      },
+      {
+        "entity": "Federal Ministry of Education, Science and Research (BMBWF)",
+        "page": 12,
+        "role_in_text": "charged with making the final funding decision",
+        "occurrence_sentence": "The BMBWF is charged with making the final funding decision based on this list.",
+        "source_document": "Austria24.pdf"
+      },
+      {
+        "entity": "BMBWF",
+        "page": 30,
+        "role_in_text": "internal auditor",
+        "occurrence_sentence": "Following the audit of the FFG and FWF's internal control system conducted by the BMBWF's internal auditor from mid to late 2022 (reporting date: 19 December 2022),",
+        "source_document": "Austria24.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+  },
+  {
     "entity": "Federal Ministry of Finance",
     "status": "entity",
     "excluded_reason": "Null",
@@ -434,6 +499,8 @@
       "Austrian Research Promotion Agency (FFG)",
       "FFG",
       "FFG (Austrian Research Promotion Agency)",
+      "Federal Funding Agency for Research, Technology and Development",
+      "Federal Funding Agency for Research, Technology and Development (FFG)",
       "Österreichische Forschungsförderungsgesellschaft FFG",
       "Österreichische Forschungsförderungsgesellschaft FFG (FFG)"
     ],
@@ -441,6 +508,7 @@
       2,
       7,
       11,
+      12,
       14,
       22
     ],
@@ -464,6 +532,13 @@
         "page": 11,
         "role_in_text": "implemented the funding initiative, and coordination meetings were and are held as required",
         "occurrence_sentence": "The FWF and FFG are working closely together to implement the funding initiative, and coordination meetings were and are held as required.",
+        "source_document": "Austria24.pdf"
+      },
+      {
+        "entity": "Federal Funding Agency for Research, Technology and Development (FFG)",
+        "page": 12,
+        "role_in_text": "uses several project types for the implementation of the Quantum Austria initiative",
+        "occurrence_sentence": "The FFG uses several project types (funding instruments) for the implementation of the Quantum Austria initiative.",
         "source_document": "Austria24.pdf"
       },
       {
@@ -1040,6 +1115,35 @@
         "page": 18,
         "role_in_text": "initiative",
         "occurrence_sentence": "Furthermore, the FFG supports Austrian stakeholders in European formats such as Quantum Flagship, Horizon Europe, the Digital Europe Programme (including EuroQCI), and the Connecting Europe Facility.",
+        "source_document": "Austria24.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+  },
+  {
+    "entity": "R&D Infrastructure Project MUSICA (Multi-Site Computer Austria)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "presented their past and",
+    "source_document": "Austria24.pdf",
+    "page": 10,
+    "canonical_actor_key": "r d infrastructure project musica",
+    "aliases": [
+      "Multi-Site Computer Austria",
+      "R&D Infrastructure Project MUSICA",
+      "R&D Infrastructure Project MUSICA (Multi-Site Computer Austria)"
+    ],
+    "pages": [
+      10
+    ],
+    "mentions": [
+      {
+        "entity": "R&D Infrastructure Project MUSICA (Multi-Site Computer Austria)",
+        "page": 10,
+        "role_in_text": "presented their past and",
+        "occurrence_sentence": "",
         "source_document": "Austria24.pdf"
       }
     ],

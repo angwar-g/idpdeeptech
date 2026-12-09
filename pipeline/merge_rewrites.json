@@ -15,7 +15,9 @@
     "Bundeswehr University Munich is a different university from TUM -- kept separate.",
     "Web-scraper noise (Cookiebot, WordPress, Webflow, HubSpot, GitHub, GitLab, OpenVPN, Vimeo, YouTube, LinkedIn, Twitter, Facebook, X) is dropped unconditionally. These are extraction artifacts from page footers/script tags, not real actors. TRADEOFF: GitHub/GitLab as code-host companies are real orgs in some contexts; if you ever need them, remove the specific rule.",
     "Journals (arXiv, Nature, Science, Physical Review Letters, Physical Review X, PRX Quantum, IEEE, SPIE, Nature Communications, Nature Nanotechnology) are dropped. They are publication venues, not actors. TRADEOFF: IEEE is also a real standards body; if your analysis covers standards, remove the IEEE rule.",
-    "Famous physicists (Albert Einstein, Max Planck, Peter Shor, David Wineland) are NOT dropped -- they exist as actors but may need person-vs-org treatment in future analysis."
+    "Famous physicists (Albert Einstein, Max Planck, Peter Shor, David Wineland) are NOT dropped -- they exist as actors but may need person-vs-org treatment in future analysis.",
+    "Country governments use the name already used by the most sources: 'Government of Canada', 'German Federal Government', 'UK government', 'U.S. Government', 'Government of India', 'Government of Spain', 'French government', 'Chinese government'; 'Japan Government' (no other variant exists). Per-source 'government'/'federal government'/'state' rules and '*' aliases point there.",
+    "'UK' and 'EU' map globally to 'United Kingdom' / 'European Union' (same treatment as 'USA'/'U.S.' -> 'United States'). Generic names left unmapped (and dropped by the '*' drop_if_unmapped rules) because they are ambiguous in their document: Japan25 'Ministry' ('each ministry'), OECD25 'Parliament' (several countries), Luis_Germany18 'parliament' (no edges, no existing Bundestag node)."
   ],
 
   "rewrites": {
@@ -24,37 +26,59 @@
       { "match": "^we$",                            "replace": "Japan" },
       { "match": "^our country$",                   "replace": "Japan" },
       { "match": "^(the )?government$",             "replace": "Japan Government" },
+      { "match": "^(the )?national government$",    "replace": "Japan Government" },
+      { "match": "^(the )?cabinet$",                "replace": "Japan Government" }
+    ],
+
+    "Luis_Japan22.pdf": [
+      { "match": "^(the )?government$",             "replace": "Japan Government" },
       { "match": "^(the )?national government$",    "replace": "Japan Government" }
     ],
 
     "China25.pdf": [
       { "match": "^we$",                            "replace": "China" },
       { "match": "^(the )?state council$",          "replace": "China State Council" },
-      { "match": "^(the )?government$",             "replace": "China Government" },
-      { "match": "^(the )?national government$",    "replace": "China Government" }
+      { "match": "^(the )?government$",             "replace": "Chinese government" },
+      { "match": "^(the )?national government$",    "replace": "Chinese government" }
     ],
 
     "Canada25.pdf": [
       { "match": "^we$",                            "replace": "Canada" },
-      { "match": "^(the )?government$",             "replace": "Canada Government" },
-      { "match": "^(the )?federal government$",     "replace": "Canada Government" }
+      { "match": "^(the )?government$",             "replace": "Government of Canada" },
+      { "match": "^(the )?federal government$",     "replace": "Government of Canada" }
     ],
 
     "India25.pdf": [
       { "match": "^we$",                            "replace": "India" },
-      { "match": "^(the )?government$",             "replace": "India Government" }
+      { "match": "^(the )?government$",             "replace": "Government of India" }
     ],
 
     "Germany25.pdf": [
       { "match": "^we$",                            "replace": "Germany" },
-      { "match": "^(the )?government$",             "replace": "Germany Government" },
-      { "match": "^(the )?federal government$",     "replace": "Germany Government" },
-      { "match": "^(the )?bundesregierung$",        "replace": "Germany Government" }
+      { "match": "^(the )?government$",             "replace": "German Federal Government" },
+      { "match": "^(the )?federal government$",     "replace": "German Federal Government" },
+      { "match": "^(the )?bundesregierung$",        "replace": "German Federal Government" }
+    ],
+
+    "Luis_Germany18.pdf": [
+      { "match": "^(the )?federal government$",     "replace": "German Federal Government" }
+    ],
+
+    "Luis_Germany23.pdf": [
+      { "match": "^(the )?federal government$",     "replace": "German Federal Government" }
+    ],
+
+    "Luis_USA22.pdf": [
+      { "match": "^(the )?federal government$",     "replace": "U.S. Government" }
+    ],
+
+    "Luis_Spain25.pdf": [
+      { "match": "^(the )?state$",                  "replace": "Government of Spain" }
     ],
 
     "France23.pdf": [
       { "match": "^we$",                            "replace": "France" },
-      { "match": "^(the )?government$",             "replace": "France Government" }
+      { "match": "^(the )?government$",             "replace": "French government" }
     ],
 
     "FrancoGerman25.pdf": [
@@ -73,7 +97,9 @@
 
     "Bavaria.pdf": [
       { "match": "^we$",                            "replace": "Bavaria" },
-      { "match": "^(the )?government$",             "replace": "Bavaria Government" }
+      { "match": "^(the )?government$",             "replace": "Bavaria Government" },
+      { "match": "^(bayerische )?(staats|landes)regierung$", "replace": "Bavaria Government" },
+      { "match": "^bayern$",                        "replace": "Bavaria" }
     ],
 
     "Europe23.pdf": [
@@ -232,6 +258,14 @@
       { "match": "^usa$",                                 "replace": "United States" },
       { "match": "^u s$",                                 "replace": "United States" },
       { "match": "^u s a$",                               "replace": "United States" },
+      { "match": "^(the )?uk$",                           "replace": "United Kingdom" },
+      { "match": "^(the )?eu$",                           "replace": "European Union" },
+
+      { "match": "^(the )?(us|u\\.s\\.) government$",          "replace": "U.S. Government" },
+      { "match": "^government of the united states$",     "replace": "U.S. Government" },
+      { "match": "^(the )?canadian government$",          "replace": "Government of Canada" },
+      { "match": "^(the )?german government$",            "replace": "German Federal Government" },
+      { "match": "^(the )?spanish government$",           "replace": "Government of Spain" },
 
       { "match": "^fraunhofer institute$",          "replace": "Fraunhofer-Gesellschaft" },
       { "match": "^fraunhofer society$",            "replace": "Fraunhofer-Gesellschaft" },
@@ -340,8 +374,6 @@
       { "match": "^(the )?state council$",          "drop_if_unmapped": true },
       { "match": "^(the )?ministry$",               "drop_if_unmapped": true },
       { "match": "^(the )?parliament$",             "drop_if_unmapped": true },
-      { "match": "^(the )?eu$",                     "drop_if_unmapped": true },
-      { "match": "^(the )?uk$",                     "drop_if_unmapped": true },
       { "match": "^(the )?union$",                  "drop_if_unmapped": true },
 
       { "match": "^tket$",                    "drop": true },

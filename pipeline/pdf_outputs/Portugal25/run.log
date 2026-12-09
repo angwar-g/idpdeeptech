@@ -63,3 +63,51 @@ RUN FINISHED 2026-06-16 03:21:49  (OK)
 Started:     2026-06-16 03:19:40
 Elapsed:     1m 57s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-06 20:43:48
+pdf_pipeline.py Portugal25.pdf --skip-actors
+========================================================================
+
+[20:43:48 +0s | Portugal25] === 1 actor extraction (skipped, reusing 1_actor_results.json) ===
+
+[20:43:48 +0s | Portugal25] === 2 clean actors ===
+[20:43:48 +0s | Portugal25] Loaded 20 extracted records
+[20:43:48 +0s | Portugal25] Saved 2_actor_nodes.json with 7 canonical actor nodes
+
+[20:43:48 +0s | Portugal25] === 3 interaction extraction ===
+[20:43:48 +0s | Portugal25] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[20:43:48 +0s | Portugal25]   warnings.warn(
+[20:43:48 +0s | Portugal25] Processing interactions for: Portugal25.pdf
+[20:43:48 +0s | Portugal25] Extracting interactions: Portugal25.pdf, page 2/11, chunk 1/1
+[20:43:54 +7s | Portugal25] Extracting interactions: Portugal25.pdf, page 3/11, chunk 1/1
+[20:43:57 +10s | Portugal25] Extracting interactions: Portugal25.pdf, page 5/11, chunk 1/1
+[20:44:00 +13s | Portugal25] Extracting interactions: Portugal25.pdf, page 6/11, chunk 1/1
+[20:44:06 +19s | Portugal25] Extracting interactions: Portugal25.pdf, page 7/11, chunk 1/1
+[20:44:12 +25s | Portugal25] Extracting interactions: Portugal25.pdf, page 8/11, chunk 1/1
+[20:44:17 +29s | Portugal25] Extracting interactions: Portugal25.pdf, page 9/11, chunk 1/1
+[20:44:21 +33s | Portugal25] Saved 3_interaction_results.json with 6 extracted interactions.
+[20:44:21 +33s | Portugal25] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:44:21 +34s | Portugal25] === 4 clean interactions ===
+[20:44:21 +34s | Portugal25] Saved 4_edges.json with 4 cleaned interactions.
+
+[20:44:21 +34s | Portugal25] === 5 helix enrichment ===
+[20:44:21 +34s | Portugal25] Wrote 5_nodes.json (7 actors)
+[20:44:21 +34s | Portugal25] Wrote 5_edges.json (4 interactions)
+[20:44:21 +34s | Portugal25] Actor helix counts: {'Academia': 1, 'Government': 3, 'Industry': 2, 'Unknown': 1}
+[20:44:21 +34s | Portugal25] Functional-space counts: {'Unknown': 4}
+
+[20:44:21 +34s | Portugal25] === 6 network visualisation ===
+[20:44:21 +34s | Portugal25] Wrote quantum_network.html
+[20:44:21 +34s | Portugal25] Nodes: 7
+[20:44:21 +34s | Portugal25] Edges: 3
+
+[20:44:21 +34s | Portugal25] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Portugal25
+[20:44:21 +34s | Portugal25] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Portugal25/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 20:44:21  (OK)
+Started:     2026-12-06 20:43:48
+Elapsed:     34s
+========================================================================

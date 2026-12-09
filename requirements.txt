@@ -6,6 +6,7 @@
 # LLM clients
 aiohttp>=3.9.0          # direct Cloudflare Workers AI REST calls in llm_client.py
 litellm>=1.40.0         # used for the Ollama branch in llm_client.py
+anthropic>=2.0.0        # Claude API (LLM_PROVIDER=anthropic) in llm_client.py
 
 # Web crawling
 crawl4ai>=0.4.0         # site crawler in crawl_site.py

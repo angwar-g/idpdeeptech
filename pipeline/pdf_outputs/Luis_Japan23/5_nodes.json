@@ -1,49 +1,5 @@
 [
   {
-    "entity": "AIST",
-    "status": "entity",
-    "excluded_reason": "Null",
-    "category": "research institutes",
-    "role_in_text": "collaborating with domestic companies to develop quantum annealing machines",
-    "technology_area": "quantum computing",
-    "occurrence_sentence": "Domestic companies are collaborating with AIST to develop quantum annealing machines, with plans to unveil a prototype around fiscal year 2024 and aim for a 1,000-qubit-class machine by fiscal year 2027.",
-    "source_document": "Luis_Japan23.pdf",
-    "page": 21,
-    "confidence": "high",
-    "canonical_actor_key": "aist",
-    "aliases": [
-      "AIST"
-    ],
-    "pages": [
-      21,
-      22
-    ],
-    "mentions": [
-      {
-        "entity": "AIST",
-        "page": 21,
-        "role_in_text": "collaborating with domestic companies to develop quantum annealing machines",
-        "occurrence_sentence": "Domestic companies are collaborating with AIST to develop quantum annealing machines, with plans to unveil a prototype around fiscal year 2024 and aim for a 1,000-qubit-class machine by fiscal year 2027.",
-        "source_document": "Luis_Japan23.pdf"
-      },
-      {
-        "entity": "AIST",
-        "page": 22,
-        "role_in_text": "promote the establishment of a global supply chain",
-        "occurrence_sentence": "Therefore, AIST will promote the establishment of a global supply chain by supporting the activities of private companies, such as component and material suppliers and quantum computer vendors.",
-        "source_document": "Luis_Japan23.pdf"
-      }
-    ],
-    "needs_review": false,
-    "review_reason": "",
-    "helix": "Academia",
-    "sphere": "Single",
-    "r_and_d": "R&D",
-    "classification_rule_source": "category_rule",
-    "classification_needs_review": false,
-    "classification_review_reason": ""
-  },
-  {
     "entity": "D-Wave Systems",
     "status": "entity",
     "excluded_reason": "Null",
@@ -368,6 +324,42 @@
     "classification_review_reason": ""
   },
   {
+    "entity": "Ministry of Internal Affairs and Communications",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "developed the wide-area testbed for quantum cryptographic communication",
+    "technology_area": "quantum cryptography",
+    "occurrence_sentence": "The wide-area testbed for quantum cryptographic communication (QKD network) developed by the Ministry of Internal Affairs and Communications and the National Institute of Information and Communications Technology (NICT) serves as a valuable platform accessible to a broad range of users for quantum cryptographic communication applications.",
+    "source_document": "Luis_Japan23.pdf",
+    "page": 25,
+    "confidence": "high",
+    "canonical_actor_key": "ministry of internal affairs and communications",
+    "aliases": [
+      "Ministry of Internal Affairs and Communications"
+    ],
+    "pages": [
+      25
+    ],
+    "mentions": [
+      {
+        "entity": "Ministry of Internal Affairs and Communications",
+        "page": 25,
+        "role_in_text": "developed the wide-area testbed for quantum cryptographic communication",
+        "occurrence_sentence": "The wide-area testbed for quantum cryptographic communication (QKD network) developed by the Ministry of Internal Affairs and Communications and the National Institute of Information and Communications Technology (NICT) serves as a valuable platform accessible to a broad range of users for quantum cryptographic communication applications.",
+        "source_document": "Luis_Japan23.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
     "entity": "National Institute for Basic Biology (RIKEN)",
     "status": "entity",
     "excluded_reason": "Null",
@@ -423,6 +415,153 @@
         "entity": "RIKEN",
         "page": 20,
         "role_in_text": "",
+        "occurrence_sentence": "",
+        "source_document": "Luis_Japan23.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "National Institute for Quantum Science and Technology (QST)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "Quantum Life Hub",
+    "technology_area": "quantum sensing",
+    "occurrence_sentence": "Quantum Technology Infrastructure Hub (tentative name), the Quantum Life Hub (National Institute for Quantum Science and Technology (QST),and the Quantum Sensor Hub (Tokyo Institute of Technology) will take the lead.",
+    "source_document": "Luis_Japan23.pdf",
+    "page": 26,
+    "confidence": "high",
+    "canonical_actor_key": "national institute for quantum science and technology",
+    "aliases": [
+      "National Institute for Quantum Science and Technology",
+      "National Institute for Quantum Science and Technology (QST)",
+      "QST"
+    ],
+    "pages": [
+      26
+    ],
+    "mentions": [
+      {
+        "entity": "National Institute for Quantum Science and Technology (QST)",
+        "page": 26,
+        "role_in_text": "Quantum Life Hub",
+        "occurrence_sentence": "Quantum Technology Infrastructure Hub (tentative name), the Quantum Life Hub (National Institute for Quantum Science and Technology (QST),and the Quantum Sensor Hub (Tokyo Institute of Technology) will take the lead.",
+        "source_document": "Luis_Japan23.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "National Institute of Advanced Industrial Science and Technology (AIST)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "advance the creation of an environment that supports private sector activities in fundamental research on elemental technologies such as quantum chips, and in processes for prototyping, testing, and evaluation aimed at scaling up",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Therefore, the National Institute of Advanced Industrial Science and Technology (AIST) will advance the creation of an environment that supports private sector activities in fundamental research on elemental technologies such as quantum chips, and in processes for prototyping, testing, and evaluation aimed at scaling up (e.g., prototyping, testing, and evaluation of quantum chips; testing peripheral components under cryogenic conditions).",
+    "source_document": "Luis_Japan23.pdf",
+    "page": 20,
+    "confidence": "high",
+    "canonical_actor_key": "national institute of advanced industrial science and technology",
+    "aliases": [
+      "AIST",
+      "National Institute of Advanced Industrial Science and Technology",
+      "National Institute of Advanced Industrial Science and Technology (AIST)",
+      "Quantum and AI Convergence Technology Business Development Global Hub",
+      "Quantum and AI Convergence Technology Business Development Global Hub (AIST)"
+    ],
+    "pages": [
+      20,
+      21,
+      22,
+      28,
+      33
+    ],
+    "mentions": [
+      {
+        "entity": "National Institute of Advanced Industrial Science and Technology (AIST)",
+        "page": 20,
+        "role_in_text": "advance the creation of an environment that supports private sector activities in fundamental research on elemental technologies such as quantum chips, and in processes for prototyping, testing, and evaluation aimed at scaling up",
+        "occurrence_sentence": "Therefore, the National Institute of Advanced Industrial Science and Technology (AIST) will advance the creation of an environment that supports private sector activities in fundamental research on elemental technologies such as quantum chips, and in processes for prototyping, testing, and evaluation aimed at scaling up (e.g., prototyping, testing, and evaluation of quantum chips; testing peripheral components under cryogenic conditions).",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "AIST",
+        "page": 21,
+        "role_in_text": "collaborating with domestic companies to develop quantum annealing machines",
+        "occurrence_sentence": "Domestic companies are collaborating with AIST to develop quantum annealing machines, with plans to unveil a prototype around fiscal year 2024 and aim for a 1,000-qubit-class machine by fiscal year 2027.",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "AIST",
+        "page": 22,
+        "role_in_text": "promote the establishment of a global supply chain",
+        "occurrence_sentence": "Therefore, AIST will promote the establishment of a global supply chain by supporting the activities of private companies, such as component and material suppliers and quantum computer vendors.",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "Quantum and AI Convergence Technology Business Development Global Hub (AIST)",
+        "page": 28,
+        "role_in_text": "collaborate to identify quantum materials",
+        "occurrence_sentence": "To this end, the Quantum and AI Convergence Technology Business Development Global Hub (AIST),the Quantum Technology Infrastructure Center (tentative name) (Japan Atomic Energy Agency), and the Quantum Materials Center (National Institute for Materials Science), among others. Industry, academia, and government will collaborate to identify quantum materials Japan should strategically secure based on user needs, then establish a system for their stable supply.",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "National Institute of Advanced Industrial Science and Technology (AIST)",
+        "page": 33,
+        "role_in_text": "Establishing a global development hub for the industrialization of quantum technology.",
+        "occurrence_sentence": "This initiative will involve not only European and American vendor companies but also global enterprises and startups/ventures, including user companies from Southeast Asia and other regions.Specifically, it will rapidly establish and provide a practical quantum-AI hybrid computing environment for creating new businesses while utilizing available quantum computers, aiming to generate use cases and cultivate talent.Regarding the quantum computer supply chain, by pioneering the establishment and provision of cryogenic testing environments globally, we will collaborate with domestic and international quantum computer vendors to gather needs and expertise. This will support the systemization of quantum computers and the development and evaluation of components and materials, thereby enhancing the international competitiveness of domestic companies.Furthermore, for quantum computer chips, we will comprehensively support industrial activities. This includes not only research and development but also providing environments and services that offer development and prot",
+        "source_document": "Luis_Japan23.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "National Institute of Information and Communications Technology (NICT)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "developed the wide-area testbed for quantum cryptographic communication",
+    "technology_area": "quantum cryptography",
+    "occurrence_sentence": "",
+    "source_document": "Luis_Japan23.pdf",
+    "page": 25,
+    "canonical_actor_key": "national institute of information and communications technology",
+    "aliases": [
+      "NICT",
+      "National Institute of Information and Communications Technology",
+      "National Institute of Information and Communications Technology (NICT)"
+    ],
+    "pages": [
+      25
+    ],
+    "mentions": [
+      {
+        "entity": "National Institute of Information and Communications Technology (NICT)",
+        "page": 25,
+        "role_in_text": "developed the wide-area testbed for quantum cryptographic communication",
         "occurrence_sentence": "",
         "source_document": "Luis_Japan23.pdf"
       }

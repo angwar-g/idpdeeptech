@@ -1,0 +1,26 @@
+
+========================================================================
+PDF BATCH RUN  2026-12-06 21:00:47
+========================================================================
+  PDF directory:  /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_input
+  Documents:      2
+  Workers:        2
+  Force redo:     True
+  Filter --only:  ['TexasBill25.pdf', 'Nordic23.pdf']
+  Batch log:      /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/batch_logs/batch_20261206_210047.log
+========================================================================
+
+
+Running 2 PDF(s) with 2 workers...
+Note: parallel terminal output interleaves. Each PDF's clean trace is in its own pdf_outputs/<stem>/run.log
+
+  DONE: [2/2] TexasBill25.pdf
+  DONE: [1/2] Nordic23.pdf
+
+============================================================
+BATCH SUMMARY
+============================================================
+Total PDFs (after --only filter):  2
+Succeeded:                          2
+Skipped (already done):             0
+Failed:                             0

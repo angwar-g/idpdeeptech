@@ -4,6 +4,7 @@ from pathlib import Path
 
 INPUT_JSON = Path("3_interaction_results.json")
 OUTPUT_JSON = Path("4_edges.json")
+ACTOR_NODES_JSON = Path("2_actor_nodes.json")   # optional: aliases for the name check
 
 ALLOWED_RELATION_LABELS = {
     "technology_transfer",
@@ -65,40 +66,163 @@ VAGUE_GROUP_PATTERNS = [
     r"\bother institutions\b",
 ]
 
+# Group nouns / pronouns that make an ENDPOINT vague ("researchers", "UK
+# companies", "Start-ups", "Hochschulen", "We"). Applied to the source/target
+# actor names only, not to the whole sentence. Matched on a unicode-aware,
+# hyphen-joined key (see _vague_key), so "Start-ups" -> "startups" and
+# "Universitäten" keeps its umlaut.
+VAGUE_ENDPOINT_HEADS = {
+    # English
+    "users", "stakeholders", "researchers", "scientists", "suppliers",
+    "companies", "institutions", "startups", "universities", "firms",
+    "partners", "investors", "governments", "agencies", "ministries",
+    "smes", "sme", "businesses", "enterprises", "industries", "industry",
+    "academia", "organisations", "organizations", "entrepreneurs", "founders",
+    "developers", "customers", "experts", "members", "countries", "nations",
+    # German
+    "unternehmen", "hochschulen", "universitäten", "forschungseinrichtungen",
+    "einrichtungen", "kmu", "firmen", "akteure", "forschende", "forscher",
+    "wissenschaftler", "nutzer", "anwender", "gründer", "partner",
+    "institutionen", "behörden", "ministerien", "länder", "betriebe",
+}
+# Heads that also end real organisation names ("EQT Partners", "United
+# Nations", "Accenture Industries"): vague only when every other word of the
+# name is lower-case ("industry partners", "our members") or absent.
+NAME_LIKE_HEADS = {
+    "partners", "partner", "industries", "industry", "enterprises", "founders",
+    "investors", "developers", "members", "nations", "businesses",
+    "organisations", "organizations", "experts", "customers",
+}
+# Pronouns copied as actors ("We will promote ...").
+VAGUE_ENDPOINT_EXACT = {"we", "us", "our", "they", "it", "you", "wir", "sie", "uns"}
+
+# Legal-form suffixes stripped before comparing the two endpoints (class 3:
+# "Intel" vs "Intel Corporation" is a self-relation).
+LEGAL_SUFFIXES = {
+    "inc", "incorporated", "corp", "corporation", "ltd", "limited", "llc", "llp",
+    "plc", "gmbh", "ag", "se", "sa", "sas", "sarl", "bv", "nv", "oy", "oyj", "ab",
+    "as", "aps", "spa", "srl", "pty", "kk", "co", "company", "holdings", "holding",
+    "group", "the",
+}
+# Generic descriptor tails that make a short alias of the same organisation,
+# not a separate unit ("Horizon Quantum" ~ "Horizon", "QuantERA network" ~
+# "QuantERA"). Deliberately excludes labs/research/foundry/ventures, which
+# name real sub-units.
+SAME_ENTITY_TAILS = {"quantum", "network", "computing", "technologies", "technology", "tech", "ai"}
+
+# Country-like endpoints (classes 1 and 2). An actor also counts when its
+# category in 2_actor_nodes.json is "country".
+COUNTRY_NAMES = {
+    "us", "u s", "usa", "u s a", "united states", "united states of america", "america",
+    "uk", "u k", "united kingdom", "great britain", "britain", "england", "scotland", "wales",
+    "eu", "european union", "europe", "china", "prc", "people s republic of china", "japan",
+    "korea", "south korea", "republic of korea", "north korea", "india", "germany", "deutschland",
+    "federal republic of germany", "france", "italy", "spain", "portugal", "netherlands",
+    "the netherlands", "belgium", "luxembourg", "austria", "switzerland", "denmark",
+    "kingdom of denmark", "sweden", "norway", "finland", "iceland", "ireland", "poland",
+    "czech republic", "czechia", "slovakia", "slovenia", "hungary", "romania", "bulgaria",
+    "greece", "croatia", "estonia", "latvia", "lithuania", "russia", "russian federation",
+    "ukraine", "turkey", "türkiye", "republic of türkiye", "israel", "saudi arabia",
+    "united arab emirates", "uae", "qatar", "egypt", "south africa", "nigeria", "kenya",
+    "canada", "mexico", "brazil", "argentina", "chile", "australia", "new zealand",
+    "singapore", "taiwan", "hong kong", "malaysia", "thailand", "vietnam", "indonesia",
+    "philippines", "pakistan", "iran", "bavaria", "bayern",
+}
+
+# Class 1: comparison / ranking language between two countries.
+COMPARISON_RE = re.compile(
+    r"\b(?:more|less|fewer|greater|larger|smaller|higher|lower|faster|bigger)\s+than\b"
+    r"|\btimes (?:more|less|as much|as many|larger|higher)\b"
+    r"|\bcompared (?:to|with)\b|\bin comparison (?:to|with)\b|\bahead of\b|\bbehind\b"
+    r"|\boutpac\w*|\bovertak\w*|\btrail(?:s|ed|ing)?\b|\bran(?:k|ks|ked|king|kings)\b"
+    r"|\b(?:countries|nations|leaders|players) (?:like|such as|including)\b"
+    r"|\bcompetit\w*|\bcompet(?:e|es|ed|ing)\b|\brival\w*|\b(?:arms |tech |quantum )?race\b"
+    r"|\bvs\.?(?=\s)|\bversus\b|\blike the (?:us|u\.s\.|uk|eu)\b",
+    re.I,
+)
+
+# An explicit money flow between the two countries ("EU funding directed to
+# Finland", "funding from countries like the US, Japan ...") outweighs the
+# comparison wording around it.
+FUNDING_FLOW_RE = re.compile(
+    r"\b(?:funding|funds|investments?|grants?)\s+(?:\w+\s+){0,3}?(?:from|to|directed to|for)\b|\bfunded by\b",
+    re.I,
+)
+
+# Class 2: a country that only appears as a beneficiary / possessive.
+BENEFICIARY_VERB_RE = re.compile(
+    r"\b(?:advanc|strengthen|bolster|boost|secur|accelerat|grow|promot|enhanc|protect|position)\w*"
+    r"(?:\s+(?:the|its|their|our))?\s*$",
+    re.I,
+)
+RELATIONAL_NOUN_AFTER_POSSESSIVE_RE = re.compile(
+    r"^\s*(?:[\w-]+\s+){0,5}?(?:funding|funds?|support|investments?|commitment|spending|partnership|"
+    r"collaboration|cooperation|agreement|contract|grants?|alliance|membership|programme|program|"
+    r"initiative|mission|ministry|government|agency)\b",
+    re.I,
+)
+
+# Class 5: media outlets covering an actor (logo walls, "featured in").
+MEDIA_NAMES = {
+    "forbes", "reuters", "bloomberg", "cnbc", "techcrunch", "wired", "financial times", "ft",
+    "wall street journal", "the wall street journal", "wsj", "new york times", "the new york times",
+    "nyt", "bbc", "cnn", "the economist", "economist", "nature electronics", "physics world",
+    "ieee spectrum", "aerospace america", "schwab network", "nextgov", "venturebeat", "zdnet",
+    "the verge", "axios", "politico", "hpcwire", "the quantum insider", "quantum insider", "tqi",
+    "the quantum daily", "inside quantum technology", "fortune", "business insider", "yahoo finance",
+    "fast company", "mit technology review", "scientific american", "new scientist",
+}
+MEDIA_CATEGORIES = {"media and cultural institutions"}
+COVERAGE_RE = re.compile(
+    r"\bfeatur(?:e|es|ed|ing)\b|\barticles?\b|\binterview\w*|\bpodcast\w*|\bepisode\b|\bcoverage\b"
+    r"|\bcovered\b|\bstory\b|\breported\b|\bas seen (?:in|on)\b|\bpublished in\b|\bcolumn\b"
+    r"|\bwrites?\b|\bwrote\b|\blogo\b|!\[",
+    re.I,
+)
+
+# Evidence that a sentence describes an actual relation. Matched
+# case-insensitively against interaction_phrase + occurrence_sentence.
+# Stems/inflections are spelled out so "supported", "funding", "invests"
+# etc. count, not only the exact English forms. Words that are also common
+# parts of organisation names are restricted to their verb forms
+# (e.g. "commissioned", never "Commission"; "founded", never "found").
+ANNOUNCED_PATTERN = r"\bannounced\b"
+# Two or more "announc*" tokens in one sentence = a list/comparison of separate
+# announcements; "announced" is then not evidence of a relation.
+ANNOUNCE_TOKEN_RE = re.compile(r"\bannounc\w*", re.I)
+
 EVIDENCE_PATTERNS = {
     "technology_transfer": [
-        r"\bspun off from\b",
-        r"\bspin[- ]off\b",
+        r"\bsp(?:un|in)[- ]?(?:off|out)s?\b",          # spun off, spin-off, spinout
         r"\bcommerciali[sz]",
-        r"\bdeployment\b",
-        r"\bdeveloped\b",
+        r"\bdeploy(?:s|ed|ing|ment|ments)?\b",
+        r"\bdevelop(?:s|ed|ing)?\b",
         r"\bdeveloped by\b",
         r"\bmanufactur",
-        r"\bproduced\b",
-        r"\bmass produce\b",
+        r"\bproduc(?:e|es|ed)\b",
+        r"\bmass produc",
         r"\bdonat",
         r"\bequipment\b",
         r"\btechnology transfer\b",
-        r"\blicensed\b",
-        r"\bpatent\b",
+        r"\blicen[cs](?:e|es|ed|ing|or|ee)\b",
+        r"\bpatent(?:s|ed|ing)?\b",
         r"\binfrastructure\b",
         r"\bcommercial deployment\b",
-        r"\bdelivered to\b",
-        r"\bexport to\b",
+        r"\bdeliver(?:s|ed|ing)? to\b",
+        r"\bexport(?:s|ed|ing)? to\b",
+        r"\bsuppl(?:ies|ied|ier of|ier to)\b",
         r"\bcloud platform\b",
         r"\bapplication development\b",
         r"\bmarket-ready\b",
     ],
     "collaborative_leadership": [
-        r"\bestablished\b",
-        r"\bfounded\b",
-        r"\bcofounded\b",
-        r"\bco-founded\b",
-        r"\blaunched\b",
-        r"\bfunded\b",
-        r"\bfinanced\b",
-        r"\bcreated\b",
-        r"\bset up\b",
+        r"\bestablish(?:es|ed|ing|ment)?\b",
+        r"\b(?:co-?)?found(?:ed|ing|ers?)\b",          # founded/co-founded/founder; not "found"
+        r"\blaunch(?:es|ed|ing)?\b",
+        r"\bfund(?:s|ed|ing|er|ers)?\b",
+        r"\bfinanc(?:e|es|ed|ing)\b",
+        r"\bcreat(?:e|es|ed|ing)\b",
+        r"\bset(?:s|ting)? up\b",
         r"\bformed\b",
         r"\bcoordinat",
         r"\bconven",
@@ -106,48 +230,73 @@ EVIDENCE_PATTERNS = {
         r"\borganiz",
         r"\bguided\b",
         r"\bled by\b",
-        r"\bannounced\b",
+        # ANNOUNCED_PATTERN is ignored in comparison sentences, see
+        # has_real_evidence() ("Google announced X ..., IonQ announced Y ...,
+        # Japan targets Z" is not a relation between Google and Japan).
+        ANNOUNCED_PATTERN,
+        r"\bappoint(?:s|ed|ing|ment|ments)\b",
+        r"\bcontract(?:s|ed)?\b",
+        r"\bawards?(?:ed)?\b",
+        r"\bselect(?:ed|ion) by\b",
         r"\bsigned investment intent agreements\b",
         r"\bprovided risk capital\b",
-        r"\bsupports?\b",
-        r"\bprioriti[sz]es\b",
+        r"\bsupport(?:s|ed|ing)?\b",
+        r"\bprioriti[sz](?:e|es|ed|ing)\b",
         r"\bopen to\b",            # grant calls open to {actor}: institutional access relationship
         r"\bgrant call",           # thematic/funding calls
         r"\bthematic call",
         r"\bhosted by\b",          # X hosted by Y: institutional hosting relationship
-        r"\bhosts?\b",
+        r"\bhost(?:s|ed|ing)?\b",
+        r"\bheadquarter(?:s|ed)?\b",
+        r"\boversee(?:s|n|ing)?\b",
+        r"\boversaw\b",
+        r"\brepresent(?:s|ed|ing)?\b",
+        r"\bcommission(?:ed|ing)\b",                   # verb only: never "European Commission"
+        r"\bback(?:s|ed|ing)\b",
+        r"\binvest(?:s|ed|ing|ment|ments|or|ors)?\b",
+        r"\bsponsor(?:s|ed|ing|ship)?\b",
     ],
     "networking": [
         r"\bin collaboration with\b",
-        r"\bcollaboration\b",
+        r"\bcollaborat(?:e|es|ed|ing|ion|ions|ive|or|ors)\b",
         r"\bin cooperation with\b",
-        r"\bcooperation\b",
-        r"\bjointly\b",
+        r"\bco-?operat(?:e|es|ed|ing|ion|ions|ive)\b",
+        r"\bjoint(?:ly)?\b",
         r"\bpartner",
         r"\bnetwork\b",
-        r"\bconsortium\b",
+        r"\bconsorti(?:um|a)\b",
         r"\balliance\b",
-        r"\baffiliated with\b",
-        r"\bmember of\b",
+        r"\baffiliat(?:e|es|ed|ion)\b",
+        r"\bmembers? of\b",
+        r"\bmembership\b",
         r"\bparticipat",
         r"\bcontrolling shareholder\b",
+        r"\bshareholders?\b",
         r"\bowned by\b",
-        r"\bacquired\b",
+        r"\bown(?:s|ed)\b",
+        r"\bacqui(?:re|res|red|ring|sition|sitions)\b",
+        r"\bmerg(?:e|ed|er|ers|ing)\b",
+        r"\bbusiness combination\b",
+        r"\bintegrat(?:e|es|ed|ing) into\b",
+        r"\bjoin(?:s|ed|ing)\b",
         r"\bjointly announced\b",
-        r"\bin collaboration with\b",
         r"\btogether\b",
-        r"\bco-developed\b",
-        r"\bco-built\b",
+        r"\bteam(?:s|ed|ing)? up\b",
+        r"\bwork(?:s|ed|ing)? (?:closely )?with\b",
+        r"\bagreements?\b",
+        r"\bmou\b",
+        r"\bmemorand(?:um|a) of understanding\b",
+        r"\bco-?(?:develop|build|built|creat|design|host|organi[sz]|fund|lead|led)\w*",
     ],
     "substitution": [
         r"\bsubstitut",
-        r"\breplaced\b",
+        r"\breplac(?:e|es|ed|ing)\b",
         r"\bfills? the gap\b",
         r"\bstepped in\b",
         r"\btook over\b",
     ],
     "collaboration_conflict_moderation": [
-        r"\bmediate\b",
+        r"\bmediat(?:e|es|ed|ing|ion)\b",
         r"\bmoderate\b",
         r"\bresolved? tensions\b",
         r"\balign(ed|ing)? interests\b",
@@ -155,6 +304,71 @@ EVIDENCE_PATTERNS = {
         r"\bwin-win\b",
     ],
 }
+
+# German evidence (Bavaria.pdf etc.), mapped to the same relation labels.
+# Separable verbs ("arbeitet ... zusammen") are matched loosely within a clause.
+GERMAN_EVIDENCE_PATTERNS = {
+    "technology_transfer": [
+        r"\bausgründung\w*",
+        r"\bausgegründet\b",
+        r"\btechnologietransfer\w*",
+        r"\bwissenstransfer\w*",
+        r"\blizen[sz]\w*",
+        r"\b(?:mit|weiter)?entwickel(?:t|n|te|ten)\b",
+        r"\bkommerziali[sz]i\w*",
+    ],
+    "collaborative_leadership": [
+        r"\b(?:ge)?förder(?:t|n|te|ten|ung|ungen|er|programm\w*)?\b",
+        r"\bfinanzier\w*",
+        r"\b(?:mit)?gegründet\b",
+        r"\bgründete[nt]?\b",
+        r"\bgründer\w*",
+        r"\bgründung\w*",
+        r"\bmitbegründ\w*",
+        r"\bim auftrag\b",
+        r"\bbeauftrag\w*",
+        r"\bunterstütz\w*",
+        r"\binitiiert\w*",
+        r"\bins leben gerufen\b",
+        r"\b(?:ein|er)gerichtet\b",
+        r"\bkoordinier\w*",
+        r"\bkoordination\w*",
+        r"\bgeleitet\b",
+        r"\bunter (?:der )?leitung\b",
+        r"\binvestier\w*",
+        r"\binvestition\w*",
+    ],
+    "networking": [
+        r"\bkooperier\w*",
+        r"\bkooperation\w*",
+        r"\bzusammenarbeit\w*",
+        r"\barbeite[nt]?\b[^.;]{0,80}\bzusammen\b",
+        r"\bgemeinsam\w*",
+        r"\bbeteilig\w*",
+        r"\bmitglied\w*",
+        r"\bverbund\w*",
+        r"\bnetzwerk\w*",
+        r"\bkonsorti\w*",
+        r"\ballianz\w*",
+        r"\bbündnis\w*",
+        r"\bübernahme\b",
+        r"\bübernommen\b",
+        r"\bpartnerschaft\w*",
+    ],
+}
+
+for _label, _patterns in GERMAN_EVIDENCE_PATTERNS.items():
+    EVIDENCE_PATTERNS[_label] = EVIDENCE_PATTERNS[_label] + _patterns
+
+_COMPILED: dict[str, re.Pattern] = {}
+
+
+def _compiled(pattern: str) -> re.Pattern:
+    rx = _COMPILED.get(pattern)
+    if rx is None:
+        rx = _COMPILED[pattern] = re.compile(pattern, flags=re.I)
+    return rx
+
 
 LOW_VALUE_SPEECH_ONLY = [
     r"\bsaid\b",
@@ -207,7 +421,7 @@ def combined_text(edge: dict) -> str:
 
 
 def has_pattern(patterns: list[str], text: str) -> bool:
-    return any(re.search(p, text, flags=re.I) for p in patterns)
+    return any(_compiled(p).search(text) for p in patterns)
 
 
 def clean_edge_fields(edge: dict) -> dict:
@@ -289,12 +503,41 @@ def malformed_ok(edge: dict) -> bool:
     return True
 
 
-def has_real_evidence(edge: dict) -> bool:
+def evidence_text(edge: dict) -> str:
+    """combined_text with the two endpoint names blanked out.
+
+    Evidence words that only occur INSIDE an actor's own name ("Resonance
+    Alliance Inc.", "QuantERA network", "European Investment Fund") say
+    nothing about a relation between the two actors.
+    """
     text = combined_text(edge)
+    forms: set[str] = set()
+    for name in (edge.get("source_actor", ""), edge.get("target_actor", "")):
+        name = normalize_text(name)
+        forms.add(name)
+        forms.add(re.sub(r"\s*\([^)]*\)\s*$", "", name).strip())
+        abbr = _extract_abbreviation(name)
+        if abbr:
+            forms.add(abbr)
+    for form in sorted((f for f in forms if len(f) >= 3), key=len, reverse=True):
+        text = re.sub(re.escape(form), " ", text, flags=re.I)
+    return text
+
+
+def _usable_patterns(label: str, edge: dict) -> list[str]:
+    patterns = EVIDENCE_PATTERNS[label]
+    sentence = str(edge.get("occurrence_sentence", ""))
+    if len(ANNOUNCE_TOKEN_RE.findall(sentence)) >= 2:
+        patterns = [p for p in patterns if p != ANNOUNCED_PATTERN]
+    return patterns
+
+
+def has_real_evidence(edge: dict) -> bool:
+    text = evidence_text(edge)
 
     return any(
-        has_pattern(patterns, text)
-        for patterns in EVIDENCE_PATTERNS.values()
+        has_pattern(_usable_patterns(label, edge), text)
+        for label in EVIDENCE_PATTERNS
     )
 
 # DEPRECATED (I think? ;-;)
@@ -318,8 +561,8 @@ def actor_matches(actor_name, sentence, short_aliases):
     tokens = [t for t in actor_key.split() if len(t) > 3]
     return any(re.search(rf"\b{re.escape(t)}\b", sentence) for t in tokens)
 
-def actors_appear_in_sentence(edge: dict) -> bool:
-    return relation_phrase_links_actors(edge)
+def actors_appear_in_sentence(edge: dict, alias_index: dict | None = None) -> bool:
+    return relation_phrase_links_actors(edge, alias_index)
 
 def _extract_abbreviation(actor: str) -> str:
     """If actor is in the form 'Full Name (ABBR)', return the ABBR. Else ''."""
@@ -378,14 +621,205 @@ def _actor_token_match(actor: str, sentence: str) -> bool:
 
     return matches >= 2
 
-def relation_phrase_links_actors(edge: dict) -> bool:
+def build_alias_index(actor_nodes: list[dict]) -> dict[str, list[str]]:
+    """normalize_name(any name/alias of an actor) -> all its names/aliases.
+
+    Built from 2_actor_nodes.json, so an edge whose LLM-copied actor name is
+    the canonical "Full Name (ABBR)" still links when the sentence only uses
+    another known alias of it.
+    """
+    index: dict[str, list[str]] = {}
+    for node in actor_nodes or []:
+        if not isinstance(node, dict):
+            continue
+        names = [node.get("entity", "")] + list(node.get("aliases") or [])
+        names = [str(n).strip() for n in names if str(n or "").strip()]
+        if not names:
+            continue
+        keys = {normalize_name(n) for n in names}
+        if node.get("canonical_actor_key"):
+            keys.add(normalize_name(node["canonical_actor_key"]))
+        for key in keys:
+            if not key:
+                continue
+            bucket = index.setdefault(key, [])
+            for n in names:
+                if n not in bucket:
+                    bucket.append(n)
+    return index
+
+
+def load_alias_index(path: Path = ACTOR_NODES_JSON) -> dict[str, list[str]]:
+    if not path.exists():
+        return {}
+    try:
+        return build_alias_index(json.loads(path.read_text(encoding="utf-8")))
+    except Exception as e:
+        print(f"Could not read {path} for actor aliases ({e}); using edge names only.")
+        return {}
+
+
+def load_category_index(path: Path = ACTOR_NODES_JSON) -> dict[str, str]:
+    if not path.exists():
+        return {}
+    try:
+        return build_category_index(json.loads(path.read_text(encoding="utf-8")))
+    except Exception:
+        return {}
+
+
+def actor_or_alias_in_sentence(actor: str, sentence: str, alias_index: dict | None) -> bool:
+    if actor_in_sentence(actor, sentence):
+        return True
+    for alias in (alias_index or {}).get(normalize_name(actor), []):
+        if alias != actor and actor_in_sentence(alias, sentence):
+            return True
+    return False
+
+
+def relation_phrase_links_actors(edge: dict, alias_index: dict | None = None) -> bool:
     sentence = normalize_for_sentence_match(edge.get("occurrence_sentence", ""))
     source = edge.get("source_actor", "")
     target = edge.get("target_actor", "")
 
-    return actor_in_sentence(source, sentence) and actor_in_sentence(target, sentence)
+    return (actor_or_alias_in_sentence(source, sentence, alias_index)
+            and actor_or_alias_in_sentence(target, sentence, alias_index))
 
-def should_drop(edge: dict) -> bool:
+
+def _vague_key(name: str) -> str:
+    key = normalize_text(name).lower()
+    key = re.sub(r"\([^)]*\)", " ", key)
+    key = re.sub(r"(\w)-(\w)", r"\1\2", key)          # start-ups -> startups
+    key = re.sub(r"[^\w\s]", " ", key)
+    return re.sub(r"\s+", " ", key).strip()
+
+
+def is_vague_endpoint(name: str) -> bool:
+    """True for group nouns / pronouns used as an actor ("researchers",
+    "UK companies", "Start-ups", "Hochschulen", "We")."""
+    key = _vague_key(name)
+    if not key:
+        return False
+    if key in VAGUE_ENDPOINT_EXACT:
+        return True
+    tokens = key.split()
+    if " of " in f" {key} " or " der " in f" {key} " or len(tokens) > 3:
+        return False
+    if tokens[-1] not in VAGUE_ENDPOINT_HEADS:
+        return False
+    if tokens[-1] in NAME_LIKE_HEADS and len(tokens) > 1:
+        words = re.sub(r"\([^)]*\)", " ", normalize_text(name)).split()[:-1]
+        return all(not w[:1].isupper() for w in words)
+    return True
+
+
+def _entity_core(name: str) -> list[str]:
+    """normalize_name tokens without legal-form suffixes (and leading 'the')."""
+    tokens = normalize_name(name).split()
+    while tokens and tokens[-1] in LEGAL_SUFFIXES:
+        tokens.pop()
+    while tokens and tokens[0] == "the":
+        tokens.pop(0)
+    return tokens
+
+
+def is_self_relation(source: str, target: str) -> bool:
+    """Same organisation under two names: equal after dropping parentheticals
+    and legal suffixes ("Intel" / "Intel Corporation (Nasdaq: INTC)"), or one
+    is the other plus a generic descriptor ("Horizon" / "Horizon Quantum")."""
+    a, b = _entity_core(source), _entity_core(target)
+    if not a or not b:
+        return False
+    if a == b:
+        return True
+    short, long_ = (a, b) if len(a) < len(b) else (b, a)
+    if long_[: len(short)] == short:
+        tail = long_[len(short):]
+        if tail and all(t in SAME_ENTITY_TAILS or t in LEGAL_SUFFIXES for t in tail):
+            return len(" ".join(short)) >= 3
+    return False
+
+
+def build_category_index(actor_nodes: list[dict]) -> dict[str, str]:
+    """normalize_name(any name/alias) -> lower-case category, from 2_actor_nodes.json."""
+    index: dict[str, str] = {}
+    for node in actor_nodes or []:
+        if not isinstance(node, dict):
+            continue
+        category = str(node.get("category", "")).strip().lower()
+        for n in [node.get("entity", "")] + list(node.get("aliases") or []):
+            key = normalize_name(n)
+            if key and category:
+                index.setdefault(key, category)
+    return index
+
+
+def _category(name: str, category_index: dict | None) -> str:
+    return (category_index or {}).get(normalize_name(name), "")
+
+
+def is_country_like(name: str, category_index: dict | None = None) -> bool:
+    key = normalize_name(name)
+    if key in COUNTRY_NAMES or normalize_name(re.sub(r"\([^)]*\)", "", name)) in COUNTRY_NAMES:
+        return True
+    return _category(name, category_index) == "country"
+
+
+def is_media(name: str, category_index: dict | None = None) -> bool:
+    return (normalize_name(name) in MEDIA_NAMES
+            or _category(name, category_index) in MEDIA_CATEGORIES)
+
+
+def _name_forms(name: str, alias_index: dict | None) -> list[str]:
+    forms = {normalize_text(name), re.sub(r"\s*\([^)]*\)\s*$", "", normalize_text(name)).strip()}
+    abbr = _extract_abbreviation(name)
+    if abbr:
+        forms.add(abbr)
+    for alias in (alias_index or {}).get(normalize_name(name), []):
+        forms.add(normalize_text(alias))
+    if normalize_name(name) in {"us", "u s", "usa", "united states", "united states of america", "america"}:
+        forms.update({"U.S.", "US", "USA", "United States", "United States of America", "America"})
+    return sorted((f for f in forms if len(f) >= 2), key=len, reverse=True)
+
+
+def country_only_beneficiary(country: str, sentence: str, alias_index: dict | None = None,
+                             partner: str | None = None) -> bool:
+    """True if every mention of `country` in the sentence is a possessive or
+    the object of an "advance/strengthen ..." verb ("advancing the United
+    States' capabilities", "to Advance U.S. Quantum Computing"), i.e. the
+    country is a beneficiary, not a party to a relation. Possessives followed
+    by a relational noun ("Germany's funding of ...", "the European Union's
+    Horizon Europe ... programme") or directly by the partner's own name
+    ("India's National Quantum Mission (NQM)") do not count."""
+    partner_forms = _name_forms(partner, alias_index) if partner else []
+    # "Japan's quantum technology innovation hub" vs partner "... Hubs"
+    partner_forms += [f[:-1] for f in partner_forms if len(f) > 4 and f.endswith("s")]
+    mentions = 0
+    for form in _name_forms(country, alias_index):
+        pattern = r"(?<![A-Za-z0-9])" + re.escape(form) + (r"(?![A-Za-z0-9])" if form[-1].isalnum() else "")
+        for m in re.finditer(pattern, sentence, flags=re.I if len(form) > 3 else 0):
+            mentions += 1
+            after = sentence[m.end():]
+            before = sentence[: m.start()]
+            possessive = re.match(r"^(?:'s|’s|'|’)(?!\w)", after) is not None
+            if possessive:
+                rest = re.sub(r"^(?:'s|’s|'|’)", "", after)
+                if RELATIONAL_NOUN_AFTER_POSSESSIVE_RE.match(rest):
+                    return False
+                head = rest.lstrip()[:80].lower()
+                if any(head.startswith(f.lower()) or re.match(r"^(?:[\w-]+\s+){1,3}" + re.escape(f.lower()), head)
+                       for f in partner_forms):
+                    return False
+                continue
+            if BENEFICIARY_VERB_RE.search(before[-40:]):
+                continue
+            return False
+        if mentions:
+            break  # longest matching form decided it
+    return mentions > 0
+
+
+def should_drop(edge: dict, alias_index: dict | None = None, category_index: dict | None = None) -> bool:
     text = combined_text(edge)
     phrase = normalize_text(edge.get("interaction_phrase", ""))
 
@@ -410,8 +844,39 @@ def should_drop(edge: dict) -> bool:
     if has_pattern(BAD_PHRASE_PATTERNS, phrase) and not strong_relation:
         return True
 
-    # Drop vague group edges unless there is a clear relation verb.
-    if has_pattern(VAGUE_GROUP_PATTERNS, text) and not has_real_evidence(edge):
+    source = edge.get("source_actor", "")
+    target = edge.get("target_actor", "")
+    sentence = edge.get("occurrence_sentence", "")
+
+    # Vague group / pronoun as an endpoint ("Staatsregierung -> Start-ups",
+    # "We -> startups"): not an actor relation, whatever the verb. Only the
+    # endpoints count -- a sentence that merely contains "researchers" next
+    # to two named actors is fine.
+    if is_vague_endpoint(source) or is_vague_endpoint(target):
+        return True
+
+    # Same organisation under two names ("Intel" / "Intel Corporation").
+    if is_self_relation(source, target):
+        return True
+
+    # Two countries in a comparison / ranking sentence ("China invested four
+    # times more than the U.S.", "led by countries like the US, EU and China").
+    if (is_country_like(source, category_index) and is_country_like(target, category_index)
+            and COMPARISON_RE.search(f"{edge.get('interaction_phrase', '')} {sentence}")
+            and not FUNDING_FLOW_RE.search(sentence)):
+        return True
+
+    # A country that is only a beneficiary/possessive ("advancing the United
+    # States' capabilities", "to Advance U.S. Quantum Computing").
+    for country, other in ((source, target), (target, source)):
+        if (is_country_like(country, category_index) and not is_country_like(other, category_index)
+                and country_only_beneficiary(country, sentence, alias_index, partner=other)):
+            return True
+
+    # A media outlet that merely covers / features an actor or shows up as a
+    # logo ("Aerospace America Features BQP ...", "[![Forbes](...logo.svg)]").
+    if ((is_media(source, category_index) or is_media(target, category_index))
+            and COVERAGE_RE.search(f"{edge.get('interaction_phrase', '')} {sentence}")):
         return True
 
     # Speech-only is not an interaction unless it also contains a stronger action.
@@ -422,7 +887,7 @@ def should_drop(edge: dict) -> bool:
     if edge.get("relation_label") == "no_explicit_relation" and not has_real_evidence(edge):
         return True
 
-    if not actors_appear_in_sentence(edge) and not has_real_evidence(edge):
+    if not actors_appear_in_sentence(edge, alias_index) and not has_real_evidence(edge):
         return True
 
     list_collaboration_edge = re.search(
@@ -431,7 +896,7 @@ def should_drop(edge: dict) -> bool:
         flags=re.I,
     )
 
-    if not relation_phrase_links_actors(edge) and not list_collaboration_edge:
+    if not relation_phrase_links_actors(edge, alias_index) and not list_collaboration_edge:
         return True
 
     if re.search(r"\bcollaboration between\b", text, flags=re.I):
@@ -443,7 +908,7 @@ def should_drop(edge: dict) -> bool:
 
 
 def infer_relation_label(edge: dict) -> dict:
-    text = combined_text(edge)
+    text = evidence_text(edge)
 
     for label in [
         "collaborative_leadership",
@@ -452,7 +917,7 @@ def infer_relation_label(edge: dict) -> dict:
         "substitution",
         "collaboration_conflict_moderation",
     ]:
-        if has_pattern(EVIDENCE_PATTERNS[label], text):
+        if has_pattern(_usable_patterns(label, edge), text):
             edge["relation_label"] = label
             edge["relation_label_confidence"] = "high"
             return edge
@@ -512,6 +977,8 @@ def main():
         return
 
     raw_edges = json.loads(INPUT_JSON.read_text(encoding="utf-8"))
+    alias_index = load_alias_index(ACTOR_NODES_JSON)
+    category_index = load_category_index(ACTOR_NODES_JSON)
 
     cleaned = []
 
@@ -524,12 +991,12 @@ def main():
         edge["interaction_phrase"] = clean_phrase(edge.get("interaction_phrase", ""))
         edge["occurrence_sentence"] = normalize_text(edge.get("occurrence_sentence", ""))
 
-        if should_drop(edge):
+        if should_drop(edge, alias_index, category_index):
             continue
 
         edge = infer_relation_label(edge)
 
-        if should_drop(edge):
+        if should_drop(edge, alias_index, category_index):
             continue
 
         cleaned.append(edge)

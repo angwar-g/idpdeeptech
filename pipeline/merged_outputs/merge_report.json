@@ -1,5 +1,5 @@
 {
-  "source_count": 1207,
+  "source_count": 1227,
   "sources": [
     "pdf/Austria24",
     "pdf/BadenWurttemberg",
@@ -134,6 +134,26 @@
     "site/universalquantum",
     "site/welinq",
     "site/xanadu",
+    "news/insidequantumtechnology_news_archive_10_years_of_quantum_games",
+    "news/insidequantumtechnology_news_archive_blockchain_risk_quantum_attacks",
+    "news/insidequantumtechnology_news_archive_breakthrough_victoria_invests_a29_million_in_coldquanta_fo_95a12ef4",
+    "news/insidequantumtechnology_news_archive_d_wave_announces_agreements_with_nec_to_drive_hybrid_servi_cc5cbe3a",
+    "news/insidequantumtechnology_news_archive_deutsche_telekom_investing_korean_qkd_technology",
+    "news/insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing",
+    "news/insidequantumtechnology_news_archive_inside_quantum_technology_virtual_conference_and_exhibitio_1f96d781",
+    "news/insidequantumtechnology_news_archive_iqt_ny_announces_carlos_kuchkovsky_jimenez_chief_rd_and_te_43517f43",
+    "news/insidequantumtechnology_news_archive_iqt_research_report_pegs_revenues_from_quantum_sensors_at_635f3d6b",
+    "news/insidequantumtechnology_news_archive_lgu_claims_to_be_industry_first_to_apply_quantum_resistant_879c818c",
+    "news/insidequantumtechnology_news_archive_mehdi_namazi_co_founder_and_chief_science_officer_qunnect_606e4e91",
+    "news/insidequantumtechnology_news_archive_moritz_kirste_zurich_instruments_product_manager_of_softwa_603f32ad",
+    "news/insidequantumtechnology_news_archive_null",
+    "news/insidequantumtechnology_news_archive_qaicoffee",
+    "news/insidequantumtechnology_news_archive_quantum_news_briefs_july_13_qusecure_backs_nvidias_cupqc_i_90fc1847",
+    "news/insidequantumtechnology_news_archive_quantum_news_briefs_july_3_elevate_quantum_biden_administr_4efaa130",
+    "news/insidequantumtechnology_news_archive_quantum_news_briefs_november_1_nato_hosted_quantum_resista_fd5b78e1",
+    "news/insidequantumtechnology_news_archive_the_next_frontier_of_intelligence",
+    "news/insidequantumtechnology_news_archive_u_of_sussex_signs_universal_quantum_as_latest_spin_out_company",
+    "news/insidequantumtechnology_news_archive_zapata_atos_announce_global_partnership_for_end_to_end_qua_60b30d8b",
     "news/thequantuminsider_2019_07_28_quantum_industry_intelligence",
     "news/thequantuminsider_2019_07_30_quantum_basic",
     "news/thequantuminsider_2019_07_30_quantum_computings_hybrid_solution",
@@ -1209,10 +1229,10 @@
     "news/thequantuminsider_2024_04_13_university_of_nottingham_phasecraft_and_quera_awarded_1_mill_a1e2bf9d",
     "news/thequantuminsider_2024_04_13_us_dod_and_small_business_administration_initiative_pairs_pr_b4dd457c"
   ],
-  "input_node_records": 26920,
-  "input_edge_records": 8655,
-  "output_unique_actors": 6928,
-  "output_unique_edges": 3257,
+  "input_node_records": 28417,
+  "input_edge_records": 9656,
+  "output_unique_actors": 7870,
+  "output_unique_edges": 4104,
   "fixtures": {
     "nodes_injected": 1,
     "nodes_skipped_already_exists": [],
@@ -1221,19 +1241,30 @@
     "edges_skipped_already_exists": []
   },
   "rewrites_applied": {
-    "*: ^(.{2,}?),? (ltd\\.?|limited|gmbh|llc|inc\\.?|incorporated|corp\\.?|corporation|s\\.a\\.|sas|s\\.r\\.l\\.|ag|kg|kgaa|pty ltd|pte ltd|bv|nv|oy|ab|spa|plc|kk|kft|sa|sl|srl|sro|asa|holdings|holding)$ -> $1": 2268,
+    "*: ^(.{2,}?),? (ltd\\.?|limited|gmbh|llc|inc\\.?|incorporated|corp\\.?|corporation|s\\.a\\.|sas|s\\.r\\.l\\.|ag|kg|kgaa|pty ltd|pte ltd|bv|nv|oy|ab|spa|plc|kk|kft|sa|sl|srl|sro|asa|holdings|holding)$ -> $1": 2298,
     "*: ^fraunhofer research fab microelectronics germany \\(fmd\\)$ -> FMD": 1,
+    "per-source rewrite chain": 14,
     "*: ^fraunhofer-einrichtung für mikrosysteme und festkörper-technologien \\(emft\\)$ -> Fraunhofer EMFT": 1,
     "*: ^lmu \\(ludwig-maximilians-universität münchen\\)$ -> Ludwig-Maximilians-Universität München (LMU)": 1,
     "*: ^tum \\(technische universität münchen\\)$ -> Technical University of Munich (TUM)": 1,
-    "per-source rewrite chain": 4,
-    "*: ^usa$ -> United States": 9,
+    "*: ^cea$ -> Commissariat à l'Énergie Atomique et aux Énergies Alternatives (CEA)": 4,
+    "*: ^czech technical university in prague$ -> Czech Technical University (CTU)": 2,
+    "*: ^edf$ -> Électricité de France (EDF)": 5,
+    "*: ^(the )?eu$ -> European Union": 7,
+    "*: ^(the )?german government$ -> German Federal Government": 2,
+    "*: ^imec$ -> Interuniversity Microelectronics Centre (IMEC)": 5,
+    "*: ^nato$ -> North Atlantic Treaty Organization (NATO)": 14,
+    "*: ^(the )?uk$ -> United Kingdom": 22,
+    "*: ^usa$ -> United States": 13,
+    "*: ^vtt$ -> VTT Technical Research Centre of Finland (VTT)": 7,
+    "*: ^etsi$ -> European Telecommunications Standards Institute (ETSI)": 5,
+    "*: ^u\\.s\\.$ -> United States": 31,
+    "*: ^cnrs$ -> Centre National de la Recherche Scientifique (CNRS)": 5,
+    "*: ^genci$ -> Grand Equipement National de Calcul Intensif (GENCI)": 3,
+    "*: ^google (inc\\.?|llc|cloud|developers|doubleclick|analytics|search|workspace|maps|chrome|drive|gmail|advertising|ads|domains|workspace marketplace|store|recaptcha)$ -> Google": 19,
     "*: ^iso$ -> International Organization for Standardization (ISO)": 1,
-    "*: ^u\\.s\\.$ -> United States": 29,
     "*: ^united states of america \\(us\\)$ -> United States": 1,
     "*: ^asean$ -> Association of Southeast Asian Nations (ASEAN)": 1,
-    "*: ^czech technical university in prague$ -> Czech Technical University (CTU)": 1,
-    "*: ^nato$ -> North Atlantic Treaty Organization (NATO)": 10,
     "*: ^commissariat à l'énergie atomique et aux énergies alternatives \\(cea\\)$ -> Commissariat à l'Énergie Atomique et aux Énergies Alternatives (CEA)": 4,
     "*: ^fraunhofer society$ -> Fraunhofer-Gesellschaft": 2,
     "*: ^ptb$ -> Physikalisch-Technische Bundesanstalt (PTB)": 1,
@@ -1244,7 +1275,9 @@
     "*: ^q-star$ -> Quantum Technology-Based New Industry Creation Council (Q-STAR)": 3,
     "*: ^quantum computation center \\(riken\\)$ -> RIKEN": 1,
     "*: ^tno$ -> Netherlands Organisation for Applied Scientific Research (TNO)": 4,
-    "*: ^vtt$ -> VTT Technical Research Centre of Finland (VTT)": 4,
+    "*: ^(the )?spanish government$ -> Government of Spain": 1,
+    "*: ^(the )?(us|u\\.s\\.) government$ -> U.S. Government": 5,
+    "*: ^dfm$ -> Danmarks Nationale Metrologi Institut (DFM)": 1,
     "*: ^national centre for scientific research \\(cnrs\\)$ -> Centre National de la Recherche Scientifique (CNRS)": 1,
     "*: ^united kingdom's national quantum computing centre \\(nqcc\\)$ -> National Quantum Computing Centre (NQCC)": 1,
     "*: ^psi quantum$ -> PsiQuantum": 3,
@@ -1253,34 +1286,30 @@
     "*: ^united states of america$ -> United States": 3,
     "*: ^fraunhofer$ -> Fraunhofer-Gesellschaft": 3,
     "*: ^qed-c$ -> Quantum Economic Development Consortium (QED-C)": 4,
-    "*: ^national institute of standard technology \\(nist\\)$ -> National Institute of Standards and Technology (NIST)": 1,
     "*: ^1qb(it)? information technologies(,? ?inc\\.?)?( \\(1qbits?\\))?$ -> 1QBit": 2,
     "*: ^azure quantum$ -> Microsoft": 5,
     "*: ^darpa$ -> Defense Advanced Research Projects Agency (DARPA)": 16,
-    "*: ^cea$ -> Commissariat à l'Énergie Atomique et aux Énergies Alternatives (CEA)": 2,
-    "*: ^google (inc\\.?|llc|cloud|developers|doubleclick|analytics|search|workspace|maps|chrome|drive|gmail|advertising|ads|domains|workspace marketplace|store|recaptcha)$ -> Google": 18,
     "*: ^amazon braket$ -> AWS": 22,
     "*: ^jila$ -> Joint Institute for Laboratory Astrophysics (JILA)": 1,
-    "*: ^mit$ -> Massachusetts Institute of Technology (MIT)": 12,
-    "*: ^amazon (web services|web services, inc\\.?|web services \\(aws\\)|web services emea sarl|web services \\(aws\\) marketplace solutions)$ -> AWS": 31,
+    "*: ^mit$ -> Massachusetts Institute of Technology (MIT)": 13,
+    "*: ^amazon (web services|web services, inc\\.?|web services \\(aws\\)|web services emea sarl|web services \\(aws\\) marketplace solutions)$ -> AWS": 33,
     "*: ^alphabet (inc\\.?|inc\\.? \\(googl\\))$ -> Alphabet": 3,
     "*: ^amazon\\.com (inc\\.?|inc\\.? \\(amzn\\))$ -> Amazon": 2,
     "*: ^aws braket$ -> AWS": 1,
     "*: ^honeywell (international|international inc\\.?|connected enterprise)$ -> Honeywell": 2,
     "*: ^ibm quantum experience$ -> IBM": 2,
     "*: ^microsoft corporation$ -> Microsoft": 2,
-    "*: ^nist$ -> National Institute of Standards and Technology (NIST)": 9,
+    "*: ^nist$ -> National Institute of Standards and Technology (NIST)": 10,
     "*: ^dod$ -> Department of Defense (DOD)": 1,
     "*: ^intel (corporation|inc\\.?|capital|foundation|ignite|labs|geti|automotive|data center group|inside®|news room|pride|vitality|core™|core™ ultra|developer catalog|nuc|partner alliance|partner showcase|server m50fcp family|trust authority|xeon®|® core™|® core™ ultra|® developer catalog|® nuc|® partner alliance|® partner showcase|® server m50fcp family|® trust authority|® xeon®)$ -> Intel": 15,
     "*: ^hewlett-packard \\(hp\\)$ -> Hewlett-Packard": 1,
     "*: ^oqc$ -> Oxford Quantum Circuits (OQC)": 4,
     "*: ^cra$ -> Computing Research Association (CRA)": 1,
     "*: ^tsmc$ -> Taiwan Semiconductor Manufacturing Company (TSMC)": 2,
-    "*: ^imec$ -> Interuniversity Microelectronics Centre (IMEC)": 4,
     "*: ^aicpa$ -> American Institute of Certified Public Accountants (AICPA)": 2,
     "*: ^idc$ -> International Data Corporation (IDC)": 6,
     "*: ^fraunhofer institute for industrial engineering \\(fraunhofer iao\\)$ -> Fraunhofer IAO": 1,
-    "*: ^etsi$ -> European Telecommunications Standards Institute (ETSI)": 4,
+    "*: ^government of the united states$ -> U.S. Government": 1,
     "*: ^fujitsu (limited|group|japan limited|corp\\.?|corporation|laboratories|research|distinguished engineers|sports|accelerator|blog|cross culture center|technology park|uvance|uvance kawasaki tower|ventures)$ -> Fujitsu": 16,
     "*: ^ibm (corp\\.?|corporation|inc\\.?|corporation \\(ibm\\)|business partners|champions|developer|cloud catalog|cloud support team|cio office|center for cloud training|cloud center for training enterprise subscription administrators|community advocacy|consulting|deutschland|education|fix central|granite\\.code|instana observability path|japan,?|learning individual subscription with coursera|partner|partner ecosystem|partner plus|partner plus program|partner portal|partner program|partnerplus|passport advantage|redbooks|skills network|support|support portal|sustainability software|techxchange community|techxchange event attendees|techxchange rewards program - formerly known as ibm learn 'n score program|technology|training|tutorials|user groups|verify|webinar series)$ -> IBM": 23,
     "*: ^\\(clients only\\) IBM Turbonomic User Group \\(TUG\\)$ -> IBM Turbonomic User Group (TUG)": 1,
@@ -1296,7 +1325,6 @@
     "*: ^us national security agency \\(nsa\\)$ -> National Security Agency (NSA)": 1,
     "*: ^microsoft corp\\.?$ -> Microsoft": 1,
     "*: ^acm$ -> Association for Computing Machinery (ACM)": 1,
-    "*: ^edf$ -> Électricité de France (EDF)": 3,
     "*: ^siemens ag$ -> Siemens": 1,
     "*: ^glaxosmithkline \\(gsk\\)$ -> GlaxoSmithKline": 1,
     "*: ^gqi$ -> Global Quantum Initiative (GQI)": 1,
@@ -1309,30 +1337,29 @@
     "*: ^fraunhofer institute for integrated circuits \\(fraunhofer iis\\)$ -> Fraunhofer IIS": 1,
     "*: ^ludwig-maximilians-universität münchen \\(lmu münchen\\)$ -> Ludwig-Maximilians-Universität München (LMU)": 1,
     "*: ^technische universität münchen \\(tum\\)$ -> Technical University of Munich (TUM)": 1,
-    "*: ^genci$ -> Grand Equipement National de Calcul Intensif (GENCI)": 2,
     "*: ^ucla$ -> University of California, Los Angeles (UCLA)": 1,
     "*: ^uk national quantum computing centre \\(nqcc\\)$ -> National Quantum Computing Centre (NQCC)": 2,
-    "*: ^cnrs$ -> Centre National de la Recherche Scientifique (CNRS)": 4,
     "*: ^hpe$ -> Hewlett Packard Enterprise (HPE)": 1,
     "*: ^department of defense \\(dod\\)$ -> Department of Defense (DOD)": 4,
     "*: ^denmark's technical university$ -> Technical University of Denmark (DTU)": 1,
     "*: ^dfm – danmarks nationale metrologiinstitut$ -> Danmarks Nationale Metrologi Institut (DFM)": 1,
     "*: ^nqcc$ -> National Quantum Computing Centre (NQCC)": 1,
     "*: ^sqc$ -> Silicon Quantum Computing (SQC)": 1,
-    "*: ^@tsarcyanide$ -> Tsar Cyanide (Artist)": 1
+    "*: ^@tsarcyanide$ -> Tsar Cyanide (Artist)": 1,
+    "*: ^(the )?canadian government$ -> Government of Canada": 2
   },
   "actors_dropped": {
     "*: ^Austrian quantum companies$ -> [drop]": 1,
     "*: ^Non-university research institutions$ -> [drop]": 1,
     "*: ^universities$ -> [drop]": 22,
     "*: ^academia$ -> [drop]": 3,
-    "*: ^(the )?eu$ -> [drop_if_unmapped]": 5,
-    "*: ^[a-z0-9\\-]+\\.(com|org|net|io|tech|ai|co|ca|uk|de|fr)$ -> [drop]": 31,
-    "*: ^(the )?uk$ -> [drop_if_unmapped]": 21,
+    "*: ^ieee$ -> [drop]": 8,
+    "*: ^nature nanotechnology$ -> [drop]": 5,
+    "*: ^[a-z0-9\\-]+\\.(com|org|net|io|tech|ai|co|ca|uk|de|fr)$ -> [drop]": 32,
+    "*: ^us$ -> [drop]": 3,
     "*: ^europe$ -> [drop]": 16,
     "*: ^financial institutions$ -> [drop]": 1,
     "*: ^industry$ -> [drop]": 1,
-    "*: ^industry, academia, government, and financial institutions$ -> [drop]": 1,
     "*: ^Local universities$ -> [drop]": 1,
     "*: ^(the )?ministry$ -> [drop_if_unmapped]": 1,
     "*: ^national universities$ -> [drop]": 1,
@@ -1341,12 +1368,9 @@
     "*: ^private sector$ -> [drop]": 1,
     "*: ^Danish quantum companies$ -> [drop]": 1,
     "*: ^higher education institutions$ -> [drop]": 1,
-    "*: ^(the )?federal government$ -> [drop_if_unmapped]": 3,
     "*: ^(the )?parliament$ -> [drop_if_unmapped]": 2,
-    "*: ^ieee$ -> [drop]": 7,
     "*: ^european$ -> [drop]": 1,
     "*: ^research institutions$ -> [drop]": 6,
-    "*: ^(the )?government$ -> [drop_if_unmapped]": 2,
     "*: ^users$ -> [drop]": 3,
     "*: ^Dutch universities$ -> [drop]": 1,
     "*: ^spanish insurance companies$ -> [drop]": 1,
@@ -1368,14 +1392,14 @@
     "*: ^vimeo$ -> [drop]": 8,
     "*: ^physical review x$ -> [drop]": 4,
     "*: ^\\[[^\\]]+\\]\\(https?://[^)]+\\)$ -> [drop]": 5,
+    "*: ^(the )?government$ -> [drop_if_unmapped]": 1,
     "*: ^\\.net on aws \\(\\.net\\)$ -> [drop]": 1,
     "*: ^\\[research\\]$ -> [drop]": 1,
     "*: ^quantum computing companies$ -> [drop]": 1,
     "*: ^github$ -> [drop]": 11,
     "*: ^hubspot$ -> [drop]": 6,
-    "*: ^nature$ -> [drop]": 31,
+    "*: ^nature$ -> [drop]": 32,
     "*: ^nature communications$ -> [drop]": 8,
-    "*: ^nature nanotechnology$ -> [drop]": 4,
     "*: ^science$ -> [drop]": 6,
     "*: ^employer$ -> [drop]": 1,
     "*: ^municipality$ -> [drop]": 1,
@@ -1383,7 +1407,6 @@
     "*: ^spie$ -> [drop]": 3,
     "*: ^country$ -> [drop]": 1,
     "*: ^admin$ -> [drop]": 1,
-    "*: ^us$ -> [drop]": 2,
     "*: ^x$ -> [drop]": 1,
     "*: ^eve$ -> [drop]": 1,
     "*: ^physical review letters$ -> [drop]": 8,
@@ -1415,6 +1438,20 @@
   },
   "helix_conflicts": [
     {
+      "entity": "3DR",
+      "canonical_actor_key": "3dr",
+      "helixes": [
+        "Civil Society",
+        "Industry"
+      ],
+      "chosen_helix": "Civil Society",
+      "source_documents": [
+        "https://www.insidequantumtechnology.com/news-archive/inside-quantum-technology-virtual-conference-and-exhibition-to-focus-on-quantum-computing-networking-sensors-and-cryptography-may-17-20-2021",
+        "https://www.insidequantumtechnology.com/news-archive/iqt-ny-announces-carlos-kuchkovsky-jimenez-chief-rd-and-technology-officer-of-bbva-to-speak-on-quantum-technology-in-the-banking-and-financial-services-at-1135-am-on-april-3",
+        "https://www.insidequantumtechnology.com/news-archive/iqt-research-report-pegs-revenues-from-quantum-sensors-at-almost-us-800-million-by-2028"
+      ]
+    },
+    {
       "entity": "acatech",
       "canonical_actor_key": "acatech",
       "helixes": [
@@ -1443,46 +1480,64 @@
       ]
     },
     {
-      "entity": "AIST",
-      "canonical_actor_key": "aist",
+      "entity": "Agency for Science, Technology and Research (A*STAR)",
+      "canonical_actor_key": "agency for science technology and research",
       "helixes": [
         "Academia",
         "Government"
       ],
       "chosen_helix": "Academia",
       "source_documents": [
-        "Luis_Japan23.pdf",
-        "Luis_Japan24.pdf",
-        "https://www.ionq.com"
+        "Austria24.pdf",
+        "Luis_Korea23.pdf",
+        "OECD25.pdf",
+        "singapore25.pdf"
+      ]
+    },
+    {
+      "entity": "Alain Aspect",
+      "canonical_actor_key": "alain aspect",
+      "helixes": [
+        "Intermediary",
+        "Unknown"
+      ],
+      "chosen_helix": "Intermediary",
+      "source_documents": [
+        "Europe23.pdf",
+        "Europe25.pdf",
+        "France23.pdf"
       ]
     },
     {
       "entity": "Alan Baratz",
       "canonical_actor_key": "alan baratz",
       "helixes": [
+        "Government",
         "Industry",
         "Unknown"
       ],
-      "chosen_helix": "Industry",
+      "chosen_helix": "Government",
       "source_documents": [
         "https://thequantuminsider.com/2019/07/30/quantum-computings-hybrid-solution",
         "https://thequantuminsider.com/2020/02/26/d-wave-debuts-leap-2-the-next-version-of-its-quantum-cloud-service",
         "https://thequantuminsider.com/2020/03/31/d-wave-offers-free-quantum-cloud-access-for-covid-19-projects",
         "https://thequantuminsider.com/2020/04/04/the-quantum-weekly-quantum-computing-resources-for-researchers",
         "https://thequantuminsider.com/2020/06/17/tqd-exclusive-22-quantum-computing-executives-shaping-the-industry",
-        "https://thequantuminsider.com/2023/09/13/d-wave-ceo-foresees-quantum-computing-revolutionizing-business-operations"
+        "https://thequantuminsider.com/2023/09/13/d-wave-ceo-foresees-quantum-computing-revolutionizing-business-operations",
+        "https://www.insidequantumtechnology.com/news-archive/d-wave-announces-agreements-with-nec-to-drive-hybrid-services-combining-quantum-classical-computers"
       ]
     },
     {
       "entity": "Albert Einstein",
       "canonical_actor_key": "albert einstein",
       "helixes": [
-        "Academia",
+        "Industry",
         "Unknown"
       ],
-      "chosen_helix": "Academia",
+      "chosen_helix": "Industry",
       "source_documents": [
         "Europe25.pdf",
+        "France23.pdf",
         "Luis_Germany18.pdf",
         "https://thequantuminsider.com/2019/10/14/quantum-godfathers-2-john-stewart-bell-superposition-irish-style",
         "https://thequantuminsider.com/2020/01/18/the-quantum-weekly-digest-spooky-action-hits-record-levels-on-weird-o-meter",
@@ -1537,7 +1592,7 @@
       ]
     },
     {
-      "entity": "Alice-Bob",
+      "entity": "Alice & Bob",
       "canonical_actor_key": "alice bob",
       "helixes": [
         "Industry",
@@ -1545,9 +1600,13 @@
       ],
       "chosen_helix": "Industry",
       "source_documents": [
+        "Europe23.pdf",
+        "France23.pdf",
         "https://alice-bob.com/blog/alice-bob-2030-roadmap-to-useful-quantum-computers",
         "https://thequantuminsider.com/2024/03/20/alice-bob-to-integrate-cat-qubits-in-datacenters-accelerated-by-nvidia-technology",
-        "https://thequantuminsider.com/2024/03/26/how-to-turn-science-into-products-deep-tech-podcast-with-blaise-vignon-alice-bob"
+        "https://thequantuminsider.com/2024/03/26/how-to-turn-science-into-products-deep-tech-podcast-with-blaise-vignon-alice-bob",
+        "https://www.insidequantumtechnology.com/news-archive/qaicoffee",
+        "https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence"
       ]
     },
     {
@@ -1632,6 +1691,22 @@
         "https://thequantuminsider.com/2020/05/18/q-munity-workshops-the-best-way-to-kickoff-your-quantum-journey",
         "https://thequantuminsider.com/2020/06/11/qubes-camp-learn-quantum-computing-from-the-pros",
         "https://thequantuminsider.com/2020/07/10/quantum-computing-now-podcast-episode-15-anisha-musti-quantum-machine-learning"
+      ]
+    },
+    {
+      "entity": "Anton Zeilinger",
+      "canonical_actor_key": "anton zeilinger",
+      "helixes": [
+        "Academia",
+        "Government",
+        "Unknown"
+      ],
+      "chosen_helix": "Academia",
+      "source_documents": [
+        "Europe23.pdf",
+        "Europe25.pdf",
+        "France23.pdf",
+        "https://thequantuminsider.com/2019/08/16/scientific-discovery-sparks-shootout-in-quantum-computing-space"
       ]
     },
     {
@@ -1739,8 +1814,8 @@
       ],
       "chosen_helix": "Government",
       "source_documents": [
-        "Japan25.pdf",
-        "Luis_Australia23.pdf"
+        "Luis_Australia23.pdf",
+        "japan25.pdf"
       ]
     },
     {
@@ -1754,6 +1829,7 @@
       "chosen_helix": "Government",
       "source_documents": [
         "Austria24.pdf",
+        "Europe25.pdf",
         "GlobalQuantumStrategies26.pdf",
         "India25.pdf",
         "Luis_Australia23.pdf",
@@ -1769,6 +1845,7 @@
         "https://thequantuminsider.com/2024/02/22/diraq-opens-new-commercial-laboratory-in-sydney-to-propel-era-of-fault-tolerant-quantum-computing",
         "https://thequantuminsider.com/2024/04/04/global-quantum-leaders-unite-forge-strategic-alliances-for-the-future-at-quantum-australia-2024-conference",
         "https://www.diraq.com/publications",
+        "https://www.insidequantumtechnology.com/news-archive/breakthrough-victoria-invests-a29-million-in-coldquanta-for-australian-initiative-2",
         "https://www.psiquantum.com/news-import/category/Company",
         "https://www.quintessencelabs.com/why-us"
       ]
@@ -1784,6 +1861,24 @@
       "source_documents": [
         "Luis_Australia23.pdf",
         "https://thequantuminsider.com/2020/02/12/artificial-atoms-create-stable-qubits-for-quantum-computing"
+      ]
+    },
+    {
+      "entity": "Austria",
+      "canonical_actor_key": "austria",
+      "helixes": [
+        "Government",
+        "Unknown"
+      ],
+      "chosen_helix": "Government",
+      "source_documents": [
+        "Austria24.pdf",
+        "Europe23.pdf",
+        "Europe25.pdf",
+        "https://global.fujitsu/en-global/about/corporate/locations",
+        "https://parityqc.com/career",
+        "https://thequantuminsider.com/2023/11/23/quantum-connect-launches-austrias-first-quantum-machine-learning-community",
+        "https://www.aqt.eu/quantum-sdk-connectors"
       ]
     },
     {
@@ -1844,6 +1939,8 @@
         "https://www.bqpsim.com/quantum-optimization",
         "https://www.cryptoquantique.com/industry-4-0",
         "https://www.horizonquantum.com/technology/quantum-systems-and-integration/quantum-processors-supported-by-triple-alpha",
+        "https://www.insidequantumtechnology.com/news-archive/qaicoffee",
+        "https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence",
         "https://www.ionq.com",
         "https://www.ionq.com/quantum-cloud",
         "https://www.promethium.qcware.com",
@@ -1950,6 +2047,7 @@
       ],
       "chosen_helix": "Intermediary",
       "source_documents": [
+        "France23.pdf",
         "FrancoGerman25.pdf",
         "https://alice-bob.com/thats-us",
         "https://blog.qubit-pharmaceuticals.com/blog/unlocking-rna-targets-advancing-drug-discovery-with-cutting-edge-simulations",
@@ -1957,6 +2055,34 @@
         "https://thequantuminsider.com/2020/04/13/qc-ware-wins-bpifrance-award-to-accelerate-quantum-machine-learning-in-france",
         "https://thequantuminsider.com/2020/07/28/quandela-announces-first-investment-round-backed-by-quantonation-and-bpifrance",
         "https://thequantuminsider.com/2023/11/07/quandela-secures-e50-million-to-support-international-expansion-further-industrial-development"
+      ]
+    },
+    {
+      "entity": "Brian Siegelwax",
+      "canonical_actor_key": "brian siegelwax",
+      "helixes": [
+        "Industry",
+        "Unknown"
+      ],
+      "chosen_helix": "Industry",
+      "source_documents": [
+        "https://iqm.tech/products/iqm-resonance",
+        "https://thequantuminsider.com/2024/01/19/guest-post-quantum-the-next-generation-how-oqtant-can-be-used-to-train-the-next-generation-of-quantum-researchers",
+        "https://www.insidequantumtechnology.com/news-archive/null",
+        "https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence"
+      ]
+    },
+    {
+      "entity": "BRICS",
+      "canonical_actor_key": "brics",
+      "helixes": [
+        "Government",
+        "Industry"
+      ],
+      "chosen_helix": "Industry",
+      "source_documents": [
+        "Europe25.pdf",
+        "SouthAfrica21.pdf"
       ]
     },
     {
@@ -1968,6 +2094,7 @@
       ],
       "chosen_helix": "Intermediary",
       "source_documents": [
+        "Europe23.pdf",
         "Luis_Finland25.pdf",
         "https://www.ionq.com"
       ]
@@ -1984,6 +2111,7 @@
       "source_documents": [
         "Austria24.pdf",
         "Canada25.pdf",
+        "Europe25.pdf",
         "GlobalQuantumStrategies26.pdf",
         "India25.pdf",
         "Luis_Canada22.pdf",
@@ -2042,11 +2170,12 @@
       ],
       "chosen_helix": "Academia",
       "source_documents": [
-        "Europe23.pdf",
         "https://thequantuminsider.com/2020/03/02/cambridge-quantum-computing-joins-cern-in-using-quantum-tech-to-explore-particle-physics",
         "https://thequantuminsider.com/2023/10/17/ubs-cern-swiss-government-and-gesda-explore-using-quantum-to-achieve-un-sustainable-development-goals",
         "https://thequantuminsider.com/2024/03/06/the-open-quantum-institute-launches-its-pilot-phase-at-cern",
         "https://thequantuminsider.com/2024/04/12/bringing-quantum-computing-to-society",
+        "https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence",
+        "https://www.insidequantumtechnology.com/news-archive/u-of-sussex-signs-universal-quantum-as-latest-spin-out-company",
         "https://www.pasqal.com/about-us/partners",
         "https://www.riverlane.com/about-us"
       ]
@@ -2107,7 +2236,7 @@
       ]
     },
     {
-      "entity": "Chicago Quantum Exchange",
+      "entity": "Chicago Quantum Exchange (CQE)",
       "canonical_actor_key": "chicago quantum exchange",
       "helixes": [
         "Academia",
@@ -2117,6 +2246,8 @@
       "source_documents": [
         "https://thequantuminsider.com/2019/10/28/academic-consortium-is-now-an-international-effort-to-tap-powers-of-quantum-tech",
         "https://thequantuminsider.com/2023/11/01/boeing-announces-3-5-million-dollar-investment-to-expand-chicago-quantum-exchange-partnership",
+        "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-july-3-elevate-quantum-biden-administration-provides-504-million-to-support-12-technology-hubs-nationwide-sk-telecom",
+        "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-november-1-nato-hosted-quantum-resistant-encryption-exercise-in-5g-drill-at-site-in-latvia-pasqal-to-support-creation-of-research-chair-in-quantum-computing-at",
         "https://www.scalinq.com/about"
       ]
     },
@@ -2144,13 +2275,15 @@
       ],
       "chosen_helix": "Government",
       "source_documents": [
+        "Europe23.pdf",
+        "Europe25.pdf",
         "India25.pdf",
-        "Japan25.pdf",
         "Luis_Denmark23.pdf",
         "Luis_France21.pdf",
         "Luis_Netherlands19.pdf",
         "Luis_Spain25.pdf",
         "Luis_UK23.pdf",
+        "Nordic23.pdf",
         "SaudiArabia19.pdf",
         "Turkey.pdf",
         "https://seeqc.com/whitepaper",
@@ -2176,7 +2309,8 @@
         "https://www.bluequbit.io/blog/quantum-internet",
         "https://www.intel.com/content/www/us/en/foundry/overview.html",
         "https://www.quintessencelabs.com",
-        "https://www.spinquanta.com/news/media-coverage"
+        "https://www.spinquanta.com/news/media-coverage",
+        "japan25.pdf"
       ]
     },
     {
@@ -2237,7 +2371,8 @@
         "https://thequantuminsider.com/2020/06/17/tqd-exclusive-22-quantum-computing-executives-shaping-the-industry",
         "https://thequantuminsider.com/2020/07/02/jp-morgan-chase-unleashes-honeywells-quantum-computer-on-tough-fintech-problems",
         "https://thequantuminsider.com/2020/07/16/zapata-chief-says-quantum-machine-learning-is-a-when-not-an-if",
-        "https://thequantuminsider.com/2023/07/23/new-filing-zapata-computing-raises-4-8-million-hints-at-quantum-generative-ai-solutions"
+        "https://thequantuminsider.com/2023/07/23/new-filing-zapata-computing-raises-4-8-million-hints-at-quantum-generative-ai-solutions",
+        "https://www.insidequantumtechnology.com/news-archive/zapata-atos-announce-global-partnership-for-end-to-end-quantum-computing-solution"
       ]
     },
     {
@@ -2295,7 +2430,8 @@
         "https://thequantuminsider.com/2023/10/20/reports-colorado-to-be-recognized-as-official-u-s-tech-hub",
         "https://thequantuminsider.com/2023/10/23/science-ascending-colorado-mounts-its-claim-as-u-s-quantum-supersystem",
         "https://thequantuminsider.com/2024/03/02/governor-polis-and-governor-lujan-grisham-urge-the-department-of-commerce-to-fund-the-regional-quantum-partnership-with-phase-2-implementation-grant",
-        "https://thequantuminsider.com/2024/04/10/cnbc-to-air-special-on-colorados-emerging-quantum-ecosystems"
+        "https://thequantuminsider.com/2024/04/10/cnbc-to-air-special-on-colorados-emerging-quantum-ecosystems",
+        "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-july-3-elevate-quantum-biden-administration-provides-504-million-to-support-12-technology-hubs-nationwide-sk-telecom"
       ]
     },
     {
@@ -2307,6 +2443,8 @@
       ],
       "chosen_helix": "Academia",
       "source_documents": [
+        "Europe23.pdf",
+        "France23.pdf",
         "Luis_France21.pdf",
         "https://alice-bob.com/thats-us",
         "https://parityqc.com/hpcqs-project-inauguration-of-jade-and-ruby-quantum-processors",
@@ -2326,6 +2464,19 @@
       "source_documents": [
         "Luis_Australia23.pdf",
         "https://thequantuminsider.com/2019/12/17/silex-systems-teams-up-with-unsw-on-silicon-enrichment-project-for-quantum-computing"
+      ]
+    },
+    {
+      "entity": "Commonwealth Scientific and Industrial Research Organisation (CSIRO)",
+      "canonical_actor_key": "commonwealth scientific and industrial research organisation",
+      "helixes": [
+        "Academia",
+        "Government"
+      ],
+      "chosen_helix": "Academia",
+      "source_documents": [
+        "Luis_Australia23.pdf",
+        "OECD25.pdf"
       ]
     },
     {
@@ -2376,12 +2527,26 @@
         "Academia",
         "Government"
       ],
-      "chosen_helix": "Academia",
+      "chosen_helix": "Government",
       "source_documents": [
-        "OECD25.pdf",
         "SouthAfrica21.pdf",
         "https://thequantuminsider.com/2020/05/16/australias-national-science-agency-csiro-launches-quantum-technology-roadmap",
-        "https://www.dwavequantum.com/learn/featured-applications"
+        "https://www.dwavequantum.com/learn/featured-applications",
+        "https://www.insidequantumtechnology.com/news-archive/breakthrough-victoria-invests-a29-million-in-coldquanta-for-australian-initiative-2"
+      ]
+    },
+    {
+      "entity": "Czech Republic",
+      "canonical_actor_key": "czech republic",
+      "helixes": [
+        "Industry",
+        "Unknown"
+      ],
+      "chosen_helix": "Government",
+      "source_documents": [
+        "Europe23.pdf",
+        "FrancoGerman25.pdf",
+        "Luis_Czechia25.pdf"
       ]
     },
     {
@@ -2414,11 +2579,13 @@
       "entity": "Danish National Research Foundation",
       "canonical_actor_key": "danish national research foundation",
       "helixes": [
+        "Civil Society",
         "Government",
         "Intermediary"
       ],
       "chosen_helix": "Intermediary",
       "source_documents": [
+        "Europe23.pdf",
         "Luis_Denmark23.pdf",
         "OECD25.pdf"
       ]
@@ -2432,6 +2599,7 @@
       ],
       "chosen_helix": "Government",
       "source_documents": [
+        "Nordic23.pdf",
         "https://sparrowquantum.com/post/danske-fotonkilder-til-fremtidens-kvanteberegninger"
       ]
     },
@@ -2501,11 +2669,13 @@
       "entity": "Denmark",
       "canonical_actor_key": "denmark",
       "helixes": [
+        "Government",
         "Industry",
         "Unknown"
       ],
       "chosen_helix": "Government",
       "source_documents": [
+        "Europe23.pdf",
         "India25.pdf",
         "Luis_Denmark23.pdf",
         "Nordic23.pdf",
@@ -3014,6 +3184,7 @@
       ],
       "chosen_helix": "Government",
       "source_documents": [
+        "Europe25.pdf",
         "https://thequantuminsider.com/2023/10/03/companies-win-1-million-euro-contract-to-use-quantum-machine-learning-to-improve-climate-models",
         "https://thequantuminsider.com/2024/01/29/planqc-and-d-fine-win-contract-from-quantum-computing-initiative-of-the-german-aerospace-center",
         "https://universalquantum.com/knowledge-hub/universal-quantum-selected-for-tech-nation-fifty-2026",
@@ -3146,19 +3317,33 @@
       ]
     },
     {
+      "entity": "Eleni Diamanti",
+      "canonical_actor_key": "eleni diamanti",
+      "helixes": [
+        "Academia",
+        "Industry"
+      ],
+      "chosen_helix": "Industry",
+      "source_documents": [
+        "Europe23.pdf",
+        "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out"
+      ]
+    },
+    {
       "entity": "Elevate Quantum",
       "canonical_actor_key": "elevate quantum",
       "helixes": [
         "Industry",
         "Intermediary"
       ],
-      "chosen_helix": "Industry",
+      "chosen_helix": "Intermediary",
       "source_documents": [
         "https://q-ctrl.com/boulder-opal",
         "https://q2b.qcware.com/conference/2025-silicon-valley",
         "https://quantware.com/news/elevate-quantum-and-partners-launch-us-first-qoa-system-in-record-time",
         "https://thequantuminsider.com/2023/10/23/science-ascending-colorado-mounts-its-claim-as-u-s-quantum-supersystem",
-        "https://thequantuminsider.com/2024/03/02/governor-polis-and-governor-lujan-grisham-urge-the-department-of-commerce-to-fund-the-regional-quantum-partnership-with-phase-2-implementation-grant"
+        "https://thequantuminsider.com/2024/03/02/governor-polis-and-governor-lujan-grisham-urge-the-department-of-commerce-to-fund-the-regional-quantum-partnership-with-phase-2-implementation-grant",
+        "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-july-3-elevate-quantum-biden-administration-provides-504-million-to-support-12-technology-hubs-nationwide-sk-telecom"
       ]
     },
     {
@@ -3223,6 +3408,36 @@
       ]
     },
     {
+      "entity": "European Investment Bank",
+      "canonical_actor_key": "european investment bank",
+      "helixes": [
+        "Government",
+        "Intermediary"
+      ],
+      "chosen_helix": "Intermediary",
+      "source_documents": [
+        "Europe25.pdf",
+        "https://sparrowquantum.com/post/sparrow-quantum-raises-eu27-5-million-in-record-breaking-investment-strengthening-denmarks-role-in-the-global-quantum-race"
+      ]
+    },
+    {
+      "entity": "European Telecommunications Standards Institute (ETSI)",
+      "canonical_actor_key": "european telecommunications standards institute",
+      "helixes": [
+        "Civil Society",
+        "Government"
+      ],
+      "chosen_helix": "Civil Society",
+      "source_documents": [
+        "Europe25.pdf",
+        "Luis_Netherlands19.pdf",
+        "https://kets-quantum.com/kets-kore",
+        "https://www.evolutionq.com/company/news",
+        "https://www.qnulabs.com/quantum-key-distribution-network-qkdn",
+        "https://www.quintessencelabs.com/products"
+      ]
+    },
+    {
       "entity": "European Union",
       "canonical_actor_key": "european union",
       "helixes": [
@@ -3233,6 +3448,8 @@
       "source_documents": [
         "Austria24.pdf",
         "Europe23.pdf",
+        "Europe25.pdf",
+        "FrancoGerman25.pdf",
         "Germany25.pdf",
         "India25.pdf",
         "Luis_Czechia25.pdf",
@@ -3245,6 +3462,7 @@
         "Luis_Slovenia25.pdf",
         "Luis_Spain25.pdf",
         "Luxembourg25.pdf",
+        "Nordic23.pdf",
         "OECD25.pdf",
         "Portugal25.pdf",
         "SaudiArabia19.pdf",
@@ -3255,14 +3473,17 @@
         "https://delft-circuits.com/dc_news_article/havik-project-cryogenic-io-two-qubit-fidelity",
         "https://kiutra.com/projects/large-scale-magnetic-cooling",
         "https://multiversecomputing.com",
+        "https://parityqc.com/career",
         "https://quantummotion.com/quantum-motion-scientist-and-professor-m-fernando-gonzalez-zalba-awarded-competitive-erc-consolidator-grant",
         "https://quantumsimulations.de/hqspectrum",
         "https://qunasys.com/en/news",
         "https://sparrowquantum.com/post/noqtes-to-set-scientific-and-market-benchmarks-for-quantum-sensors",
+        "https://thequantuminsider.com/2020/08/30/spains-timely-edge-for-quantum-leadership",
         "https://thequantuminsider.com/2023/10/30/from-quantum-computing-new-algorithms-for-simulating-polymeric-materials",
         "https://thequantuminsider.com/2024/01/15/french-tech-leaders-urge-eu-to-boost-funding-for-quantum-technology",
         "https://thequantuminsider.com/2024/02/26/france-advances-quantum-technology-export-controls-under-new-eu-regulation-framework",
         "https://thequantuminsider.com/2024/02/29/french-national-quantum-update-february-2024",
+        "https://thequantuminsider.com/2024/03/14/first-eu-country-implements-qanplatforms-quantum-resistant-technology",
         "https://thequantuminsider.com/2024/03/23/eu-leaders-sign-declaration-on-quantum-technologies-showcase-quantum-tech",
         "https://www.aqt.eu/press",
         "https://www.bluequbit.io/blog/quantum-internet",
@@ -3293,12 +3514,14 @@
       "entity": "Finland",
       "canonical_actor_key": "finland",
       "helixes": [
-        "Academia",
+        "Government",
         "Industry",
         "Unknown"
       ],
       "chosen_helix": "Government",
       "source_documents": [
+        "Europe23.pdf",
+        "Europe25.pdf",
         "Luis_Finland25.pdf",
         "Luis_Japan24.pdf",
         "Nordic23.pdf",
@@ -3386,6 +3609,8 @@
       ],
       "chosen_helix": "Government",
       "source_documents": [
+        "Europe23.pdf",
+        "Europe25.pdf",
         "France23.pdf",
         "FrancoGerman25.pdf",
         "India25.pdf",
@@ -3422,6 +3647,19 @@
         "https://www.quandela.com/products-and-services/entropy",
         "https://www.quintessencelabs.com/events",
         "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out"
+      ]
+    },
+    {
+      "entity": "Francesco Massel",
+      "canonical_actor_key": "francesco massel",
+      "helixes": [
+        "Academia",
+        "Unknown"
+      ],
+      "chosen_helix": "Academia",
+      "source_documents": [
+        "Europe23.pdf",
+        "Nordic23.pdf"
       ]
     },
     {
@@ -3504,6 +3742,7 @@
       ],
       "chosen_helix": "Academia",
       "source_documents": [
+        "Europe23.pdf",
         "Luis_Germany18.pdf",
         "USA24.pdf",
         "https://parityqc.com/parityqc-awarded-contract-by-dlr-to-integrate-quantum-computing-for-next-generation-mobility-solutions",
@@ -3527,6 +3766,9 @@
       ],
       "chosen_helix": "Government",
       "source_documents": [
+        "Europe23.pdf",
+        "Europe25.pdf",
+        "FrancoGerman25.pdf",
         "Germany25.pdf",
         "India25.pdf",
         "Luis_Germany18.pdf",
@@ -3917,6 +4159,8 @@
       "chosen_helix": "Industry",
       "source_documents": [
         "Bavaria.pdf",
+        "Europe23.pdf",
+        "France23.pdf",
         "India25.pdf",
         "Luis_Germany23.pdf",
         "Luis_Ireland23.pdf",
@@ -4019,6 +4263,7 @@
         "https://www.bluequbit.io/contact-us",
         "https://www.bluequbit.io/google-quantum-computer",
         "https://www.classiq.io/industries-collection/automotive",
+        "https://www.insidequantumtechnology.com/news-archive/qaicoffee",
         "https://www.intel.com/content/www/us/en/newsroom/resources/press-kits-labs-day-2020.html",
         "https://www.ionq.com/quantum-cloud",
         "https://www.pasqal.com/about-us/partners",
@@ -4082,11 +4327,13 @@
       "entity": "Harry Buhrman",
       "canonical_actor_key": "harry buhrman",
       "helixes": [
+        "Academia",
         "Industry",
         "Unknown"
       ],
       "chosen_helix": "Industry",
       "source_documents": [
+        "Europe23.pdf",
         "https://thequantuminsider.com/2024/04/12/harry-buhrman-joins-quantinuum-as-chief-scientist-for-algorithms-and-innovation",
         "https://www.quantinuum.com/blog/technical-perspective-by-the-end-of-the-decade-we-will-deliver-universal-fault-tolerant-quantum-computing"
       ]
@@ -4167,6 +4414,19 @@
       ]
     },
     {
+      "entity": "Ian Walmsley",
+      "canonical_actor_key": "ian walmsley",
+      "helixes": [
+        "Industry",
+        "Unknown"
+      ],
+      "chosen_helix": "Industry",
+      "source_documents": [
+        "Europe23.pdf",
+        "https://orcacomputing.com/technology"
+      ]
+    },
+    {
       "entity": "IBM",
       "canonical_actor_key": "ibm",
       "helixes": [
@@ -4179,6 +4439,8 @@
       "source_documents": [
         "BadenWurttemberg.pdf",
         "Bavaria.pdf",
+        "Europe23.pdf",
+        "France23.pdf",
         "India25.pdf",
         "Luis_Australia23.pdf",
         "Luis_Germany18.pdf",
@@ -4324,10 +4586,39 @@
         "https://www.ibm.com/products/expertlabs",
         "https://www.ibm.com/services/technology-lifecycle-services",
         "https://www.ibm.com/training",
+        "https://www.insidequantumtechnology.com/news-archive/10-years-of-quantum-games",
+        "https://www.insidequantumtechnology.com/news-archive/inside-quantum-technology-virtual-conference-and-exhibition-to-focus-on-quantum-computing-networking-sensors-and-cryptography-may-17-20-2021",
         "https://www.pasqal.com",
         "https://www.psiquantum.com/applications",
         "https://www.quantinuum.com/products-solutions/nexus",
         "https://www.riverlane.com/blog/what-do-the-quantum-experts-really-think-of-qec"
+      ]
+    },
+    {
+      "entity": "Iceland",
+      "canonical_actor_key": "iceland",
+      "helixes": [
+        "Industry",
+        "Unknown"
+      ],
+      "chosen_helix": "Government",
+      "source_documents": [
+        "Nordic23.pdf",
+        "https://thequantuminsider.com/2023/09/22/iqm-huld-combine-efforts-to-elevate-quantum-computer-installation-through-superior-technical-documentation"
+      ]
+    },
+    {
+      "entity": "Ilana Wisby",
+      "canonical_actor_key": "ilana wisby",
+      "helixes": [
+        "Academia",
+        "Unknown"
+      ],
+      "chosen_helix": "Academia",
+      "source_documents": [
+        "https://thequantuminsider.com/2020/06/17/tqd-exclusive-22-quantum-computing-executives-shaping-the-industry",
+        "https://www.classiq.io",
+        "https://www.insidequantumtechnology.com/news-archive/qaicoffee"
       ]
     },
     {
@@ -4373,14 +4664,16 @@
       ],
       "chosen_helix": "Government",
       "source_documents": [
+        "Europe23.pdf",
+        "Europe25.pdf",
         "India25.pdf",
-        "Japan25.pdf",
         "https://quantumbrilliance.com/contact-us/product-inquiry",
         "https://thequantuminsider.com/2023/09/22/iqm-huld-combine-efforts-to-elevate-quantum-computer-installation-through-superior-technical-documentation",
         "https://thequantuminsider.com/2023/12/19/unlocking-a-safer-tomorrow-with-bharat-ncap-a-quantum-leap-for-automotive-safety",
         "https://thequantuminsider.com/2024/01/22/india-announces-740-million-us-national-quantum-mission-plans-tech-hubs",
         "https://www.bqpsim.com/press",
-        "https://www.qnulabs.com/quantum-key-distribution-network-qkdn"
+        "https://www.qnulabs.com/quantum-key-distribution-network-qkdn",
+        "japan25.pdf"
       ]
     },
     {
@@ -4429,8 +4722,9 @@
         "Academia",
         "Civil Society"
       ],
-      "chosen_helix": "Civil Society",
+      "chosen_helix": "Academia",
       "source_documents": [
+        "Europe23.pdf",
         "Luis_UK23.pdf",
         "https://quantummotion.com/silicons-moment-leading-the-next-wave-of-quantum-computing-in-hpc",
         "https://thequantuminsider.com/2024/03/28/economist-impact-presents-3rd-annual-commercialising-quantum-global-summit",
@@ -4447,6 +4741,7 @@
       ],
       "chosen_helix": "Industry",
       "source_documents": [
+        "Europe23.pdf",
         "Luis_Netherlands19.pdf",
         "https://atom-computing.com/about-us",
         "https://ionq.com",
@@ -4470,6 +4765,7 @@
         "https://www.bluequbit.io/blog/quantum-error-correction",
         "https://www.bqpsim.com",
         "https://www.bqpsim.com/press",
+        "https://www.insidequantumtechnology.com/news-archive/inside-quantum-technology-virtual-conference-and-exhibition-to-focus-on-quantum-computing-networking-sensors-and-cryptography-may-17-20-2021",
         "https://www.intel.com/content/www/us/en/jobs/benefits.html",
         "https://www.intel.com/content/www/us/en/jobs/life-at-intel.html",
         "https://www.intel.com/content/www/us/en/newsroom/opinion/journey-building-true-quantum-computer.html",
@@ -4516,6 +4812,34 @@
       ]
     },
     {
+      "entity": "IQT",
+      "canonical_actor_key": "iqt",
+      "helixes": [
+        "Civil Society",
+        "Intermediary"
+      ],
+      "chosen_helix": "Civil Society",
+      "source_documents": [
+        "https://quantumbrilliance.com/about-us",
+        "https://quantware.com/news/quantware-raises-178-million",
+        "https://www.insidequantumtechnology.com/news-archive/qaicoffee",
+        "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-july-13-qusecure-backs-nvidias-cupqc-initiative-to-advance-post-quantum-cryptography-ignoring-quantum-threats-in-central-bank-digital-currency-design-is-reckles"
+      ]
+    },
+    {
+      "entity": "ISO/IEC JTC1",
+      "canonical_actor_key": "iso iec jtc1",
+      "helixes": [
+        "Government",
+        "Industry"
+      ],
+      "chosen_helix": "Industry",
+      "source_documents": [
+        "France23.pdf",
+        "japan25.pdf"
+      ]
+    },
+    {
       "entity": "Israel",
       "canonical_actor_key": "israel",
       "helixes": [
@@ -4524,20 +4848,37 @@
       ],
       "chosen_helix": "Government",
       "source_documents": [
+        "Europe23.pdf",
         "https://thequantuminsider.com/2022/11/04/professor-yaron-oz-talks-through-quantum-computings-impact-on-the-world-israels-role-in-tel-aviv-university-podcast",
         "https://thequantuminsider.com/2023/12/27/maiora-israeli-startup-quantymize-partner-to-develop-new-foodtech-ecommerce-potential",
         "https://www.spinquanta.com/quantum-computing-solutions/education"
       ]
     },
     {
+      "entity": "Israel Science Foundation",
+      "canonical_actor_key": "israel science foundation",
+      "helixes": [
+        "Government",
+        "Intermediary"
+      ],
+      "chosen_helix": "Intermediary",
+      "source_documents": [
+        "Europe23.pdf",
+        "https://thequantuminsider.com/2024/01/08/insights-from-quantum-computing-could-create-light-controlled-memory-tech"
+      ]
+    },
+    {
       "entity": "Italy",
       "canonical_actor_key": "italy",
       "helixes": [
+        "Government",
         "Industry",
         "Unknown"
       ],
       "chosen_helix": "Government",
       "source_documents": [
+        "Europe23.pdf",
+        "Europe25.pdf",
         "Luis_Italy25.pdf",
         "https://q2b.qcware.com/conference/2025-paris",
         "https://quantware.com/news/quantware-delivers-tenor-qpu-to-power-italys-largest-quantum-computer",
@@ -4558,6 +4899,19 @@
       ]
     },
     {
+      "entity": "James Wootton",
+      "canonical_actor_key": "james wootton",
+      "helixes": [
+        "Academia",
+        "Unknown"
+      ],
+      "chosen_helix": "Academia",
+      "source_documents": [
+        "https://www.insidequantumtechnology.com/news-archive/10-years-of-quantum-games",
+        "https://www.insidequantumtechnology.com/news-archive/qaicoffee"
+      ]
+    },
+    {
       "entity": "Japan",
       "canonical_actor_key": "japan",
       "helixes": [
@@ -4568,8 +4922,8 @@
       ],
       "chosen_helix": "Government",
       "source_documents": [
+        "Europe25.pdf",
         "India25.pdf",
-        "Japan25.pdf",
         "Luis_Japan22.pdf",
         "Luis_Japan23.pdf",
         "Luis_Japan24.pdf",
@@ -4592,7 +4946,9 @@
         "https://thequantuminsider.com/2024/03/27/waseda-university-researchers-say-new-quantum-algorithm-quickly-manages-challenging-combinatorial-optimization-problems",
         "https://thequantuminsider.com/2024/04/04/global-quantum-leaders-unite-forge-strategic-alliances-for-the-future-at-quantum-australia-2024-conference",
         "https://universalquantum.com/de/hier-arbeiten",
-        "https://www.riverlane.com/press-release/riverlane-report-reveals-scale-of-the-quantum-error-correction-challenge"
+        "https://www.insidequantumtechnology.com/news-archive/d-wave-announces-agreements-with-nec-to-drive-hybrid-services-combining-quantum-classical-computers",
+        "https://www.riverlane.com/press-release/riverlane-report-reveals-scale-of-the-quantum-error-correction-challenge",
+        "japan25.pdf"
       ]
     },
     {
@@ -4604,8 +4960,8 @@
       ],
       "chosen_helix": "Government",
       "source_documents": [
-        "Japan25.pdf",
-        "Turkey.pdf"
+        "Turkey.pdf",
+        "japan25.pdf"
       ]
     },
     {
@@ -4691,6 +5047,19 @@
         "https://thequantuminsider.com/2024/04/10/republicans-officially-introduce-the-defense-quantum-acceleration-act",
         "https://thequantuminsider.com/2024/04/13/psiquantum-likely-less-than-six-years-away-from-commercial-quantum-computer",
         "https://www.psiquantum.com/news-import"
+      ]
+    },
+    {
+      "entity": "Jeroen Danon",
+      "canonical_actor_key": "jeroen danon",
+      "helixes": [
+        "Academia",
+        "Unknown"
+      ],
+      "chosen_helix": "Academia",
+      "source_documents": [
+        "Europe23.pdf",
+        "Nordic23.pdf"
       ]
     },
     {
@@ -4842,6 +5211,19 @@
       ]
     },
     {
+      "entity": "Jukka Pekola",
+      "canonical_actor_key": "jukka pekola",
+      "helixes": [
+        "Academia",
+        "Unknown"
+      ],
+      "chosen_helix": "Academia",
+      "source_documents": [
+        "Europe23.pdf",
+        "Nordic23.pdf"
+      ]
+    },
+    {
       "entity": "Julich Supercomputing Centre",
       "canonical_actor_key": "julich supercomputing centre",
       "helixes": [
@@ -4970,15 +5352,30 @@
       ]
     },
     {
+      "entity": "Lawrence Gasman",
+      "canonical_actor_key": "lawrence gasman",
+      "helixes": [
+        "Industry",
+        "Unknown"
+      ],
+      "chosen_helix": "Industry",
+      "source_documents": [
+        "https://www.insidequantumtechnology.com/news-archive/inside-quantum-technology-virtual-conference-and-exhibition-to-focus-on-quantum-computing-networking-sensors-and-cryptography-may-17-20-2021",
+        "https://www.insidequantumtechnology.com/news-archive/iqt-research-report-pegs-revenues-from-quantum-sensors-at-almost-us-800-million-by-2028"
+      ]
+    },
+    {
       "entity": "Le Lab Quantique",
       "canonical_actor_key": "le lab quantique",
       "helixes": [
         "Academia",
         "Civil Society",
+        "Industry",
         "Intermediary"
       ],
-      "chosen_helix": "Civil Society",
+      "chosen_helix": "Industry",
       "source_documents": [
+        "France23.pdf",
         "https://thequantuminsider.com/2020/05/06/webinar-quantum-venture-capital-co-design-quantum-computers-quantum-networks",
         "https://thequantuminsider.com/2022/09/05/quantum-computing-companies-ultimate-list-for-2022",
         "https://thequantuminsider.com/2023/10/27/le-lab-quantique-celebrates-the-launch-of-frances-first-maison-du-quantique-house-of-quantum",
@@ -5079,6 +5476,8 @@
       "chosen_helix": "Industry",
       "source_documents": [
         "https://thequantuminsider.com/2024/04/12/jpmorgan-chase-argonne-national-lab-researchers-demonstrate-fast-simulation-of-high-depth-qaoa-circuits",
+        "https://www.insidequantumtechnology.com/news-archive/iqt-research-report-pegs-revenues-from-quantum-sensors-at-almost-us-800-million-by-2028",
+        "https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence",
         "https://www.ionq.com/company",
         "https://www.qcware.com/customers"
       ]
@@ -6184,26 +6583,14 @@
       "canonical_actor_key": "maud vinet",
       "helixes": [
         "Industry",
+        "Intermediary",
         "Unknown"
       ],
-      "chosen_helix": "Industry",
+      "chosen_helix": "Intermediary",
       "source_documents": [
+        "France23.pdf",
         "https://q2b.qcware.com/conference/2025-silicon-valley",
         "https://thequantuminsider.com/2024/03/27/quobly-partners-with-nanoacademic-technologies-inc-to-enhance-silicon-spin-qubits-for-quantum-computing"
-      ]
-    },
-    {
-      "entity": "Max Planck",
-      "canonical_actor_key": "max planck",
-      "helixes": [
-        "Academia",
-        "Unknown"
-      ],
-      "chosen_helix": "Academia",
-      "source_documents": [
-        "Europe25.pdf",
-        "Luis_Germany18.pdf",
-        "https://www.bluequbit.io/quantum-mechanical-model"
       ]
     },
     {
@@ -6230,22 +6617,39 @@
       ]
     },
     {
-      "entity": "Member States",
-      "canonical_actor_key": "member states",
+      "entity": "McKinsey & Company",
+      "canonical_actor_key": "mckinsey company",
       "helixes": [
-        "Government",
+        "Industry",
+        "Intermediary"
+      ],
+      "chosen_helix": "Industry",
+      "source_documents": [
+        "Europe23.pdf",
+        "Europe25.pdf",
+        "Luis_Germany23.pdf",
+        "Luis_Ireland23.pdf",
+        "Luis_UK23.pdf"
+      ]
+    },
+    {
+      "entity": "Mehdi Namazi",
+      "canonical_actor_key": "mehdi namazi",
+      "helixes": [
+        "Intermediary",
         "Unknown"
       ],
-      "chosen_helix": "Government",
+      "chosen_helix": "Intermediary",
       "source_documents": [
-        "Europe25.pdf",
-        "UNESCO26.pdf"
+        "https://www.insidequantumtechnology.com/news-archive/mehdi-namazi-co-founder-and-chief-science-officer-qunnect-inc-will-speak-at-iqt-canada-2023",
+        "https://www.qunnect.inc/posts/2025-11-25"
       ]
     },
     {
       "entity": "Michael Biercuk",
       "canonical_actor_key": "michael biercuk",
       "helixes": [
+        "Industry",
         "Intermediary",
         "Unknown"
       ],
@@ -6253,7 +6657,22 @@
       "source_documents": [
         "https://q2b.qcware.com/conference/2025-silicon-valley",
         "https://thequantuminsider.com/2020/05/16/australias-national-science-agency-csiro-launches-quantum-technology-roadmap",
-        "https://thequantuminsider.com/2023/08/14/superconductivity-advancement-requires-confirmation-says-industry-expert-michael-biercuk"
+        "https://thequantuminsider.com/2023/08/14/superconductivity-advancement-requires-confirmation-says-industry-expert-michael-biercuk",
+        "https://www.insidequantumtechnology.com/news-archive/null",
+        "https://www.insidequantumtechnology.com/news-archive/qaicoffee"
+      ]
+    },
+    {
+      "entity": "Michel Devoret",
+      "canonical_actor_key": "michel devoret",
+      "helixes": [
+        "Academia",
+        "Unknown"
+      ],
+      "chosen_helix": "Academia",
+      "source_documents": [
+        "France23.pdf",
+        "https://quantumcircuits.com/company"
       ]
     },
     {
@@ -6296,6 +6715,7 @@
       ],
       "chosen_helix": "Industry",
       "source_documents": [
+        "Europe23.pdf",
         "India25.pdf",
         "Luis_Ireland23.pdf",
         "Luis_Netherlands19.pdf",
@@ -6347,6 +6767,7 @@
         "https://www.bluequbit.io/blog/quantum-computing-applications",
         "https://www.bluequbit.io/blog/quantum-computing-companies",
         "https://www.classiq.io/industries-collection/logistics",
+        "https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence",
         "https://www.intel.com/content/www/us/en/products/details/servers.html",
         "https://www.ionq.com/quantum-cloud",
         "https://www.microsoft.com/de-de/microsoft-365/onenote/digital-note-taking-app",
@@ -7386,6 +7807,8 @@
       ],
       "chosen_helix": "Industry",
       "source_documents": [
+        "Europe23.pdf",
+        "France23.pdf",
         "https://multiversecomputing.com/resources/multiverse-computing-launches-compactifai-api-on-aws",
         "https://thequantuminsider.com/2020/03/14/the-quantum-weekly-why-isnt-venture-capital-hunting-quantum-unicorns",
         "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
@@ -7398,6 +7821,19 @@
         "https://thequantuminsider.com/2024/02/06/multiverse-computing-and-single-quantum-launch-materials-science-research-contract-with-german-aerospace-center",
         "https://thequantuminsider.com/2024/03/05/multiverse-computing-raises-oversubscribed-e25-million-series-a-investment-round-to-advance-quantum-and-quantum-inspired-computing-software",
         "https://thequantuminsider.com/2024/03/28/researchers-develop-quantum-inspired-algorithm-that-improves-cyber-attack-detection-and-opens-ais-black-box"
+      ]
+    },
+    {
+      "entity": "NASA's Quantum Artificial Intelligence Laboratory",
+      "canonical_actor_key": "nasa s quantum artificial intelligence laboratory",
+      "helixes": [
+        "Academia",
+        "Government"
+      ],
+      "chosen_helix": "Academia",
+      "source_documents": [
+        "https://www.insidequantumtechnology.com/news-archive/ford-motor-early-game-quantum-computing",
+        "https://www.quixquantum.com/news/quix-quantum-demonstrates-below-threshold-error-mitigation-in-photonic-quantum-computing-for-first-time"
       ]
     },
     {
@@ -7414,6 +7850,19 @@
       ]
     },
     {
+      "entity": "National Advisory Forum for Quantum Technologies",
+      "canonical_actor_key": "national advisory forum for quantum technologies",
+      "helixes": [
+        "Government",
+        "Intermediary"
+      ],
+      "chosen_helix": "Government",
+      "source_documents": [
+        "Europe23.pdf",
+        "Luis_Ireland23.pdf"
+      ]
+    },
+    {
       "entity": "National Cancer Institute",
       "canonical_actor_key": "national cancer institute",
       "helixes": [
@@ -7427,6 +7876,67 @@
       ]
     },
     {
+      "entity": "National Institute for Quantum Science and Technology (QST)",
+      "canonical_actor_key": "national institute for quantum science and technology",
+      "helixes": [
+        "Academia",
+        "Government"
+      ],
+      "chosen_helix": "Government",
+      "source_documents": [
+        "Luis_Japan23.pdf",
+        "Luis_Japan24.pdf"
+      ]
+    },
+    {
+      "entity": "National Institute of Information and Communications Technology (NICT)",
+      "canonical_actor_key": "national institute of information and communications technology",
+      "helixes": [
+        "Academia",
+        "Government"
+      ],
+      "chosen_helix": "Government",
+      "source_documents": [
+        "Luis_Japan23.pdf",
+        "Luis_Japan24.pdf",
+        "japan25.pdf"
+      ]
+    },
+    {
+      "entity": "National Institute of Standards and Technology",
+      "canonical_actor_key": "national institute of standards and technology",
+      "helixes": [
+        "Academia",
+        "Government"
+      ],
+      "chosen_helix": "Government",
+      "source_documents": [
+        "France23.pdf",
+        "Luis_Germany18.pdf",
+        "Luis_Germany23.pdf",
+        "Luis_Japan24.pdf",
+        "Luis_Spain25.pdf",
+        "Luis_UK23.pdf",
+        "Luis_USA18.pdf",
+        "Luis_USA22.pdf",
+        "OECD25.pdf",
+        "SouthAfrica21.pdf",
+        "USA24.pdf",
+        "USA26.pdf",
+        "china25.pdf",
+        "https://kets-quantum.com/cutting-through-the-hype-post-quantum-cryptography-vs-quantum-key-distribution",
+        "https://pqshield.com/products",
+        "https://thequantuminsider.com/2023/08/14/google-advances-quantum-resistant-cryptography-efforts-in-chrome-browser",
+        "https://thequantuminsider.com/2024/03/13/quantum-cybersecurity-explained-comprehensive-guide",
+        "https://www.bluequbit.io/blog/quantum-advantage-inside-peaked-circuits",
+        "https://www.cryptoquantique.com/industry-4-0",
+        "https://www.evolutionq.com/services/quantum-risk-assessment",
+        "https://www.insidequantumtechnology.com/news-archive/iqt-research-report-pegs-revenues-from-quantum-sensors-at-almost-us-800-million-by-2028",
+        "https://www.qnulabs.com/quantum-security-platform/qverse-quantum-safe-messaging-collaboration-platform",
+        "https://www.quintessencelabs.com/products"
+      ]
+    },
+    {
       "entity": "National Quantum Computing Centre (NQCC)",
       "canonical_actor_key": "national quantum computing centre",
       "helixes": [
@@ -7435,6 +7945,7 @@
       ],
       "chosen_helix": "Government",
       "source_documents": [
+        "Europe23.pdf",
         "GlobalQuantumStrategies26.pdf",
         "Luis_UK23.pdf",
         "OECD25.pdf",
@@ -7493,7 +8004,7 @@
       "chosen_helix": "Academia",
       "source_documents": [
         "Canada25.pdf",
-        "Luis_Canada22.pdf",
+        "Europe23.pdf",
         "Luis_Italy25.pdf",
         "NATO23.pdf",
         "https://nordquantique.com/articles/budget-2025-building-canadas-quantum-future"
@@ -7511,7 +8022,6 @@
         "Austria24.pdf",
         "Luis_Korea23.pdf",
         "OECD25.pdf",
-        "Singapore25.pdf",
         "SouthAfrica21.pdf",
         "https://aws.amazon.com/braket/quantum-computers",
         "https://parityqc.com/parityos",
@@ -7520,7 +8030,8 @@
         "https://thequantuminsider.com/2021/05/07/5-singapore-based-quantum-startups-doing-the-island-city-state-proud",
         "https://thequantuminsider.com/2024/02/12/research-team-takes-a-fundamental-step-toward-a-functioning-quantum-internet",
         "https://www.ionq.com",
-        "https://www.quintessencelabs.com/news"
+        "https://www.quintessencelabs.com/news",
+        "singapore25.pdf"
       ]
     },
     {
@@ -7545,6 +8056,8 @@
       ],
       "chosen_helix": "Government",
       "source_documents": [
+        "Europe23.pdf",
+        "France23.pdf",
         "India25.pdf",
         "Luis_Czechia25.pdf",
         "Luis_Netherlands19.pdf",
@@ -7582,6 +8095,23 @@
         "https://thequantuminsider.com/2020/07/28/quandela-announces-first-investment-round-backed-by-quantonation-and-bpifrance",
         "https://thequantuminsider.com/2024/03/14/superposition-guy-podcast-niccolo-somaschi-ceo-quandela",
         "https://www.quandela.com/resources/publications"
+      ]
+    },
+    {
+      "entity": "Niels Bohr",
+      "canonical_actor_key": "niels bohr",
+      "helixes": [
+        "Academia",
+        "Unknown"
+      ],
+      "chosen_helix": "Academia",
+      "source_documents": [
+        "Europe23.pdf",
+        "Europe25.pdf",
+        "France23.pdf",
+        "Luis_Denmark23.pdf",
+        "https://thequantuminsider.com/2020/02/23/unifying-collapse-and-no-collapse-approaches-to-quantum-physics",
+        "https://www.bluequbit.io/quantum-mechanical-model"
       ]
     },
     {
@@ -7640,16 +8170,45 @@
       ]
     },
     {
-      "entity": "Office",
+      "entity": "Norway",
+      "canonical_actor_key": "norway",
+      "helixes": [
+        "Industry",
+        "Unknown"
+      ],
+      "chosen_helix": "Government",
+      "source_documents": [
+        "Europe23.pdf",
+        "Nordic23.pdf",
+        "https://thequantuminsider.com/2023/09/13/quantum-computing-in-scandinavia"
+      ]
+    },
+    {
+      "entity": "the office",
       "canonical_actor_key": "office",
       "helixes": [
         "Government",
         "Industry"
       ],
-      "chosen_helix": "Industry",
+      "chosen_helix": "Government",
       "source_documents": [
         "Luis_Slovenia25.pdf",
+        "TexasBill25.pdf",
         "https://go.microsoft.com/fwlink"
+      ]
+    },
+    {
+      "entity": "Olivier Ezratty",
+      "canonical_actor_key": "olivier ezratty",
+      "helixes": [
+        "Academia",
+        "Unknown"
+      ],
+      "chosen_helix": "Academia",
+      "source_documents": [
+        "France23.pdf",
+        "https://q2b.qcware.com/conference/2025-silicon-valley",
+        "https://thequantuminsider.com/2020/05/05/books-on-quantum-computing"
       ]
     },
     {
@@ -7729,6 +8288,7 @@
       ],
       "chosen_helix": "Industry",
       "source_documents": [
+        "Europe23.pdf",
         "France23.pdf",
         "https://aws.amazon.com/braket",
         "https://aws.amazon.com/braket/customers",
@@ -7759,6 +8319,7 @@
         "https://thequantuminsider.com/2024/04/09/superposition-guys-podcast-enrique-solano-daniel-volz-kipu-quantum",
         "https://thequantuminsider.com/2024/04/12/psiquantum-mitsubishi-partner-to-use-quantum-computers-to-design-energy-efficient-materials",
         "https://www.bluequbit.io/blog/quantum-annealing",
+        "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-november-1-nato-hosted-quantum-resistant-encryption-exercise-in-5g-drill-at-site-in-latvia-pasqal-to-support-creation-of-research-chair-in-quantum-computing-at",
         "https://www.pasqal.com/quantum-advantage",
         "https://www.qruise.com/company/research-projects",
         "https://www.welinq.fr/blog/welinq-and-pasqal-partnership"
@@ -7782,11 +8343,13 @@
       "canonical_actor_key": "pete shadbolt",
       "helixes": [
         "Industry",
+        "Intermediary",
         "Unknown"
       ],
-      "chosen_helix": "Industry",
+      "chosen_helix": "Intermediary",
       "source_documents": [
         "https://thequantuminsider.com/2021/07/28/leading-experts-urge-applying-the-power-of-quantum-technology-to-sustainability-in-new-documentary-our-sustainable-future",
+        "https://www.insidequantumtechnology.com/news-archive/qaicoffee",
         "https://www.psiquantum.com/news-import/omega"
       ]
     },
@@ -7836,7 +8399,21 @@
         "https://kets-quantum.com/q-day-is-coming-and-we-are-not-prepared",
         "https://seeqc.com/whitepaper",
         "https://thequantuminsider.com/2020/01/07/quantum-computing-course",
-        "https://thequantuminsider.com/2024/03/13/quantum-cybersecurity-explained-comprehensive-guide"
+        "https://thequantuminsider.com/2024/03/13/quantum-cybersecurity-explained-comprehensive-guide",
+        "https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence"
+      ]
+    },
+    {
+      "entity": "Peter Zoller",
+      "canonical_actor_key": "peter zoller",
+      "helixes": [
+        "Academia",
+        "Industry"
+      ],
+      "chosen_helix": "Academia",
+      "source_documents": [
+        "France23.pdf",
+        "https://www.aqt.eu/press"
       ]
     },
     {
@@ -7857,6 +8434,19 @@
         "https://thequantuminsider.com/2024/04/13/university-of-nottingham-phasecraft-and-quera-awarded-1-million-for-drug-development-research",
         "https://www.ionq.com",
         "https://www.quantinuum.com/news/blog"
+      ]
+    },
+    {
+      "entity": "Philippe Grangier",
+      "canonical_actor_key": "philippe grangier",
+      "helixes": [
+        "Government",
+        "Unknown"
+      ],
+      "chosen_helix": "Government",
+      "source_documents": [
+        "Europe23.pdf",
+        "France23.pdf"
       ]
     },
     {
@@ -7932,6 +8522,21 @@
         "https://thequantuminsider.com/2024/03/28/hot-qubits-cool-logic-diraq-makes-quantum-leap-with-breakthrough-discovery-operating-quantum-computing-processors-at-20x-warmer-temperatures",
         "https://thequantuminsider.com/2024/04/12/psiquantum-mitsubishi-partner-to-use-quantum-computers-to-design-energy-efficient-materials",
         "https://thequantuminsider.com/2024/04/12/terra-quantum-partners-with-nvidia-on-hybrid-quantum-computing-project"
+      ]
+    },
+    {
+      "entity": "Portugal",
+      "canonical_actor_key": "portugal",
+      "helixes": [
+        "Industry",
+        "Unknown"
+      ],
+      "chosen_helix": "Government",
+      "source_documents": [
+        "Europe23.pdf",
+        "FrancoGerman25.pdf",
+        "Portugal25.pdf",
+        "https://thequantuminsider.com/2024/01/03/how-can-smes-prepare-for-the-quantum-computing-era"
       ]
     },
     {
@@ -8336,6 +8941,21 @@
       ]
     },
     {
+      "entity": "Quantum Dragon",
+      "canonical_actor_key": "quantum dragon",
+      "helixes": [
+        "Civil Society",
+        "Industry",
+        "Unknown"
+      ],
+      "chosen_helix": "Civil Society",
+      "source_documents": [
+        "https://www.insidequantumtechnology.com/news-archive/null",
+        "https://www.insidequantumtechnology.com/news-archive/qaicoffee",
+        "https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence"
+      ]
+    },
+    {
       "entity": "Quantum Economic Development Consortium (QED-C)",
       "canonical_actor_key": "quantum economic development consortium",
       "helixes": [
@@ -8345,11 +8965,11 @@
       ],
       "chosen_helix": "Intermediary",
       "source_documents": [
-        "China25.pdf",
         "Luis_Japan23.pdf",
         "Luis_USA22.pdf",
         "USA24.pdf",
         "USA26.pdf",
+        "china25.pdf",
         "https://infleqtion.com",
         "https://kiutra.com/characterization-white-paper",
         "https://q2b.qcware.com/conference/2025-silicon-valley",
@@ -9462,11 +10082,25 @@
       ],
       "chosen_helix": "Intermediary",
       "source_documents": [
+        "Europe25.pdf",
         "https://sparrowquantum.com",
         "https://thequantuminsider.com/2024/02/28/qia-officially-launches-qia-technology-forum-at-the-mobile-world-congress-2024",
         "https://thequantuminsider.com/2024/02/29/french-national-quantum-update-february-2024",
         "https://www.aqt.eu/press",
         "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe"
+      ]
+    },
+    {
+      "entity": "Quantum Resistant Ledger",
+      "canonical_actor_key": "quantum resistant ledger",
+      "helixes": [
+        "Academia",
+        "Industry"
+      ],
+      "chosen_helix": "Academia",
+      "source_documents": [
+        "https://thequantuminsider.com/2020/12/28/quantum-computing-now-podcast-episode-26-mike-strike-and-the-quantum-resistant-ledger",
+        "https://www.insidequantumtechnology.com/news-archive/qaicoffee"
       ]
     },
     {
@@ -9597,6 +10231,8 @@
         "https://thequantuminsider.com/2024/04/09/superposition-guys-podcast-enrique-solano-daniel-volz-kipu-quantum",
         "https://thequantuminsider.com/2024/04/12/guest-post-errare-quantum-est-but-we-are-learning-to-grapple-with-it",
         "https://www.bluequbit.io/blog/quantum-computing-hardware",
+        "https://www.insidequantumtechnology.com/news-archive/qaicoffee",
+        "https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence",
         "https://www.quera.com/quantum-error-correction"
       ]
     },
@@ -9616,6 +10252,7 @@
         "https://thequantuminsider.com/2023/09/20/nyu-qunnect-successfully-test-16-kilometer-quantum-networking-link",
         "https://thequantuminsider.com/2023/12/20/qubitekk-powered-epb-quantum-network-adds-qunnect-as-first-customer-for-quantum-collaboration",
         "https://thequantuminsider.com/2024/02/12/research-team-takes-a-fundamental-step-toward-a-functioning-quantum-internet",
+        "https://www.insidequantumtechnology.com/news-archive/mehdi-namazi-co-founder-and-chief-science-officer-qunnect-inc-will-speak-at-iqt-canada-2023",
         "https://www.qunnect.inc/carina",
         "https://www.qunnect.inc/press-releases/2025-09-24",
         "https://www.singlequantum.com/library"
@@ -9632,6 +10269,7 @@
       "source_documents": [
         "OECD25.pdf",
         "UNESCO26.pdf",
+        "WEF25.pdf",
         "https://thequantuminsider.com/2020/06/12/female-founded-quantum-computing-startup-aims-for-ai-acceleration",
         "https://thequantuminsider.com/2020/08/03/craft-prospect-will-lead-a-consortium-to-explore-cubesat-augmented-quantum-key-distribution-services",
         "https://thequantuminsider.com/2020/08/13/the-quantum-daily-partners-with-qureca-to-create-global-opportunities-in-quantum-technologies",
@@ -11769,14 +12407,30 @@
       ]
     },
     {
+      "entity": "Royal Swedish Academy of Sciences",
+      "canonical_actor_key": "royal swedish academy of sciences",
+      "helixes": [
+        "Civil Society",
+        "Government"
+      ],
+      "chosen_helix": "Government",
+      "source_documents": [
+        "France23.pdf",
+        "https://thequantuminsider.com/2023/10/04/nobel-prize-in-physics-goes-to-attosecond-light-pulse-pioneers"
+      ]
+    },
+    {
       "entity": "Sabrina Maniscalco",
       "canonical_actor_key": "sabrina maniscalco",
       "helixes": [
+        "Academia",
         "Intermediary",
         "Unknown"
       ],
       "chosen_helix": "Intermediary",
       "source_documents": [
+        "Europe23.pdf",
+        "Nordic23.pdf",
         "https://q2b.qcware.com/conference/2025-tokyo",
         "https://quantumcircuits.com/resources/algorithmiq-transforms-drug-discovery",
         "https://thequantuminsider.com/2023/09/13/quantum-computing-in-scandinavia"
@@ -11879,6 +12533,19 @@
       ]
     },
     {
+      "entity": "Sandra K. Helsel, Ph.D.",
+      "canonical_actor_key": "sandra k helsel ph d",
+      "helixes": [
+        "Academia",
+        "Unknown"
+      ],
+      "chosen_helix": "Academia",
+      "source_documents": [
+        "https://www.insidequantumtechnology.com/news-archive/mehdi-namazi-co-founder-and-chief-science-officer-qunnect-inc-will-speak-at-iqt-canada-2023",
+        "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-november-1-nato-hosted-quantum-resistant-encryption-exercise-in-5g-drill-at-site-in-latvia-pasqal-to-support-creation-of-research-chair-in-quantum-computing-at"
+      ]
+    },
+    {
       "entity": "SCALAR",
       "canonical_actor_key": "scalar",
       "helixes": [
@@ -11890,6 +12557,20 @@
         "https://thequantuminsider.com/2019/07/30/quantum-basic",
         "https://thequantuminsider.com/2019/12/02/amazon-is-primed-for-quantum-computing",
         "https://thequantuminsider.com/2019/12/11/goldman-sachs-partners-with-startup-to-explore-quantum-fintech"
+      ]
+    },
+    {
+      "entity": "Schrödinger",
+      "canonical_actor_key": "schr dinger",
+      "helixes": [
+        "Government",
+        "Unknown"
+      ],
+      "chosen_helix": "Government",
+      "source_documents": [
+        "France23.pdf",
+        "https://universalquantum.com",
+        "https://www.bluequbit.io/blog/law-of-superposition"
       ]
     },
     {
@@ -12058,10 +12739,11 @@
       ],
       "chosen_helix": "Government",
       "source_documents": [
+        "Europe25.pdf",
         "SaudiArabia19.pdf",
-        "Singapore25.pdf",
         "https://thequantuminsider.com/2020/07/24/cqt-singapore-conduit-for-quantum-information-sciences",
-        "https://thequantuminsider.com/2021/05/07/5-singapore-based-quantum-startups-doing-the-island-city-state-proud"
+        "https://thequantuminsider.com/2021/05/07/5-singapore-based-quantum-startups-doing-the-island-city-state-proud",
+        "singapore25.pdf"
       ]
     },
     {
@@ -12069,10 +12751,12 @@
       "canonical_actor_key": "slovenia",
       "helixes": [
         "Civil Society",
+        "Industry",
         "Unknown"
       ],
       "chosen_helix": "Government",
       "source_documents": [
+        "Europe23.pdf",
         "Luis_Slovenia25.pdf",
         "https://quantumbrilliance.com/contact-us/product-inquiry"
       ]
@@ -12105,6 +12789,7 @@
       ],
       "chosen_helix": "Government",
       "source_documents": [
+        "Europe25.pdf",
         "India25.pdf",
         "https://iqm.tech/company/about-iqm",
         "https://thequantuminsider.com/2023/11/22/south-korea-japan-leaders-call-for-collaboration-on-quantum-other-deep-tech-initiatives",
@@ -12120,11 +12805,14 @@
       "entity": "Spain",
       "canonical_actor_key": "spain",
       "helixes": [
+        "Government",
         "Industry",
         "Unknown"
       ],
       "chosen_helix": "Government",
       "source_documents": [
+        "Europe23.pdf",
+        "FrancoGerman25.pdf",
         "Luis_Spain25.pdf",
         "https://quantummotion.com/quantum-motion-expands-global-presence-by-opening-european-offices-in-spain",
         "https://thequantuminsider.com/2019/09/05/spanish-banks-quantum-fintech-leap",
@@ -12150,19 +12838,6 @@
       ]
     },
     {
-      "entity": "A*STAR",
-      "canonical_actor_key": "star",
-      "helixes": [
-        "Academia",
-        "Civil Society"
-      ],
-      "chosen_helix": "Academia",
-      "source_documents": [
-        "Singapore25.pdf",
-        "https://thequantuminsider.com/2019/10/14/the-quantum-daily-weekly-digest-vol-1-quantum-world"
-      ]
-    },
-    {
       "entity": "Steve Brierley",
       "canonical_actor_key": "steve brierley",
       "helixes": [
@@ -12174,6 +12849,32 @@
         "https://thequantuminsider.com/2020/09/01/riverlanes-new-operating-system-may-mark-a-key-stage-in-commercial-development-of-quantum-computers",
         "https://thequantuminsider.com/2023/11/22/autumn-quantum-uks-autumn-statement-presses-for-qc-capable-of-1-trillion-operations-by-2035",
         "https://www.riverlane.com/about-us"
+      ]
+    },
+    {
+      "entity": "Steve Yalovitser",
+      "canonical_actor_key": "steve yalovitser",
+      "helixes": [
+        "Academia",
+        "Unknown"
+      ],
+      "chosen_helix": "Academia",
+      "source_documents": [
+        "https://www.insidequantumtechnology.com/news-archive/qaicoffee",
+        "https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence"
+      ]
+    },
+    {
+      "entity": "Subodh Kulkarni",
+      "canonical_actor_key": "subodh kulkarni",
+      "helixes": [
+        "Industry",
+        "Unknown"
+      ],
+      "chosen_helix": "Industry",
+      "source_documents": [
+        "https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence",
+        "https://www.rigetti.com/rigetti-computing-news/p2"
       ]
     },
     {
@@ -12190,14 +12891,17 @@
       ]
     },
     {
-      "entity": "Sweden (Sverige)",
+      "entity": "Sweden",
       "canonical_actor_key": "sweden",
       "helixes": [
+        "Government",
         "Industry",
         "Unknown"
       ],
-      "chosen_helix": "Industry",
+      "chosen_helix": "Government",
       "source_documents": [
+        "Europe23.pdf",
+        "Nordic23.pdf",
         "https://thequantuminsider.com/2024/01/10/vinnova-finances-a-swedish-platform-for-quantum-technology",
         "https://thequantuminsider.com/2024/01/30/swedish-company-conscience-ab-launch-first-generation-quantum-device",
         "https://www.scalinq.com/career/technical-purchaser"
@@ -12213,6 +12917,7 @@
       ],
       "chosen_helix": "Government",
       "source_documents": [
+        "Europe23.pdf",
         "GlobalQuantumStrategies26.pdf",
         "Luis_Netherlands19.pdf",
         "Switzerland26.pdf",
@@ -12235,6 +12940,19 @@
       "source_documents": [
         "Luis_Australia23.pdf",
         "https://thequantuminsider.com/2023/12/18/speakers-line-up-for-quantum-australia-2024"
+      ]
+    },
+    {
+      "entity": "Türkiye",
+      "canonical_actor_key": "t rkiye",
+      "helixes": [
+        "Industry",
+        "Unknown"
+      ],
+      "chosen_helix": "Industry",
+      "source_documents": [
+        "Europe23.pdf",
+        "Turkey.pdf"
       ]
     },
     {
@@ -12275,7 +12993,8 @@
         "https://eeroq.com/company-news/2",
         "https://thequantuminsider.com/2020/03/09/quantum-winter-is-the-red-hot-quantum-startup-space-about-to-turn-ice-cold",
         "https://thequantuminsider.com/2020/05/11/runa-capital-sees-quantum-computing-focus-in-its-latest-fund",
-        "https://www.bqpsim.com/press"
+        "https://www.bqpsim.com/press",
+        "https://www.insidequantumtechnology.com/news-archive/deutsche-telekom-investing-korean-qkd-technology"
       ]
     },
     {
@@ -12291,6 +13010,19 @@
         "http://www.quantware.com",
         "https://thequantuminsider.com/2024/02/06/quantum-innovation-summit-2024-pioneering-quantum-technology-in-the-mena-region-and-beyond",
         "https://www.quantum-machines.co/solutions/quantum-for-hpc"
+      ]
+    },
+    {
+      "entity": "Temasek",
+      "canonical_actor_key": "temasek",
+      "helixes": [
+        "Intermediary",
+        "Unknown"
+      ],
+      "chosen_helix": "Intermediary",
+      "source_documents": [
+        "France23.pdf",
+        "https://www.psiquantum.com/about"
       ]
     },
     {
@@ -12412,10 +13144,12 @@
       "canonical_actor_key": "tommaso calarco",
       "helixes": [
         "Academia",
-        "Intermediary"
+        "Intermediary",
+        "Unknown"
       ],
       "chosen_helix": "Intermediary",
       "source_documents": [
+        "Europe23.pdf",
         "Luis_Italy25.pdf",
         "https://thequantuminsider.com/2019/07/31/europes-quantum-computing-fight"
       ]
@@ -12432,6 +13166,19 @@
         "https://q2b.qcware.com/conference/2025-silicon-valley",
         "https://thequantuminsider.com/2020/04/29/how-10-asian-companies-are-forging-the-the-quantum-computing-industry",
         "https://thequantuminsider.com/2020/09/07/tqd-exclusive-entropica-labs-ceo-says-quantum-teams-must-think-differently-engage-with-customers-honestly"
+      ]
+    },
+    {
+      "entity": "Ton Van't Noordende",
+      "canonical_actor_key": "ton van t noordende",
+      "helixes": [
+        "Academia",
+        "Government"
+      ],
+      "chosen_helix": "Academia",
+      "source_documents": [
+        "https://q2b.qcware.com/conference/2025-silicon-valley",
+        "https://www.insidequantumtechnology.com/news-archive/qaicoffee"
       ]
     },
     {
@@ -12480,7 +13227,7 @@
       ]
     },
     {
-      "entity": "United Kingdom",
+      "entity": "United Kingdom (UK Research and Innovation)",
       "canonical_actor_key": "united kingdom",
       "helixes": [
         "Academia",
@@ -12491,6 +13238,8 @@
       ],
       "chosen_helix": "Government",
       "source_documents": [
+        "Europe23.pdf",
+        "Europe25.pdf",
         "India25.pdf",
         "Luis_Australia23.pdf",
         "Luis_Germany18.pdf",
@@ -12500,9 +13249,14 @@
         "OECD25.pdf",
         "SouthAfrica21.pdf",
         "Switzerland26.pdf",
+        "UK24.pdf",
         "WEF25.pdf",
         "https://anyonsys.com/en/careers/jobs",
+        "https://kets-quantum.com/kets-response-to-the-ncsc-quantum-key-distribution-whitepaper",
+        "https://oqc.tech/company/series-c-fundraise",
+        "https://orcacomputing.com/careers",
         "https://orcacomputing.com/turning-the-uks-quantum-leadership-into-real-world-advantage",
+        "https://quantummotion.com/quiche-project-uk-germany-collaboration-bringing-chemistry-software-into-the-quantum-computing-era",
         "https://thequantuminsider.com/2019/07/28/quantum-industry-intelligence",
         "https://thequantuminsider.com/2019/07/30/quantum-basic",
         "https://thequantuminsider.com/2019/07/30/quantum-computings-hybrid-solution",
@@ -13254,6 +14008,7 @@
         "https://thequantuminsider.com/2024/02/13/white-house-releases-updated-list-of-critical-and-emerging-technologies",
         "https://thequantuminsider.com/2024/02/14/five-reasons-to-love-quantum-technology-on-valentines-day",
         "https://thequantuminsider.com/2024/02/14/pasqal-announces-new-chairman-deputy-ceo-and-creates-new-divisions-in-response-to-rapid-growth",
+        "https://thequantuminsider.com/2024/02/14/uk-testing-whether-quantum-can-be-the-engine-for-more-efficient-safer-rail-service",
         "https://thequantuminsider.com/2024/02/15/boost-vcs-founder-start-program-aims-to-inspire-would-be-deep-tech-entrepreneurs",
         "https://thequantuminsider.com/2024/02/15/deciphering-quantum-enigmas-the-role-of-nonlocal-boxes-in-defining-the-boundaries-of-physical-feasibility",
         "https://thequantuminsider.com/2024/02/15/guest-post-the-unexaggerated-magic-of-quantum-part-ii",
@@ -13437,6 +14192,8 @@
         "https://thequantuminsider.com/2024/04/13/us-dod-and-small-business-administration-initiative-pairs-private-capital-with-loans-to-boost-critical-tech-investment",
         "https://universalquantum.com/de/hier-arbeiten",
         "https://www.psiquantum.com/about",
+        "https://www.psiquantum.com/news-import/category/Company",
+        "https://www.riverlane.com/newsroom",
         "https://www.spinquanta.com/quantum-computing-solutions/artificial-intelligence",
         "https://www.turing.com/policy"
       ]
@@ -13452,9 +14209,11 @@
       ],
       "chosen_helix": "Government",
       "source_documents": [
+        "Europe23.pdf",
+        "Europe25.pdf",
+        "France23.pdf",
         "GlobalQuantumStrategies26.pdf",
         "India25.pdf",
-        "Japan25.pdf",
         "Luis_Australia23.pdf",
         "Luis_Denmark23.pdf",
         "Luis_France21.pdf",
@@ -13466,6 +14225,7 @@
         "Luis_UK23.pdf",
         "Luis_USA18.pdf",
         "Luis_USA22.pdf",
+        "Nordic23.pdf",
         "SaudiArabia19.pdf",
         "SouthAfrica21.pdf",
         "Turkey.pdf",
@@ -14411,13 +15171,16 @@
         "https://www.cryptoquantique.com/industry-4-0",
         "https://www.diraq.com/contact",
         "https://www.dwavequantum.com/company/contact",
+        "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-july-13-qusecure-backs-nvidias-cupqc-initiative-to-advance-post-quantum-cryptography-ignoring-quantum-threats-in-central-bank-digital-currency-design-is-reckles",
+        "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-july-3-elevate-quantum-biden-administration-provides-504-million-to-support-12-technology-hubs-nationwide-sk-telecom",
         "https://www.intel.com/content/www/us/en/jobs/overlay-accordion-video-1-2-close",
         "https://www.psiquantum.com/news-import/us-department-of-commerce",
         "https://www.quantum-machines.co/products/qualibrate",
         "https://www.quera.com/national-programs",
         "https://www.quintessencelabs.com/contact",
         "https://www.rigetti.com/applicant-privacy-policy-non-us",
-        "https://www.spinquanta.com/quantum-computing-solutions/education"
+        "https://www.spinquanta.com/quantum-computing-solutions/education",
+        "japan25.pdf"
       ]
     },
     {
@@ -14602,7 +15365,22 @@
         "https://thequantuminsider.com/2021/10/29/itan-barmes-quantum-lead-at-deloitte-nederland-the-qubit-guys-podcast-episode-6",
         "https://thequantuminsider.com/2024/03/14/superposition-guy-podcast-niccolo-somaschi-ceo-quandela",
         "https://thequantuminsider.com/2024/04/09/superposition-guys-podcast-enrique-solano-daniel-volz-kipu-quantum",
+        "https://www.insidequantumtechnology.com/news-archive/the-next-frontier-of-intelligence",
         "https://www.quera.com/about"
+      ]
+    },
+    {
+      "entity": "Zaid Saeed",
+      "canonical_actor_key": "zaid saeed",
+      "helixes": [
+        "Government",
+        "Unknown"
+      ],
+      "chosen_helix": "Government",
+      "source_documents": [
+        "https://thequantuminsider.com/2024/03/06/scalinq-launches-large-scale-packaging-solution-that-can-control-quantum-devices-with-hundreds-of-qubits",
+        "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-november-1-nato-hosted-quantum-resistant-encryption-exercise-in-5g-drill-at-site-in-latvia-pasqal-to-support-creation-of-research-chair-in-quantum-computing-at",
+        "https://www.scalinq.com/news/scalinq-redefines-the-quantum-computing-landscape-by-launching-the-biggest-commercially-available-qubit-device-packaging-solution"
       ]
     },
     {
@@ -14627,7 +15405,8 @@
         "https://thequantuminsider.com/2024/02/09/d-wave-and-zapata-ai-announce-strategic-technical-and-commercial-collaboration-to-advance-quantum-enabled-machine-learning",
         "https://thequantuminsider.com/2024/02/20/quantum-enhanced-generative-ai-generates-viable-cancer-drug-candidates",
         "https://thequantuminsider.com/2024/03/30/zapata-ai-to-begin-trading-april-1",
-        "https://thequantuminsider.com/2024/04/02/zapata-ai-stock-faces-steep-decline-on-first-day-of-trading-could-chill-future-spac-deals-in-quantum"
+        "https://thequantuminsider.com/2024/04/02/zapata-ai-stock-faces-steep-decline-on-first-day-of-trading-could-chill-future-spac-deals-in-quantum",
+        "https://www.insidequantumtechnology.com/news-archive/zapata-atos-announce-global-partnership-for-end-to-end-quantum-computing-solution"
       ]
     }
   ],
@@ -14647,13 +15426,6 @@
       "reason": "country_or_region"
     },
     {
-      "entity": "Austria",
-      "canonical_actor_key": "austria",
-      "original_helix": "Unknown",
-      "overridden_to": "Government",
-      "reason": "country_or_region"
-    },
-    {
       "entity": "Bangladesh",
       "canonical_actor_key": "bangladesh",
       "original_helix": "Unknown",
@@ -14664,6 +15436,13 @@
       "entity": "Bavaria",
       "canonical_actor_key": "bavaria",
       "original_helix": "Unknown",
+      "overridden_to": "Government",
+      "reason": "country_or_region"
+    },
+    {
+      "entity": "Belgium",
+      "canonical_actor_key": "belgium",
+      "original_helix": "Industry",
       "overridden_to": "Government",
       "reason": "country_or_region"
     },
@@ -14710,6 +15489,20 @@
       "reason": "country_or_region"
     },
     {
+      "entity": "Croatia",
+      "canonical_actor_key": "croatia",
+      "original_helix": "Industry",
+      "overridden_to": "Government",
+      "reason": "country_or_region"
+    },
+    {
+      "entity": "Cyprus",
+      "canonical_actor_key": "cyprus",
+      "original_helix": "Unknown",
+      "overridden_to": "Government",
+      "reason": "country_or_region"
+    },
+    {
       "entity": "Czech Republic",
       "canonical_actor_key": "czech republic",
       "original_helix": "Industry",
@@ -14731,8 +15524,29 @@
       "reason": "country_or_region"
     },
     {
+      "entity": "Estonia",
+      "canonical_actor_key": "estonia",
+      "original_helix": "Unknown",
+      "overridden_to": "Government",
+      "reason": "country_or_region"
+    },
+    {
       "entity": "Finland",
       "canonical_actor_key": "finland",
+      "original_helix": "Industry",
+      "overridden_to": "Government",
+      "reason": "country_or_region"
+    },
+    {
+      "entity": "France",
+      "canonical_actor_key": "france",
+      "original_helix": "Industry",
+      "overridden_to": "Government",
+      "reason": "country_or_region"
+    },
+    {
+      "entity": "Germany",
+      "canonical_actor_key": "germany",
       "original_helix": "Industry",
       "overridden_to": "Government",
       "reason": "country_or_region"
@@ -14748,6 +15562,13 @@
       "entity": "Hungary",
       "canonical_actor_key": "hungary",
       "original_helix": "Unknown",
+      "overridden_to": "Government",
+      "reason": "country_or_region"
+    },
+    {
+      "entity": "Iceland",
+      "canonical_actor_key": "iceland",
+      "original_helix": "Industry",
       "overridden_to": "Government",
       "reason": "country_or_region"
     },
@@ -14822,8 +15643,22 @@
       "reason": "country_or_region"
     },
     {
+      "entity": "Lithuania",
+      "canonical_actor_key": "lithuania",
+      "original_helix": "Industry",
+      "overridden_to": "Government",
+      "reason": "country_or_region"
+    },
+    {
       "entity": "Luxembourg",
       "canonical_actor_key": "luxembourg",
+      "original_helix": "Unknown",
+      "overridden_to": "Government",
+      "reason": "country_or_region"
+    },
+    {
+      "entity": "Malta",
+      "canonical_actor_key": "malta",
       "original_helix": "Unknown",
       "overridden_to": "Government",
       "reason": "country_or_region"
@@ -14845,7 +15680,7 @@
     {
       "entity": "Norway",
       "canonical_actor_key": "norway",
-      "original_helix": "Unknown",
+      "original_helix": "Industry",
       "overridden_to": "Government",
       "reason": "country_or_region"
     },
@@ -14859,7 +15694,7 @@
     {
       "entity": "Portugal",
       "canonical_actor_key": "portugal",
-      "original_helix": "Unknown",
+      "original_helix": "Industry",
       "overridden_to": "Government",
       "reason": "country_or_region"
     },
@@ -14871,8 +15706,29 @@
       "reason": "country_or_region"
     },
     {
+      "entity": "Republic of Korea",
+      "canonical_actor_key": "republic of korea",
+      "original_helix": "Unknown",
+      "overridden_to": "Government",
+      "reason": "country_or_region"
+    },
+    {
+      "entity": "Romania",
+      "canonical_actor_key": "romania",
+      "original_helix": "Unknown",
+      "overridden_to": "Government",
+      "reason": "country_or_region"
+    },
+    {
       "entity": "Russia",
       "canonical_actor_key": "russia",
+      "original_helix": "Unknown",
+      "overridden_to": "Government",
+      "reason": "country_or_region"
+    },
+    {
+      "entity": "Slovakia",
+      "canonical_actor_key": "slovakia",
       "original_helix": "Unknown",
       "overridden_to": "Government",
       "reason": "country_or_region"
@@ -14899,8 +15755,8 @@
       "reason": "country_or_region"
     },
     {
-      "entity": "Switzerland",
-      "canonical_actor_key": "switzerland",
+      "entity": "Sweden",
+      "canonical_actor_key": "sweden",
       "original_helix": "Industry",
       "overridden_to": "Government",
       "reason": "country_or_region"
@@ -14944,13 +15800,6 @@
       "entity": "United Arab Emirates",
       "canonical_actor_key": "united arab emirates",
       "original_helix": "Unknown",
-      "overridden_to": "Government",
-      "reason": "country_or_region"
-    },
-    {
-      "entity": "United Kingdom",
-      "canonical_actor_key": "united kingdom",
-      "original_helix": "Industry",
       "overridden_to": "Government",
       "reason": "country_or_region"
     },

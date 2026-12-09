@@ -23,18 +23,24 @@ Usage:
     python3 site_pipeline_batch.py --only Psiquantum Quandela
     python3 site_pipeline_batch.py --workers 4                     # 4 in parallel
     python3 site_pipeline_batch.py --force                         # redo every company from scratch
+    python3 site_pipeline_batch.py --fix-manifest-dates            # re-derive news_outputs/manifest.json dates, then exit
 """
 import argparse
 import json
 import re
 import subprocess
 import sys
+import threading
 import time
 from pathlib import Path
+
+from pipeline_resume import EXIT_INCOMPLETE, EXIT_FATAL, pending_failures
 
 # Reuse the URL-based slug helper from the single pipeline. Both entry points
 # (single and batch) now produce the same folder for the same URL.
 from site_pipeline import site_stem, DEFAULT_CRAWL_DEPTH, DEFAULT_MAX_PAGES
+# Shared with the merge-time date join so both agree on an article's date.
+from merge_all import news_article_date
 
 
 def is_linkedin_url(url: str) -> bool:
@@ -58,6 +64,23 @@ def extract_date_from_key(key: str) -> str:
     """
     m = _NEWS_KEY_DATE_RE.match(key)
     return m.group(1) if m else ""
+
+
+def redate_manifest(manifest: dict) -> int:
+    """Re-derive every manifest date with news_article_date (in place).
+
+    The key prefix used by extract_date_from_key is a sitemap *modified*
+    date for thequantuminsider.com; the URL's /YYYY/MM/DD/ is the real
+    publication date. Uses the stored title (the original news.json key) as
+    the fallback. Deterministic and idempotent. Returns #entries changed.
+    """
+    changed = 0
+    for url, meta in manifest.items():
+        new = news_article_date(url, meta.get("title") or meta.get("date", ""))
+        if new and new != meta.get("date"):
+            meta["date"] = new
+            changed += 1
+    return changed
 
 
 def main():
@@ -112,7 +135,29 @@ def main():
         "--no-news", dest="news_mode", action="store_false",
         help="Force news mode off (overrides auto-detection).",
     )
+    parser.add_argument(
+        "--allow-incomplete", action="store_true",
+        help="Forwarded to site_pipeline.py: continue to interactions even if "
+             "some actor chunks failed.",
+    )
+    parser.add_argument(
+        "--fix-manifest-dates", action="store_true",
+        help="Only re-derive the dates in news_outputs/manifest.json (URL "
+             "/YYYY/MM/DD/ first, news.json key date as fallback) and exit. "
+             "No crawling, no LLM calls.",
+    )
     args = parser.parse_args()
+
+    if args.fix_manifest_dates:
+        manifest_path = Path(__file__).parent.resolve() / "news_outputs" / "manifest.json"
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        changed = redate_manifest(manifest)
+        manifest_path.write_text(
+            json.dumps(manifest, indent=2, ensure_ascii=False),
+            encoding="utf-8",
+        )
+        print(f"Re-dated {changed} of {len(manifest)} entries in {manifest_path}")
+        return
 
     if args.resume and args.force:
         sys.exit("Error: --resume and --force are mutually exclusive. "
@@ -321,7 +366,10 @@ def main():
         slug = site_stem(website_url)
         out_dir = root / output_root_name / slug
 
-        if (out_dir / "network.html").exists() and not args.force:
+        # A run with failed chunks still writes network.html; it is only
+        # "done" when no failures are recorded in its progress sidecars.
+        if ((out_dir / "network.html").exists() and not pending_failures(out_dir)
+                and not args.force):
             print(f"[{idx}/{total}] {name}: skipping (already done; pass --force to redo)")
             skipped_existing.append(name)
             continue
@@ -333,7 +381,7 @@ def main():
             "slug": slug,
             "url": website_url,
             "out_dir": out_dir,
-            "date": extract_date_from_key(name) if is_news_batch else "",
+            "date": news_article_date(website_url, name) if is_news_batch else "",
         })
 
     # For news batches, write a manifest mapping URL -> {date, title, slug} so
@@ -369,18 +417,28 @@ def main():
             if is_linkedin_url(url):
                 continue
             existing[url] = {
-                "date": extract_date_from_key(name),
+                "date": news_article_date(url, name),
                 "title": name,
                 "slug": site_stem(url),
             }
+        # Entries carried over from an older manifest may hold key-derived
+        # dates; re-derive them so every run leaves the manifest consistent.
+        redate_manifest(existing)
         manifest_path.write_text(
             json.dumps(existing, indent=2, ensure_ascii=False),
             encoding="utf-8",
         )
         print(f"Wrote {manifest_path} ({len(existing)} articles)")
 
+    # Set when a job aborts on a fatal LLM error (quota used up, bad
+    # credentials): every later job would fail the same way, so stop
+    # scheduling new ones.
+    abort_batch = threading.Event()
+
     def run_one(job: dict) -> tuple[str, str | None]:
         """Run site_pipeline.py for one company. Returns (name, error_or_None)."""
+        if abort_batch.is_set():
+            return job["name"], "SKIPPED: batch stopped after a fatal LLM error"
         cmd = [
             sys.executable,
             str(root / "site_pipeline.py"),
@@ -393,10 +451,23 @@ def main():
             cmd.append("--force")
         if is_news_batch:
             cmd.append("--news")
+        if args.allow_incomplete:
+            cmd.append("--allow-incomplete")
         try:
             subprocess.run(cmd, check=True)
             return job["name"], None
         except subprocess.CalledProcessError as e:
+            if e.returncode == EXIT_FATAL:
+                abort_batch.set()
+                return job["name"], (
+                    f"ABORTED: fatal LLM error (quota/auth); "
+                    f"{pending_failures(job['out_dir'])} chunk(s) recorded; batch stopped"
+                )
+            if e.returncode == EXIT_INCOMPLETE:
+                return job["name"], (
+                    f"INCOMPLETE: {pending_failures(job['out_dir'])} failed chunk(s) recorded "
+                    "in the progress sidecars; rerun the batch to retry them"
+                )
             return job["name"], f"site_pipeline exited with code {e.returncode}"
         except Exception as e:
             return job["name"], f"unexpected error: {type(e).__name__}: {e}"
@@ -421,6 +492,9 @@ def main():
                 failed.append((name, err))
                 with failures_log.open("a", encoding="utf-8") as f:
                     f.write(f"{name}\t{job['slug']}\t{job['url']}\t{err}\n")
+                if abort_batch.is_set():
+                    print("\nFatal LLM error (quota/auth): stopping the batch.")
+                    break
     else:
         # Threads, not processes: each task is a subprocess.run() that itself
         # forks a real OS process. Threads here just block waiting on pipes,
@@ -459,6 +533,11 @@ def main():
     print(f"Skipped (LinkedIn in slot): {len(skipped_linkedin_in_website)}")
     print(f"Skipped (no website_link):  {len(skipped_no_website)}")
     print(f"Failed:                     {len(failed)}")
+    n_incomplete = sum(1 for _, r in failed if str(r).startswith("INCOMPLETE"))
+    if n_incomplete:
+        print(f"  of which INCOMPLETE (rerun retries the failed chunks): {n_incomplete}")
+    if abort_batch.is_set():
+        print("Batch stopped early on a fatal LLM error (quota/auth).")
 
     if failed:
         print("\nFailures:")

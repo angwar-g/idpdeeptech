@@ -6,22 +6,26 @@ Uses the same LLM prompt as feed_pdf.py; only the SOURCE block differs
 
 Writes to 1_actor_results.json so the existing clean_actors.py picks it up
 without modification. Saves incrementally after each URL.
+
+Boilerplate (site navigation, footers, related-article lists) is stripped
+before chunking by boilerplate.load_crawl_pages(); interactions_site.py uses
+the same function, so both stages see identical text and chunk indices.
 """
 
 import argparse
 import json
 import re
 import asyncio
+import sys
 import warnings
 from pathlib import Path
 
 from dotenv import load_dotenv
-from llm_client import complete
+from llm_client import complete, LLMFatalError
 from json_repair import repair_json
 
-from pipeline_resume import (
-    load_progress, mark_done, should_skip_page, all_complete_message,
-)
+from boilerplate import load_crawl_pages
+from pipeline_resume import Progress, all_complete_message
 
 load_dotenv()
 
@@ -31,6 +35,10 @@ warnings.filterwarnings("ignore", message="Pydantic serializer warnings:*")
 
 CRAWL_DIR = Path("crawl_output")
 OUTPUT_JSON = Path("1_actor_results.json")
+
+# Explicit output cap (same as feed_pdf.ACTOR_MAX_TOKENS): Cloudflare's default
+# is small enough to truncate the JSON array. anthropic floors this at 16000.
+ACTOR_MAX_TOKENS = 4096
 
 
 def split_oversized_paragraph(paragraph: str, max_chars: int) -> list[str]:
@@ -112,6 +120,32 @@ def clean_json(raw: str) -> str:
         return raw[start:end + 1]
 
     return raw
+
+
+def parse_actor_json(raw: str, where: str, progress: Progress | None = None) -> list:
+    """Parse the model's JSON array; repair it if needed (and say so).
+
+    Same as feed_pdf.parse_actor_json (duplicated so importing this module does
+    not import feed_pdf, which creates pdf_input/ in the cwd on import).
+    Raises ValueError if it cannot be parsed even after repair.
+    """
+    cleaned = clean_json(raw)
+    try:
+        parsed = json.loads(cleaned)
+    except Exception:
+        try:
+            parsed = json.loads(repair_json(cleaned))
+        except Exception as e:
+            raise ValueError(f"unparseable JSON ({len(str(raw))} chars): {str(raw)[:200]!r}") from e
+        if progress is not None:
+            progress.repaired_json += 1
+        print(f"Repaired malformed JSON ({where}; {len(str(raw))} chars, "
+              f"ends with {str(raw)[-60:]!r}).")
+    if isinstance(parsed, dict):
+        parsed = [parsed]
+    if not isinstance(parsed, list):
+        raise ValueError(f"JSON is not an array: {type(parsed).__name__}")
+    return parsed
 
 
 async def extract_chunk(source_url: str, chunk_idx: int, chunk: str) -> str:
@@ -203,7 +237,7 @@ async def extract_chunk(source_url: str, chunk_idx: int, chunk: str) -> str:
     This consistency is required so that the same organisation can be merged across multiple mentions.
     """
 
-    return await complete(prompt)
+    return await complete(prompt, max_tokens=ACTOR_MAX_TOKENS)
 
 
 def parse_args():
@@ -224,17 +258,17 @@ async def main():
 
     if not CRAWL_DIR.exists():
         print(f"No {CRAWL_DIR}/ directory found. Run crawl_site.py first.")
-        return
+        return 0
 
-    crawl_files = sorted(CRAWL_DIR.glob("*.json"))
-    total_files = len(crawl_files)
+    total_files = len(list(CRAWL_DIR.glob("*.json")))
 
-    if not crawl_files:
+    if not total_files:
         print(f"No JSON files in {CRAWL_DIR}/. Nothing to extract.")
-        return
+        return 0
 
-    # Auto-resume.
-    done = load_progress(OUTPUT_JSON)
+    # Auto-resume (done URLs + previously failed chunks).
+    progress = Progress(OUTPUT_JSON)
+    done = progress.done
 
     if OUTPUT_JSON.exists():
         try:
@@ -248,55 +282,51 @@ async def main():
 
     if args.start_page is not None:
         print(f"--start-page {args.start_page}: skipping URLs before ordinal {args.start_page} (ignoring sidecar).")
-    elif done:
-        print(f"Auto-resume: {len(done)} (url, ordinal) pairs already done, skipping them.")
+    elif done or progress.failures:
+        print(f"Auto-resume: {len(done)} (url, ordinal) pairs already done, skipping them; "
+              f"{progress.failed_chunk_count()} previously failed chunk(s) will be retried.")
 
-    # Build expected pairs (url, ordinal) for completeness check.
-    url_at_ordinal: dict[int, tuple[str, Path]] = {}
-    for file_idx, crawl_file in enumerate(crawl_files, start=1):
-        try:
-            data = json.loads(crawl_file.read_text(encoding="utf-8"))
-        except Exception:
-            continue
-        url = data.get("url", crawl_file.stem)
-        url_at_ordinal[file_idx] = (url, crawl_file)
+    # Read + boilerplate-strip the whole crawl up front (same call as
+    # interactions_site.py, so both stages chunk identical text).
+    pages = load_crawl_pages(CRAWL_DIR)
 
-    expected = [(url, idx) for idx, (url, _) in url_at_ordinal.items()]
+    expected = [(p["url"], p["ordinal"]) for p in pages]
     msg = all_complete_message(OUTPUT_JSON, done, expected)
     if msg and args.start_page is None:
         print(msg)
-        return
+        return 0
 
-    for file_idx in sorted(url_at_ordinal.keys()):
-        url, crawl_file = url_at_ordinal[file_idx]
+    def save_results() -> None:
+        OUTPUT_JSON.write_text(
+            json.dumps(all_results, indent=2, ensure_ascii=False),
+            encoding="utf-8",
+        )
 
-        if should_skip_page(url, file_idx, done, args.start_page):
-            print(f"Skipping URL ({file_idx}/{total_files}): {url} (already done)")
-            continue
-
-        try:
-            data = json.loads(crawl_file.read_text(encoding="utf-8"))
-        except Exception as e:
-            print(f"Skipping malformed crawl file {crawl_file.name}: {e}")
-            continue
-
-        markdown = data.get("markdown", "")
-
-        if not markdown.strip():
-            # Still mark as done so we don't reconsider it on next run.
-            mark_done(done, url, file_idx, OUTPUT_JSON)
-            continue
-
-        print(f"Reading page ({file_idx}/{total_files}): {url}")
+    for page in pages:
+        file_idx, url, markdown = page["ordinal"], page["url"], page["markdown"]
 
         chunks = paragraph_chunks(
             markdown,
             max_chars=1500,
             overlap_paragraphs=1,
-        )
+        ) if markdown.strip() else []
         total_chunks = len(chunks)
 
-        for chunk_idx, chunk in enumerate(chunks, start=1):
+        todo = progress.chunks_to_run(url, file_idx, total_chunks, args.start_page)
+        if not todo:
+            if total_chunks == 0 and (url, file_idx) not in done and (
+                    args.start_page is None or file_idx >= args.start_page):
+                # Empty page: mark done so we don't reconsider it next run.
+                progress.mark_done(url, file_idx)
+            else:
+                print(f"Skipping URL ({file_idx}/{total_files}): {url} (already done)")
+            continue
+
+        print(f"Reading page ({file_idx}/{total_files}): {url}")
+
+        failed: dict[int, dict] = {}
+        for pos, chunk_idx in enumerate(todo):
+            chunk = chunks[chunk_idx - 1]
             print(
                 f"Extracting actors: {url} "
                 f"({file_idx}/{total_files}), "
@@ -307,21 +337,23 @@ async def main():
                 raw = await extract_chunk(url, chunk_idx, chunk)
             except Exception as e:
                 print(f"Model call failed for {url} chunk {chunk_idx}: {e}")
+                failed[chunk_idx] = Progress.failure(e)
+                if isinstance(e, LLMFatalError):
+                    progress.fatal_error = str(e)
+                    for rest in todo[pos + 1:]:
+                        failed[rest] = Progress.failure("run aborted before this chunk", "not_attempted")
+                    break
                 continue
 
             await asyncio.sleep(1)
 
             try:
-                parsed = json.loads(clean_json(raw))
-            except Exception:
-                try:
-                    repaired = repair_json(clean_json(raw))
-                    parsed = json.loads(repaired)
-                    print("Repaired malformed JSON.")
-                except Exception:
-                    print("Could not parse JSON:")
-                    print(raw[:1000])
-                    continue
+                parsed = parse_actor_json(raw, f"{url} chunk {chunk_idx}", progress)
+            except ValueError as e:
+                print(f"Could not parse JSON for {url} chunk {chunk_idx}:")
+                print(str(raw)[:1000])
+                failed[chunk_idx] = Progress.failure(e, "parse")
+                continue
 
             for item in parsed:
                 if isinstance(item, dict):
@@ -330,21 +362,22 @@ async def main():
 
             all_results.extend(parsed)
 
-        # Incremental save + progress sidecar after each fully processed URL.
-        OUTPUT_JSON.write_text(
-            json.dumps(all_results, indent=2, ensure_ascii=False),
-            encoding="utf-8",
-        )
-        mark_done(done, url, file_idx, OUTPUT_JSON)
+        # Incremental save, then progress: URL done only if all chunks succeeded.
+        save_results()
+        progress.record_page(url, file_idx, total_chunks, failed)
+
+        if progress.fatal_error:
+            break
 
     # Final save.
-    OUTPUT_JSON.write_text(
-        json.dumps(all_results, indent=2, ensure_ascii=False),
-        encoding="utf-8",
-    )
+    save_results()
 
     print(f"Saved {OUTPUT_JSON} with {len(all_results)} extracted records")
+    if progress.repaired_json:
+        print(f"Note: {progress.repaired_json} response(s) needed JSON repair this run.")
+    print(progress.summary())
+    return progress.exit_code()
 
 
 if __name__ == "__main__":
-    asyncio.run(main())
+    sys.exit(asyncio.run(main()))

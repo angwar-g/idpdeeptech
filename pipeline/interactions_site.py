@@ -9,22 +9,25 @@ on a different URL.
 
 Writes to 3_interaction_results.json so the existing clean_interactions.py
 picks it up without modification. Saves incrementally after each URL.
+
+The crawl text is boilerplate-stripped with boilerplate.load_crawl_pages(),
+exactly as in feed_site.py, so chunk indices (the `page` field) line up.
 """
 
 import argparse
 import json
 import re
 import asyncio
+import sys
 import warnings
 from pathlib import Path
 
 import fitz  # type: ignore -> oqa: F401  (kept so the env mirrors interactions_pdf.py; harmless)
-from llm_client import complete
+from llm_client import complete, LLMFatalError
 from json_repair import repair_json # type: ignore
 
-from pipeline_resume import (
-    load_progress, mark_done, should_skip_page, all_complete_message,
-)
+from boilerplate import load_crawl_pages
+from pipeline_resume import Progress, all_complete_message
 
 warnings.filterwarnings("ignore", message="Pydantic serializer warnings:*")
 warnings.filterwarnings("ignore", category=UserWarning, module="pydantic")
@@ -60,7 +63,9 @@ def normalize_name(name: str) -> str:
 def clean_json(raw: str) -> str:
     raw = str(raw).strip()
     raw = raw.replace("```json", "").replace("```", "").strip()
-    raw = raw.replace("“", '"').replace("”", '"')
+    # Do NOT replace curly double quotes: they appear inside quoted evidence
+    # sentences, and turning them into straight quotes breaks the JSON
+    # (same rule as feed_pdf.py / feed_site.py).
     raw = raw.replace("‘", "'").replace("’", "'")
 
     start = raw.find("[")
@@ -72,13 +77,16 @@ def clean_json(raw: str) -> str:
     return raw
 
 
-def parse_json_array(raw: str) -> list:
+def parse_json_array(raw: str, where: str = "", progress: Progress | None = None) -> list:
     cleaned = clean_json(raw)
 
     try:
         parsed = json.loads(cleaned)
     except Exception:
         parsed = json.loads(repair_json(cleaned))
+        if progress is not None:
+            progress.repaired_json += 1
+        print(f"Repaired malformed interaction JSON ({where}; {len(str(raw))} chars).")
 
     return parsed if isinstance(parsed, list) else []
 
@@ -403,11 +411,11 @@ async def main():
 
     if not INPUT_JSON.exists():
         print(f"Missing {INPUT_JSON}. Run clean_actors.py first.")
-        return
+        return 0
 
     if not CRAWL_DIR.exists():
         print(f"No {CRAWL_DIR}/ directory found. Run crawl_site.py first.")
-        return
+        return 0
 
     actors = json.loads(INPUT_JSON.read_text(encoding="utf-8"))
     short_aliases = build_short_aliases(actors)
@@ -416,12 +424,13 @@ async def main():
 
     if not actor_names:
         print("No valid actors found, skipping.")
-        return
+        return 0
 
     valid_actor_keys = {normalize_name(name) for name in actor_names}
 
-    # Auto-resume from progress sidecar.
-    done = load_progress(OUTPUT_EDGES_JSON)
+    # Auto-resume from progress sidecar (done URLs + previously failed chunks).
+    progress = Progress(OUTPUT_EDGES_JSON)
+    done = progress.done
 
     if OUTPUT_EDGES_JSON.exists():
         try:
@@ -433,57 +442,45 @@ async def main():
     else:
         all_interactions = []
 
-    crawl_files = sorted(CRAWL_DIR.glob("*.json"))
-    total_files = len(crawl_files)
+    total_files = len(list(CRAWL_DIR.glob("*.json")))
 
-    if not crawl_files:
+    if not total_files:
         print(f"No JSON files in {CRAWL_DIR}/. Nothing to do.")
-        return
+        return 0
 
     if args.start_page is not None:
         print(f"--start-page {args.start_page}: skipping URLs before ordinal {args.start_page} (ignoring sidecar).")
-    elif done:
-        print(f"Auto-resume: {len(done)} (url, ordinal) pairs already done, skipping them.")
+    elif done or progress.failures:
+        print(f"Auto-resume: {len(done)} (url, ordinal) pairs already done, skipping them; "
+              f"{progress.failed_chunk_count()} previously failed chunk(s) will be retried.")
 
-    # Build url-at-ordinal map up front for the completeness check.
-    url_at_ordinal: dict[int, tuple[str, Path]] = {}
-    for file_idx, crawl_file in enumerate(crawl_files, start=1):
-        try:
-            data = json.loads(crawl_file.read_text(encoding="utf-8"))
-        except Exception:
-            continue
-        url = data.get("url", crawl_file.stem)
-        url_at_ordinal[file_idx] = (url, crawl_file)
+    # Same read + boilerplate strip as feed_site.py (identical chunking).
+    pages = load_crawl_pages(CRAWL_DIR)
 
-    expected = [(url, idx) for idx, (url, _) in url_at_ordinal.items()]
+    expected = [(p["url"], p["ordinal"]) for p in pages]
     msg = all_complete_message(OUTPUT_EDGES_JSON, done, expected)
     if msg and args.start_page is None:
         print(msg)
-        return
+        return 0
 
-    for file_idx in sorted(url_at_ordinal.keys()):
-        url, crawl_file = url_at_ordinal[file_idx]
+    for page in pages:
+        file_idx, url, markdown = page["ordinal"], page["url"], page["markdown"]
 
-        if should_skip_page(url, file_idx, done, args.start_page):
-            print(f"Skipping interactions: {url} ({file_idx}/{total_files}) (already done)")
-            continue
-
-        try:
-            data = json.loads(crawl_file.read_text(encoding="utf-8"))
-        except Exception as e:
-            print(f"Skipping malformed crawl file {crawl_file.name}: {e}")
-            continue
-
-        markdown = data.get("markdown", "")
-
-        if not markdown.strip():
-            mark_done(done, url, file_idx, OUTPUT_EDGES_JSON)
-            continue
-
-        chunks = paragraph_chunks(markdown, max_chars=1500, overlap_paragraphs=1)
+        chunks = paragraph_chunks(markdown, max_chars=1500, overlap_paragraphs=1) if markdown.strip() else []
         total_chunks = len(chunks)
 
-        for chunk_idx, chunk in enumerate(chunks, start=1):
+        todo = progress.chunks_to_run(url, file_idx, total_chunks, args.start_page)
+        if not todo:
+            if total_chunks == 0 and (url, file_idx) not in done and (
+                    args.start_page is None or file_idx >= args.start_page):
+                progress.mark_done(url, file_idx)
+            else:
+                print(f"Skipping interactions: {url} ({file_idx}/{total_files}) (already done)")
+            continue
+
+        failed: dict[int, dict] = {}
+        for pos, chunk_idx in enumerate(todo):
+            chunk = chunks[chunk_idx - 1]
             present_actors = get_present_actors(chunk, alias_to_canonical, short_aliases)
             present_actors = present_actors[:25]
 
@@ -505,13 +502,20 @@ async def main():
                 )
             except Exception as e:
                 print(f"Model call failed on {url}, chunk {chunk_idx}: {e}")
+                failed[chunk_idx] = Progress.failure(e)
+                if isinstance(e, LLMFatalError):
+                    progress.fatal_error = str(e)
+                    for rest in todo[pos + 1:]:
+                        failed[rest] = Progress.failure("run aborted before this chunk", "not_attempted")
+                    break
                 continue
 
             try:
-                parsed = parse_json_array(raw)
-            except Exception:
-                print("Could not parse interaction JSON:")
+                parsed = parse_json_array(raw, f"{url} chunk {chunk_idx}", progress)
+            except Exception as e:
+                print(f"Could not parse interaction JSON for {url} chunk {chunk_idx}:")
                 print(str(raw)[:1000])
+                failed[chunk_idx] = Progress.failure(f"unparseable JSON: {e}", "parse")
                 parsed = []
 
             for edge in parsed:
@@ -528,9 +532,12 @@ async def main():
 
             await asyncio.sleep(1)
 
-        # Incremental save + progress sidecar.
+        # Incremental save, then progress: URL done only if all chunks succeeded.
         save_edges(all_interactions)
-        mark_done(done, url, file_idx, OUTPUT_EDGES_JSON)
+        progress.record_page(url, file_idx, total_chunks, failed)
+
+        if progress.fatal_error:
+            break
 
     all_interactions = dedupe_edges(all_interactions)
 
@@ -540,7 +547,11 @@ async def main():
     )
 
     print(f"Saved {OUTPUT_EDGES_JSON} with {len(all_interactions)} extracted interactions.")
+    if progress.repaired_json:
+        print(f"Note: {progress.repaired_json} response(s) needed JSON repair this run.")
+    print(progress.summary())
+    return progress.exit_code()
 
 
 if __name__ == "__main__":
-    asyncio.run(main())
+    sys.exit(asyncio.run(main()))

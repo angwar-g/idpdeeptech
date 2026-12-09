@@ -128,3 +128,68 @@ RUN FINISHED 2026-06-16 02:45:49  (OK)
 Started:     2026-06-16 02:37:38
 Elapsed:     7m 29s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-06 20:35:52
+pdf_pipeline.py Luis_Japan23.pdf --skip-actors
+========================================================================
+
+[20:35:52 +0s | Luis_Japan23] === 1 actor extraction (skipped, reusing 1_actor_results.json) ===
+
+[20:35:52 +0s | Luis_Japan23] === 2 clean actors ===
+[20:35:52 +0s | Luis_Japan23] Loaded 68 extracted records
+[20:35:52 +0s | Luis_Japan23] Saved 2_actor_nodes.json with 26 canonical actor nodes
+
+[20:35:52 +0s | Luis_Japan23] === 3 interaction extraction ===
+[20:35:52 +0s | Luis_Japan23] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[20:35:52 +0s | Luis_Japan23]   warnings.warn(
+[20:35:52 +0s | Luis_Japan23] Processing interactions for: Luis_Japan23.pdf
+[20:35:52 +0s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 3/35, chunk 1/1
+[20:35:56 +4s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 6/35, chunk 1/1
+[20:35:58 +6s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 8/35, chunk 1/1
+[20:36:02 +10s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 9/35, chunk 1/1
+[20:36:05 +13s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 10/35, chunk 1/1
+[20:36:09 +18s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 11/35, chunk 1/1
+[20:36:13 +21s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 13/35, chunk 1/1
+[20:36:16 +24s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 14/35, chunk 1/1
+[20:36:19 +27s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 16/35, chunk 1/1
+[20:36:21 +30s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 17/35, chunk 1/1
+[20:36:24 +32s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 18/35, chunk 1/1
+[20:36:27 +35s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 19/35, chunk 1/1
+[20:36:33 +42s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 20/35, chunk 1/1
+[20:36:40 +48s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 21/35, chunk 1/1
+[20:36:43 +52s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 22/35, chunk 1/1
+[20:36:49 +58s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 23/35, chunk 1/1
+[20:36:52 +1m 0s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 25/35, chunk 1/1
+[20:36:56 +1m 5s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 26/35, chunk 1/1
+[20:37:01 +1m 9s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 27/35, chunk 1/1
+[20:37:06 +1m 14s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 28/35, chunk 1/1
+[20:37:10 +1m 18s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 29/35, chunk 1/1
+[20:37:14 +1m 23s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 31/35, chunk 1/1
+[20:37:20 +1m 28s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 33/35, chunk 1/1
+[20:37:25 +1m 33s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 34/35, chunk 1/1
+[20:37:28 +1m 36s | Luis_Japan23] Saved 3_interaction_results.json with 18 extracted interactions.
+[20:37:28 +1m 36s | Luis_Japan23] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:37:28 +1m 36s | Luis_Japan23] === 4 clean interactions ===
+[20:37:28 +1m 36s | Luis_Japan23] Saved 4_edges.json with 10 cleaned interactions.
+
+[20:37:28 +1m 36s | Luis_Japan23] === 5 helix enrichment ===
+[20:37:28 +1m 36s | Luis_Japan23] Wrote 5_nodes.json (26 actors)
+[20:37:28 +1m 36s | Luis_Japan23] Wrote 5_edges.json (10 interactions)
+[20:37:28 +1m 36s | Luis_Japan23] Actor helix counts: {'Academia': 7, 'Government': 5, 'Industry': 7, 'Intermediary': 7}
+[20:37:28 +1m 36s | Luis_Japan23] Functional-space counts: {'Innovation': 1, 'Intra-helix / Not classified': 8, 'Knowledge': 1}
+
+[20:37:28 +1m 36s | Luis_Japan23] === 6 network visualisation ===
+[20:37:28 +1m 37s | Luis_Japan23] Wrote quantum_network.html
+[20:37:28 +1m 37s | Luis_Japan23] Nodes: 26
+[20:37:28 +1m 37s | Luis_Japan23] Edges: 7
+
+[20:37:28 +1m 37s | Luis_Japan23] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Luis_Japan23
+[20:37:28 +1m 37s | Luis_Japan23] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Luis_Japan23/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 20:37:28  (OK)
+Started:     2026-12-06 20:35:52
+Elapsed:     1m 37s
+========================================================================

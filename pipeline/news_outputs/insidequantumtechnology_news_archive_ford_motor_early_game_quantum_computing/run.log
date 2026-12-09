@@ -1,0 +1,50 @@
+
+========================================================================
+RUN STARTED  2026-12-06 20:34:43
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/ford-motor-early-game-quantum-computing/ --skip-crawl
+========================================================================
+
+[20:34:43 +0s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] === 0 crawl site (skipped via --skip-crawl, reusing /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing/crawl_output) ===
+
+[20:34:43 +0s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] === 1 actor extraction ===
+[20:34:43 +0s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/ford-motor-early-game-quantum-computing: 16973 -> 2104 chars (-88%)
+[20:34:43 +0s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/ford-motor-early-game-quantum-computing
+[20:34:43 +0s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] Extracting actors: https://www.insidequantumtechnology.com/news-archive/ford-motor-early-game-quantum-computing (1/1), chunk 1/2
+[20:34:52 +9s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] Extracting actors: https://www.insidequantumtechnology.com/news-archive/ford-motor-early-game-quantum-computing (1/1), chunk 2/2
+[20:34:57 +14s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] Saved 1_actor_results.json with 5 extracted records
+[20:34:57 +14s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:34:57 +14s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] === 2 clean actors ===
+[20:34:57 +14s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] Loaded 5 extracted records
+[20:34:57 +14s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] Saved 2_actor_nodes.json with 5 canonical actor nodes
+
+[20:34:57 +14s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] === 3 interaction extraction ===
+[20:34:57 +14s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[20:34:57 +14s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing]   warnings.warn(
+[20:34:57 +14s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/ford-motor-early-game-quantum-computing: 16973 -> 2104 chars (-88%)
+[20:34:57 +14s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/ford-motor-early-game-quantum-computing (1/1), chunk 1/2
+[20:35:04 +21s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] Saved 3_interaction_results.json with 2 extracted interactions.
+[20:35:04 +21s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:35:04 +21s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] === 4 clean interactions ===
+[20:35:04 +21s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] Saved 4_edges.json with 0 cleaned interactions.
+
+[20:35:04 +21s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] === 5 helix enrichment ===
+[20:35:04 +21s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] Wrote 5_nodes.json (5 actors)
+[20:35:04 +21s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] Wrote 5_edges.json (0 interactions)
+[20:35:04 +21s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] Actor helix counts: {'Academia': 1, 'Government': 1, 'Industry': 3}
+[20:35:04 +21s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] Functional-space counts: {}
+
+[20:35:04 +21s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] === 6 network visualisation ===
+[20:35:04 +21s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] Wrote quantum_network.html
+[20:35:04 +21s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] Nodes: 5
+[20:35:04 +21s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] Edges: 0
+
+[20:35:04 +21s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing
+[20:35:04 +21s | insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_ford_motor_early_game_quantum_computing/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 20:35:04  (OK)
+Started:     2026-12-06 20:34:43
+Elapsed:     21s
+========================================================================

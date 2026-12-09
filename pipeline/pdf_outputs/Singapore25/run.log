@@ -409,3 +409,53 @@ pdf_pipeline.py singapore25.pdf --skip-interactions
 RUN FINISHED 2026-05-30 23:17:28  (OK)
 Elapsed:     1s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-06 20:50:14
+pdf_pipeline.py singapore25.pdf --skip-actors
+========================================================================
+
+[20:50:14 +0s | singapore25] === 1 actor extraction (skipped, reusing 1_actor_results.json) ===
+
+[20:50:14 +0s | singapore25] === 2 clean actors ===
+[20:50:14 +0s | singapore25] Loaded 18 extracted records
+[20:50:14 +0s | singapore25] Saved 2_actor_nodes.json with 10 canonical actor nodes
+
+[20:50:14 +0s | singapore25] === 3 interaction extraction ===
+[20:50:14 +0s | singapore25] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[20:50:14 +0s | singapore25]   warnings.warn(
+[20:50:14 +0s | singapore25] Processing interactions for: singapore25.pdf
+[20:50:14 +0s | singapore25] Extracting interactions: singapore25.pdf, page 1/6, chunk 1/2
+[20:50:20 +7s | singapore25] Extracting interactions: singapore25.pdf, page 1/6, chunk 2/2
+[20:50:28 +15s | singapore25] Extracting interactions: singapore25.pdf, page 2/6, chunk 1/2
+[20:50:35 +21s | singapore25] Extracting interactions: singapore25.pdf, page 3/6, chunk 1/2
+[20:50:42 +28s | singapore25] Extracting interactions: singapore25.pdf, page 3/6, chunk 2/2
+[20:50:44 +31s | singapore25] Extracting interactions: singapore25.pdf, page 4/6, chunk 1/2
+[20:50:47 +34s | singapore25] Extracting interactions: singapore25.pdf, page 4/6, chunk 2/2
+[20:50:50 +37s | singapore25] Extracting interactions: singapore25.pdf, page 5/6, chunk 1/2
+[20:50:56 +42s | singapore25] Extracting interactions: singapore25.pdf, page 5/6, chunk 2/2
+[20:51:00 +46s | singapore25] Saved 3_interaction_results.json with 11 extracted interactions.
+[20:51:00 +46s | singapore25] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:51:00 +47s | singapore25] === 4 clean interactions ===
+[20:51:00 +47s | singapore25] Saved 4_edges.json with 7 cleaned interactions.
+
+[20:51:00 +47s | singapore25] === 5 helix enrichment ===
+[20:51:00 +47s | singapore25] Wrote 5_nodes.json (10 actors)
+[20:51:00 +47s | singapore25] Wrote 5_edges.json (7 interactions)
+[20:51:00 +47s | singapore25] Actor helix counts: {'Academia': 3, 'Civil Society': 1, 'Government': 3, 'Intermediary': 2, 'Unknown': 1}
+[20:51:00 +47s | singapore25] Functional-space counts: {'Consensus': 1, 'Intra-helix / Not classified': 1, 'Knowledge': 5}
+
+[20:51:00 +47s | singapore25] === 6 network visualisation ===
+[20:51:01 +47s | singapore25] Wrote quantum_network.html
+[20:51:01 +47s | singapore25] Nodes: 10
+[20:51:01 +47s | singapore25] Edges: 5
+
+[20:51:01 +47s | singapore25] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/singapore25
+[20:51:01 +47s | singapore25] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/singapore25/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 20:51:01  (OK)
+Started:     2026-12-06 20:50:14
+Elapsed:     47s
+========================================================================

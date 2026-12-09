@@ -122,3 +122,67 @@ RUN FINISHED 2026-06-16 03:59:22  (OK)
 Started:     2026-06-16 03:52:41
 Elapsed:     6m 9s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-06 20:48:13
+pdf_pipeline.py WEF25.pdf --skip-actors
+========================================================================
+
+[20:48:13 +0s | WEF25] === 1 actor extraction (skipped, reusing 1_actor_results.json) ===
+
+[20:48:13 +0s | WEF25] === 2 clean actors ===
+[20:48:13 +0s | WEF25] Loaded 67 extracted records
+[20:48:13 +0s | WEF25] Saved 2_actor_nodes.json with 39 canonical actor nodes
+
+[20:48:13 +0s | WEF25] === 3 interaction extraction ===
+[20:48:13 +0s | WEF25] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[20:48:13 +0s | WEF25]   warnings.warn(
+[20:48:13 +0s | WEF25] Processing interactions for: WEF25.pdf
+[20:48:14 +0s | WEF25] Extracting interactions: WEF25.pdf, page 3/32, chunk 1/1
+[20:48:18 +4s | WEF25] Extracting interactions: WEF25.pdf, page 4/32, chunk 1/1
+[20:48:24 +10s | WEF25] Extracting interactions: WEF25.pdf, page 6/32, chunk 1/1
+[20:48:27 +14s | WEF25] Extracting interactions: WEF25.pdf, page 7/32, chunk 1/1
+[20:48:30 +16s | WEF25] Extracting interactions: WEF25.pdf, page 8/32, chunk 1/1
+[20:48:33 +20s | WEF25] Extracting interactions: WEF25.pdf, page 9/32, chunk 1/1
+[20:48:40 +26s | WEF25] Extracting interactions: WEF25.pdf, page 11/32, chunk 1/1
+[20:48:42 +29s | WEF25] Extracting interactions: WEF25.pdf, page 12/32, chunk 1/1
+[20:48:45 +32s | WEF25] Extracting interactions: WEF25.pdf, page 14/32, chunk 1/1
+[20:48:48 +34s | WEF25] Extracting interactions: WEF25.pdf, page 16/32, chunk 1/1
+[20:48:51 +38s | WEF25] Extracting interactions: WEF25.pdf, page 17/32, chunk 1/2
+[20:48:54 +41s | WEF25] Extracting interactions: WEF25.pdf, page 17/32, chunk 2/2
+[20:48:59 +46s | WEF25] Extracting interactions: WEF25.pdf, page 19/32, chunk 1/1
+[20:49:02 +49s | WEF25] Extracting interactions: WEF25.pdf, page 20/32, chunk 1/1
+[20:49:05 +52s | WEF25] Extracting interactions: WEF25.pdf, page 21/32, chunk 1/1
+[20:49:09 +56s | WEF25] Extracting interactions: WEF25.pdf, page 22/32, chunk 1/1
+[20:49:14 +1m 0s | WEF25] Extracting interactions: WEF25.pdf, page 25/32, chunk 1/1
+[20:49:19 +1m 6s | WEF25] Extracting interactions: WEF25.pdf, page 26/32, chunk 1/1
+[20:49:22 +1m 9s | WEF25] Extracting interactions: WEF25.pdf, page 27/32, chunk 1/1
+[20:49:26 +1m 13s | WEF25] Extracting interactions: WEF25.pdf, page 28/32, chunk 1/1
+[20:49:33 +1m 20s | WEF25] Extracting interactions: WEF25.pdf, page 29/32, chunk 1/1
+[20:49:37 +1m 24s | WEF25] Extracting interactions: WEF25.pdf, page 30/32, chunk 1/1
+[20:49:42 +1m 29s | WEF25] Extracting interactions: WEF25.pdf, page 31/32, chunk 1/1
+[20:49:45 +1m 32s | WEF25] Saved 3_interaction_results.json with 16 extracted interactions.
+[20:49:45 +1m 32s | WEF25] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:49:46 +1m 32s | WEF25] === 4 clean interactions ===
+[20:49:46 +1m 32s | WEF25] Saved 4_edges.json with 9 cleaned interactions.
+
+[20:49:46 +1m 32s | WEF25] === 5 helix enrichment ===
+[20:49:46 +1m 32s | WEF25] Wrote 5_nodes.json (39 actors)
+[20:49:46 +1m 32s | WEF25] Wrote 5_edges.json (9 interactions)
+[20:49:46 +1m 32s | WEF25] Actor helix counts: {'Academia': 4, 'Government': 9, 'Industry': 19, 'Intermediary': 3, 'Unknown': 4}
+[20:49:46 +1m 32s | WEF25] Functional-space counts: {'Consensus': 3, 'Intra-helix / Not classified': 5, 'Unknown': 1}
+
+[20:49:46 +1m 32s | WEF25] === 6 network visualisation ===
+[20:49:46 +1m 33s | WEF25] Wrote quantum_network.html
+[20:49:46 +1m 33s | WEF25] Nodes: 39
+[20:49:46 +1m 33s | WEF25] Edges: 7
+
+[20:49:46 +1m 33s | WEF25] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/WEF25
+[20:49:46 +1m 33s | WEF25] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/WEF25/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 20:49:46  (OK)
+Started:     2026-12-06 20:48:13
+Elapsed:     1m 33s
+========================================================================

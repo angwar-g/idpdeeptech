@@ -149,19 +149,6 @@ def normalize_status(record: dict) -> str:
 
     return status or "unknown"
 
-GENERIC_FRAGMENT_KEYS = {
-    "center", "centre", "institute", "university",
-    "laboratory", "lab", "companies", "institutions",
-    "researchers", "scientists", "suppliers",
-    "users", "stakeholders"
-}
-
-COMPOSITE_PATTERNS = [
-    r"\b and \b",
-    r"\s*&\s*",
-    r"\b in collaboration with \b",
-]
-
 CATEGORY_OVERRIDES = {
     "state council": "national government institutions",
     "prc state council": "national government institutions",
@@ -193,20 +180,402 @@ def normalize_category(record: dict) -> str:
 
     return aliases.get(category, category)
 
-COMPOSITE_PATTERNS = [
-    r"\b and \b",
-    r"\s*&\s*",
-    r"\b in collaboration with \b",
-]
-
+# NOTE: an earlier, unused definition of this set also listed "users" and
+# "stakeholders"; it was shadowed by this one, so the effective behaviour has
+# always been this list. Kept as-is on purpose.
 GENERIC_FRAGMENT_KEYS = {
     "center", "centre", "institute", "university",
     "laboratory", "lab", "companies", "institutions",
     "researchers", "scientists", "suppliers"
 }
 
-def is_composite_actor(entity: str) -> bool:
-    return any(re.search(p, entity, flags=re.I) for p in COMPOSITE_PATTERNS)
+# ---------------------------------------------------------------------------
+# Composite-name rule
+# ---------------------------------------------------------------------------
+# The LLM is told to emit "Actor A and Actor B" as two actors, but sometimes
+# returns the concatenation as one entity. The old filter rejected EVERY name
+# containing " and " or "&", which also deleted single organisations such as
+# "Science and Technology Facilities Council (STFC)", "UK Research and
+# Innovation (UKRI)", "Ministry of Science and ICT" or "Johnson & Johnson".
+#
+# composite_analysis() decides, deterministically and from the name (plus
+# optionally the record's category), whether a name containing a conjunction
+# is one actor or a concatenation / generic phrase. Tuned on every entity the
+# old filter rejected in pdf/site/news 1_actor_results.json (see
+# pipeline/tests/test_clean_actors_composite.py for examples). Decisions:
+#   "single"     - one actor (kept)
+#   "ambiguous"  - kept, but flagged needs_review / possible_composite_actor
+#   "pair"       - two actors glued together (dropped; splitting is not done)
+#   "generic"    - not a named actor at all, e.g. "small and medium-sized
+#                  enterprises", "relevant ministries and agencies" (dropped)
+
+# Always a concatenation, whatever the surrounding words.
+COMPOSITE_PATTERNS = [
+    r"\bin collaboration with\b",
+    r"\btogether with\b",
+    r"\bas well as\b",
+]
+
+# A conjunction is " and " or " & " with whitespace on both sides. Tight
+# ampersands (AT&T, R&D, Alice&Bob, MS&AD, Texas A &M) are part of a name.
+_CONJ_RE = re.compile(r"\s+(and|&)\s+", flags=re.I)
+
+# Head nouns that make a side look like a complete organisation name.
+_ORG_HEAD_WORDS = {
+    "university", "universities", "college", "school", "faculty", "academy",
+    "institute", "institution", "laboratory", "laboratories", "lab", "labs",
+    "center", "centre", "centres", "centers", "observatory", "hub",
+    "ministry", "department", "agency", "council", "commission", "committee",
+    "office", "bureau", "administration", "authority", "directorate",
+    "secretariat", "government", "parliament", "senate",
+    "foundation", "fund", "association", "society", "federation", "consortium",
+    "alliance", "network", "organisation", "organization", "corporation",
+    "company", "inc", "ltd", "llc", "gmbh", "plc", "group", "holdings",
+    "facility", "team", "unit", "branch", "division", "cluster", "park",
+    "board", "forum", "club", "chamber", "service", "agency",
+}
+
+# Field-of-study / topic words: a side made of these is a subject area, not
+# an actor ("Science and Technology", "Trade and Industry").
+_TOPIC_WORDS = {
+    "science", "sciences", "scientific", "technology", "technologies",
+    "technological", "engineering", "research", "innovation", "development",
+    "information", "communication", "communications", "computing",
+    "computation", "computational", "computer", "physics", "physical",
+    "mathematics", "chemistry", "chemical", "biology", "biomedical",
+    "materials", "energy", "energies", "industry", "industrial", "trade",
+    "commerce", "education", "health", "security", "defence", "defense",
+    "space", "spaceflight", "data", "software", "hardware", "systems",
+    "design", "manufacturing", "control", "simulation", "simulations",
+    "processing", "applications", "applied", "policy", "strategy", "economy",
+    "economic", "finance", "financial", "affairs", "resources", "environment",
+    "culture", "sports", "arts", "humanities", "quantum", "nano",
+    "nanoscience", "nanotechnology", "photonics", "optics", "optical",
+    "electronics", "electrical", "marketing", "logistics", "entertainment",
+    "media", "services", "solutions", "fabrication", "characterization",
+    "planning", "evaluation", "standards", "metrology", "networking",
+    "networks", "sensors", "sensing", "infrastructure", "aerospace",
+    "telecommunications", "ict", "ai", "it", "r&d", "stem", "climate",
+    "transport", "employment", "labour", "labor", "social", "tourism",
+    "productivity", "computer", "theoretical", "advanced", "digital",
+    "digitalisation", "digitalization", "public", "higher", "further",
+    "business", "enterprise", "investment", "intelligence", "artificial",
+    "executive", "radio", "television", "broadcasting", "training",
+    "certification", "civil", "national", "federal", "international",
+    "central", "regional", "joint", "global",
+}
+
+# Acronyms that name a field rather than an actor ("Ministry of Science and ICT").
+_TOPIC_ACRONYMS = {"ICT", "IT", "AI", "ML", "STEM", "IOT", "HPC", "QIS", "SMES"}
+
+# Final words that make the whole name a class of actors, not one actor.
+_GENERIC_PLURAL_END = {
+    "universities", "colleges", "institutes", "institutions", "agencies",
+    "departments", "ministries", "companies", "enterprises", "organizations",
+    "organisations", "governments", "partners", "experts", "developers",
+    "scientists", "researchers", "countries", "sectors", "stakeholders",
+    "centers", "centres", "firms", "startups", "members", "societies",
+    "authorities", "stakeholder", "users",
+}
+
+# Job titles: "President and CEO", "Founder & CEO" is one person's title.
+_TITLE_WORDS = {
+    "ceo", "cto", "cfo", "coo", "cso", "cio", "president", "founder",
+    "co-founder", "cofounder", "chairman", "chair", "chairwoman", "director",
+    "chief", "officer", "minister", "secretary", "svp", "vp", "evp", "head",
+    "lead", "manager", "executive", "deputy", "general", "partner",
+}
+
+# Names that look like two actors but are one (checked on the lowercased,
+# parenthesis-free name).
+_KNOWN_SINGLE_NAMES = {
+    "alice and bob", "johnson and johnson", "procter and gamble",
+    "the globe and mail", "globe and mail", "marks and spencer",
+    "markets and markets",
+}
+
+# "State of Illinois", "the City of Chicago": complete actor names even though
+# "state"/"city" are not head nouns elsewhere ("State Betting").
+_JURISDICTION_RE = re.compile(
+    r"^(?:the\s+)?(?:state|city|province|republic|kingdom|government|county|"
+    r"municipality|region)\s+of\s+[A-Z]",
+    flags=re.I,
+)
+
+# Firm-name continuations after "&": "Bain & Company", "Rigetti & Co".
+_FIRM_SUFFIX_WORDS = {"co", "co.", "company", "associates", "sons", "partners"}
+
+_COUNTRY_NAMES = {
+    "afghanistan", "argentina", "australia", "austria", "belgium", "brazil",
+    "bulgaria", "canada", "chile", "china", "croatia", "czechia", "denmark",
+    "egypt", "england", "estonia", "finland", "france", "germany", "greece",
+    "hungary", "iceland", "india", "indonesia", "iran", "ireland", "israel",
+    "italy", "japan", "korea", "south korea", "latvia", "lithuania",
+    "luxembourg", "malaysia", "mexico", "netherlands", "new zealand", "nigeria",
+    "norway", "pakistan", "poland", "portugal", "qatar", "romania", "russia",
+    "saudi arabia", "scotland", "singapore", "slovakia", "slovenia",
+    "south africa", "spain", "sweden", "switzerland", "taiwan", "thailand",
+    "turkey", "türkiye", "ukraine", "united kingdom", "united states", "usa",
+    "uk", "us", "vietnam", "wales", "europe", "uae",
+}
+
+# Well-known actors that appear as bare one-word names in pairs
+# ("Google and IBM"). Only consulted for short bare sides.
+_KNOWN_ACTOR_NAMES = {
+    "google", "ibm", "microsoft", "amazon", "aws", "intel", "nvidia", "apple",
+    "meta", "honeywell", "quantinuum", "ionq", "rigetti", "d-wave", "psiquantum",
+    "xanadu", "pasqal", "alibaba", "baidu", "tencent", "huawei", "samsung",
+    "toshiba", "fujitsu", "nec", "hitachi", "mit", "harvard", "stanford",
+    "caltech", "oxford", "cambridge", "cern", "nasa", "darpa", "nist", "nsf",
+    "doe", "boeing", "airbus", "lockheed", "nokia", "ericsson", "siemens",
+    "bosch", "infineon", "thales", "atos", "accenture", "deloitte",
+}
+
+_GENERIC_AFTER_CONJ_RE = re.compile(
+    r"\s(?:and|&)\s+(?:other|others|related|like-minded|various|several|many|"
+    r"relevant|its|their)\b",
+    flags=re.I,
+)
+
+
+def _strip_parentheticals(text: str) -> str:
+    prev = None
+    while prev != text:
+        prev = text
+        text = re.sub(r"\([^()]*\)", " ", text)
+    text = text.replace("(", " ").replace(")", " ")
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def _words(text: str) -> list[str]:
+    return [w for w in re.split(r"[\s/]+", text) if w]
+
+
+def _bare(word: str) -> str:
+    return word.strip(".,;:'’\"*").lower().removesuffix("'s").removesuffix("’s")
+
+
+def _is_topic_word(word: str) -> bool:
+    return _bare(word) in _TOPIC_WORDS or word.strip(".,;:").upper() in _TOPIC_ACRONYMS
+
+
+def _is_acronym(word: str) -> bool:
+    w = word.strip(".,;:")
+    return (
+        bool(re.fullmatch(r"[A-Z][A-Z0-9\-]{1,7}", w))
+        and w.upper() not in _TOPIC_ACRONYMS
+    )
+
+
+_CONNECTORS = {"of", "for", "the", "on", "in", "at", "de", "du", "der", "und", "-", "–"}
+
+
+def _side_kind(side: str, all_caps_name: bool = False) -> str:
+    """Classify one side of a conjunction.
+
+    Returns "actor" (a complete actor name on its own), "bare" (a short
+    proper name with no head noun, e.g. "Johnson", "Alice", "Ernst"),
+    "topic" (a subject area, e.g. "Technology", "Climate Action") or
+    "fragment" (anything else, e.g. "Royal Institute and" + "Observatory").
+    """
+    s = re.sub(r"^(the)\s+", "", side.strip(" ,;:-–|"), flags=re.I)
+    words = _words(s)
+    if not words:
+        return "fragment"
+    lowered = s.lower().strip(".")
+    if lowered in _COUNTRY_NAMES or lowered in _KNOWN_ACTOR_NAMES:
+        return "actor"
+    content = [w for w in words if _bare(w) not in _CONNECTORS]
+    if content and all(_is_topic_word(w) for w in content):
+        return "topic"
+    if _JURISDICTION_RE.match(s):
+        return "actor"
+    # In an all-caps name ("ALICE & BOB") capitals say nothing.
+    if len(words) == 1 and _is_acronym(words[0]) and not all_caps_name:
+        return "actor"
+    has_head = any(_bare(w) in _ORG_HEAD_WORDS for w in words)
+    # A headed side needs a proper qualifier to stand alone: "University of
+    # Oxford" yes, "Public Administration" / "Television Centre" no.
+    proper = [
+        w for w in content
+        if re.match(r"[A-Z]", w)
+        and _bare(w) not in _ORG_HEAD_WORDS
+        and not _is_topic_word(w)
+    ]
+    if has_head and proper:
+        return "actor"
+    if (
+        len(words) <= 3
+        and not has_head
+        and all(re.match(r"[A-Z]", w) for w in words)
+        and not any(_is_topic_word(w) for w in words)
+    ):
+        return "bare"
+    return "fragment"
+
+
+def _abbreviation_covers_both_sides(entity: str, core: str) -> bool:
+    """'UK Research and Innovation (UKRI)': the trailing abbreviation starts
+    with an initial from the left side and contains an initial from the right
+    side, so the name was one organisation all along."""
+    m = re.search(r"\(([^()]+)\)\s*$", entity.strip())
+    if not m:
+        return False
+    letters = re.sub(r"[^A-Z]", "", m.group(1))
+    if len(letters) < 3:
+        return False
+    conj = _CONJ_RE.search(core)
+    if not conj:
+        return False
+    left, right = core[:conj.start()], core[conj.end():]
+    init_l = {w[0].upper() for w in _words(left) if w[:1].isalpha()}
+    init_r = {w[0].upper() for w in _words(right) if w[:1].isalpha()}
+    return letters[0] in init_l and any(ch in init_r for ch in letters[1:])
+
+
+def composite_analysis(entity: str, category: str = "") -> tuple[str, str]:
+    """Return (decision, reason). See the module comment above COMPOSITE_PATTERNS."""
+    raw = re.sub(r"\*+", "", str(entity or "")).strip()
+    category = str(category or "").lower().strip()
+
+    for pattern in COMPOSITE_PATTERNS:
+        if re.search(pattern, raw, flags=re.I):
+            return "pair", "collaboration_phrase"
+
+    core = _strip_parentheticals(raw)
+    if not _CONJ_RE.search(core):
+        return "single", "no_conjunction"
+
+    unprefixed = re.sub(r"^the\s+", "", core, flags=re.I)
+    if unprefixed[:1].islower():
+        return "generic", "lowercase_generic_phrase"
+
+    if _GENERIC_AFTER_CONJ_RE.search(" " + core):
+        return "generic", "and_other"
+
+    # "Federal Departments and Agencies", "Tribal Colleges and Universities":
+    # a class of actors. Not when a singular head names one body ("Ministry
+    # of Science, Innovation and Universities") or the name is long.
+    core_words = _words(core)
+    if (
+        _bare(core_words[-1]) in _GENERIC_PLURAL_END
+        and not any(_bare(w) in _ORG_HEAD_WORDS for w in core_words)
+        and (len(core_words) <= 6 or core_words[-1][:1].islower())
+    ):
+        return "generic", "generic_plural"
+
+    if re.sub(r"^the\s+", "", core.lower()) in _KNOWN_SINGLE_NAMES or core.lower() in _KNOWN_SINGLE_NAMES:
+        return "single", "known_single_name"
+    all_caps_name = core.upper() == core
+
+    conjs = list(_CONJ_RE.finditer(core))
+
+    # Either side entirely lowercase: "Enterprise and government",
+    # "Clinical and mental health experts".
+    for c in conjs:
+        left, right = core[:c.start()], core[c.end():]
+        for side in (left, right):
+            side_words = [w for w in _words(side) if re.search(r"[A-Za-z]", w)]
+            if side_words and all(w[:1].islower() for w in side_words):
+                return "generic", "lowercase_side"
+
+    # "President and CEO", "Founder & CEO": one person's compound title.
+    def title_adjacent(c: re.Match) -> bool:
+        before = _words(core[:c.start()])
+        after = _words(core[c.end():])
+        return bool(before and after
+                    and _bare(before[-1]) in _TITLE_WORDS
+                    and _bare(after[0]) in _TITLE_WORDS)
+
+    if all(title_adjacent(c) for c in conjs):
+        return "single", "compound_job_title"
+
+    if _abbreviation_covers_both_sides(raw, core):
+        return "single", "abbreviation_covers_both_sides"
+
+    words = _words(core)
+    has_head = any(_bare(w) in _ORG_HEAD_WORDS for w in words)
+    ends_with_country = any(
+        core.lower().rstrip(". ").endswith(" " + c) for c in _COUNTRY_NAMES
+    )
+
+    # Comma lists without any organisation head noun: author lists
+    # ("Robert Phaal, Clare Farrukh and David Probert") or several people.
+    if "," in core and not has_head and not ends_with_country:
+        items = [
+            i.strip() for i in re.split(r",|\s+(?:and|&)\s+", core) if i.strip()
+        ]
+        topical = sum(
+            1 for i in items if any(_is_topic_word(w) for w in _words(i))
+        )
+        if len(items) >= 3 and topical * 2 < len(items):
+            return "pair", "name_list"
+
+    # Whole name is a subject area: "Quantum Science and Technology",
+    # "Media & Entertainment".
+    content = [w for w in words if _bare(w) not in _CONNECTORS | {"and", "&"}]
+    if content and not has_head and all(_is_topic_word(w) for w in content):
+        return "generic", "topic_phrase"
+
+    ambiguous = False
+    for c in conjs:
+        if title_adjacent(c):
+            continue
+        conj_word = c.group(1).lower()
+        left, right = core[:c.start()], core[c.end():]
+        # Only the segment touching the conjunction matters:
+        # "Center for Applied Mathematics and Theoretical Physics, University
+        # of Maribor" -> right side is "Theoretical Physics".
+        left_local = re.split(r",|\s[-–|]\s", left)[-1]
+        right_local = re.split(r",|\s[-–|]\s|\s(?:of the|at)\s", right)[0]
+        lk = _side_kind(left_local, all_caps_name)
+        rk = _side_kind(right_local, all_caps_name)
+        right_words = _words(right_local)
+        if conj_word == "&" and right_words and _bare(right_words[0]) in _FIRM_SUFFIX_WORDS:
+            continue  # "Mitsui & Co. Ltd.", "Rigetti & Co, Inc."
+        whole_is_two_names = left_local.strip() == left.strip() and right_local.strip() == right.strip()
+
+        if lk == "actor" and rk == "actor":
+            return "pair", "two_complete_names"
+
+        no_head_either_side = not any(
+            _bare(w) in _ORG_HEAD_WORDS for w in _words(left_local) + _words(right_local)
+        )
+        if whole_is_two_names and no_head_either_side and {lk, rk} <= {"actor", "bare"}:
+            l_norm, r_norm = _bare(left_local), _bare(right_local)
+            if l_norm == r_norm:  # "Johnson and Johnson", "Saatchi & Saatchi"
+                continue
+            r_first = _words(right_local)[0]
+            if _bare(r_first) in _FIRM_SUFFIX_WORDS:  # "Bain & Company"
+                continue
+            short_letters = all(
+                re.fullmatch(r"[A-Z]{1,2}", s.strip()) for s in (left_local, right_local)
+            )
+            if short_letters:  # "AT & T"
+                continue
+            person_category = category in {
+                "individual", "entrepreneurial scientist", "innovation organizer",
+            }
+            if conj_word == "&" and lk == "bare" and rk == "bare" and not person_category:
+                # "Ernst & Young", "Alice & Bob", "Frost & Sullivan": the
+                # classic firm-name form.
+                continue
+            return "pair", "two_short_names"
+
+        if right_local.strip().lower().startswith("the ") and rk == "actor" and lk in {"actor", "bare"}:
+            return "pair", "and_the_named_actor"
+
+        if {lk, rk} == {"actor", "bare"}:
+            ambiguous = True
+
+    if ambiguous:
+        return "ambiguous", "complete_name_and_bare_name"
+    return "single", "conjunction_inside_name"
+
+
+def is_composite_actor(entity: str, category: str = "") -> bool:
+    """True if the name is a concatenation of actors or a generic phrase."""
+    return composite_analysis(entity, category)[0] in {"pair", "generic"}
 
 def is_generic_fragment(entity: str) -> bool:
     return normalize_text(entity) in GENERIC_FRAGMENT_KEYS
@@ -229,7 +598,7 @@ def is_actor_node(record: dict) -> bool:
     if entity in GENERIC_FRAGMENT_KEYS:
         return False
 
-    if any(re.search(p, entity_raw, flags=re.I) for p in COMPOSITE_PATTERNS):
+    if is_composite_actor(entity_raw, category):
         return False
 
     if entity in {"other institutions", "scientists at baqis"}:
@@ -316,7 +685,7 @@ def review_flags(record: dict) -> tuple[bool, str]:
     entity = str(record.get("entity", "")).strip()
     key = normalize_text(entity)
 
-    if re.search(r"\b(and|&)\b", entity, flags=re.IGNORECASE):
+    if composite_analysis(entity, record.get("category", ""))[0] == "ambiguous":
         return True, "possible_composite_actor"
 
     if key in {"center", "centre", "institute", "university"}:

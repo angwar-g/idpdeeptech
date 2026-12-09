@@ -85,3 +85,57 @@ RUN FINISHED 2026-06-16 03:19:40  (OK)
 Started:     2026-06-16 03:16:28
 Elapsed:     2m 58s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-06 20:40:50
+pdf_pipeline.py NATO23.pdf --skip-actors
+========================================================================
+
+[20:40:50 +0s | NATO23] === 1 actor extraction (skipped, reusing 1_actor_results.json) ===
+
+[20:40:50 +0s | NATO23] === 2 clean actors ===
+[20:40:50 +0s | NATO23] Loaded 37 extracted records
+[20:40:50 +0s | NATO23] Saved 2_actor_nodes.json with 23 canonical actor nodes
+
+[20:40:50 +0s | NATO23] === 3 interaction extraction ===
+[20:40:50 +0s | NATO23] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[20:40:50 +0s | NATO23]   warnings.warn(
+[20:40:50 +0s | NATO23] Processing interactions for: NATO23.pdf
+[20:40:50 +0s | NATO23] Extracting interactions: NATO23.pdf, page 3/24, chunk 1/1
+[20:40:54 +4s | NATO23] Extracting interactions: NATO23.pdf, page 4/24, chunk 1/1
+[20:40:57 +7s | NATO23] Extracting interactions: NATO23.pdf, page 5/24, chunk 1/1
+[20:41:02 +12s | NATO23] Extracting interactions: NATO23.pdf, page 9/24, chunk 1/2
+[20:41:08 +18s | NATO23] Extracting interactions: NATO23.pdf, page 9/24, chunk 2/2
+[20:41:13 +23s | NATO23] Extracting interactions: NATO23.pdf, page 10/24, chunk 1/1
+[20:41:16 +26s | NATO23] Extracting interactions: NATO23.pdf, page 11/24, chunk 1/1
+[20:41:20 +30s | NATO23] Extracting interactions: NATO23.pdf, page 15/24, chunk 1/1
+[20:41:22 +33s | NATO23] Extracting interactions: NATO23.pdf, page 19/24, chunk 1/1
+[20:41:27 +37s | NATO23] Extracting interactions: NATO23.pdf, page 20/24, chunk 1/1
+[20:41:30 +40s | NATO23] Extracting interactions: NATO23.pdf, page 21/24, chunk 1/1
+[20:41:36 +46s | NATO23] Extracting interactions: NATO23.pdf, page 22/24, chunk 1/1
+[20:41:40 +51s | NATO23] Extracting interactions: NATO23.pdf, page 23/24, chunk 1/1
+[20:41:44 +54s | NATO23] Saved 3_interaction_results.json with 6 extracted interactions.
+[20:41:44 +54s | NATO23] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:41:44 +54s | NATO23] === 4 clean interactions ===
+[20:41:44 +54s | NATO23] Saved 4_edges.json with 3 cleaned interactions.
+
+[20:41:44 +54s | NATO23] === 5 helix enrichment ===
+[20:41:44 +54s | NATO23] Wrote 5_nodes.json (23 actors)
+[20:41:44 +54s | NATO23] Wrote 5_edges.json (3 interactions)
+[20:41:44 +54s | NATO23] Actor helix counts: {'Academia': 17, 'Government': 4, 'Unknown': 2}
+[20:41:44 +54s | NATO23] Functional-space counts: {'Intra-helix / Not classified': 2, 'Unknown': 1}
+
+[20:41:44 +54s | NATO23] === 6 network visualisation ===
+[20:41:44 +54s | NATO23] Wrote quantum_network.html
+[20:41:44 +54s | NATO23] Nodes: 23
+[20:41:44 +54s | NATO23] Edges: 3
+
+[20:41:44 +54s | NATO23] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/NATO23
+[20:41:44 +54s | NATO23] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/NATO23/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 20:41:44  (OK)
+Started:     2026-12-06 20:40:50
+Elapsed:     54s
+========================================================================

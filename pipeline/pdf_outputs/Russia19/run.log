@@ -62,3 +62,52 @@ RUN FINISHED 2026-06-16 03:24:28  (OK)
 Started:     2026-06-16 03:21:49
 Elapsed:     2m 28s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-06 20:43:57
+pdf_pipeline.py Russia19.pdf --skip-actors
+========================================================================
+
+[20:43:57 +0s | Russia19] === 1 actor extraction (skipped, reusing 1_actor_results.json) ===
+
+[20:43:57 +0s | Russia19] === 2 clean actors ===
+[20:43:57 +0s | Russia19] Loaded 16 extracted records
+[20:43:57 +0s | Russia19] Saved 2_actor_nodes.json with 14 canonical actor nodes
+
+[20:43:57 +0s | Russia19] === 3 interaction extraction ===
+[20:43:57 +0s | Russia19] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[20:43:57 +0s | Russia19]   warnings.warn(
+[20:43:57 +0s | Russia19] Processing interactions for: Russia19.pdf
+[20:43:58 +0s | Russia19] Extracting interactions: Russia19.pdf, page 1/8, chunk 1/1
+[20:44:04 +6s | Russia19] Extracting interactions: Russia19.pdf, page 2/8, chunk 1/1
+[20:44:14 +16s | Russia19] Extracting interactions: Russia19.pdf, page 3/8, chunk 1/1
+[20:44:25 +27s | Russia19] Extracting interactions: Russia19.pdf, page 4/8, chunk 1/1
+[20:44:30 +32s | Russia19] Extracting interactions: Russia19.pdf, page 5/8, chunk 1/1
+[20:44:40 +43s | Russia19] Extracting interactions: Russia19.pdf, page 6/8, chunk 1/1
+[20:44:47 +50s | Russia19] Extracting interactions: Russia19.pdf, page 7/8, chunk 1/1
+[20:44:55 +58s | Russia19] Extracting interactions: Russia19.pdf, page 8/8, chunk 1/1
+[20:45:01 +1m 3s | Russia19] Saved 3_interaction_results.json with 14 extracted interactions.
+[20:45:01 +1m 3s | Russia19] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:45:01 +1m 4s | Russia19] === 4 clean interactions ===
+[20:45:01 +1m 4s | Russia19] Saved 4_edges.json with 6 cleaned interactions.
+
+[20:45:01 +1m 4s | Russia19] === 5 helix enrichment ===
+[20:45:01 +1m 4s | Russia19] Wrote 5_nodes.json (14 actors)
+[20:45:01 +1m 4s | Russia19] Wrote 5_edges.json (6 interactions)
+[20:45:01 +1m 4s | Russia19] Actor helix counts: {'Academia': 8, 'Civil Society': 1, 'Government': 1, 'Industry': 1, 'Intermediary': 2, 'Unknown': 1}
+[20:45:01 +1m 4s | Russia19] Functional-space counts: {'Innovation': 1, 'Intra-helix / Not classified': 4, 'Knowledge': 1}
+
+[20:45:01 +1m 4s | Russia19] === 6 network visualisation ===
+[20:45:01 +1m 4s | Russia19] Wrote quantum_network.html
+[20:45:01 +1m 4s | Russia19] Nodes: 14
+[20:45:01 +1m 4s | Russia19] Edges: 6
+
+[20:45:01 +1m 4s | Russia19] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Russia19
+[20:45:01 +1m 4s | Russia19] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Russia19/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 20:45:01  (OK)
+Started:     2026-12-06 20:43:57
+Elapsed:     1m 4s
+========================================================================

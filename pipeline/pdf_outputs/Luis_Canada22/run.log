@@ -163,3 +163,76 @@ RUN FINISHED 2026-06-16 02:13:20  (OK)
 Started:     2026-06-16 02:01:04
 Elapsed:     11m 29s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-06 20:29:30
+pdf_pipeline.py Luis_Canada22.pdf --skip-actors
+========================================================================
+
+[20:29:30 +0s | Luis_Canada22] === 1 actor extraction (skipped, reusing 1_actor_results.json) ===
+
+[20:29:30 +0s | Luis_Canada22] === 2 clean actors ===
+[20:29:30 +0s | Luis_Canada22] Loaded 74 extracted records
+[20:29:30 +0s | Luis_Canada22] Saved 2_actor_nodes.json with 25 canonical actor nodes
+
+[20:29:30 +0s | Luis_Canada22] === 3 interaction extraction ===
+[20:29:30 +0s | Luis_Canada22] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[20:29:30 +0s | Luis_Canada22]   warnings.warn(
+[20:29:30 +0s | Luis_Canada22] Processing interactions for: Luis_Canada22.pdf
+[20:29:30 +0s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 2/35, chunk 1/1
+[20:29:35 +5s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 5/35, chunk 1/1
+[20:29:39 +9s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 6/35, chunk 1/1
+[20:29:41 +11s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 7/35, chunk 1/1
+[20:29:43 +13s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 8/35, chunk 1/1
+[20:29:46 +16s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 10/35, chunk 1/1
+[20:29:50 +20s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 11/35, chunk 1/1
+[20:29:53 +23s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 12/35, chunk 1/1
+[20:29:57 +27s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 13/35, chunk 1/1
+[20:30:00 +30s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 14/35, chunk 1/1
+[20:30:04 +34s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 15/35, chunk 1/1
+[20:30:07 +37s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 16/35, chunk 1/1
+[20:30:11 +41s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 17/35, chunk 1/1
+[20:30:15 +45s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 18/35, chunk 1/1
+[20:30:19 +49s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 19/35, chunk 1/1
+[20:30:26 +56s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 20/35, chunk 1/1
+[20:30:33 +1m 4s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 21/35, chunk 1/1
+[20:30:38 +1m 8s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 22/35, chunk 1/1
+[20:30:45 +1m 15s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 23/35, chunk 1/1
+[20:30:50 +1m 20s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 24/35, chunk 1/1
+[20:30:53 +1m 23s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 25/35, chunk 1/1
+[20:31:01 +1m 31s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 26/35, chunk 1/1
+[20:31:06 +1m 36s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 27/35, chunk 1/1
+[20:31:10 +1m 40s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 28/35, chunk 1/1
+[20:31:20 +1m 50s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 29/35, chunk 1/1
+[20:31:25 +1m 55s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 30/35, chunk 1/1
+[20:31:29 +1m 59s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 31/35, chunk 1/1
+[20:31:33 +2m 3s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 32/35, chunk 1/1
+[20:31:38 +2m 8s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 33/35, chunk 1/1
+[20:31:43 +2m 13s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 34/35, chunk 1/2
+[20:31:50 +2m 20s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 34/35, chunk 2/2
+[20:31:58 +2m 28s | Luis_Canada22] Extracting interactions: Luis_Canada22.pdf, page 35/35, chunk 1/1
+[20:32:03 +2m 33s | Luis_Canada22] Saved 3_interaction_results.json with 21 extracted interactions.
+[20:32:03 +2m 33s | Luis_Canada22] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:32:03 +2m 33s | Luis_Canada22] === 4 clean interactions ===
+[20:32:03 +2m 33s | Luis_Canada22] Saved 4_edges.json with 16 cleaned interactions.
+
+[20:32:03 +2m 33s | Luis_Canada22] === 5 helix enrichment ===
+[20:32:03 +2m 33s | Luis_Canada22] Wrote 5_nodes.json (25 actors)
+[20:32:03 +2m 33s | Luis_Canada22] Wrote 5_edges.json (16 interactions)
+[20:32:03 +2m 33s | Luis_Canada22] Actor helix counts: {'Academia': 5, 'Government': 17, 'Intermediary': 2, 'Unknown': 1}
+[20:32:03 +2m 33s | Luis_Canada22] Functional-space counts: {'Consensus': 4, 'Intra-helix / Not classified': 8, 'Knowledge': 2, 'Unknown': 2}
+
+[20:32:03 +2m 33s | Luis_Canada22] === 6 network visualisation ===
+[20:32:04 +2m 34s | Luis_Canada22] Wrote quantum_network.html
+[20:32:04 +2m 34s | Luis_Canada22] Nodes: 25
+[20:32:04 +2m 34s | Luis_Canada22] Edges: 11
+
+[20:32:04 +2m 34s | Luis_Canada22] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Luis_Canada22
+[20:32:04 +2m 34s | Luis_Canada22] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Luis_Canada22/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 20:32:04  (OK)
+Started:     2026-12-06 20:29:30
+Elapsed:     2m 34s
+========================================================================

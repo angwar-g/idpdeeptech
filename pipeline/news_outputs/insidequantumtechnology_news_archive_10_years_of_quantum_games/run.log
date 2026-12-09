@@ -1,0 +1,58 @@
+
+========================================================================
+RUN STARTED  2026-12-06 20:34:40
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/10-years-of-quantum-games/ --skip-crawl
+========================================================================
+
+[20:34:40 +0s | insidequantumtechnology_news_archive_10_years_of_quantum_games] === 0 crawl site (skipped via --skip-crawl, reusing /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_10_years_of_quantum_games/crawl_output) ===
+
+[20:34:40 +0s | insidequantumtechnology_news_archive_10_years_of_quantum_games] === 1 actor extraction ===
+[20:34:40 +0s | insidequantumtechnology_news_archive_10_years_of_quantum_games] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/10-years-of-quantum-games: 21902 -> 6491 chars (-70%)
+[20:34:40 +0s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/10-years-of-quantum-games
+[20:34:40 +0s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Extracting actors: https://www.insidequantumtechnology.com/news-archive/10-years-of-quantum-games (1/1), chunk 1/6
+[20:34:55 +15s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Extracting actors: https://www.insidequantumtechnology.com/news-archive/10-years-of-quantum-games (1/1), chunk 2/6
+[20:35:10 +30s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Extracting actors: https://www.insidequantumtechnology.com/news-archive/10-years-of-quantum-games (1/1), chunk 3/6
+[20:35:26 +46s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Extracting actors: https://www.insidequantumtechnology.com/news-archive/10-years-of-quantum-games (1/1), chunk 4/6
+[20:35:45 +1m 6s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Extracting actors: https://www.insidequantumtechnology.com/news-archive/10-years-of-quantum-games (1/1), chunk 5/6
+[20:36:00 +1m 21s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Extracting actors: https://www.insidequantumtechnology.com/news-archive/10-years-of-quantum-games (1/1), chunk 6/6
+[20:36:08 +1m 28s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Saved 1_actor_results.json with 54 extracted records
+[20:36:08 +1m 28s | insidequantumtechnology_news_archive_10_years_of_quantum_games] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:36:08 +1m 29s | insidequantumtechnology_news_archive_10_years_of_quantum_games] === 2 clean actors ===
+[20:36:08 +1m 29s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Loaded 54 extracted records
+[20:36:08 +1m 29s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Saved 2_actor_nodes.json with 20 canonical actor nodes
+
+[20:36:08 +1m 29s | insidequantumtechnology_news_archive_10_years_of_quantum_games] === 3 interaction extraction ===
+[20:36:08 +1m 29s | insidequantumtechnology_news_archive_10_years_of_quantum_games] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[20:36:08 +1m 29s | insidequantumtechnology_news_archive_10_years_of_quantum_games]   warnings.warn(
+[20:36:08 +1m 29s | insidequantumtechnology_news_archive_10_years_of_quantum_games] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/10-years-of-quantum-games: 21902 -> 6491 chars (-70%)
+[20:36:08 +1m 29s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/10-years-of-quantum-games (1/1), chunk 1/6
+[20:36:12 +1m 32s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/10-years-of-quantum-games (1/1), chunk 2/6
+[20:36:16 +1m 36s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/10-years-of-quantum-games (1/1), chunk 3/6
+[20:36:24 +1m 45s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/10-years-of-quantum-games (1/1), chunk 4/6
+[20:36:35 +1m 55s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/10-years-of-quantum-games (1/1), chunk 5/6
+[20:36:41 +2m 1s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Saved 3_interaction_results.json with 9 extracted interactions.
+[20:36:41 +2m 1s | insidequantumtechnology_news_archive_10_years_of_quantum_games] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[20:36:41 +2m 1s | insidequantumtechnology_news_archive_10_years_of_quantum_games] === 4 clean interactions ===
+[20:36:41 +2m 1s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Saved 4_edges.json with 2 cleaned interactions.
+
+[20:36:41 +2m 1s | insidequantumtechnology_news_archive_10_years_of_quantum_games] === 5 helix enrichment ===
+[20:36:41 +2m 1s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Wrote 5_nodes.json (20 actors)
+[20:36:41 +2m 1s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Wrote 5_edges.json (2 interactions)
+[20:36:41 +2m 1s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Actor helix counts: {'Academia': 3, 'Civil Society': 3, 'Government': 1, 'Industry': 4, 'Intermediary': 1, 'Unknown': 8}
+[20:36:41 +2m 1s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Functional-space counts: {'Intra-helix / Not classified': 2}
+
+[20:36:41 +2m 1s | insidequantumtechnology_news_archive_10_years_of_quantum_games] === 6 network visualisation ===
+[20:36:41 +2m 1s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Wrote quantum_network.html
+[20:36:41 +2m 1s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Nodes: 20
+[20:36:41 +2m 1s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Edges: 1
+
+[20:36:41 +2m 2s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_10_years_of_quantum_games
+[20:36:41 +2m 2s | insidequantumtechnology_news_archive_10_years_of_quantum_games] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_10_years_of_quantum_games/run.log
+
+========================================================================
+RUN FINISHED 2026-12-06 20:36:41  (OK)
+Started:     2026-12-06 20:34:40
+Elapsed:     2m 2s
+========================================================================

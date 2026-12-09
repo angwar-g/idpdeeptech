@@ -200,7 +200,8 @@ playwright install chromium
 The pipeline also needs access to an AI model. It supports:
 
 - **Ollama** for a model running on the same computer;
-- **Cloudflare Workers AI** to call a remote model.
+- **Cloudflare Workers AI** to call a remote model;
+- **Anthropic (Claude API)** to call a Claude model such as `claude-haiku-5-5`.
 
 The connection settings belong in a private `.env` file in the main project
 folder. Do not commit this file because it may contain an API token.
@@ -214,6 +215,14 @@ Test the connection before processing data:
 cd pipeline
 python test_llm.py
 ```
+
+Each AI step writes one `LLM usage: provider=... calls=... input_tokens=...
+output_tokens=...` line to the document's `run.log` when it finishes
+(set `LLM_USAGE_LOG=0` to turn it off). List them with
+`grep -h "LLM usage:" pipeline/*_outputs/*/run.log`, or total them (with an
+optional cost estimate) with
+`python pipeline/tools/sum_llm_usage.py pipeline/pdf_outputs --price-in 1 --price-out 5`
+(prices in USD per million tokens).
 
 ## Processing one PDF
 
@@ -232,6 +241,12 @@ The results will be saved under:
 ```text
 pipeline/pdf_outputs/China25/
 ```
+
+Pages that have no text layer (scans, or text saved as vector outlines such as
+`TexasBill25.pdf`) are read with OCR instead; `run.log` shows one `OCR:` line
+per such page. This needs the `tesseract` program (macOS:
+`brew install tesseract`); without it the pipeline prints a warning and treats
+those pages as empty. Set `PDF_OCR=0` in `.env` to turn OCR off.
 
 ## Processing several PDFs
 
@@ -344,8 +359,9 @@ run.log                    Record of what happened during processing
 ```
 
 There are also `.progress.json` files. These allow an interrupted run to
-continue without starting over. Do not delete them unless a full restart is
-intended.
+continue without starting over. They also record every AI call that failed
+(page/URL, chunk, kind of error), so a later run can retry exactly those.
+Do not delete them unless a full restart is intended.
 
 ## Checking a completed source
 
@@ -391,6 +407,67 @@ python pdf_pipeline.py Document.pdf --force --skip-interactions
 
 If unsure, first copy the source's output folder before using `--force`.
 
+### Incomplete runs (failed AI calls)
+
+A page or URL is only marked as finished when every AI call for it succeeded.
+Failed calls are written to the `.progress.json` files and the run ends with a
+clear status instead of silently skipping them:
+
+| Status in `run.log` | Exit code | Meaning |
+|---|---|---|
+| `OK` | 0 | Everything was processed. |
+| `INCOMPLETE` | 3 | Some calls failed (after automatic retries) or returned unreadable output. Run the same command again: only the failed parts are sent to the AI again. |
+| `ABORTED` | 4 | A hard quota or login error (for example the Cloudflare daily free allocation, or a wrong API key). The run stops at once instead of failing every remaining page. Fix the provider, then run the same command again. |
+
+If actor extraction is incomplete, the pipeline stops before relationship
+extraction, so relationships are not extracted against a partial actor list.
+Pass `--allow-incomplete` to continue anyway. A source that is incomplete
+still gets a `network.html`, but it is not treated as finished: the single and
+batch pipelines resume it on the next run instead of skipping it.
+
+Batch runs write `INCOMPLETE: N failed chunk(s) ...` or `ABORTED: ...` lines to
+`batch_failures.log`. After an `ABORTED` item the batch stops starting new
+items.
+
+Cloudflare calls are retried automatically (3 times, with increasing waits) on
+temporary errors such as rate limits or server errors. Settings:
+`CLOUDFLARE_MAX_RETRIES` and `LLM_TIMEOUT` (seconds per call) in `.env`.
+
+## Website and news boilerplate
+
+Before website and news pages are sent to the AI, repeated page furniture
+(menus, footers, cookie text, "related articles" lists) is removed by
+`pipeline/boilerplate.py`. Actor and relationship extraction use exactly the
+same cleaned text.
+
+- News articles (one page per crawl): the article body is kept; lines known to
+  be site furniture for that website are removed. The list of such lines is
+  stored per website in `pipeline/boilerplate_data/<website>.json` and can be
+  rebuilt from the existing news crawls with
+  `python tools/build_boilerplate_chrome.py`. Websites without such a file get
+  a generic rule.
+- Company websites (several pages per crawl): lines repeated on most pages of
+  the same crawl are kept only once.
+- If removing furniture would leave almost nothing, the original text is used
+  and `run.log` says `FALLBACK`.
+- Set `PIPELINE_STRIP_BOILERPLATE=0` to switch it off.
+
+Do not rebuild the boilerplate files between the actor step and the
+relationship step of the same source.
+
+## Checking cleaning changes without AI calls
+
+The cleaning steps can be replayed on copies of existing outputs, without any
+AI calls, to compare old and new rules:
+
+```bash
+cd pipeline
+python tools/replay_clean.py --out /some/scratch/folder          # all PDFs, 100 news, 20 sites
+python -m pytest -q tests                                        # unit tests, no network
+```
+
+`replay_clean.py` never writes into the `*_outputs` folders.
+
 ## Combining all completed sources
 
 Preview the merge:
@@ -415,6 +492,51 @@ pipeline/merged_outputs/merge_report.json
 ```
 
 It also copies the combined nodes and edges into `docs/data/` for the UI.
+
+News article dates are taken from the `/YYYY/MM/DD/` part of the article URL
+when there is one, otherwise from the date at the start of the `news.json`
+entry name. To re-derive the dates stored in `news_outputs/manifest.json`
+without crawling anything:
+
+```bash
+python site_pipeline_batch.py --fix-manifest-dates
+```
+
+Node layout coordinates (`x`, `y`) change on every merge run, even when the
+input is unchanged, because Python randomises string hashing between runs.
+Prefix the command with `PYTHONHASHSEED=0` if you need identical output.
+
+## Source countries
+
+Every relationship mention carries `source_country` (the country of the PDF,
+article or company site it came from) and every actor and relationship
+carries `source_countries` (all of them combined). Codes are ISO two-letter
+codes; the United Kingdom is `GB`. The lookup is made without AI:
+
+| File | Purpose |
+|---|---|
+| `pipeline/pdf_metadata.json` | Checked by hand: country, level (national, subnational, supranational), region and, where the file name has none, year of each PDF |
+| `pipeline/country_keywords.json` | Country names, demonyms and unambiguous city/agency cues used to tag news articles; display names for the codes |
+| `pipeline/site_countries.json` | Company-site country by hostname; filled only from clear country web endings (`.de`, `.co.uk`, ...); add others by hand with `"method": "manual"` |
+| `pipeline/source_countries.json` | Generated lookup used by the merge; do not edit by hand |
+
+News articles are tagged from their title and, when the article page was
+downloaded, from the country that clearly dominates the article text.
+
+After adding PDFs, articles or companies, or editing one of the first three
+files, regenerate the lookup and rerun the merge:
+
+```bash
+python tag_countries.py
+python merge_all.py --dry-run
+python merge_all.py
+```
+
+The lookup also covers every URL in `site_input/news.json` and the company
+lists, so those lists can be filtered by country before they are processed.
+
+Tests for these steps: `python -m pytest tests/test_merge_phase1.py` (from
+`pipeline/`).
 
 ## Correcting names and adding manual records
 
@@ -507,8 +629,11 @@ After processing and checking the sources:
 | Add PDFs | `pipeline/pdf_input/` |
 | Change the company/news lists | `pipeline/site_input/` |
 | Correct actor names during merging | `pipeline/merge_rewrites.json` |
+| Correct the country of a PDF or company site | `pipeline/pdf_metadata.json`, `pipeline/site_countries.json` |
 | Add an intentional manual record | `pipeline/merge_fixtures.json` |
-| Review a failed source | Its `run.log` |
+| Review a failed source | Its `run.log` and `*.progress.json` (failed calls) |
+| Website/news furniture lists | `pipeline/boilerplate_data/`, rebuilt by `pipeline/tools/build_boilerplate_chrome.py` |
+| Replay cleaning on existing outputs | `pipeline/tools/replay_clean.py` |
 | Review the final data quality | `pipeline/merged_outputs/merge_report.json` |
 
 ## Contact
