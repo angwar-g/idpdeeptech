@@ -1,5 +1,6 @@
 import json
 import re
+import unicodedata
 from pathlib import Path
 from difflib import SequenceMatcher
 
@@ -121,7 +122,15 @@ def extract_aliases(entity: str) -> list[str]:
         abbrev = m.group(2).strip()
         if full:
             aliases.add(full)
-        if abbrev:
+        # The parenthesis is not always an abbreviation: "Kipu Quantum
+        # (Germany)", "Royal Navy (UK)", "United Kingdom (UK Research and
+        # Innovation)". A country and a non-country are never two names of
+        # the same actor; taking the country as an alias merged the country
+        # into the company here and, in merge_all.py, sent every edge of
+        # "Germany" to "Kipu Quantum". A name in another script ("Japan
+        # (日本)") is kept: it is the same name, see alias_match_key().
+        if abbrev and (not normalize_text(abbrev)
+                       or is_country_name(full) == is_country_name(abbrev)):
             aliases.add(abbrev)
 
     # Possessive institution, e.g. CAS's Innovation Academy...
@@ -318,6 +327,22 @@ _COUNTRY_NAMES = {
     "turkey", "türkiye", "ukraine", "united kingdom", "united states", "usa",
     "uk", "us", "vietnam", "wales", "europe", "uae",
 }
+
+# Extra spellings of countries for is_country_name() (compared on
+# normalize_text(), which drops dots and a leading "the").
+_COUNTRY_NAME_VARIANTS = {
+    "u s", "u s a", "u k", "united states of america", "america", "great britain",
+    "britain", "people s republic of china", "prc", "republic of korea",
+    "north korea", "deutschland", "czech republic", "united arab emirates",
+    "russian federation", "hong kong", "european union", "eu", "philippines",
+    "kenya", "colombia", "peru",
+}
+
+
+def is_country_name(text: str) -> bool:
+    key = normalize_text(text)
+    return key in _COUNTRY_NAMES or key in _COUNTRY_NAME_VARIANTS
+
 
 # Well-known actors that appear as bare one-word names in pairs
 # ("Google and IBM"). Only consulted for short bare sides.
@@ -626,9 +651,28 @@ def entity_similarity(a: str, b: str) -> float:
     return SequenceMatcher(None, normalize_text(a), normalize_text(b)).ratio()
 
 
+def alias_match_key(value: str) -> str:
+    """Key used to decide that two aliases name the same actor.
+
+    normalize_text() keeps only a-z/0-9, so every alias written in another
+    script ("日本", "대한민국", "افغانستان") becomes the empty string. Comparing
+    those empty keys made every country in a country drop-down share an alias,
+    and "Japan (日本)" swallowed "South Korea (대한민국)" and "Afghanistan
+    (افغانستان)". Such aliases are compared on their own (case-folded) text
+    instead; an alias that is still empty never matches anything.
+    """
+    key = normalize_text(value)
+    if key:
+        return key
+    text = "".join(
+        ch for ch in str(value or "") if unicodedata.category(ch)[0] not in {"C", "Z", "P", "S"}
+    )
+    return text.casefold()
+
+
 def should_merge(name_a: str, name_b: str, aliases_a: set[str], aliases_b: set[str]) -> bool:
-    keys_a = {normalize_text(x) for x in aliases_a}
-    keys_b = {normalize_text(x) for x in aliases_b}
+    keys_a = {alias_match_key(x) for x in aliases_a} - {""}
+    keys_b = {alias_match_key(x) for x in aliases_b} - {""}
 
     if keys_a & keys_b:
         return True
