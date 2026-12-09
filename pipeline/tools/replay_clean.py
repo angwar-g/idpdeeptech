@@ -10,7 +10,7 @@ re-runs, in-process:
 once with the code as committed at a git revision (default HEAD, "old") and
 once with the code in the working tree ("new"). It then compares node/edge
 counts with the committed 2_actor_nodes.json / 4_edges.json / 5_*.json files.
-Nothing under pipeline/*_outputs is written.
+Nothing under pipeline/*_outputs is written (except with --apply, below).
 
 LIMITATION: 3_interaction_results.json was extracted by the LLM against the
 actor list that survived the OLD clean_actors filter. Actors that the new
@@ -22,6 +22,16 @@ Usage (from pipeline/):
     ../.venv/bin/python tools/replay_clean.py --out /path/to/scratch/replay
     ../.venv/bin/python tools/replay_clean.py --out DIR --news 100 --sites 20 --seed 7
     ../.venv/bin/python tools/replay_clean.py --out DIR --only-pdf UK24 France23 --news 0 --sites 0
+    ../.venv/bin/python tools/replay_clean.py --apply            # rewrite ALL outputs in place
+
+--apply is the one mode that writes into pipeline/*_outputs: for every
+document folder that has 1_actor_results.json and 5_edges.json it re-runs the
+working-tree clean_actors -> clean_interactions -> helix (no LLM call) and
+replaces 2_actor_nodes.json, 4_edges.json, 5_nodes.json and 5_edges.json
+(1_ and 3_ are never touched; network.html is not regenerated). It takes all
+PDFs, news articles and sites unless --only-pdf / --news N / --sites N narrow
+it. Run merge_all.py afterwards. Do not run it while a pipeline run is
+writing into the same output folders.
 
 Outputs in --out:
     old/<corpus>/<doc>/...    replay with the --rev code
@@ -107,19 +117,19 @@ def run_stages(mods: dict, work: Path) -> None:
         os.chdir(cwd)
 
 
-def select_docs(args) -> list[tuple[str, Path]]:
+def select_docs(args, outputs_root: Path = PIPELINE) -> list[tuple[str, Path]]:
     rng = random.Random(args.seed)
     docs: list[tuple[str, Path]] = []
 
     def complete(d: Path) -> bool:
         return (d / "1_actor_results.json").exists() and (d / "5_edges.json").exists()
 
-    pdf = sorted(d for d in (PIPELINE / "pdf_outputs").iterdir() if d.is_dir() and complete(d))
+    pdf = sorted(d for d in (outputs_root / "pdf_outputs").iterdir() if d.is_dir() and complete(d))
     if args.only_pdf:
         pdf = [d for d in pdf if d.name in set(args.only_pdf)]
     docs += [("pdf", d) for d in pdf]
     for corpus, n in (("news", args.news), ("site", args.sites)):
-        root = PIPELINE / f"{corpus}_outputs"
+        root = outputs_root / f"{corpus}_outputs"
         pool = sorted(d for d in root.iterdir() if d.is_dir() and complete(d))
         if n and n < len(pool):
             pool = sorted(rng.sample(pool, n))
@@ -127,6 +137,51 @@ def select_docs(args) -> list[tuple[str, Path]]:
             pool = []
         docs += [(corpus, d) for d in pool]
     return docs
+
+
+APPLIED_FILES = ("2_actor_nodes.json", "4_edges.json", "5_nodes.json", "5_edges.json")
+
+
+def apply_in_place(args, outputs_root: Path = PIPELINE) -> None:
+    """Re-run the working-tree cleaning stages and write the results back into
+    the document folders (see --apply in the module docstring)."""
+    import datetime
+    import tempfile
+
+    mods = load_stage_set("apply", PIPELINE)
+    docs = select_docs(args, outputs_root)
+    stamp = datetime.datetime.now().isoformat(timespec="seconds")
+    totals = {"docs": 0, "nodes_before": 0, "nodes_after": 0, "edges_before": 0, "edges_after": 0}
+    with tempfile.TemporaryDirectory(prefix="replay_apply_") as tmp:
+        for i, (corpus, src) in enumerate(docs, 1):
+            work = Path(tmp) / f"{i:05d}"
+            work.mkdir()
+            for name in ("1_actor_results.json", "3_interaction_results.json"):
+                if (src / name).exists():
+                    shutil.copy2(src / name, work / name)
+            run_stages(mods, work)
+            totals["docs"] += 1
+            totals["nodes_before"] += count(src / "5_nodes.json") or 0
+            totals["edges_before"] += count(src / "5_edges.json") or 0
+            for name in APPLIED_FILES:
+                partial = src / f".{name}.replay_tmp"
+                shutil.copyfile(work / name, partial)
+                os.replace(partial, src / name)  # same folder: atomic
+            totals["nodes_after"] += count(src / "5_nodes.json") or 0
+            totals["edges_after"] += count(src / "5_edges.json") or 0
+            log = src / "run.log"
+            if log.exists():
+                with log.open("a", encoding="utf-8") as f:
+                    f.write(f"\n{stamp} tools/replay_clean.py --apply: re-ran clean_actors, "
+                            f"clean_interactions and helix on the existing LLM results (no LLM call); "
+                            f"network.html not regenerated.\n")
+            shutil.rmtree(work)
+            if i % 100 == 0:
+                print(f"  applied {i}/{len(docs)}", file=sys.stderr)
+    print(f"Applied to {totals['docs']} document folder(s): "
+          f"5_nodes {totals['nodes_before']} -> {totals['nodes_after']}, "
+          f"5_edges {totals['edges_before']} -> {totals['edges_after']}.")
+    print("Now run: python merge_all.py")
 
 
 def edge_rows(path: Path, corpus: str, doc: str) -> list[dict]:
@@ -147,13 +202,31 @@ def edge_rows(path: Path, corpus: str, doc: str) -> list[dict]:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--out", required=True, help="Scratch directory for the replay (created).")
+    ap.add_argument("--out", help="Scratch directory for the replay (created). Required unless --apply.")
+    ap.add_argument("--apply", action="store_true",
+                    help="Rewrite 2_/4_/5_ files of every selected document folder in place "
+                         "with the working-tree code (all documents unless narrowed).")
     ap.add_argument("--rev", default="HEAD", help="Git revision for the 'old' code (default HEAD).")
-    ap.add_argument("--news", type=int, default=100, help="Random news docs to include (0 = none, default 100).")
-    ap.add_argument("--sites", type=int, default=20, help="Random site docs to include (0 = none, default 20).")
+    ap.add_argument("--news", type=int, default=None,
+                    help="Random news docs to include (0 = none; default 100, with --apply all).")
+    ap.add_argument("--sites", type=int, default=None,
+                    help="Random site docs to include (0 = none; default 20, with --apply all).")
     ap.add_argument("--seed", type=int, default=7)
     ap.add_argument("--only-pdf", nargs="*", default=None, help="Restrict PDFs to these stems.")
     args = ap.parse_args()
+
+    if args.apply:
+        if args.out:
+            sys.exit("--apply writes into the output folders; do not combine it with --out.")
+        everything = 10**9
+        args.news = everything if args.news is None else args.news
+        args.sites = everything if args.sites is None else args.sites
+        apply_in_place(args)
+        return
+    if not args.out:
+        sys.exit("--out is required (or use --apply).")
+    args.news = 100 if args.news is None else args.news
+    args.sites = 20 if args.sites is None else args.sites
 
     out = Path(args.out).resolve()
     if PIPELINE in out.parents and out.parts[len(PIPELINE.parts)].endswith("_outputs"):

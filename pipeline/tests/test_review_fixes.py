@@ -298,3 +298,44 @@ def test_alias_match_key():
     assert ca.alias_match_key("‫افغانستان‬‎") == "افغانستان"
     assert ca.alias_match_key("—") == ""
     assert not ca.should_merge("日本", "대한민국", {"日本"}, {"대한민국"})
+
+
+# ---- reach: replay --apply rewrites the stages in place ----------------------
+
+def test_replay_apply_rewrites_cleaned_files(tmp_path, monkeypatch):
+    sys.path.insert(0, str(PIPELINE / "tools"))
+    import replay_clean as R
+
+    doc = tmp_path / "news_outputs" / "qaicoffee"
+    doc.mkdir(parents=True)
+    (tmp_path / "pdf_outputs").mkdir()
+    (tmp_path / "site_outputs").mkdir()
+    actors = [{"entity": n["entity"], "status": "entity", "category": n["category"],
+               "occurrence_sentence": QAICOFFEE, "page": 1, "source_document": "u"} for n in QAICOFFEE_NODES]
+    actors.append({"entity": "Japan (日本)", "status": "entity", "category": "country"})
+    actors.append({"entity": "South Korea (대한민국)", "status": "entity", "category": "country"})
+    actors.append({"entity": "startups", "status": "entity", "category": "small and medium-sized enterprises"})
+    raw = [
+        {"source_actor": "Joseph Wolfe", "target_actor": "Zack Shapiro", "interaction_phrase": "Meet these 6",
+         "occurrence_sentence": QAICOFFEE, "source_document": "u", "page": 1, "relation_label": "networking"},
+        {"source_actor": "Steve Yalovitser", "target_actor": "Amazon Web Services",
+         "interaction_phrase": "Steve Yalovitser (Amazon Web Services)", "occurrence_sentence": QAICOFFEE,
+         "source_document": "u", "page": 1, "relation_label": "networking"},
+    ]
+    (doc / "1_actor_results.json").write_text(json.dumps(actors), encoding="utf-8")
+    (doc / "3_interaction_results.json").write_text(json.dumps(raw), encoding="utf-8")
+    (doc / "5_edges.json").write_text("[]", encoding="utf-8")
+    (doc / "run.log").write_text("old log\n", encoding="utf-8")
+
+    args = type("A", (), {"news": 10**9, "sites": 10**9, "seed": 7, "only_pdf": None})()
+    R.apply_in_place(args, outputs_root=tmp_path)
+
+    nodes = json.loads((doc / "5_nodes.json").read_text(encoding="utf-8"))
+    edges = json.loads((doc / "5_edges.json").read_text(encoding="utf-8"))
+    names = {n["entity"] for n in nodes}
+    assert "startups" not in names
+    japan = next(n for n in nodes if n["entity"].startswith("Japan"))
+    assert all("Korea" not in a for a in japan["aliases"])
+    assert [(e["source_actor"], e["target_actor"]) for e in edges] == [("Steve Yalovitser", "Amazon Web Services")]
+    assert "replay_clean.py --apply" in (doc / "run.log").read_text(encoding="utf-8")
+    assert json.loads((doc / "1_actor_results.json").read_text(encoding="utf-8")) == actors
