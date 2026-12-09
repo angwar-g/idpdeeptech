@@ -49,6 +49,103 @@ def node(entity, category):
     return {"entity": entity, "category": category, "aliases": [entity]}
 
 
+# ---- 1: speaker line-ups ----------------------------------------------------
+
+QAICOFFEE = (
+    "Meet these 6: Steve Yalovitser (Amazon Web Services); Joseph Wolfe (DLA Piper); "
+    "Zack Shapiro (Bitcoin Policy Institute); Ton Van't Noordende (QDNL Participations); "
+    "Ilana Wisby (Quantum Moth); Michael Strike (Quantum Resistant Ledger)."
+)
+QAICOFFEE_TITLE = (
+    "MEET 6 SPEAKERS APPEARING AT QUANTUM + AI 2025 _Over 80 speakers are appearing October 19-21 "
+    "at Q+AI With Quantum + Crypto in New York City. " + QAICOFFEE
+)
+QAICOFFEE_NODES = [
+    node("Steve Yalovitser", "individual"), node("Joseph Wolfe", "individual"),
+    node("Zack Shapiro", "individual"), node("Ton Van't Noordende", "individual"),
+    node("Ilana Wisby", "individual"), node("Michael Strike", "individual"),
+    node("Amazon Web Services", "large enterprises"), node("DLA Piper", "large enterprises"),
+    node("QDNL Participations", "financial support institutions"),
+    node("Quantum Moth", "small and medium-sized enterprises"),
+]
+QAI_ALIASES = ci.build_alias_index(QAICOFFEE_NODES)
+QAI_CATEGORIES = ci.build_category_index(QAICOFFEE_NODES)
+
+
+@pytest.mark.parametrize("src,tgt", [
+    ("Steve Yalovitser", "Michael Strike"),
+    ("Joseph Wolfe", "Zack Shapiro"),
+    ("Ton Van't Noordende", "Ilana Wisby"),
+])
+@pytest.mark.parametrize("sentence,phrase", [
+    (QAICOFFEE, "Meet these 6"),
+    (QAICOFFEE_TITLE, "SPEAKERS APPEARING AT QUANTUM + AI 2025"),
+])
+def test_speaker_lineup_person_pairs_dropped(src, tgt, sentence, phrase):
+    e = edge(src, tgt, sentence, phrase=phrase, label="networking")
+    assert ci.is_speaker_list_pair(ci.clean_edge_fields(e), QAI_ALIASES, QAI_CATEGORIES)
+    assert kept(e, QAI_ALIASES, QAI_CATEGORIES) is None
+
+
+def test_speaker_lineup_person_to_own_organisation_kept():
+    e = edge("Steve Yalovitser", "Amazon Web Services", QAICOFFEE,
+             phrase="Steve Yalovitser (Amazon Web Services)", label="networking")
+    assert not ci.is_speaker_list_pair(ci.clean_edge_fields(e), QAI_ALIASES, QAI_CATEGORIES)
+
+
+def test_workshop_talks_from_list_dropped():
+    sentence = (
+        "The Quantum Energy Initiative is organizing its first international workshop in Singapore in "
+        "November 20th-24th, 2023 with confirmed talks from Michel Devoret (Yale University), Peter Zoller "
+        "(ICOQI, Innsbruck), Giulia Ferrini (Chalmers University), Masahito Ueda (University of Tokyo), "
+        "Janet Anders (Exeter University) and Benjamin Huard (ENS Lyon) among other speakers."
+    )
+    nodes = [node(n, "individual") for n in ("Michel Devoret", "Peter Zoller", "Benjamin Huard")]
+    e = edge("Benjamin Huard", "Peter Zoller", sentence, phrase="with confirmed talks from")
+    assert kept(e, ci.build_alias_index(nodes), ci.build_category_index(nodes)) is None
+
+
+@pytest.mark.parametrize("src,tgt,sentence", [
+    # Co-founders: a real joint act, no speaking context.
+    ("Alexia Auffèves", "Robert Whitney",
+     "Its founders are Alexia Auffèves (now, Director of the CNRS International Research Lab MajuLab in "
+     "Singapore), Robert Whitney (CNRS LPMMC Grenoble), Janine Splettstoesser (Chalmers University, Sweden) "
+     "and Olivier Ezratty (quantum technology expert)."),
+    # Co-authors of a report.
+    ("Watse Castelein", "Sylwia Kostka",
+     "This report was prepared by Watse Castelein (AEI), Sylwia Kostka (NCN) and Justyna Mitan-Piłat (NCN) "
+     "in collaboration with all QuantERA partners."),
+    # Speaking context, but the people did something together.
+    ("Alice Smith", "Bob Jones",
+     "Keynote speakers Alice Smith (MIT), Bob Jones (IBM) and Carol White (Google) jointly developed the "
+     "new error-correction benchmark."),
+])
+def test_person_lists_with_a_real_relation_kept(src, tgt, sentence):
+    names = [src, tgt]
+    nodes = [node(n, "individual") for n in names]
+    e = ci.clean_edge_fields(edge(src, tgt, sentence))
+    assert not ci.is_speaker_list_pair(e, ci.build_alias_index(nodes), ci.build_category_index(nodes))
+
+
+def test_organisations_in_a_panel_list_are_not_touched():
+    sentence = ("A panel on quantum error correction brought together perspectives from NVIDIA, Qblox, "
+                "and Riverlane, highlighting the growing importance of decoding performance.")
+    nodes = [node("NVIDIA", "large enterprises"), node("Qblox", "small and medium-sized enterprises")]
+    e = ci.clean_edge_fields(edge("NVIDIA", "Qblox", sentence))
+    assert not ci.is_speaker_list_pair(e, ci.build_alias_index(nodes), ci.build_category_index(nodes))
+
+
+def test_people_without_known_category_are_not_touched():
+    e = ci.clean_edge_fields(edge("Joseph Wolfe", "Zack Shapiro", QAICOFFEE, phrase="Meet these 6"))
+    assert not ci.is_speaker_list_pair(e, None, None)
+
+
+def test_list_items_keep_affiliation_with_its_person():
+    items = ci.list_items("Talks from Peter Zoller (ICOQI, Innsbruck), Janet Anders (Exeter) and Ben Huard (ENS).")
+    assert any("Peter Zoller (ICOQI, Innsbruck)" in i for i in items)
+    assert len(items) == 3
+
+
 # ---- 3: generic class names -------------------------------------------------
 
 @pytest.mark.parametrize("name", [

@@ -201,6 +201,28 @@ COVERAGE_RE = re.compile(
     re.I,
 )
 
+# Class 6: speaker line-ups. A sentence that only lists people ("Meet these
+# 6: Steve Yalovitser (Amazon Web Services); Joseph Wolfe (DLA Piper); ...",
+# "with confirmed talks from Michel Devoret (Yale University), Peter Zoller
+# (...), ...") is not a relation between the listed people. Only person ->
+# person edges are dropped, and only when the sentence names a speaking
+# context and says nothing about the people acting together. The person ->
+# own organisation edge from the same list item is kept. Organisations
+# listed as sponsors / attendees / panel members are left alone: in the data
+# such lists mix real partner relations ("our partners at NVIDIA", "co-led
+# hackathon") with plain co-listing, so no safe rule exists for them.
+PERSON_CATEGORIES = {"individual", "entrepreneurial scientist", "innovation organizer"}
+SPEAKER_CONTEXT_RE = re.compile(
+    r"\bspeak(?:er|ers|ing)\b|\btalks? (?:from|by)\b|\bpanel(?:s|ist|ists)?\b|\bkeynotes?\b"
+    r"|\bpresenters?\b|\bmeet these\b|\bline-?up\b",
+    re.I,
+)
+JOINT_ACTION_RE = re.compile(
+    r"\btogether\b|\bjointly\b|\bcollaborat\w*|\bco-?(?:author|found|develop|lead|led|organi[sz])\w*",
+    re.I,
+)
+LIST_SEPARATOR_RE = re.compile(r";|,|\|\s|\band\b|&")
+
 # Evidence that a sentence describes an actual relation. Matched
 # case-insensitively against interaction_phrase + occurrence_sentence.
 # Stems/inflections are spelled out so "supported", "funding", "invests"
@@ -793,6 +815,53 @@ def is_media(name: str, category_index: dict | None = None) -> bool:
             or _category(name, category_index) in MEDIA_CATEGORIES)
 
 
+def is_person(name: str, category_index: dict | None = None) -> bool:
+    return _category(name, category_index) in PERSON_CATEGORIES
+
+
+def list_items(sentence: str) -> list[str]:
+    """Split a sentence into enumeration items at ; , 'and' & -- but never
+    inside parentheses, so "Peter Zoller (ICOQI, Innsbruck)" stays one item
+    together with its affiliation."""
+    masked = sentence
+    prev = None
+    while prev != masked:
+        prev = masked
+        masked = re.sub(r"\([^()]*\)", lambda m: "\0" * len(m.group(0)), masked)
+    items, start = [], 0
+    for m in LIST_SEPARATOR_RE.finditer(masked):
+        items.append(sentence[start:m.start()])
+        start = m.end()
+    items.append(sentence[start:])
+    return [i.strip() for i in items if re.search(r"[A-Z]", i)]
+
+
+def _item_indices(name: str, items: list[str], alias_index: dict | None) -> set[int]:
+    return {
+        i for i, item in enumerate(items)
+        if actor_or_alias_in_sentence(name, normalize_for_sentence_match(item), alias_index)
+    }
+
+
+def is_speaker_list_pair(edge: dict, alias_index: dict | None = None,
+                         category_index: dict | None = None) -> bool:
+    """True for a person -> person edge whose only evidence is that both
+    people are listed in the same speaker line-up (class 6)."""
+    source = edge.get("source_actor", "")
+    target = edge.get("target_actor", "")
+    if not (is_person(source, category_index) and is_person(target, category_index)):
+        return False
+    sentence = str(edge.get("occurrence_sentence", ""))
+    if not SPEAKER_CONTEXT_RE.search(sentence) or JOINT_ACTION_RE.search(sentence):
+        return False
+    items = list_items(sentence)
+    if len(items) < 3:
+        return False
+    src_items = _item_indices(source, items, alias_index)
+    tgt_items = _item_indices(target, items, alias_index)
+    return bool(src_items) and bool(tgt_items) and not (src_items & tgt_items)
+
+
 def _name_forms(name: str, alias_index: dict | None) -> list[str]:
     forms = {normalize_text(name), re.sub(r"\s*\([^)]*\)\s*$", "", normalize_text(name)).strip()}
     abbr = _extract_abbreviation(name)
@@ -895,6 +964,10 @@ def should_drop(edge: dict, alias_index: dict | None = None, category_index: dic
         if (is_country_like(country, category_index) and not is_country_like(other, category_index)
                 and country_only_beneficiary(country, sentence, alias_index, partner=other)):
             return True
+
+    # Two people who are only listed in the same speaker line-up.
+    if is_speaker_list_pair(edge, alias_index, category_index):
+        return True
 
     # A media outlet that merely covers / features an actor or shows up as a
     # logo ("Aerospace America Features BQP ...", "[![Forbes](...logo.svg)]").
