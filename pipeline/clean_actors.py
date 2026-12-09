@@ -199,6 +199,97 @@ GENERIC_FRAGMENT_KEYS = {
 }
 
 # ---------------------------------------------------------------------------
+# Generic class names
+# ---------------------------------------------------------------------------
+# Names that describe a class of actors, not one named actor ("startups",
+# "member states", "Partners", "institutions of higher education", "the
+# office"). generic_class_reason() decides from the name alone:
+#   - a single word that is a plural class noun, in any case ("Partners",
+#     "SMBs", "Universities");
+#   - an all-lower-case name (named actors are written with capitals) whose
+#     head noun is a plural class noun ("member states", "key players in the
+#     tech industry", "institutions of higher education");
+#   - an all-lower-case name that ends in a singular institutional noun and has
+#     no "of ..." tail ("the office", "the executive committee", "legislature").
+#     With a tail it may be a lower-cased real name ("office of science and
+#     technology policy"), so it is kept;
+#   - a few class phrases that the LLM writes with capitals (GENERIC_CLASS_NAMES).
+# Capitalised multi-word names are never matched by the head-noun rules:
+# "EQT Partners", "Legislative Budget Board", "Finance Ministers" stay.
+# clean_interactions.is_vague_endpoint() uses the same function, so edges to
+# these names are dropped together with the nodes.
+
+GENERIC_CLASS_PLURALS = {
+    "startups", "start-ups", "smes", "smbs", "companies", "firms", "businesses",
+    "enterprises", "corporations", "players", "states", "universities",
+    "colleges", "schools", "institutes", "institutions", "centers", "centres",
+    "labs", "laboratories", "agencies", "authorities", "ministries",
+    "departments", "governments", "organizations", "organisations", "bodies",
+    "entities", "partners", "members", "stakeholders", "users", "customers",
+    "clients", "investors", "funds", "vendors", "suppliers", "providers",
+    "manufacturers", "operators", "developers", "programmers", "engineers",
+    "scientists", "researchers", "experts", "academics", "professors",
+    "students", "people", "citizens", "leaders", "executives", "officials",
+    "legislators", "co-legislators", "lawmakers", "policymakers",
+    "communities", "industries", "countries", "nations", "regions", "sectors",
+    "actors", "groups", "teams",
+}
+# "government", "ministry", "cabinet", "parliament", "state" are left out on
+# purpose: merge_rewrites.json renames them per source ("government" in
+# Japan25.pdf -> "Japan Government") and drops them elsewhere.
+GENERIC_CLASS_SINGULARS = {
+    "startup", "start-up", "sme", "smb", "company", "firm", "business",
+    "enterprise", "player", "institution", "lab", "laboratory", "agency",
+    "authority", "department", "organization",
+    "organisation", "body", "entity", "partner", "member", "customer", "client",
+    "investor", "fund", "vendor", "supplier", "provider", "manufacturer",
+    "operator", "office", "committee", "legislature", "community", "industry",
+    "academia", "sector", "team", "group", "university", "college", "school",
+    "institute", "center", "centre",
+}
+# Class phrases written with capitals, compared on normalize_text().
+GENERIC_CLASS_NAMES = {
+    "member states", "eu member states", "co legislators",
+}
+_HEAD_STOP_WORDS = {
+    "of", "in", "for", "at", "from", "with", "on", "across", "within", "under",
+    "to", "by",
+}
+_LEADING_DETERMINERS_RE = re.compile(
+    r"^(?:the|a|an|our|their|its|these|those|other|all)\s+", flags=re.I
+)
+
+
+def generic_class_reason(entity: str) -> str:
+    """Reason string if `entity` names a class of actors, else ""."""
+    raw = re.sub(r"\*+", "", str(entity or "")).strip()
+    if normalize_text(raw) in GENERIC_CLASS_NAMES:
+        return "generic_class_name"
+    core = re.sub(r"\([^()]*\)", " ", raw)
+    core = re.sub(r"\s+", " ", core).strip(" .,;:")
+    core = _LEADING_DETERMINERS_RE.sub("", core)
+    words = core.split()
+    if not words:
+        return ""
+    if len(words) == 1 and words[0].lower().strip(".,;:'’") in GENERIC_CLASS_PLURALS:
+        return "single_plural_class_noun"
+    letters = [c for c in core if c.isalpha()]
+    if not letters or any(c.isupper() for c in letters):
+        return ""
+    lowered = [w.lower().strip(".,;:'’") for w in words]
+    cut = next((i for i, w in enumerate(lowered) if i > 0 and w in _HEAD_STOP_WORDS), len(lowered))
+    head = lowered[cut - 1]
+    if head in GENERIC_CLASS_PLURALS:
+        return "lowercase_plural_class_noun"
+    if head in GENERIC_CLASS_SINGULARS and cut == len(lowered):
+        return "lowercase_singular_class_noun"
+    return ""
+
+
+def is_generic_class_name(entity: str) -> bool:
+    return bool(generic_class_reason(entity))
+
+# ---------------------------------------------------------------------------
 # Composite-name rule
 # ---------------------------------------------------------------------------
 # The LLM is told to emit "Actor A and Actor B" as two actors, but sometimes
@@ -621,6 +712,9 @@ def is_actor_node(record: dict) -> bool:
         return False
 
     if entity in GENERIC_FRAGMENT_KEYS:
+        return False
+
+    if is_generic_class_name(entity_raw):
         return False
 
     if is_composite_actor(entity_raw, category):

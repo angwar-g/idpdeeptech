@@ -1,6 +1,27 @@
+import importlib.util
 import json
 import re
 from pathlib import Path
+
+
+def _load_sibling(name: str):
+    """Import pipeline/<name>.py from this file's own folder.
+
+    Loaded by path (not `import name`) so that tools/replay_clean.py, which
+    loads an old revision of these stages from a scratch folder, pairs this
+    file with the clean_actors.py of the same revision.
+    """
+    path = Path(__file__).resolve().with_name(f"{name}.py")
+    # Not registered in sys.modules, so the name does not need to be unique.
+    spec = importlib.util.spec_from_file_location(f"_sibling_{name}", path)
+    module = importlib.util.module_from_spec(spec)  # type: ignore[arg-type]
+    spec.loader.exec_module(module)  # type: ignore[union-attr]
+    return module
+
+
+# Generic class names ("startups", "member states", "the office") are
+# defined once, in clean_actors.py; edges to them are dropped here.
+is_generic_class_name = _load_sibling("clean_actors").is_generic_class_name
 
 INPUT_JSON = Path("3_interaction_results.json")
 OUTPUT_JSON = Path("4_edges.json")
@@ -701,6 +722,8 @@ def is_vague_endpoint(name: str) -> bool:
     if not key:
         return False
     if key in VAGUE_ENDPOINT_EXACT:
+        return True
+    if is_generic_class_name(name):
         return True
     tokens = key.split()
     if " of " in f" {key} " or " der " in f" {key} " or len(tokens) > 3:

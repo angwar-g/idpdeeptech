@@ -49,6 +49,40 @@ def node(entity, category):
     return {"entity": entity, "category": category, "aliases": [entity]}
 
 
+# ---- 3: generic class names -------------------------------------------------
+
+@pytest.mark.parametrize("name", [
+    "startups", "member states", "Member States", "Partners", "SMBs", "legislature", "the legislature",
+    "co-legislators", "key players in the tech industry", "institutions of higher education",
+    "the office", "the executive committee", "Start-ups", "venture capital firms", "research institutes",
+    "the quantum community",
+])
+def test_generic_class_names_rejected(name):
+    assert ca.is_generic_class_name(name)
+    assert not ca.is_actor_node({"entity": name, "status": "entity", "category": "universities"})
+    assert ci.is_vague_endpoint(name)
+
+
+@pytest.mark.parametrize("name", [
+    "Legislative Budget Board", "Finance Ministers", "EQT Partners", "Canaan Partners", "United Nations",
+    "United States", "quantum circuits",               # lower-cased company name, head is not a class noun
+    "office of science and technology policy",        # lower-cased real name with an "of" tail
+    "the speaker of the house of representatives", "the governor", "planqc", "imec", "infineon",
+    "Quantum Industry Canada", "Office of Science and Technology Policy", "Executive Committee of NATO",
+    # merge_rewrites.json renames these per source ("government" in Japan25.pdf -> "Japan Government").
+    "government", "the national government", "federal government", "ministry", "cabinet",
+])
+def test_named_actors_are_not_generic(name):
+    assert not ca.is_generic_class_name(name)
+
+
+def test_generic_endpoint_edge_dropped_and_named_kept():
+    s = "The office shall coordinate with the Legislative Budget Board on the quantum initiative budget."
+    assert kept(edge("the office", "Legislative Budget Board", s)) is None
+    s2 = "The Legislative Budget Board will coordinate with the Texas Quantum Initiative on the budget."
+    assert kept(edge("Legislative Budget Board", "Texas Quantum Initiative", s2)) is not None
+
+
 # ---- 4: aliases in another script ------------------------------------------
 
 def test_country_dropdown_names_do_not_merge():
