@@ -459,3 +459,70 @@ RUN FINISHED 2026-12-06 20:51:01  (OK)
 Started:     2026-12-06 20:50:14
 Elapsed:     47s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-10 00:48:47
+pdf_pipeline.py singapore25.pdf
+========================================================================
+
+[00:48:47 +0s | singapore25] === 1 actor extraction ===
+[00:48:48 +0s | singapore25] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[00:48:48 +0s | singapore25]   warnings.warn(
+[00:48:48 +0s | singapore25] Reading PDF: singapore25.pdf
+[00:48:48 +0s | singapore25] Extracting actors: singapore25.pdf, page 1/6, chunk 1/1
+[00:49:05 +18s | singapore25] Extracting actors: singapore25.pdf, page 2/6, chunk 1/1
+[00:49:21 +33s | singapore25] Extracting actors: singapore25.pdf, page 3/6, chunk 1/2
+[00:49:34 +47s | singapore25] Extracting actors: singapore25.pdf, page 3/6, chunk 2/2
+[00:49:42 +55s | singapore25] Extracting actors: singapore25.pdf, page 4/6, chunk 1/2
+[00:49:54 +1m 7s | singapore25] Extracting actors: singapore25.pdf, page 4/6, chunk 2/2
+[00:50:02 +1m 15s | singapore25] Extracting actors: singapore25.pdf, page 5/6, chunk 1/1
+[00:50:15 +1m 28s | singapore25] Extracting actors: singapore25.pdf, page 6/6, chunk 1/1
+[00:50:19 +1m 32s | singapore25] Saved 1_actor_results.json with 57 raw actor records
+[00:50:19 +1m 32s | singapore25] COMPLETE: all pages/URLs processed without failed LLM calls.
+[00:50:19 +1m 32s | singapore25] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=8 input_tokens=21169 output_tokens=22862 cache_read_tokens=0 cache_write_tokens=0
+
+[00:50:19 +1m 32s | singapore25] === 2 clean actors ===
+[00:50:19 +1m 32s | singapore25] Loaded 57 extracted records
+[00:50:19 +1m 32s | singapore25] Saved 2_actor_nodes.json with 16 canonical actor nodes
+
+[00:50:19 +1m 32s | singapore25] === 3 interaction extraction ===
+[00:50:19 +1m 32s | singapore25] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[00:50:19 +1m 32s | singapore25]   warnings.warn(
+[00:50:19 +1m 32s | singapore25] Processing interactions for: singapore25.pdf
+[00:50:19 +1m 32s | singapore25] Extracting interactions: singapore25.pdf, page 1/6, chunk 1/2
+[00:50:27 +1m 40s | singapore25] Extracting interactions: singapore25.pdf, page 1/6, chunk 2/2
+[00:50:36 +1m 48s | singapore25] Extracting interactions: singapore25.pdf, page 2/6, chunk 1/2
+[00:50:46 +1m 58s | singapore25] Extracting interactions: singapore25.pdf, page 3/6, chunk 1/2
+[00:50:50 +2m 3s | singapore25] Extracting interactions: singapore25.pdf, page 3/6, chunk 2/2
+[00:50:53 +2m 5s | singapore25] Extracting interactions: singapore25.pdf, page 4/6, chunk 1/2
+[00:50:56 +2m 9s | singapore25] Extracting interactions: singapore25.pdf, page 4/6, chunk 2/2
+[00:50:58 +2m 11s | singapore25] Extracting interactions: singapore25.pdf, page 5/6, chunk 1/2
+[00:51:05 +2m 18s | singapore25] Extracting interactions: singapore25.pdf, page 5/6, chunk 2/2
+[00:51:09 +2m 22s | singapore25] Saved 3_interaction_results.json with 14 extracted interactions.
+[00:51:09 +2m 22s | singapore25] COMPLETE: all pages/URLs processed without failed LLM calls.
+[00:51:09 +2m 22s | singapore25] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=9 input_tokens=13803 output_tokens=9953 cache_read_tokens=0 cache_write_tokens=0
+
+[00:51:10 +2m 22s | singapore25] === 4 clean interactions ===
+[00:51:10 +2m 22s | singapore25] Saved 4_edges.json with 8 cleaned interactions.
+
+[00:51:10 +2m 22s | singapore25] === 5 helix enrichment ===
+[00:51:10 +2m 22s | singapore25] Wrote 5_nodes.json (16 actors)
+[00:51:10 +2m 22s | singapore25] Wrote 5_edges.json (8 interactions)
+[00:51:10 +2m 22s | singapore25] Actor helix counts: {'Academia': 5, 'Civil Society': 1, 'Government': 7, 'Industry': 1, 'Intermediary': 1, 'Unknown': 1}
+[00:51:10 +2m 22s | singapore25] Functional-space counts: {'Intra-helix / Not classified': 7, 'Knowledge': 1}
+
+[00:51:10 +2m 22s | singapore25] === 6 network visualisation ===
+[00:51:10 +2m 23s | singapore25] Wrote quantum_network.html
+[00:51:10 +2m 23s | singapore25] Nodes: 16
+[00:51:10 +2m 23s | singapore25] Edges: 7
+
+[00:51:10 +2m 23s | singapore25] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/singapore25
+[00:51:10 +2m 23s | singapore25] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/singapore25/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 00:51:10  (OK)
+Started:     2026-12-10 00:48:47
+Elapsed:     2m 23s
+========================================================================
+
+2026-12-10T01:15:58 tools/replay_clean.py --apply: re-ran clean_actors, clean_interactions and helix on the existing LLM results (no LLM call); network.html not regenerated.

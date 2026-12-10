@@ -50,6 +50,26 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "QuEra",
+    "target_actor": "Gemini-Class",
+    "interaction_phrase": "QuEra's Gemini class system",
+    "occurrence_sentence": "In 2025, QuEra's Gemini class system became the first neutral atom quantum system to be deployed on-prem in an HPC center.",
+    "source_document": "https://www.quera.com/hpc-centers",
+    "page": 5,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "QuEra's Gemini class system",
+    "occurrence_sentence": "In 2025, QuEra's Gemini class system became the first neutral atom quantum system to be deployed on-prem in an HPC center.",
+    "page": 6,
+    "source_actor": "QuEra",
+    "source_document": "https://www.quera.com/hpc-centers",
+    "target_actor": "Gemini-Class",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "AIST & G-QuAT's HPC initiatives",
     "occurrence_sentence": "After spending time to carefully understand AIST & G-QuAT's HPC initiatives, QuEra developed a custom solution based on the Gemini class system technology.",
     "page": 9,
@@ -123,16 +143,6 @@
     "source_actor": "QuEra",
     "target_actor": "Amazon Braket",
     "interaction_phrase": "coming to Amazon Braket",
-    "occurrence_sentence": "[QuEra FTQC coming to Amazon Braket](https://www.quera.com/press-releases/quera-announces-2028-fault-tolerant-quantum-computer-and-expanded-multi-year-strategic-collaboration-with-aws)",
-    "source_document": "https://www.quera.com",
-    "page": 8,
-    "relation_label": "networking",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "QuEra",
-    "target_actor": "Amazon Braket",
-    "interaction_phrase": "expanded multi-year strategic collaboration with aws",
     "occurrence_sentence": "[QuEra FTQC coming to Amazon Braket](https://www.quera.com/press-releases/quera-announces-2028-fault-tolerant-quantum-computer-and-expanded-multi-year-strategic-collaboration-with-aws)",
     "source_document": "https://www.quera.com",
     "page": 8,
@@ -220,12 +230,112 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Ed Durkin",
+    "target_actor": "QuEra",
+    "interaction_phrase": "joined QuEra",
+    "occurrence_sentence": "Ed Durkin leads QuEra's financial operations and general administration, including strategic financial planning, investor relations, capital strategy and financing initiatives, and corporate development. He joined QuEra in mid-2024 as the company moved from early customer adoption toward commercial scale in neutral-atom quantum computing.",
+    "source_document": "https://www.quera.com/about",
+    "page": 11,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "co-leads its corporate strategy",
     "occurrence_sentence": "Takuya Kitagawa leads QuEra's products and operations and co-leads its corporate strategy, partnerships, organization, and fundraising.",
     "page": 15,
     "source_actor": "Takuya Kitagawa",
     "source_document": "https://www.quera.com/about",
     "target_actor": "QuEra",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Mikhail Lukin",
+    "target_actor": "Harvard University",
+    "interaction_phrase": "Professor of Physics, Harvard University",
+    "occurrence_sentence": "Mikhail Lukin, Ph.D. Co-founder and Chief Scientist, Professor of Physics, Harvard University",
+    "source_document": "https://www.quera.com/about",
+    "page": 16,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Vladan Vuletić",
+    "target_actor": "QuEra",
+    "interaction_phrase": "co-founder of QuEra",
+    "occurrence_sentence": "Vladan Vuletić is a co-founder of QuEra and serves as its Chief Technology Officer, shaping the scientific and technical direction of the company's neutral-atom quantum computers.",
+    "source_document": "https://www.quera.com/about",
+    "page": 17,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Mikhail Lukin",
+    "target_actor": "Harvard University",
+    "interaction_phrase": "Professor of Physics, Harvard University",
+    "occurrence_sentence": "Mikhail Lukin, Ph.D. Co-founder and Chief Scientist, Professor of Physics, Harvard University",
+    "source_document": "https://www.quera.com/about",
+    "page": 17,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Vladan Vuletić",
+    "target_actor": "Massachusetts Institute of Technology (MIT)",
+    "interaction_phrase": "Professor of Physics, MIT",
+    "occurrence_sentence": "Vladan Vuletić, Ph.D. Co-Founder and Chief Technology Officer, Professor of Physics, MIT",
+    "source_document": "https://www.quera.com/about",
+    "page": 17,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Vladan Vuletić",
+    "target_actor": "QuEra",
+    "interaction_phrase": "co-founder",
+    "occurrence_sentence": "Vladan Vuletić is a co-founder of QuEra and serves as its Chief Technology Officer, shaping the scientific and technical direction of the company's neutral-atom quantum computers.",
+    "source_document": "https://www.quera.com/about",
+    "page": 18,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Vladan Vuletić",
+    "target_actor": "Massachusetts Institute of Technology (MIT)",
+    "interaction_phrase": "Professor of Physics",
+    "occurrence_sentence": "Vladan Vuletić, Ph.D. Co-Founder and Chief Technology Officer, Professor of Physics, MIT",
+    "source_document": "https://www.quera.com/about",
+    "page": 18,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Vladan Vuletić",
+    "target_actor": "Massachusetts Institute of Technology (MIT)",
+    "interaction_phrase": "Professor of Physics, MIT",
+    "occurrence_sentence": "Vladan Vuletić, Ph.D. Co-Founder and Chief Technology Officer, Professor of Physics, MIT",
+    "source_document": "https://www.quera.com/about",
+    "page": 19,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Markus Greiner",
+    "target_actor": "Harvard University",
+    "interaction_phrase": "Professor of Physics, Harvard University",
+    "occurrence_sentence": "Markus Greiner Co-founder, Professor of Physics, Harvard University",
+    "source_document": "https://www.quera.com/about",
+    "page": 19,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Markus Greiner",
+    "target_actor": "Harvard University",
+    "interaction_phrase": "Professor of Physics",
+    "occurrence_sentence": "Markus Greiner Co-founder, Professor of Physics, Harvard University",
+    "source_document": "https://www.quera.com/about",
+    "page": 21,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -240,12 +350,82 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "Takuya Kitagawa",
-    "target_actor": "QuEra",
-    "interaction_phrase": "co-leads its corporate strategy, partnerships, organization, and fundraising",
-    "occurrence_sentence": "Takuya Kitagawa leads QuEra's products and operations and co-leads its corporate strategy, partnerships, organization, and fundraising.",
+    "source_actor": "Mikhail Lukin",
+    "target_actor": "Harvard University",
+    "interaction_phrase": "Professor of Physics, Harvard University",
+    "occurrence_sentence": "Mikhail Lukin, Ph.D. Co-founder and Chief Scientist, Professor of Physics, Harvard University",
     "source_document": "https://www.quera.com/about",
-    "page": 22,
+    "page": 23,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Mikhail Lukin",
+    "target_actor": "Harvard University",
+    "interaction_phrase": "Professor of Physics",
+    "occurrence_sentence": "Mikhail Lukin, Ph.D. Co-founder and Chief Scientist, Professor of Physics, Harvard University",
+    "source_document": "https://www.quera.com/about",
+    "page": 24,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Vladan Vuletić",
+    "target_actor": "QuEra",
+    "interaction_phrase": "co-founder",
+    "occurrence_sentence": "Vladan Vuletić is a co-founder of QuEra and serves as its Chief Technology Officer, shaping the scientific and technical direction of the company's neutral-atom quantum computers.",
+    "source_document": "https://www.quera.com/about",
+    "page": 24,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Vladan Vuletić",
+    "target_actor": "QuEra",
+    "interaction_phrase": "co-founder of QuEra",
+    "occurrence_sentence": "Vladan Vuletić is a co-founder of QuEra and serves as its Chief Technology Officer, shaping the scientific and technical direction of the company's neutral-atom quantum computers.",
+    "source_document": "https://www.quera.com/about",
+    "page": 25,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Vladan Vuletić",
+    "target_actor": "Massachusetts Institute of Technology (MIT)",
+    "interaction_phrase": "Professor of Physics, MIT",
+    "occurrence_sentence": "Vladan Vuletić, Ph.D. Co-Founder and Chief Technology Officer, Professor of Physics, MIT",
+    "source_document": "https://www.quera.com/about",
+    "page": 25,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Ed Durkin",
+    "target_actor": "Casa Systems",
+    "interaction_phrase": "served as CFO of Casa Systems",
+    "occurrence_sentence": "Ed Durkin leads QuEra's financial operations and general administration, including strategic financial planning, investor relations, capital strategy and financing initiatives, and corporate development. He joined QuEra in mid-2024 as the company moved from early customer adoption toward commercial scale in neutral-atom quantum computing. Ed brings more than three decades of financial leadership across public and private technology companies. He served as CFO of Casa Systems, a public networking company, where he oversaw all financial, investor relations, and corporate development functions.",
+    "source_document": "https://www.quera.com/about",
+    "page": 25,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Professor of Physics, MIT",
+    "occurrence_sentence": "Vladan Vuletić, Ph.D. Co-Founder and Chief Technology Officer, Professor of Physics, MIT",
+    "page": 26,
+    "source_actor": "Vladan Vuletić",
+    "source_document": "https://www.quera.com/about",
+    "target_actor": "Massachusetts Institute of Technology (MIT)",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Harvard University",
+    "target_actor": "QuEra",
+    "interaction_phrase": "launched by leading Harvard/MIT scientists",
+    "occurrence_sentence": "QuEra is launched by leading Harvard/MIT scientists to build scalable, high-performance quantum computers with neutral-atom technology.",
+    "source_document": "https://www.quera.com/about",
+    "page": 28,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -260,12 +440,102 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "Founder Mikhail Lukin's Harvard-led team",
+    "occurrence_sentence": "Founder Mikhail Lukin's Harvard-led team demonstrates a 256-qubit programmable quantum simulator—an inflection point for neutral-atom computing that underpins QuEra's platform.",
+    "page": 29,
+    "source_actor": "Mikhail Lukin",
+    "source_document": "https://www.quera.com/about",
+    "target_actor": "QuEra",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "leading Harvard/MIT scientists",
+    "occurrence_sentence": "QuEra is launched by leading Harvard/MIT scientists to build scalable, high-performance quantum computers with neutral-atom technology.",
+    "page": 29,
+    "source_actor": "Harvard University",
+    "source_document": "https://www.quera.com/about",
+    "target_actor": "QuEra",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "leading Harvard/MIT scientists",
     "occurrence_sentence": "QuEra is launched by leading Harvard/MIT scientists to build scalable, high-performance quantum computers with neutral-atom technology.",
     "page": 29,
     "source_actor": "Massachusetts Institute of Technology (MIT)",
     "source_document": "https://www.quera.com/about",
     "target_actor": "QuEra",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Harvard-led team",
+    "occurrence_sentence": "Founder Mikhail Lukin's Harvard-led team demonstrates a 256-qubit programmable quantum simulator—an inflection point for neutral-atom computing that underpins QuEra's platform.",
+    "page": 29,
+    "source_actor": "Harvard University",
+    "source_document": "https://www.quera.com/about",
+    "target_actor": "QuEra",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Mikhail Lukin",
+    "target_actor": "QuEra",
+    "interaction_phrase": "Founder Mikhail Lukin's Harvard-led team",
+    "occurrence_sentence": "Founder Mikhail Lukin's Harvard-led team demonstrates a 256-qubit programmable quantum simulator—an inflection point for neutral-atom computing that underpins QuEra's platform.",
+    "source_document": "https://www.quera.com/about",
+    "page": 30,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Harvard University",
+    "target_actor": "QuEra",
+    "interaction_phrase": "Harvard-led team",
+    "occurrence_sentence": "Founder Mikhail Lukin's Harvard-led team demonstrates a 256-qubit programmable quantum simulator—an inflection point for neutral-atom computing that underpins QuEra's platform.",
+    "source_document": "https://www.quera.com/about",
+    "page": 30,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QuEra",
+    "target_actor": "NVIDIA",
+    "interaction_phrase": "integrated with the NVIDIA-powered ABCI-Q supercomputer",
+    "occurrence_sentence": "AIST awards QuEra a ~6.5B JPY (~40M USD) contract to deliver an on-premises neutral-atom computer integrated with the NVIDIA-powered ABCI-Q supercomputer",
+    "source_document": "https://www.quera.com/about",
+    "page": 30,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QuEra",
+    "target_actor": "Gemini-Class",
+    "interaction_phrase": "QuEra's Gemini class system",
+    "occurrence_sentence": "QuEra's Gemini class system is deployed to Japan, marking the launch of the first commercially available, gate-based neutral atom quantum computer.",
+    "source_document": "https://www.quera.com/about",
+    "page": 30,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Google",
+    "target_actor": "QuEra",
+    "interaction_phrase": "backed by Google",
+    "occurrence_sentence": "QuEra completes >$230M financing backed by Google, SoftBank Vision Fund 2, Valor, and others—fueling large-scale, fault-tolerant neutral-atom systems; NVIDIA's NVentures later expands the round.",
+    "source_document": "https://www.quera.com/about",
+    "page": 30,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "NVIDIA",
+    "target_actor": "QuEra",
+    "interaction_phrase": "NVIDIA's NVentures later expands the round",
+    "occurrence_sentence": "QuEra completes >$230M financing backed by Google, SoftBank Vision Fund 2, Valor, and others—fueling large-scale, fault-tolerant neutral-atom systems; NVIDIA's NVentures later expands the round.",
+    "source_document": "https://www.quera.com/about",
+    "page": 30,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -277,6 +547,36 @@
     "source_document": "https://www.quera.com/about",
     "page": 30,
     "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "integrated with the NVIDIA-powered ABCI-Q supercomputer",
+    "occurrence_sentence": "AIST awards QuEra a ~6.5B JPY (~40M USD) contract to deliver an on-premises neutral-atom computer integrated with the NVIDIA-powered ABCI-Q supercomputer",
+    "page": 31,
+    "source_actor": "QuEra",
+    "source_document": "https://www.quera.com/about",
+    "target_actor": "NVIDIA",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "backed by Google",
+    "occurrence_sentence": "QuEra completes >$230M financing backed by Google, SoftBank Vision Fund 2, Valor, and others—fueling large-scale, fault-tolerant neutral-atom systems; NVIDIA's NVentures later expands the round.",
+    "page": 31,
+    "source_actor": "Google",
+    "source_document": "https://www.quera.com/about",
+    "target_actor": "QuEra",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "NVIDIA's NVentures later expands the round",
+    "occurrence_sentence": "QuEra completes >$230M financing backed by Google, SoftBank Vision Fund 2, Valor, and others—fueling large-scale, fault-tolerant neutral-atom systems; NVIDIA's NVentures later expands the round.",
+    "page": 31,
+    "source_actor": "NVIDIA",
+    "source_document": "https://www.quera.com/about",
+    "target_actor": "QuEra",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -297,6 +597,66 @@
     "source_document": "https://www.quera.com/our-quantum-roadmap",
     "page": 2,
     "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QuEra",
+    "target_actor": "Amazon Braket",
+    "interaction_phrase": "Coming to Amazon Braket",
+    "occurrence_sentence": "Coming to Amazon Braket and available for strategic co-design engagements, QuEra's next generation systems will usher in the FTQC era.",
+    "source_document": "https://www.quera.com/our-quantum-roadmap",
+    "page": 5,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QuEra",
+    "target_actor": "Amazon Braket",
+    "interaction_phrase": "Coming to Amazon Braket",
+    "occurrence_sentence": "Coming to Amazon Braket and available for strategic co-design engagements, QuEra's next generation systems will usher in the FTQC era.",
+    "source_document": "https://www.quera.com/our-quantum-roadmap",
+    "page": 6,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QuEra",
+    "target_actor": "Harvard University",
+    "interaction_phrase": "pioneering research from QuEra and our academic collaborators Harvard",
+    "occurrence_sentence": "Grounded in pioneering research from QuEra and our academic collaborators Harvard and MIT, our roadmap charts a definitive path to quantum value.",
+    "source_document": "https://www.quera.com/our-quantum-roadmap",
+    "page": 6,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QuEra",
+    "target_actor": "Massachusetts Institute of Technology (MIT)",
+    "interaction_phrase": "pioneering research from QuEra and our academic collaborators MIT",
+    "occurrence_sentence": "Grounded in pioneering research from QuEra and our academic collaborators Harvard and MIT, our roadmap charts a definitive path to quantum value.",
+    "source_document": "https://www.quera.com/our-quantum-roadmap",
+    "page": 6,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QuEra",
+    "target_actor": "Harvard University",
+    "interaction_phrase": "academic collaborators Harvard",
+    "occurrence_sentence": "Grounded in pioneering research from QuEra and our academic collaborators Harvard and MIT, our roadmap charts a definitive path to quantum value.",
+    "source_document": "https://www.quera.com/our-quantum-roadmap",
+    "page": 7,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QuEra",
+    "target_actor": "Massachusetts Institute of Technology (MIT)",
+    "interaction_phrase": "academic collaborators MIT",
+    "occurrence_sentence": "Grounded in pioneering research from QuEra and our academic collaborators Harvard and MIT, our roadmap charts a definitive path to quantum value.",
+    "source_document": "https://www.quera.com/our-quantum-roadmap",
+    "page": 7,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -371,11 +731,31 @@
   },
   {
     "source_actor": "QuEra",
+    "target_actor": "Harvard University",
+    "interaction_phrase": "In collaboration with Harvard and MIT",
+    "occurrence_sentence": "In collaboration with Harvard and MIT, QuEra demonstrated logical-level magic-state distillation entirely within the logical qubit layer on Gemini, building error-protected logical qubits using distance-3 and distance-5 color codes and a 5-to-1 distillation protocol.",
+    "source_document": "https://www.quera.com/gemini",
+    "page": 7,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QuEra",
     "target_actor": "Massachusetts Institute of Technology (MIT)",
     "interaction_phrase": "In collaboration with Harvard and MIT",
     "occurrence_sentence": "In collaboration with Harvard and MIT, QuEra demonstrated logical-level magic-state distillation entirely within the logical qubit layer on Gemini, building error-protected logical qubits using distance-3 and distance-5 color codes and a 5-to-1 distillation protocol.",
     "source_document": "https://www.quera.com/gemini",
     "page": 7,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QuEra",
+    "target_actor": "Harvard University",
+    "interaction_phrase": "In collaboration with Harvard and MIT",
+    "occurrence_sentence": "In collaboration with Harvard and MIT, QuEra demonstrated logical-level magic-state distillation entirely within the logical qubit layer on Gemini, building error-protected logical qubits using distance-3 and distance-5 color codes and a 5-to-1 distillation protocol.",
+    "source_document": "https://www.quera.com/gemini",
+    "page": 8,
     "relation_label": "networking",
     "relation_label_confidence": "high"
   },
@@ -460,6 +840,36 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "engaged with LANL through an end to end co-design project",
+    "occurrence_sentence": "QuEra engaged with LANL through an end to end co-design project focused on key program priorities.",
+    "page": 7,
+    "source_actor": "QuEra",
+    "source_document": "https://www.quera.com/co-design",
+    "target_actor": "Los Alamos National Laboratory (LANL)",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Los Alamos National Laboratory (LANL)",
+    "target_actor": "QuEra",
+    "interaction_phrase": "engaged with LANL through an end to end co-design project",
+    "occurrence_sentence": "QuEra engaged with LANL through an end to end co-design project focused on key program priorities.",
+    "source_document": "https://www.quera.com/co-design",
+    "page": 8,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Australia's Quantum Supercomputing Innovation Hub",
+    "target_actor": "Pawsey",
+    "interaction_phrase": "hosting Australia's Quantum Supercomputing Innovation Hub",
+    "occurrence_sentence": "The Pawsey Supercomputing Research Centre is Australia's leading high-performance computing facility. Home to Setonix, the greenest and most powerful supercomputer in the Southern Hemisphere and hosting Australia's Quantum Supercomputing Innovation Hub.",
+    "source_document": "https://www.quera.com/partners",
+    "page": 12,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "QPerfect",
     "target_actor": "European Center for Quantum Sciences",
     "interaction_phrase": "A spin-off of the European Center for Quantum Sciences",
@@ -497,6 +907,76 @@
     "source_document": "https://www.quera.com/quantum-error-correction",
     "page": 2,
     "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "QuEra, Harvard, MIT and additional collaborators",
+    "occurrence_sentence": "Leveraging these strengths, QuEra, Harvard, MIT and additional collaborators have achieved several QEC milestones that underscore our leadership in the field.",
+    "page": 6,
+    "source_actor": "QuEra",
+    "source_document": "https://www.quera.com/quantum-error-correction",
+    "target_actor": "Harvard University",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "QuEra, Harvard, MIT and additional collaborators",
+    "occurrence_sentence": "Leveraging these strengths, QuEra, Harvard, MIT and additional collaborators have achieved several QEC milestones that underscore our leadership in the field.",
+    "page": 6,
+    "source_actor": "QuEra",
+    "source_document": "https://www.quera.com/quantum-error-correction",
+    "target_actor": "Massachusetts Institute of Technology (MIT)",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "QuEra and its collaborators at Harvard, MIT, and other institutions",
+    "occurrence_sentence": "QuEra and its collaborators at Harvard, MIT, and other institutions are leaders in the research and implementation of efficient and effective quantum error correction.",
+    "page": 6,
+    "source_actor": "Harvard University",
+    "source_document": "https://www.quera.com/quantum-error-correction",
+    "target_actor": "QuEra",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "QuEra and its collaborators at Harvard, MIT, and other institutions",
+    "occurrence_sentence": "QuEra and its collaborators at Harvard, MIT, and other institutions are leaders in the research and implementation of efficient and effective quantum error correction.",
+    "page": 6,
+    "source_actor": "Harvard University",
+    "source_document": "https://www.quera.com/quantum-error-correction",
+    "target_actor": "Massachusetts Institute of Technology (MIT)",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "QuEra and its collaborators at Harvard, MIT, and other institutions",
+    "occurrence_sentence": "QuEra and its collaborators at Harvard, MIT, and other institutions are leaders in the research and implementation of efficient and effective quantum error correction.",
+    "page": 6,
+    "source_actor": "Massachusetts Institute of Technology (MIT)",
+    "source_document": "https://www.quera.com/quantum-error-correction",
+    "target_actor": "QuEra",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QuEra",
+    "target_actor": "Harvard University",
+    "interaction_phrase": "collaborators",
+    "occurrence_sentence": "Leveraging these strengths, QuEra, Harvard, MIT and additional collaborators have achieved several QEC milestones that underscore our leadership in the field.",
+    "source_document": "https://www.quera.com/quantum-error-correction",
+    "page": 7,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QuEra",
+    "target_actor": "Massachusetts Institute of Technology (MIT)",
+    "interaction_phrase": "collaborators",
+    "occurrence_sentence": "Leveraging these strengths, QuEra, Harvard, MIT and additional collaborators have achieved several QEC milestones that underscore our leadership in the field.",
+    "source_document": "https://www.quera.com/quantum-error-correction",
+    "page": 7,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   }
 ]

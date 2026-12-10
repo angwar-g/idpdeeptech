@@ -1,15 +1,5 @@
 [
   {
-    "source_actor": "QunaSys Inc.",
-    "target_actor": "QunaSys",
-    "interaction_phrase": "hereinafter \"QunaSys\"",
-    "occurrence_sentence": "QunaSys Inc. (Headquarters: Bunkyo-ku, Tokyo; CEO: Tennin Yan; hereinafter \"QunaSys\"), a company specializing in quantum computing software and algorithm development, announced the launch of a dedicated QSCI technical portal and an official partner program for hardware vendors, marking the next phase in the commercial expansion of its proprietary algorithm, Quantum-Selected Configuration Interaction (QSCI).",
-    "source_document": "https://qunasys.com/en/news",
-    "page": 3,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
     "interaction_phrase": "participating in",
     "occurrence_sentence": "QunaSys Europe (QunaSys Denmark ApS) and QunaSys Japan (QunaSys Inc.) are participating in Q-Neko (The Nippon-Europe Quantum Koraborēshon), a major EU–Japan initiative aimed at strengthening collaboration in quantum technologies and high-performance computing (HPC).",
     "page": 4,
@@ -106,7 +96,7 @@
     "occurrence_sentence": "QunaSys is thrilled to announce that the QuEnAIS Consortium, comprising Cortex Discovery, Fraunhofer ITWM's High Performance Computing (HPC) department and QunaSys, has been awarded a grant under the EUREKA Applied Quantum Call for a Quantum-Enhanced Drug Discovery Project.",
     "source_document": "https://qunasys.com/en/news",
     "page": 7,
-    "relation_label": "networking",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -116,7 +106,27 @@
     "occurrence_sentence": "QunaSys is thrilled to announce that the QuEnAIS Consortium, comprising Cortex Discovery, Fraunhofer ITWM's High Performance Computing (HPC) department and QunaSys, has been awarded a grant under the EUREKA Applied Quantum Call for a Quantum-Enhanced Drug Discovery Project.",
     "source_document": "https://qunasys.com/en/news",
     "page": 8,
-    "relation_label": "networking",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QunaSys",
+    "target_actor": "Innovation Fund Denmark",
+    "interaction_phrase": "awarded funding from the Innovation Fund Denmark",
+    "occurrence_sentence": "QunaSys is proud to announce that it has been awarded funding from the Innovation Fund Denmark as part of the HyperTenQ project, an initiative aimed at advancing quantum computing for chemistry.",
+    "source_document": "https://qunasys.com/en/news",
+    "page": 10,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QunaSys",
+    "target_actor": "Innovation Fund Denmark",
+    "interaction_phrase": "funding from the Innovation Fund Denmark",
+    "occurrence_sentence": "QunaSys is proud to announce that it has been awarded funding from the Innovation Fund Denmark as part of the HyperTenQ project, an initiative aimed at advancing quantum computing for chemistry.",
+    "source_document": "https://qunasys.com/en/news",
+    "page": 11,
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -131,16 +141,6 @@
   },
   {
     "interaction_phrase": "European Union-funded initiative",
-    "occurrence_sentence": "QunaSys is pleased to announce its participation in the **FULL-MAP** project, a European Union-funded initiative aimed at revolutionizing battery technology through AI, big data, autonomous synthesis robotics, and high-throughput testing.",
-    "page": 12,
-    "source_actor": "QunaSys",
-    "source_document": "https://qunasys.com/en/news",
-    "target_actor": "European Union",
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "interaction_phrase": "participation in the **FULL-MAP** project",
     "occurrence_sentence": "QunaSys is pleased to announce its participation in the **FULL-MAP** project, a European Union-funded initiative aimed at revolutionizing battery technology through AI, big data, autonomous synthesis robotics, and high-throughput testing.",
     "page": 12,
     "source_actor": "QunaSys",
@@ -170,6 +170,26 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "Joins Q-Neko",
+    "occurrence_sentence": "QunaSys Joins Q-Neko to Advance Practical Integration of Quantum and HPC Technologies",
+    "page": 4,
+    "source_actor": "QunaSys",
+    "source_document": "https://qunasys.com/en",
+    "target_actor": "Q-Neko",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QunaSys",
+    "target_actor": "Q-Neko",
+    "interaction_phrase": "Joins Q-Neko",
+    "occurrence_sentence": "2026.02.13 QunaSys Joins Q-Neko to Advance Practical Integration of Quantum and HPC Technologies",
+    "source_document": "https://qunasys.com/en",
+    "page": 5,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "an encounter with",
     "occurrence_sentence": "Inspired by an encounter with Prof. Keisuke Fujii, Tennin co-founded QunaSys in 2018 with Kosuke Mitarai.",
     "page": 2,
@@ -204,6 +224,16 @@
     "target_actor": "QunaSys",
     "interaction_phrase": "co-founded",
     "occurrence_sentence": "Inspired by an encounter with Prof. Keisuke Fujii, Tennin co-founded QunaSys in 2018 with Kosuke Mitarai.",
+    "source_document": "https://qunasys.com/en/about/team",
+    "page": 3,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Toshio",
+    "target_actor": "QunaSys",
+    "interaction_phrase": "joined",
+    "occurrence_sentence": "Toshio worked as CSO (strategy) & COO for SmartDrive, a mobility startup, to take the company public. His prior professional experience includes 15 years of investment banking and legal services, focusing on cross-border transactions. He joined QunaSys in October 2023.",
     "source_document": "https://qunasys.com/en/about/team",
     "page": 3,
     "relation_label": "collaborative_leadership",
@@ -227,6 +257,96 @@
     "source_document": "https://qunasys.com/en/about/team",
     "page": 5,
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Keita Kanno, Kazumasa Ueno, Hayato Higuchi, Morimasa Okamoto, Yuya Yoshizuru, Ryoya Ishimaru,",
+    "occurrence_sentence": "Joint researchFault-tolerant quantum computer Keita Kanno, Kazumasa Ueno, Hayato Higuchi, Morimasa Okamoto, Yuya Yoshizuru, Ryoya Ishimaru, Towa Takagi, Kentaro Sakamoto",
+    "page": 5,
+    "source_actor": "Keita Kanno",
+    "source_document": "https://qunasys.com/en/publications",
+    "target_actor": "Kazumasa Ueno",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Keita Kanno, Kazumasa Ueno, Hayato Higuchi, Morimasa Okamoto, Yuya Yoshizuru, Ryoya Ishimaru,",
+    "occurrence_sentence": "Joint researchFault-tolerant quantum computer Keita Kanno, Kazumasa Ueno, Hayato Higuchi, Morimasa Okamoto, Yuya Yoshizuru, Ryoya Ishimaru, Towa Takagi, Kentaro Sakamoto",
+    "page": 5,
+    "source_actor": "Keita Kanno",
+    "source_document": "https://qunasys.com/en/publications",
+    "target_actor": "Hayato Higuchi",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Keita Kanno, Kazumasa Ueno, Hayato Higuchi, Morimasa Okamoto, Yuya Yoshizuru, Ryoya Ishimaru,",
+    "occurrence_sentence": "Joint researchFault-tolerant quantum computer Keita Kanno, Kazumasa Ueno, Hayato Higuchi, Morimasa Okamoto, Yuya Yoshizuru, Ryoya Ishimaru, Towa Takagi, Kentaro Sakamoto",
+    "page": 5,
+    "source_actor": "Kazumasa Ueno",
+    "source_document": "https://qunasys.com/en/publications",
+    "target_actor": "Hayato Higuchi",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Keita Kanno, Kazumasa Ueno, Hayato Higuchi",
+    "occurrence_sentence": "Joint researchFault-tolerant quantum computerKeita Kanno, Kazumasa Ueno, Hayato Higuchi, Morimasa Okamoto, Yuya Yoshizuru, Ryoya Ishimaru, Towa Takagi, Kentaro Sakamoto",
+    "page": 6,
+    "source_actor": "Keita Kanno",
+    "source_document": "https://qunasys.com/en/publications",
+    "target_actor": "Kazumasa Ueno",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Keita Kanno, Kazumasa Ueno, Hayato Higuchi",
+    "occurrence_sentence": "Joint researchFault-tolerant quantum computerKeita Kanno, Kazumasa Ueno, Hayato Higuchi, Morimasa Okamoto, Yuya Yoshizuru, Ryoya Ishimaru, Towa Takagi, Kentaro Sakamoto",
+    "page": 6,
+    "source_actor": "Keita Kanno",
+    "source_document": "https://qunasys.com/en/publications",
+    "target_actor": "Hayato Higuchi",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Keita Kanno, Kazumasa Ueno, Hayato Higuchi",
+    "occurrence_sentence": "Joint researchFault-tolerant quantum computerKeita Kanno, Kazumasa Ueno, Hayato Higuchi, Morimasa Okamoto, Yuya Yoshizuru, Ryoya Ishimaru, Towa Takagi, Kentaro Sakamoto",
+    "page": 6,
+    "source_actor": "Kazumasa Ueno",
+    "source_document": "https://qunasys.com/en/publications",
+    "target_actor": "Hayato Higuchi",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Yohei Ibe",
+    "target_actor": "Yutaka Hirano",
+    "interaction_phrase": "Joint research",
+    "occurrence_sentence": "Fault-tolerant quantum computerJoint research Yohei Ibe, Yutaka Hirano, Yasuo Ozu, Toru Kawakubo, Keisuke Fujii",
+    "source_document": "https://qunasys.com/en/publications",
+    "page": 19,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Hayato Higuchi",
+    "target_actor": "Yuki Ito",
+    "interaction_phrase": "Hayato Higuchi, Yuki Ito",
+    "occurrence_sentence": "Joint researchFault-tolerant quantum computer Hayato Higuchi, Yuki Ito, Kazuki Sakamoto, Keisuke Fujii, Akimasa Yoshikawa",
+    "source_document": "https://qunasys.com/en/publications",
+    "page": 20,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Hayato Higuchi",
+    "target_actor": "Yuki Ito",
+    "interaction_phrase": "Hayato Higuchi, Yuki Ito",
+    "occurrence_sentence": "Joint researchFault-tolerant quantum computer Hayato Higuchi, Yuki Ito, Kazuki Sakamoto, Keisuke Fujii, Akimasa Yoshikawa",
+    "source_document": "https://qunasys.com/en/publications",
+    "page": 21,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {

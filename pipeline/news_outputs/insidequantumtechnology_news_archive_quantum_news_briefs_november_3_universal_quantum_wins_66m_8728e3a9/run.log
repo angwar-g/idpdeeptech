@@ -1,0 +1,40 @@
+
+========================================================================
+RUN STARTED  2026-12-09 22:57:38
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-november-3-universal-quantum-wins-66m-contract-from-dlr-to-build-a-fully-scalable-trapped-ion-quantum-computer-pqshield-and-riscure-collaborate-on-post-quantum-cryptography-sca/
+========================================================================
+
+[22:57:38 +0s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9] === 0 crawl site ===
+[22:57:40 +2s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9] [INIT].... → Crawl4AI 0.9.6 
+[22:57:42 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...re-collaborate-on-post-quantum-cryptography-sca/  | ✓ | ⏱: 2.24s 
+[22:57:42 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...re-collaborate-on-post-quantum-cryptography-sca/  | ✓ | ⏱: 0.04s 
+[22:57:42 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...re-collaborate-on-post-quantum-cryptography-sca/  | ✓ | ⏱: 2.30s 
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9] Traceback (most recent call last):
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]   File "/Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/crawl_site.py", line 103, in <module>
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]     main()
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]   File "/Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/crawl_site.py", line 99, in main
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]     asyncio.run(crawl(args.url, args.crawl, args.max_pages))
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]   File "/Users/jz/miniconda3/lib/python3.11/asyncio/runners.py", line 190, in run
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]     return runner.run(main)
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]            ^^^^^^^^^^^^^^^^
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]   File "/Users/jz/miniconda3/lib/python3.11/asyncio/runners.py", line 118, in run
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]     return self._loop.run_until_complete(task)
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]   File "/Users/jz/miniconda3/lib/python3.11/asyncio/base_events.py", line 653, in run_until_complete
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]     return future.result()
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]            ^^^^^^^^^^^^^^^
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]   File "/Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/crawl_site.py", line 75, in crawl
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]     path.write_text(
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]   File "/Users/jz/miniconda3/lib/python3.11/pathlib.py", line 1078, in write_text
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]     with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]   File "/Users/jz/miniconda3/lib/python3.11/pathlib.py", line 1044, in open
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]     return io.open(self, mode, buffering, encoding, errors, newline)
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[22:57:42 +5s | insidequantumtechnology_news_archive_quantum_news_briefs_november_3_universal_quantum_wins_66m_8728e3a9] OSError: [Errno 63] File name too long: 'crawl_output/e1d2275d1a_www.insidequantumtechnology.com_news-archive_quantum-news-briefs-november-3-universal-quantum-wins-66m-contract-from-dlr-to-build-a-fully-scalable-trapped-ion-quantum-computer-pqshield-and-riscure-collaborate-on-post-quantum-cryptography-sca.json'
+
+========================================================================
+RUN FINISHED 2026-12-09 22:57:42  (FAILED)
+Started:     2026-12-09 22:57:38
+Elapsed:     5s
+========================================================================

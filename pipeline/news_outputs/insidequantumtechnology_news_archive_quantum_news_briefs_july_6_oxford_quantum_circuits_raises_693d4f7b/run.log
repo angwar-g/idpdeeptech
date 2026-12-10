@@ -1,0 +1,40 @@
+
+========================================================================
+RUN STARTED  2026-12-10 00:40:00
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-july-6-oxford-quantum-circuits-raises-46-million-series-a-four-recommendations-to-ensure-quantum-scaleup-in-europe-qunasys-co-hosts-pistoia-alliance-to-spur-innovation-in-life/
+========================================================================
+
+[00:40:00 +0s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b] === 0 crawl site ===
+[00:40:02 +2s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b] [INIT].... → Crawl4AI 0.9.6 
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...sts-pistoia-alliance-to-spur-innovation-in-life/  | ✓ | ⏱: 2.22s 
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...sts-pistoia-alliance-to-spur-innovation-in-life/  | ✓ | ⏱: 0.05s 
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...sts-pistoia-alliance-to-spur-innovation-in-life/  | ✓ | ⏱: 2.29s 
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b] Traceback (most recent call last):
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]   File "/Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/crawl_site.py", line 103, in <module>
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]     main()
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]   File "/Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/crawl_site.py", line 99, in main
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]     asyncio.run(crawl(args.url, args.crawl, args.max_pages))
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]   File "/Users/jz/miniconda3/lib/python3.11/asyncio/runners.py", line 190, in run
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]     return runner.run(main)
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]            ^^^^^^^^^^^^^^^^
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]   File "/Users/jz/miniconda3/lib/python3.11/asyncio/runners.py", line 118, in run
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]     return self._loop.run_until_complete(task)
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]   File "/Users/jz/miniconda3/lib/python3.11/asyncio/base_events.py", line 653, in run_until_complete
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]     return future.result()
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]            ^^^^^^^^^^^^^^^
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]   File "/Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/crawl_site.py", line 75, in crawl
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]     path.write_text(
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]   File "/Users/jz/miniconda3/lib/python3.11/pathlib.py", line 1078, in write_text
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]     with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]   File "/Users/jz/miniconda3/lib/python3.11/pathlib.py", line 1044, in open
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]     return io.open(self, mode, buffering, encoding, errors, newline)
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[00:40:05 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_july_6_oxford_quantum_circuits_raises_693d4f7b] OSError: [Errno 63] File name too long: 'crawl_output/aa0882e43c_www.insidequantumtechnology.com_news-archive_quantum-news-briefs-july-6-oxford-quantum-circuits-raises-46-million-series-a-four-recommendations-to-ensure-quantum-scaleup-in-europe-qunasys-co-hosts-pistoia-alliance-to-spur-innovation-in-life.json'
+
+========================================================================
+RUN FINISHED 2026-12-10 00:40:05  (FAILED)
+Started:     2026-12-10 00:40:00
+Elapsed:     4s
+========================================================================

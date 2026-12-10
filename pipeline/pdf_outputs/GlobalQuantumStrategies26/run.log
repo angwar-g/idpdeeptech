@@ -151,3 +151,77 @@ RUN FINISHED 2026-12-06 20:28:27  (OK)
 Started:     2026-12-06 20:27:39
 Elapsed:     48s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-09 22:36:29
+pdf_pipeline.py GlobalQuantumStrategies26.pdf
+========================================================================
+
+[22:36:29 +0s | GlobalQuantumStrategies26] === 1 actor extraction ===
+[22:36:29 +0s | GlobalQuantumStrategies26] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[22:36:29 +0s | GlobalQuantumStrategies26]   warnings.warn(
+[22:36:29 +0s | GlobalQuantumStrategies26] Reading PDF: GlobalQuantumStrategies26.pdf
+[22:36:29 +0s | GlobalQuantumStrategies26] Extracting actors: GlobalQuantumStrategies26.pdf, page 1/12, chunk 1/1
+[22:36:40 +11s | GlobalQuantumStrategies26] Extracting actors: GlobalQuantumStrategies26.pdf, page 2/12, chunk 1/1
+[22:36:57 +28s | GlobalQuantumStrategies26] Extracting actors: GlobalQuantumStrategies26.pdf, page 3/12, chunk 1/1
+[22:37:15 +46s | GlobalQuantumStrategies26] Extracting actors: GlobalQuantumStrategies26.pdf, page 4/12, chunk 1/1
+[22:37:34 +1m 5s | GlobalQuantumStrategies26] Extracting actors: GlobalQuantumStrategies26.pdf, page 5/12, chunk 1/1
+[22:38:01 +1m 32s | GlobalQuantumStrategies26] Extracting actors: GlobalQuantumStrategies26.pdf, page 6/12, chunk 1/1
+[22:38:17 +1m 48s | GlobalQuantumStrategies26] Extracting actors: GlobalQuantumStrategies26.pdf, page 7/12, chunk 1/1
+[22:38:38 +2m 9s | GlobalQuantumStrategies26] Extracting actors: GlobalQuantumStrategies26.pdf, page 8/12, chunk 1/1
+[22:38:54 +2m 26s | GlobalQuantumStrategies26] Extracting actors: GlobalQuantumStrategies26.pdf, page 9/12, chunk 1/1
+[22:39:14 +2m 45s | GlobalQuantumStrategies26] Extracting actors: GlobalQuantumStrategies26.pdf, page 10/12, chunk 1/1
+[22:39:31 +3m 2s | GlobalQuantumStrategies26] Extracting actors: GlobalQuantumStrategies26.pdf, page 11/12, chunk 1/1
+[22:39:50 +3m 21s | GlobalQuantumStrategies26] Extracting actors: GlobalQuantumStrategies26.pdf, page 12/12, chunk 1/1
+[22:40:09 +3m 40s | GlobalQuantumStrategies26] Saved 1_actor_results.json with 161 raw actor records
+[22:40:09 +3m 40s | GlobalQuantumStrategies26] COMPLETE: all pages/URLs processed without failed LLM calls.
+[22:40:09 +3m 40s | GlobalQuantumStrategies26] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=12 input_tokens=38091 output_tokens=58899 cache_read_tokens=0 cache_write_tokens=0
+
+[22:40:09 +3m 40s | GlobalQuantumStrategies26] === 2 clean actors ===
+[22:40:09 +3m 40s | GlobalQuantumStrategies26] Loaded 161 extracted records
+[22:40:09 +3m 40s | GlobalQuantumStrategies26] Saved 2_actor_nodes.json with 77 canonical actor nodes
+
+[22:40:09 +3m 40s | GlobalQuantumStrategies26] === 3 interaction extraction ===
+[22:40:09 +3m 41s | GlobalQuantumStrategies26] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[22:40:09 +3m 41s | GlobalQuantumStrategies26]   warnings.warn(
+[22:40:09 +3m 41s | GlobalQuantumStrategies26] Processing interactions for: GlobalQuantumStrategies26.pdf
+[22:40:09 +3m 41s | GlobalQuantumStrategies26] Extracting interactions: GlobalQuantumStrategies26.pdf, page 1/12, chunk 1/1
+[22:40:15 +3m 46s | GlobalQuantumStrategies26] Extracting interactions: GlobalQuantumStrategies26.pdf, page 2/12, chunk 1/1
+[22:40:21 +3m 52s | GlobalQuantumStrategies26] Extracting interactions: GlobalQuantumStrategies26.pdf, page 3/12, chunk 1/1
+[22:40:27 +3m 58s | GlobalQuantumStrategies26] Extracting interactions: GlobalQuantumStrategies26.pdf, page 4/12, chunk 1/1
+[22:40:42 +4m 13s | GlobalQuantumStrategies26] Extracting interactions: GlobalQuantumStrategies26.pdf, page 5/12, chunk 1/1
+[22:40:56 +4m 28s | GlobalQuantumStrategies26] Extracting interactions: GlobalQuantumStrategies26.pdf, page 6/12, chunk 1/1
+[22:41:07 +4m 38s | GlobalQuantumStrategies26] Extracting interactions: GlobalQuantumStrategies26.pdf, page 7/12, chunk 1/1
+[22:41:17 +4m 49s | GlobalQuantumStrategies26] Extracting interactions: GlobalQuantumStrategies26.pdf, page 8/12, chunk 1/1
+[22:41:28 +4m 59s | GlobalQuantumStrategies26] Extracting interactions: GlobalQuantumStrategies26.pdf, page 9/12, chunk 1/1
+[22:41:36 +5m 7s | GlobalQuantumStrategies26] Extracting interactions: GlobalQuantumStrategies26.pdf, page 10/12, chunk 1/1
+[22:41:44 +5m 16s | GlobalQuantumStrategies26] Extracting interactions: GlobalQuantumStrategies26.pdf, page 11/12, chunk 1/1
+[22:41:52 +5m 23s | GlobalQuantumStrategies26] Extracting interactions: GlobalQuantumStrategies26.pdf, page 12/12, chunk 1/1
+[22:42:01 +5m 32s | GlobalQuantumStrategies26] Saved 3_interaction_results.json with 50 extracted interactions.
+[22:42:01 +5m 32s | GlobalQuantumStrategies26] COMPLETE: all pages/URLs processed without failed LLM calls.
+[22:42:01 +5m 32s | GlobalQuantumStrategies26] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=12 input_tokens=25759 output_tokens=26209 cache_read_tokens=0 cache_write_tokens=0
+
+[22:42:01 +5m 32s | GlobalQuantumStrategies26] === 4 clean interactions ===
+[22:42:01 +5m 32s | GlobalQuantumStrategies26] Saved 4_edges.json with 30 cleaned interactions.
+
+[22:42:01 +5m 32s | GlobalQuantumStrategies26] === 5 helix enrichment ===
+[22:42:01 +5m 32s | GlobalQuantumStrategies26] Wrote 5_nodes.json (77 actors)
+[22:42:01 +5m 32s | GlobalQuantumStrategies26] Wrote 5_edges.json (30 interactions)
+[22:42:01 +5m 32s | GlobalQuantumStrategies26] Actor helix counts: {'Academia': 17, 'Civil Society': 4, 'Government': 16, 'Industry': 11, 'Intermediary': 19, 'Unknown': 10}
+[22:42:01 +5m 32s | GlobalQuantumStrategies26] Functional-space counts: {'Consensus': 3, 'Innovation': 6, 'Intra-helix / Not classified': 12, 'Knowledge': 2, 'Public': 2, 'Unknown': 5}
+
+[22:42:01 +5m 32s | GlobalQuantumStrategies26] === 6 network visualisation ===
+[22:42:02 +5m 33s | GlobalQuantumStrategies26] Wrote quantum_network.html
+[22:42:02 +5m 33s | GlobalQuantumStrategies26] Nodes: 77
+[22:42:02 +5m 33s | GlobalQuantumStrategies26] Edges: 26
+
+[22:42:02 +5m 33s | GlobalQuantumStrategies26] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/GlobalQuantumStrategies26
+[22:42:02 +5m 33s | GlobalQuantumStrategies26] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/GlobalQuantumStrategies26/run.log
+
+========================================================================
+RUN FINISHED 2026-12-09 22:42:02  (OK)
+Started:     2026-12-09 22:36:29
+Elapsed:     5m 33s
+========================================================================
+
+2026-12-10T01:15:58 tools/replay_clean.py --apply: re-ran clean_actors, clean_interactions and helix on the existing LLM results (no LLM call); network.html not regenerated.

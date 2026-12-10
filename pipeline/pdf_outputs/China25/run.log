@@ -117,3 +117,75 @@ RUN FINISHED 2026-12-06 20:50:14  (OK)
 Started:     2026-12-06 20:49:01
 Elapsed:     1m 12s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-10 00:44:07
+pdf_pipeline.py china25.pdf
+========================================================================
+
+[00:44:07 +0s | china25] === 1 actor extraction ===
+[00:44:07 +0s | china25] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[00:44:07 +0s | china25]   warnings.warn(
+[00:44:07 +0s | china25] Reading PDF: china25.pdf
+[00:44:07 +0s | china25] Extracting actors: china25.pdf, page 1/10, chunk 1/1
+[00:44:13 +7s | china25] Extracting actors: china25.pdf, page 2/10, chunk 1/1
+[00:44:28 +22s | china25] Extracting actors: china25.pdf, page 3/10, chunk 1/1
+[00:44:53 +46s | china25] Extracting actors: china25.pdf, page 4/10, chunk 1/1
+[00:45:16 +1m 10s | china25] Extracting actors: china25.pdf, page 5/10, chunk 1/2
+[00:45:31 +1m 24s | china25] Extracting actors: china25.pdf, page 5/10, chunk 2/2
+[00:45:47 +1m 41s | china25] Extracting actors: china25.pdf, page 6/10, chunk 1/1
+[00:46:12 +2m 5s | china25] Extracting actors: china25.pdf, page 7/10, chunk 1/1
+[00:46:33 +2m 26s | china25] Extracting actors: china25.pdf, page 8/10, chunk 1/1
+[00:46:49 +2m 43s | china25] Extracting actors: china25.pdf, page 9/10, chunk 1/1
+[00:47:02 +2m 56s | china25] Extracting actors: china25.pdf, page 10/10, chunk 1/1
+[00:47:13 +3m 7s | china25] Saved 1_actor_results.json with 139 raw actor records
+[00:47:13 +3m 7s | china25] COMPLETE: all pages/URLs processed without failed LLM calls.
+[00:47:13 +3m 7s | china25] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=11 input_tokens=33007 output_tokens=51088 cache_read_tokens=0 cache_write_tokens=0
+
+[00:47:13 +3m 7s | china25] === 2 clean actors ===
+[00:47:14 +3m 7s | china25] Loaded 139 extracted records
+[00:47:14 +3m 7s | china25] Saved 2_actor_nodes.json with 74 canonical actor nodes
+
+[00:47:14 +3m 7s | china25] === 3 interaction extraction ===
+[00:47:14 +3m 7s | china25] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[00:47:14 +3m 7s | china25]   warnings.warn(
+[00:47:14 +3m 7s | china25] Processing interactions for: china25.pdf
+[00:47:14 +3m 7s | china25] Extracting interactions: china25.pdf, page 1/10, chunk 1/1
+[00:47:18 +3m 11s | china25] Extracting interactions: china25.pdf, page 2/10, chunk 1/1
+[00:47:24 +3m 17s | china25] Extracting interactions: china25.pdf, page 3/10, chunk 1/1
+[00:47:34 +3m 27s | china25] Extracting interactions: china25.pdf, page 4/10, chunk 1/1
+[00:47:43 +3m 37s | china25] Extracting interactions: china25.pdf, page 5/10, chunk 1/2
+[00:47:56 +3m 50s | china25] Extracting interactions: china25.pdf, page 5/10, chunk 2/2
+[00:48:01 +3m 54s | china25] Extracting interactions: china25.pdf, page 6/10, chunk 1/1
+[00:48:12 +4m 5s | china25] Extracting interactions: china25.pdf, page 7/10, chunk 1/1
+[00:48:21 +4m 14s | china25] Extracting interactions: china25.pdf, page 8/10, chunk 1/1
+[00:48:30 +4m 23s | china25] Extracting interactions: china25.pdf, page 9/10, chunk 1/1
+[00:48:39 +4m 32s | china25] Extracting interactions: china25.pdf, page 10/10, chunk 1/1
+[00:48:47 +4m 40s | china25] Saved 3_interaction_results.json with 52 extracted interactions.
+[00:48:47 +4m 40s | china25] COMPLETE: all pages/URLs processed without failed LLM calls.
+[00:48:47 +4m 40s | china25] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=11 input_tokens=22044 output_tokens=23107 cache_read_tokens=0 cache_write_tokens=0
+
+[00:48:47 +4m 40s | china25] === 4 clean interactions ===
+[00:48:47 +4m 40s | china25] Saved 4_edges.json with 46 cleaned interactions.
+
+[00:48:47 +4m 40s | china25] === 5 helix enrichment ===
+[00:48:47 +4m 40s | china25] Wrote 5_nodes.json (74 actors)
+[00:48:47 +4m 40s | china25] Wrote 5_edges.json (46 interactions)
+[00:48:47 +4m 40s | china25] Actor helix counts: {'Academia': 24, 'Government': 13, 'Industry': 20, 'Intermediary': 11, 'Unknown': 6}
+[00:48:47 +4m 40s | china25] Functional-space counts: {'Consensus': 1, 'Innovation': 17, 'Intra-helix / Not classified': 20, 'Knowledge': 8}
+
+[00:48:47 +4m 40s | china25] === 6 network visualisation ===
+[00:48:47 +4m 41s | china25] Wrote quantum_network.html
+[00:48:47 +4m 41s | china25] Nodes: 74
+[00:48:47 +4m 41s | china25] Edges: 46
+
+[00:48:47 +4m 41s | china25] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/china25
+[00:48:47 +4m 41s | china25] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/china25/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 00:48:47  (OK)
+Started:     2026-12-10 00:44:07
+Elapsed:     4m 41s
+========================================================================
+
+2026-12-10T01:15:58 tools/replay_clean.py --apply: re-ran clean_actors, clean_interactions and helix on the existing LLM results (no LLM call); network.html not regenerated.

@@ -1088,6 +1088,36 @@
     "review_reason": ""
   },
   {
+    "entity": "AIM Photonics Test, Assembly and Packaging (TAP) Facility",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "business support institutions",
+    "role_in_text": "Workshop location and facility for PIC packaging demonstrations",
+    "technology_area": "photonics",
+    "occurrence_sentence": "AIM Photonics Test, Assembly and Packaging (TAP) Facility",
+    "source_document": "https://www.aimphotonics.com/packaging-workshop",
+    "page": 11,
+    "confidence": "high",
+    "canonical_actor_key": "aim photonics test assembly and packaging facility",
+    "aliases": [
+      "AIM Photonics Test, Assembly and Packaging (TAP) Facility"
+    ],
+    "pages": [
+      11
+    ],
+    "mentions": [
+      {
+        "entity": "AIM Photonics Test, Assembly and Packaging (TAP) Facility",
+        "page": 11,
+        "role_in_text": "Workshop location and facility for PIC packaging demonstrations",
+        "occurrence_sentence": "AIM Photonics Test, Assembly and Packaging (TAP) Facility",
+        "source_document": "https://www.aimphotonics.com/packaging-workshop"
+      }
+    ],
+    "needs_review": true,
+    "review_reason": "possible_composite_actor"
+  },
+  {
     "entity": "Albany NanoTech Complex",
     "status": "entity",
     "excluded_reason": "Null",
@@ -1353,6 +1383,35 @@
         "role_in_text": "Advances new technology and capabilities.",
         "occurrence_sentence": "Department of Defense to advance new technology and capabilities",
         "source_document": "https://www.aimphotonics.com"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+  },
+  {
+    "entity": "Department of Electrical and Computer Engineering",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "universities",
+    "role_in_text": "Integrated Photonics Laboratory",
+    "technology_area": "photonics",
+    "occurrence_sentence": "anta Barbara [Integrated Photonics Laboratory",
+    "source_document": "https://www.aimphotonics.com/degrees-certifications",
+    "page": 9,
+    "canonical_actor_key": "department of electrical and computer engineering",
+    "aliases": [
+      "Department of Electrical and Computer Engineering"
+    ],
+    "pages": [
+      9
+    ],
+    "mentions": [
+      {
+        "entity": "Department of Electrical and Computer Engineering",
+        "page": 9,
+        "role_in_text": "Integrated Photonics Laboratory",
+        "occurrence_sentence": "anta Barbara [Integrated Photonics Laboratory",
+        "source_document": "https://www.aimphotonics.com/degrees-certifications"
       }
     ],
     "needs_review": false,
@@ -2376,28 +2435,46 @@
     "review_reason": ""
   },
   {
-    "entity": "universities",
+    "entity": "United States Office of Foreign Assets and Control (OFAC)",
     "status": "entity",
-    "excluded_reason": "not_specific",
-    "category": "universities",
-    "role_in_text": "Our partners include universities with graduate-level programs as well as community colleges with a focus on technician-level training.",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "sanctions list",
     "technology_area": "photonics",
-    "source_document": "https://www.aimphotonics.com/degrees-certifications",
-    "page": 6,
-    "canonical_actor_key": "universities",
+    "occurrence_sentence": "As an education offering of the Massachusetts Institute of Technology, the AIM Photonics Summer Academy adheres to the registration guidelines of the United States Office",
+    "source_document": "https://www.aimphotonics.com/summer-academy",
+    "page": 9,
+    "canonical_actor_key": "united states office of foreign assets and control",
     "aliases": [
-      "universities"
+      "OFAC",
+      "United States Office of Foreign Assets and Control",
+      "United States Office of Foreign Assets and Control (OFAC)"
     ],
     "pages": [
-      6
+      9,
+      10
     ],
     "mentions": [
       {
-        "entity": "universities",
-        "page": 6,
-        "role_in_text": "Our partners include universities with graduate-level programs as well as community colleges with a focus on technician-level training.",
-        "occurrence_sentence": "",
-        "source_document": "https://www.aimphotonics.com/degrees-certifications"
+        "entity": "United States Office of Foreign Assets and Control (OFAC)",
+        "page": 9,
+        "role_in_text": "Sanctions list",
+        "occurrence_sentence": "AIM Photonics adheres to the registration guidelines of the United States Office of Foreign Assets and Control (OFAC) sanctions list.",
+        "source_document": "https://www.aimphotonics.com/packaging-workshop"
+      },
+      {
+        "entity": "United States Office of Foreign Assets and Control (OFAC)",
+        "page": 9,
+        "role_in_text": "sanctions list",
+        "occurrence_sentence": "As an education offering of the Massachusetts Institute of Technology, the AIM Photonics Summer Academy adheres to the registration guidelines of the United States Office",
+        "source_document": "https://www.aimphotonics.com/summer-academy"
+      },
+      {
+        "entity": "United States Office of Foreign Assets and Control (OFAC)",
+        "page": 10,
+        "role_in_text": "Sanctions list",
+        "occurrence_sentence": "As an education offering of the Massachusetts Institute of Technology, the AIM Photonics Summer Academy adheres to the registration guidelines of the United States",
+        "source_document": "https://www.aimphotonics.com/summer-academy"
       }
     ],
     "needs_review": false,

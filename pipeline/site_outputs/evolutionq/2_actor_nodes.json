@@ -1901,13 +1901,23 @@
     "confidence": "medium",
     "canonical_actor_key": "fs isac",
     "aliases": [
-      "FS-ISAC"
+      "FS-ISAC",
+      "Financial Services Information Sharing and Analysis Center",
+      "Financial Services Information Sharing and Analysis Center (FS-ISAC)"
     ],
     "pages": [
+      9,
       11,
       13
     ],
     "mentions": [
+      {
+        "entity": "Financial Services Information Sharing and Analysis Center (FS-ISAC)",
+        "page": 9,
+        "role_in_text": "Preparing for a Post-Quantum World by Managing Cryptographic Risk",
+        "occurrence_sentence": "Preparing for a Post-Quantum World by Managing Cryptographic Risk",
+        "source_document": "https://www.evolutionq.com/resources/resources"
+      },
       {
         "entity": "FS-ISAC",
         "page": 11,
@@ -2573,6 +2583,77 @@
     "review_reason": ""
   },
   {
+    "entity": "National Institute of Standards and Technology (NIST)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "Providing guidance for quantum-resistant cryptography",
+    "technology_area": "quantum cryptography",
+    "occurrence_sentence": "The promise of quantum computing presents exciting possibilities to usher in a new era of innovation across the global economy. Quantum Leap: New NIST Guidance for Quantum-Resistant Cryptography",
+    "source_document": "https://www.evolutionq.com/blog",
+    "page": 8,
+    "confidence": "high",
+    "canonical_actor_key": "national institute of standards and technology",
+    "aliases": [
+      "NIST",
+      "National Institute of Standards and Technology",
+      "National Institute of Standards and Technology (NIST)"
+    ],
+    "pages": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "mentions": [
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 4,
+        "role_in_text": "releases post-quantum cryptography standards",
+        "occurrence_sentence": "The [August 2024 launch",
+        "source_document": "https://www.evolutionq.com/services/quantum-roadmap-strategy"
+      },
+      {
+        "entity": "NIST",
+        "page": 5,
+        "role_in_text": "provider of risk management framework",
+        "occurrence_sentence": "We follow a standardized NIST Risk Management Framework approach when conducting our QRAs.",
+        "source_document": "https://www.evolutionq.com/services/quantum-risk-assessment"
+      },
+      {
+        "entity": "NIST",
+        "page": 6,
+        "role_in_text": "Risk Management Framework",
+        "occurrence_sentence": "We follow a standardized NIST Risk Management Framework approach when conducting our QRAs.",
+        "source_document": "https://www.evolutionq.com/services/quantum-risk-assessment"
+      },
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 6,
+        "role_in_text": "providing post-quantum cryptography standards",
+        "occurrence_sentence": "Discover key strategies for implementing NIST's new post-quantum cryptography standards to secure your data for the quantum future.",
+        "source_document": "https://www.evolutionq.com/blog"
+      },
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 7,
+        "role_in_text": "Providing guidance for quantum-resistant cryptography",
+        "occurrence_sentence": "The promise of quantum computing presents exciting possibilities to usher in a new era of innovation across the global economy.",
+        "source_document": "https://www.evolutionq.com/blog"
+      },
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 8,
+        "role_in_text": "Providing guidance for quantum-resistant cryptography",
+        "occurrence_sentence": "The promise of quantum computing presents exciting possibilities to usher in a new era of innovation across the global economy. Quantum Leap: New NIST Guidance for Quantum-Resistant Cryptography",
+        "source_document": "https://www.evolutionq.com/blog"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+  },
+  {
     "entity": "National Research Council Canada (NRC)",
     "status": "entity",
     "excluded_reason": "Null",
@@ -2598,44 +2679,6 @@
         "role_in_text": "valued partner",
         "occurrence_sentence": "Thank you to our valued partner the National Research Council Canada / Conseil national de recherches Canada for their leadership in proactively tackling the cyber threats posed by quantum computers and investing in technology like evolutionQ's Basej",
         "source_document": "https://www.evolutionq.com/company/news"
-      }
-    ],
-    "needs_review": false,
-    "review_reason": ""
-  },
-  {
-    "entity": "NIST",
-    "status": "entity",
-    "excluded_reason": "Null",
-    "category": "national government institutions",
-    "role_in_text": "provider of risk management framework",
-    "technology_area": "quantum computing",
-    "occurrence_sentence": "We follow a standardized NIST Risk Management Framework approach when conducting our QRAs.",
-    "source_document": "https://www.evolutionq.com/services/quantum-risk-assessment",
-    "page": 5,
-    "confidence": "high",
-    "canonical_actor_key": "nist",
-    "aliases": [
-      "NIST"
-    ],
-    "pages": [
-      5,
-      6
-    ],
-    "mentions": [
-      {
-        "entity": "NIST",
-        "page": 5,
-        "role_in_text": "provider of risk management framework",
-        "occurrence_sentence": "We follow a standardized NIST Risk Management Framework approach when conducting our QRAs.",
-        "source_document": "https://www.evolutionq.com/services/quantum-risk-assessment"
-      },
-      {
-        "entity": "NIST",
-        "page": 6,
-        "role_in_text": "Risk Management Framework",
-        "occurrence_sentence": "We follow a standardized NIST Risk Management Framework approach when conducting our QRAs.",
-        "source_document": "https://www.evolutionq.com/services/quantum-risk-assessment"
       }
     ],
     "needs_review": false,

@@ -1,7 +1,37 @@
 [
   {
-    "source_actor": "Office of Science and Technology Policy (OSTP)",
-    "target_actor": "Subcommittee for Quantum Information Science (SCQIS)",
+    "source_actor": "SCQIS",
+    "target_actor": "OSTP",
+    "interaction_phrase": "Among these organizations",
+    "occurrence_sentence": "Among these organizations, the Office of Science and Technology Policy (OSTP) plays a central role.",
+    "source_document": "USA26.pdf",
+    "page": 2,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "GAO",
+    "target_actor": "OSTP",
+    "interaction_phrase": "GAO recommends that OSTP",
+    "occurrence_sentence": "GAO recommends that OSTP, in coordination with the SCQIS agencies, augment and update the national quantum strategy, which includes quantum computing, to address the desirable characteristics of a national strategy.",
+    "source_document": "USA26.pdf",
+    "page": 2,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "OSTP",
+    "target_actor": "SCQIS",
+    "interaction_phrase": "in coordination with the SCQIS agencies",
+    "occurrence_sentence": "GAO recommends that OSTP, in coordination with the SCQIS agencies, augment and update the national quantum strategy, which includes quantum computing, to address the desirable characteristics of a national strategy.",
+    "source_document": "USA26.pdf",
+    "page": 2,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "OSTP",
+    "target_actor": "SCQIS",
     "interaction_phrase": "plays a central role in SCQIS",
     "occurrence_sentence": "The Office of Science and Technology Policy (OSTP), which provides high-level oversight of federal research and development and leads interagency science and policy coordination, plays a central role in SCQIS and other federal coordinating bodies for the NQI.",
     "source_document": "USA26.pdf",
@@ -10,8 +40,8 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "National Institute of Standards and Technology (NIST)",
-    "target_actor": "National Science Foundation (NSF)",
+    "source_actor": "NIST",
+    "target_actor": "NSF",
     "interaction_phrase": "authorized funding for the National Institute of Standards and Technology (NIST), the",
     "occurrence_sentence": "The act authorized funding for the National Institute of Standards and Technology (NIST), the National Science Foundation (NSF), and the Department of Energy (DOE) to carry out NQI activities through 2023.",
     "source_document": "USA26.pdf",
@@ -20,8 +50,8 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "National Institute of Standards and Technology (NIST)",
-    "target_actor": "Department of Energy (DOE)",
+    "source_actor": "NIST",
+    "target_actor": "DOE",
     "interaction_phrase": "authorized funding for the National Institute of Standards and Technology (NIST), the",
     "occurrence_sentence": "The act authorized funding for the National Institute of Standards and Technology (NIST), the National Science Foundation (NSF), and the Department of Energy (DOE) to carry out NQI activities through 2023.",
     "source_document": "USA26.pdf",
@@ -30,58 +60,18 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "National Science Foundation (NSF)",
-    "target_actor": "Department of Energy (DOE)",
+    "source_actor": "NSF",
+    "target_actor": "DOE",
     "interaction_phrase": "authorized funding for the National Institute of Standards and Technology (NIST), the",
     "occurrence_sentence": "The act authorized funding for the National Institute of Standards and Technology (NIST), the National Science Foundation (NSF), and the Department of Energy (DOE) to carry out NQI activities through 2023.",
     "source_document": "USA26.pdf",
     "page": 6,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "National Institute of Standards and Technology (NIST)",
-    "target_actor": "National Science Foundation (NSF)",
-    "interaction_phrase": "The act authorized funding for the National Institute of Standards and Technology",
-    "occurrence_sentence": "The act authorized funding for the National Institute of Standards and Technology (NIST), the National Science Foundation (NSF), and the Department of Energy (DOE) to carry out NQI activities through 2023.",
-    "source_document": "USA26.pdf",
-    "page": 6,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "National Institute of Standards and Technology (NIST)",
-    "target_actor": "Department of Energy (DOE)",
-    "interaction_phrase": "The act authorized funding for the National Institute of Standards and Technology",
-    "occurrence_sentence": "The act authorized funding for the National Institute of Standards and Technology (NIST), the National Science Foundation (NSF), and the Department of Energy (DOE) to carry out NQI activities through 2023.",
-    "source_document": "USA26.pdf",
-    "page": 6,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "National Science Foundation (NSF)",
-    "target_actor": "Department of Energy (DOE)",
-    "interaction_phrase": "The act authorized funding for the National Institute of Standards and Technology",
-    "occurrence_sentence": "The act authorized funding for the National Institute of Standards and Technology (NIST), the National Science Foundation (NSF), and the Department of Energy (DOE) to carry out NQI activities through 2023.",
-    "source_document": "USA26.pdf",
-    "page": 6,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Government Accountability Office (GAO)",
-    "target_actor": "Quantum Economic Development Consortium (QED-C)",
-    "interaction_phrase": "we interviewed the following",
-    "occurrence_sentence": "• Representatives from the Quantum Economic Development Consortium (QED-C), which fosters collaboration between businesses, research institutions, and government agencies",
-    "source_document": "USA26.pdf",
-    "page": 7,
-    "relation_label": "networking",
-    "relation_label_confidence": "medium"
   },
   {
     "source_actor": "National Science & Technology Council",
-    "target_actor": "Subcommittee for Quantum Information Science (SCQIS)",
+    "target_actor": "SCQIS",
     "interaction_phrase": "formed SCQIS",
     "occurrence_sentence": "In June 2018, the National Science and Technology Council formed SCQIS to convey the importance of developing a unified national plan for quantum information science.",
     "source_document": "USA26.pdf",
@@ -90,48 +80,8 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "National Institute of Standards and Technology (NIST)",
-    "target_actor": "Subcommittee for Quantum Information Science (SCQIS)",
-    "interaction_phrase": "led by co-chairs from NIST, DOE, NSF, and OSTP",
-    "occurrence_sentence": "SCQIS, led by co-chairs from NIST, DOE, NSF, and OSTP, and with members from additional agencies, is tasked to provide interagency coordination by (1) establishing and maintaining a national agenda in quantum information science and technology, (2) expanding U.S. economic and national security, and (3) coordinating federal quantum information science and technology policy and programs.11",
-    "source_document": "USA26.pdf",
-    "page": 13,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Department of Energy (DOE)",
-    "target_actor": "Subcommittee for Quantum Information Science (SCQIS)",
-    "interaction_phrase": "led by co-chairs from NIST, DOE, NSF, and OSTP",
-    "occurrence_sentence": "SCQIS, led by co-chairs from NIST, DOE, NSF, and OSTP, and with members from additional agencies, is tasked to provide interagency coordination by (1) establishing and maintaining a national agenda in quantum information science and technology, (2) expanding U.S. economic and national security, and (3) coordinating federal quantum information science and technology policy and programs.11",
-    "source_document": "USA26.pdf",
-    "page": 13,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "National Science Foundation (NSF)",
-    "target_actor": "Subcommittee for Quantum Information Science (SCQIS)",
-    "interaction_phrase": "led by co-chairs from NIST, DOE, NSF, and OSTP",
-    "occurrence_sentence": "SCQIS, led by co-chairs from NIST, DOE, NSF, and OSTP, and with members from additional agencies, is tasked to provide interagency coordination by (1) establishing and maintaining a national agenda in quantum information science and technology, (2) expanding U.S. economic and national security, and (3) coordinating federal quantum information science and technology policy and programs.11",
-    "source_document": "USA26.pdf",
-    "page": 13,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Office of Science and Technology Policy (OSTP)",
-    "target_actor": "Subcommittee for Quantum Information Science (SCQIS)",
-    "interaction_phrase": "led by co-chairs from NIST, DOE, NSF, and OSTP",
-    "occurrence_sentence": "SCQIS, led by co-chairs from NIST, DOE, NSF, and OSTP, and with members from additional agencies, is tasked to provide interagency coordination by (1) establishing and maintaining a national agenda in quantum information science and technology, (2) expanding U.S. economic and national security, and (3) coordinating federal quantum information science and technology policy and programs.11",
-    "source_document": "USA26.pdf",
-    "page": 13,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "National Institute of Standards and Technology (NIST)",
-    "target_actor": "Subcommittee for Quantum Information Science (SCQIS)",
+    "source_actor": "NIST",
+    "target_actor": "SCQIS",
     "interaction_phrase": "led by co-chairs from NIST, DOE, NSF, and OSTP",
     "occurrence_sentence": "SCQIS, led by co-chairs from NIST, DOE, NSF, and OSTP, and with members from additional agencies, is tasked to provide interagency coordination by (1) establishing and maintaining a national agenda in quantum information science and technology, (2) expanding U.S. economic and national security, and (3) coordinating federal quantum information science and technology policy and programs.",
     "source_document": "USA26.pdf",
@@ -140,8 +90,8 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "Department of Energy (DOE)",
-    "target_actor": "Subcommittee for Quantum Information Science (SCQIS)",
+    "source_actor": "DOE",
+    "target_actor": "SCQIS",
     "interaction_phrase": "led by co-chairs from NIST, DOE, NSF, and OSTP",
     "occurrence_sentence": "SCQIS, led by co-chairs from NIST, DOE, NSF, and OSTP, and with members from additional agencies, is tasked to provide interagency coordination by (1) establishing and maintaining a national agenda in quantum information science and technology, (2) expanding U.S. economic and national security, and (3) coordinating federal quantum information science and technology policy and programs.",
     "source_document": "USA26.pdf",
@@ -150,8 +100,8 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "National Science Foundation (NSF)",
-    "target_actor": "Subcommittee for Quantum Information Science (SCQIS)",
+    "source_actor": "NSF",
+    "target_actor": "SCQIS",
     "interaction_phrase": "led by co-chairs from NIST, DOE, NSF, and OSTP",
     "occurrence_sentence": "SCQIS, led by co-chairs from NIST, DOE, NSF, and OSTP, and with members from additional agencies, is tasked to provide interagency coordination by (1) establishing and maintaining a national agenda in quantum information science and technology, (2) expanding U.S. economic and national security, and (3) coordinating federal quantum information science and technology policy and programs.",
     "source_document": "USA26.pdf",
@@ -160,12 +110,172 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "Office of Science and Technology Policy (OSTP)",
-    "target_actor": "Subcommittee for Quantum Information Science (SCQIS)",
+    "source_actor": "OSTP",
+    "target_actor": "SCQIS",
     "interaction_phrase": "led by co-chairs from NIST, DOE, NSF, and OSTP",
     "occurrence_sentence": "SCQIS, led by co-chairs from NIST, DOE, NSF, and OSTP, and with members from additional agencies, is tasked to provide interagency coordination by (1) establishing and maintaining a national agenda in quantum information science and technology, (2) expanding U.S. economic and national security, and (3) coordinating federal quantum information science and technology policy and programs.",
     "source_document": "USA26.pdf",
     "page": 13,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "SCQIS",
+    "target_actor": "NIST",
+    "interaction_phrase": "led by co-chairs from NIST, DOE, NSF, and OSTP",
+    "occurrence_sentence": "SCQIS, led by co-chairs from NIST, DOE, NSF, and OSTP, and with members from additional agencies, is tasked to provide interagency coordination by (1) establishing and maintaining a national agenda in quantum information science and technology, (2) expanding U.S. economic and national security, and (3) coordinating federal quantum information science and technology policy and programs.11",
+    "source_document": "USA26.pdf",
+    "page": 13,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "SCQIS",
+    "target_actor": "DOE",
+    "interaction_phrase": "led by co-chairs from NIST, DOE, NSF, and OSTP",
+    "occurrence_sentence": "SCQIS, led by co-chairs from NIST, DOE, NSF, and OSTP, and with members from additional agencies, is tasked to provide interagency coordination by (1) establishing and maintaining a national agenda in quantum information science and technology, (2) expanding U.S. economic and national security, and (3) coordinating federal quantum information science and technology policy and programs.11",
+    "source_document": "USA26.pdf",
+    "page": 13,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "SCQIS",
+    "target_actor": "NSF",
+    "interaction_phrase": "led by co-chairs from NIST, DOE, NSF, and OSTP",
+    "occurrence_sentence": "SCQIS, led by co-chairs from NIST, DOE, NSF, and OSTP, and with members from additional agencies, is tasked to provide interagency coordination by (1) establishing and maintaining a national agenda in quantum information science and technology, (2) expanding U.S. economic and national security, and (3) coordinating federal quantum information science and technology policy and programs.11",
+    "source_document": "USA26.pdf",
+    "page": 13,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "SCQIS",
+    "target_actor": "OSTP",
+    "interaction_phrase": "led by co-chairs from NIST, DOE, NSF, and OSTP",
+    "occurrence_sentence": "SCQIS, led by co-chairs from NIST, DOE, NSF, and OSTP, and with members from additional agencies, is tasked to provide interagency coordination by (1) establishing and maintaining a national agenda in quantum information science and technology, (2) expanding U.S. economic and national security, and (3) coordinating federal quantum information science and technology policy and programs.11",
+    "source_document": "USA26.pdf",
+    "page": 13,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "SCQIS",
+    "target_actor": "NIST",
+    "interaction_phrase": "jointly chaired by the Directors of NIST and NSF and the Secretary",
+    "occurrence_sentence": "11The NQI Act subsequently stated that SCQIS shall be jointly chaired by the Directors of NIST and NSF and the Secretary of Energy.",
+    "source_document": "USA26.pdf",
+    "page": 13,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "SCQIS",
+    "target_actor": "NSF",
+    "interaction_phrase": "jointly chaired by the Directors of NIST and NSF and the Secretary",
+    "occurrence_sentence": "11The NQI Act subsequently stated that SCQIS shall be jointly chaired by the Directors of NIST and NSF and the Secretary of Energy.",
+    "source_document": "USA26.pdf",
+    "page": 13,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "SCQIS",
+    "target_actor": "Secretary of Energy",
+    "interaction_phrase": "jointly chaired by the Directors of NIST and NSF and the Secretary",
+    "occurrence_sentence": "11The NQI Act subsequently stated that SCQIS shall be jointly chaired by the Directors of NIST and NSF and the Secretary of Energy.",
+    "source_document": "USA26.pdf",
+    "page": 13,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "OSTP official",
+    "target_actor": "OSTP",
+    "interaction_phrase": "An OSTP official told us",
+    "occurrence_sentence": "An OSTP official told us that, instead, agencies would establish their own subordinate objectives, or agency-level goals, for quantum computing that align with the agencies' missions.",
+    "source_document": "USA26.pdf",
+    "page": 19,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "SCQIS",
+    "target_actor": "OMB",
+    "interaction_phrase": "propose a coordinated interagency budget for the Program to [OMB]",
+    "occurrence_sentence": "The NQI Act also requires SCQIS to “propose a coordinated interagency budget for the Program to [OMB] to ensure the maintenance of a balanced quantum information science research portfolio and an appropriate level of research effort.”",
+    "source_document": "USA26.pdf",
+    "page": 23,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "OSTP official",
+    "target_actor": "SCQIS",
+    "interaction_phrase": "meetings to share information about related activities among SCQIS constituent agencies",
+    "occurrence_sentence": "OSTP officials told us that meetings to share information about related activities among SCQIS constituent agencies ensure coordination, as well as mutual understanding of the intent of the strategy and each agency's role.",
+    "source_document": "USA26.pdf",
+    "page": 24,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "NSF",
+    "target_actor": "OSTP",
+    "interaction_phrase": "NSF and OSTP created the National Q-12 Education Partnership",
+    "occurrence_sentence": "In 2020, NSF and OSTP created the National Q-12 Education Partnership, a collaboration that develops quantum-related outreach activities and educational materials for K-12 students and educators.",
+    "source_document": "USA26.pdf",
+    "page": 26,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "DOE",
+    "target_actor": "National Quantum Information Science Research Centers",
+    "interaction_phrase": "DOE's five National Quantum Information Science Research Centers",
+    "occurrence_sentence": "DOE's five National Quantum Information Science Research Centers, established in 2020, have supported summer programs like Quantum, Computing, Mathematics, & Physics for high school students and educators.",
+    "source_document": "USA26.pdf",
+    "page": 26,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "NSF",
+    "target_actor": "Duke University",
+    "interaction_phrase": "NSF has supported the Software-Tailored Architectures for Quantum Codesign program at Duke",
+    "occurrence_sentence": "Since 2019, NSF has supported the Software-Tailored Architectures for Quantum Codesign program at Duke University, which provides lectures to students on a range of quantum topics.",
+    "source_document": "USA26.pdf",
+    "page": 26,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "University of Maryland",
+    "target_actor": "Joint Quantum Institute",
+    "interaction_phrase": "a partnership established in 2006 between the University of Maryland, NIST, and",
+    "occurrence_sentence": "Collaborative research organizations, such as the Joint Quantum Institute, a partnership established in 2006 between the University of Maryland, NIST, and LPS, provides students and faculty with on-the-job training, interdisciplinary measurement skills, professional development, financial support, and laboratory resources.",
+    "source_document": "USA26.pdf",
+    "page": 26,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "NIST",
+    "target_actor": "Joint Quantum Institute",
+    "interaction_phrase": "a partnership established in 2006 between the University of Maryland, NIST, and",
+    "occurrence_sentence": "Collaborative research organizations, such as the Joint Quantum Institute, a partnership established in 2006 between the University of Maryland, NIST, and LPS, provides students and faculty with on-the-job training, interdisciplinary measurement skills, professional development, financial support, and laboratory resources.",
+    "source_document": "USA26.pdf",
+    "page": 26,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Laboratory for Physical Sciences (LPS)",
+    "target_actor": "Joint Quantum Institute",
+    "interaction_phrase": "a partnership established in 2006 between the University of Maryland, NIST, and",
+    "occurrence_sentence": "Collaborative research organizations, such as the Joint Quantum Institute, a partnership established in 2006 between the University of Maryland, NIST, and LPS, provides students and faculty with on-the-job training, interdisciplinary measurement skills, professional development, financial support, and laboratory resources.",
+    "source_document": "USA26.pdf",
+    "page": 26,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -180,9 +290,49 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "National Science Foundation (NSF)",
+    "source_actor": "University of New Mexico Center for Quantum Information and Control",
+    "target_actor": "Sandia National Laboratories",
+    "interaction_phrase": "partners with neighboring quantum researchers from the University of Arizona, Sandia National",
+    "occurrence_sentence": "The University of New Mexico Center for Quantum Information and Control, established in 2009, partners with neighboring quantum researchers from the University of Arizona, Sandia National Laboratories, and Los Alamos National Laboratory to provide students with on-the-job training, financial support, and postdoctoral fellowships.",
+    "source_document": "USA26.pdf",
+    "page": 27,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "University of New Mexico Center for Quantum Information and Control",
+    "target_actor": "Los Alamos National Laboratory",
+    "interaction_phrase": "partners with neighboring quantum researchers from the University of Arizona, Sandia National",
+    "occurrence_sentence": "The University of New Mexico Center for Quantum Information and Control, established in 2009, partners with neighboring quantum researchers from the University of Arizona, Sandia National Laboratories, and Los Alamos National Laboratory to provide students with on-the-job training, financial support, and postdoctoral fellowships.",
+    "source_document": "USA26.pdf",
+    "page": 27,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "NSF",
+    "target_actor": "National Academies of Sciences, Engineering, and Medicine (NASEM)",
+    "interaction_phrase": "enter into an agreement with",
+    "occurrence_sentence": "the CHIPS and Science Act supplement to the NQI Act required the Director of NSF to enter into an agreement with the National Academies of Sciences, Engineering, and Medicine (NASEM) by February 2023 to evaluate and make recommendations for the quantum information science workforce.",
+    "source_document": "USA26.pdf",
+    "page": 28,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "NSF",
+    "target_actor": "National Academies of Sciences, Engineering, and Medicine (NASEM)",
+    "interaction_phrase": "has not yet entered into an agreement with",
+    "occurrence_sentence": "According to NSF officials, NSF has not yet entered into an agreement with NASEM for this study because their appropriated funds were not sufficient to complete all statutorily required studies, and because NSF found that to maximize the value of a potential NASEM study, some preliminary work was needed.",
+    "source_document": "USA26.pdf",
+    "page": 28,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "NSF",
     "target_actor": "University of Colorado Boulder (CU Boulder)",
-    "interaction_phrase": "made two 3-year awards to the University of Colorado Boulder (CU Boulder)",
+    "interaction_phrase": "made two 3-year awards to",
     "occurrence_sentence": "Therefore, in FY 2023, NSF made two 3-year awards to the University of Colorado Boulder (CU Boulder) and the Rochester Institute of Technology (RIT) to conduct a collaborative study of the quantum information science workforce, to be completed by August",
     "source_document": "USA26.pdf",
     "page": 28,
@@ -190,9 +340,9 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "National Science Foundation (NSF)",
+    "source_actor": "NSF",
     "target_actor": "Rochester Institute of Technology (RIT)",
-    "interaction_phrase": "made two 3-year awards to the University of Colorado Boulder (CU Boulder)",
+    "interaction_phrase": "made two 3-year awards to",
     "occurrence_sentence": "Therefore, in FY 2023, NSF made two 3-year awards to the University of Colorado Boulder (CU Boulder) and the Rochester Institute of Technology (RIT) to conduct a collaborative study of the quantum information science workforce, to be completed by August",
     "source_document": "USA26.pdf",
     "page": 28,
@@ -210,28 +360,8 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "National Science Foundation (NSF)",
-    "target_actor": "University of Colorado Boulder (CU Boulder)",
-    "interaction_phrase": "NSF made two 3-year awards to the University of Colorado Boulder (CU",
-    "occurrence_sentence": "Therefore, in FY 2023, NSF made two 3-year awards to the University of Colorado Boulder (CU Boulder) and the Rochester Institute of Technology (RIT) to conduct a collaborative study of the quantum information science workforce, to be completed by August",
-    "source_document": "USA26.pdf",
-    "page": 28,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "National Science Foundation (NSF)",
-    "target_actor": "Rochester Institute of Technology (RIT)",
-    "interaction_phrase": "NSF made two 3-year awards to the Rochester Institute of Technology (RIT)",
-    "occurrence_sentence": "Therefore, in FY 2023, NSF made two 3-year awards to the University of Colorado Boulder (CU Boulder) and the Rochester Institute of Technology (RIT) to conduct a collaborative study of the quantum information science workforce, to be completed by August",
-    "source_document": "USA26.pdf",
-    "page": 28,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Office of Science and Technology Policy (OSTP)",
-    "target_actor": "Subcommittee for Quantum Information Science (SCQIS)",
+    "source_actor": "OSTP",
+    "target_actor": "SCQIS",
     "interaction_phrase": "in coordination with the SCQIS agencies",
     "occurrence_sentence": "The Director of OSTP should, in coordination with the SCQIS agencies, augment and update the national quantum strategy, which includes quantum computing, to address all the desirable characteristics of a national strategy.",
     "source_document": "USA26.pdf",
@@ -240,19 +370,19 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "Government Accountability Office (GAO)",
-    "target_actor": "Quantum Economic Development Consortium (QED-C)",
-    "interaction_phrase": "we also interviewed the following",
-    "occurrence_sentence": "Representatives from the Quantum Economic Development Consortium (QED-C), which fosters collaboration between businesses, research institutions, and government agencies",
+    "source_actor": "University of Colorado Boulder (CU Boulder)",
+    "target_actor": "Rochester Institute of Technology (RIT)",
+    "interaction_phrase": "CU Boulder and RIT collaborative study",
+    "occurrence_sentence": "According to NSF officials, the CU Boulder and RIT study will not fully address the goal of the statutorily required NASEM study, but it could provide a foundation for such a study.",
     "source_document": "USA26.pdf",
-    "page": 31,
+    "page": 29,
     "relation_label": "networking",
-    "relation_label_confidence": "medium"
+    "relation_label_confidence": "high"
   },
   {
-    "source_actor": "Government Accountability Office (GAO)",
+    "source_actor": "GAO",
     "target_actor": "Congress",
-    "interaction_phrase": "the audit, evaluation, and investigative arm of Congress",
+    "interaction_phrase": "arm of Congress",
     "occurrence_sentence": "The Government Accountability Office, the audit, evaluation, and investigative arm of Congress, exists to support Congress in meeting its constitutional responsibilities and to help improve the performance and accountability of the federal government for the American people.",
     "source_document": "USA26.pdf",
     "page": 36,
@@ -260,29 +390,9 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "Government Accountability Office (GAO)",
+    "source_actor": "GAO",
     "target_actor": "Congress",
-    "interaction_phrase": "provides analyses, recommendations, and other assistance to help Congress",
-    "occurrence_sentence": "GAO examines the use of public funds; evaluates federal programs and policies; and provides analyses, recommendations, and other assistance to help Congress make informed oversight, policy, and funding decisions.",
-    "source_document": "USA26.pdf",
-    "page": 36,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Government Accountability Office (GAO)",
-    "target_actor": "Congress",
-    "interaction_phrase": "exists to support Congress",
-    "occurrence_sentence": "The Government Accountability Office, the audit, evaluation, and investigative arm of Congress, exists to support Congress in meeting its constitutional responsibilities and to help improve the performance and accountability of the federal government for the American people.",
-    "source_document": "USA26.pdf",
-    "page": 36,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Government Accountability Office (GAO)",
-    "target_actor": "Congress",
-    "interaction_phrase": "provides analyses, recommendations, and other assistance to help Congress make informed oversight,",
+    "interaction_phrase": "to help Congress make informed oversight, policy, and funding decisions",
     "occurrence_sentence": "GAO examines the use of public funds; evaluates federal programs and policies; and provides analyses, recommendations, and other assistance to help Congress make informed oversight, policy, and funding decisions.",
     "source_document": "USA26.pdf",
     "page": 36,

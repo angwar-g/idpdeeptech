@@ -659,6 +659,51 @@
     "classification_review_reason": ""
   },
   {
+    "entity": "Commission on Information Technology and Liberties (CNIL)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "User has the right to file a complaint",
+    "technology_area": "unknown",
+    "occurrence_sentence": "In case of no response or dispute, User has the right to file a complaint with the Commission on Information Technology and Liberties (CNIL).",
+    "source_document": "https://www.qubit-pharmaceuticals.com/legal-notices",
+    "page": 5,
+    "canonical_actor_key": "commission on information technology and liberties",
+    "aliases": [
+      "CNIL",
+      "Commission on Information Technology and Liberties",
+      "Commission on Information Technology and Liberties (CNIL)"
+    ],
+    "pages": [
+      4,
+      5
+    ],
+    "mentions": [
+      {
+        "entity": "Commission on Information Technology and Liberties (CNIL)",
+        "page": 4,
+        "role_in_text": "",
+        "occurrence_sentence": "",
+        "source_document": "https://www.qubit-pharmaceuticals.com/legal-notices"
+      },
+      {
+        "entity": "Commission on Information Technology and Liberties (CNIL)",
+        "page": 5,
+        "role_in_text": "User has the right to file a complaint",
+        "occurrence_sentence": "In case of no response or dispute, User has the right to file a complaint with the Commission on Information Technology and Liberties (CNIL).",
+        "source_document": "https://www.qubit-pharmaceuticals.com/legal-notices"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
     "entity": "Dr. Alberto Peruzzo",
     "status": "entity",
     "excluded_reason": "Null",
@@ -1353,41 +1398,6 @@
     "classification_review_reason": "unmapped_category:individual; individual_requires_role_classification"
   },
   {
-    "entity": "materials scientists",
-    "status": "entity",
-    "excluded_reason": "Null",
-    "category": "individual",
-    "role_in_text": "explore catalytic reactions or battery electrolyte breakdown with chemical accuracy",
-    "technology_area": "deep tech general",
-    "occurrence_sentence": "materials scientists could explore catalytic reactions or battery electrolyte breakdown with chemical accuracy",
-    "source_document": "https://blog.qubit-pharmaceuticals.com/blog/molecular-simulations-quantum-moment-how-ai-and-hpc-are-redefining-accuracy-and-scale",
-    "page": 19,
-    "canonical_actor_key": "materials scientists",
-    "aliases": [
-      "materials scientists"
-    ],
-    "pages": [
-      19
-    ],
-    "mentions": [
-      {
-        "entity": "materials scientists",
-        "page": 19,
-        "role_in_text": "explore catalytic reactions or battery electrolyte breakdown with chemical accuracy",
-        "occurrence_sentence": "materials scientists could explore catalytic reactions or battery electrolyte breakdown with chemical accuracy",
-        "source_document": "https://blog.qubit-pharmaceuticals.com/blog/molecular-simulations-quantum-moment-how-ai-and-hpc-are-redefining-accuracy-and-scale"
-      }
-    ],
-    "needs_review": false,
-    "review_reason": "",
-    "helix": "Unknown",
-    "sphere": "Unknown",
-    "r_and_d": "Assessed",
-    "classification_rule_source": "unknown_category",
-    "classification_needs_review": true,
-    "classification_review_reason": "unmapped_category:individual; individual_requires_role_classification"
-  },
-  {
     "entity": "MIT",
     "status": "entity",
     "excluded_reason": "Null",
@@ -1803,42 +1813,6 @@
     "classification_rule_source": "unknown_category",
     "classification_needs_review": true,
     "classification_review_reason": "unmapped_category:individual; individual_requires_role_classification"
-  },
-  {
-    "entity": "pharma companies",
-    "status": "entity",
-    "excluded_reason": "Null",
-    "category": "large enterprises",
-    "role_in_text": "use such models to predict drug binding and reactivity in the body with fewer approximations",
-    "technology_area": "AI",
-    "occurrence_sentence": "pharma companies could use such models to predict drug binding and reactivity in the body with fewer approximations",
-    "source_document": "https://blog.qubit-pharmaceuticals.com/blog/molecular-simulations-quantum-moment-how-ai-and-hpc-are-redefining-accuracy-and-scale",
-    "page": 19,
-    "confidence": "medium",
-    "canonical_actor_key": "pharma companies",
-    "aliases": [
-      "pharma companies"
-    ],
-    "pages": [
-      19
-    ],
-    "mentions": [
-      {
-        "entity": "pharma companies",
-        "page": 19,
-        "role_in_text": "use such models to predict drug binding and reactivity in the body with fewer approximations",
-        "occurrence_sentence": "pharma companies could use such models to predict drug binding and reactivity in the body with fewer approximations",
-        "source_document": "https://blog.qubit-pharmaceuticals.com/blog/molecular-simulations-quantum-moment-how-ai-and-hpc-are-redefining-accuracy-and-scale"
-      }
-    ],
-    "needs_review": false,
-    "review_reason": "",
-    "helix": "Industry",
-    "sphere": "Single",
-    "r_and_d": "Assessed",
-    "classification_rule_source": "category_rule",
-    "classification_needs_review": false,
-    "classification_review_reason": ""
   },
   {
     "entity": "PINQ²",
@@ -4100,41 +4074,6 @@
         "role_in_text": "innovation ecosystem",
         "occurrence_sentence": "Start-ups from Sorbonne Université research laboratories have raised an impressive €1.5 billion over the past ten years.",
         "source_document": "https://blog.qubit-pharmaceuticals.com/cinq-premi%C3%A8res-entreprises-rejoignent-la-cit%C3%A9-de-linnovation-sorbonne-universit%C3%A9"
-      }
-    ],
-    "needs_review": false,
-    "review_reason": "",
-    "helix": "Academia",
-    "sphere": "Single",
-    "r_and_d": "R&D",
-    "classification_rule_source": "category_rule",
-    "classification_needs_review": false,
-    "classification_review_reason": ""
-  },
-  {
-    "entity": "universities",
-    "status": "entity",
-    "excluded_reason": "Null",
-    "category": "universities",
-    "role_in_text": "unlikely to have the expertise or manpower",
-    "technology_area": "deep tech general",
-    "occurrence_sentence": "Universities are unlikely to have the expertise or manpower to develop custom force fields or run huge quantum computations.",
-    "source_document": "https://blog.qubit-pharmaceuticals.com/blog/quantum-accuracy-at-real-world-speed-fennix-bio1-ai-heralds-a-drug-discovery-leap",
-    "page": 16,
-    "canonical_actor_key": "universities",
-    "aliases": [
-      "universities"
-    ],
-    "pages": [
-      16
-    ],
-    "mentions": [
-      {
-        "entity": "universities",
-        "page": 16,
-        "role_in_text": "unlikely to have the expertise or manpower",
-        "occurrence_sentence": "Universities are unlikely to have the expertise or manpower to develop custom force fields or run huge quantum computations.",
-        "source_document": "https://blog.qubit-pharmaceuticals.com/blog/quantum-accuracy-at-real-world-speed-fennix-bio1-ai-heralds-a-drug-discovery-leap"
       }
     ],
     "needs_review": false,

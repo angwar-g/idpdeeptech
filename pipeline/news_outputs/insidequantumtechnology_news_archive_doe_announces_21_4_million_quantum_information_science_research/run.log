@@ -1,0 +1,60 @@
+
+========================================================================
+RUN STARTED  2026-12-09 23:27:56
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/doe-announces-21-4-million-quantum-information-science-research/
+========================================================================
+
+[23:27:56 +0s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] === 0 crawl site ===
+[23:27:58 +2s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] [INIT].... → Crawl4AI 0.9.6 
+[23:28:01 +4s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...-4-million-quantum-information-science-research/  | ✓ | ⏱: 2.49s 
+[23:28:01 +5s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...-4-million-quantum-information-science-research/  | ✓ | ⏱: 0.05s 
+[23:28:01 +5s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...-4-million-quantum-information-science-research/  | ✓ | ⏱: 2.56s 
+[23:28:01 +5s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] Saved: crawl_output/eaaa3ef1e6_www.insidequantumtechnology.com_news-archive_doe-announces-21-4-million-quantum-information-science-research.json
+
+[23:28:01 +5s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] === 1 actor extraction ===
+[23:28:01 +5s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/doe-announces-21-4-million-quantum-information-science-research: 17083 -> 3367 chars (-80%)
+[23:28:01 +5s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/doe-announces-21-4-million-quantum-information-science-research
+[23:28:01 +5s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] Extracting actors: https://www.insidequantumtechnology.com/news-archive/doe-announces-21-4-million-quantum-information-science-research (1/1), chunk 1/3
+[23:28:09 +13s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] Extracting actors: https://www.insidequantumtechnology.com/news-archive/doe-announces-21-4-million-quantum-information-science-research (1/1), chunk 2/3
+[23:28:16 +20s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] Extracting actors: https://www.insidequantumtechnology.com/news-archive/doe-announces-21-4-million-quantum-information-science-research (1/1), chunk 3/3
+[23:28:22 +26s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] Saved 1_actor_results.json with 8 extracted records
+[23:28:22 +26s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] COMPLETE: all pages/URLs processed without failed LLM calls.
+[23:28:22 +26s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=7505 output_tokens=4093 cache_read_tokens=0 cache_write_tokens=0
+
+[23:28:22 +26s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] === 2 clean actors ===
+[23:28:22 +26s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] Loaded 8 extracted records
+[23:28:22 +26s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] Saved 2_actor_nodes.json with 3 canonical actor nodes
+
+[23:28:22 +26s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] === 3 interaction extraction ===
+[23:28:22 +26s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[23:28:22 +26s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research]   warnings.warn(
+[23:28:22 +26s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/doe-announces-21-4-million-quantum-information-science-research: 17083 -> 3367 chars (-80%)
+[23:28:22 +26s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/doe-announces-21-4-million-quantum-information-science-research (1/1), chunk 2/3
+[23:28:28 +32s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] Saved 3_interaction_results.json with 0 extracted interactions.
+[23:28:28 +32s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] COMPLETE: all pages/URLs processed without failed LLM calls.
+[23:28:28 +32s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=1 input_tokens=1537 output_tokens=634 cache_read_tokens=0 cache_write_tokens=0
+
+[23:28:28 +32s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] === 4 clean interactions ===
+[23:28:28 +32s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] Saved 4_edges.json with 0 cleaned interactions.
+
+[23:28:28 +32s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] === 5 helix enrichment ===
+[23:28:28 +32s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] Wrote 5_nodes.json (3 actors)
+[23:28:28 +32s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] Wrote 5_edges.json (0 interactions)
+[23:28:28 +32s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] Actor helix counts: {'Civil Society': 1, 'Government': 1, 'Unknown': 1}
+[23:28:28 +32s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] Functional-space counts: {}
+
+[23:28:28 +32s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] === 6 network visualisation ===
+[23:28:28 +32s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] Wrote quantum_network.html
+[23:28:28 +32s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] Nodes: 3
+[23:28:28 +32s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] Edges: 0
+
+[23:28:28 +32s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research
+[23:28:28 +32s | insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_doe_announces_21_4_million_quantum_information_science_research/run.log
+
+========================================================================
+RUN FINISHED 2026-12-09 23:28:28  (OK)
+Started:     2026-12-09 23:27:56
+Elapsed:     32s
+========================================================================
+
+2026-12-10T01:15:58 tools/replay_clean.py --apply: re-ran clean_actors, clean_interactions and helix on the existing LLM results (no LLM call); network.html not regenerated.

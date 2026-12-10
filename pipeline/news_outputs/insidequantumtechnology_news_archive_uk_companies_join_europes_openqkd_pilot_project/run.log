@@ -1,0 +1,60 @@
+
+========================================================================
+RUN STARTED  2026-12-10 00:08:57
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/uk-companies-join-europes-openqkd-pilot-project/
+========================================================================
+
+[00:08:57 +0s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] === 0 crawl site ===
+[00:08:58 +2s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] [INIT].... → Crawl4AI 0.9.6 
+[00:09:01 +4s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...uk-companies-join-europes-openqkd-pilot-project/  | ✓ | ⏱: 2.20s 
+[00:09:01 +4s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...uk-companies-join-europes-openqkd-pilot-project/  | ✓ | ⏱: 0.04s 
+[00:09:01 +4s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...uk-companies-join-europes-openqkd-pilot-project/  | ✓ | ⏱: 2.25s 
+[00:09:01 +4s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] Saved: crawl_output/dbfcaa60f3_www.insidequantumtechnology.com_news-archive_uk-companies-join-europes-openqkd-pilot-project.json
+
+[00:09:01 +4s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] === 1 actor extraction ===
+[00:09:01 +4s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/uk-companies-join-europes-openqkd-pilot-project: 16705 -> 3023 chars (-82%)
+[00:09:01 +4s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/uk-companies-join-europes-openqkd-pilot-project
+[00:09:01 +4s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] Extracting actors: https://www.insidequantumtechnology.com/news-archive/uk-companies-join-europes-openqkd-pilot-project (1/1), chunk 1/3
+[00:09:10 +13s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] Extracting actors: https://www.insidequantumtechnology.com/news-archive/uk-companies-join-europes-openqkd-pilot-project (1/1), chunk 2/3
+[00:09:21 +25s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] Extracting actors: https://www.insidequantumtechnology.com/news-archive/uk-companies-join-europes-openqkd-pilot-project (1/1), chunk 3/3
+[00:09:27 +31s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] Saved 1_actor_results.json with 13 extracted records
+[00:09:27 +31s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] COMPLETE: all pages/URLs processed without failed LLM calls.
+[00:09:27 +31s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=7418 output_tokens=5633 cache_read_tokens=0 cache_write_tokens=0
+
+[00:09:27 +31s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] === 2 clean actors ===
+[00:09:27 +31s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] Loaded 13 extracted records
+[00:09:27 +31s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] Saved 2_actor_nodes.json with 6 canonical actor nodes
+
+[00:09:27 +31s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] === 3 interaction extraction ===
+[00:09:28 +31s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[00:09:28 +31s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project]   warnings.warn(
+[00:09:28 +31s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/uk-companies-join-europes-openqkd-pilot-project: 16705 -> 3023 chars (-82%)
+[00:09:28 +31s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/uk-companies-join-europes-openqkd-pilot-project (1/1), chunk 2/3
+[00:09:37 +40s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] Saved 3_interaction_results.json with 6 extracted interactions.
+[00:09:37 +40s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] COMPLETE: all pages/URLs processed without failed LLM calls.
+[00:09:37 +40s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=1 input_tokens=1473 output_tokens=1943 cache_read_tokens=0 cache_write_tokens=0
+
+[00:09:37 +40s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] === 4 clean interactions ===
+[00:09:37 +41s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] Saved 4_edges.json with 6 cleaned interactions.
+
+[00:09:37 +41s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] === 5 helix enrichment ===
+[00:09:37 +41s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] Wrote 5_nodes.json (6 actors)
+[00:09:37 +41s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] Wrote 5_edges.json (6 interactions)
+[00:09:37 +41s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] Actor helix counts: {'Academia': 2, 'Civil Society': 1, 'Industry': 3}
+[00:09:37 +41s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] Functional-space counts: {'Innovation': 4, 'Intra-helix / Not classified': 2}
+
+[00:09:37 +41s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] === 6 network visualisation ===
+[00:09:37 +41s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] Wrote quantum_network.html
+[00:09:37 +41s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] Nodes: 6
+[00:09:37 +41s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] Edges: 6
+
+[00:09:37 +41s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project
+[00:09:37 +41s | insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_uk_companies_join_europes_openqkd_pilot_project/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 00:09:37  (OK)
+Started:     2026-12-10 00:08:57
+Elapsed:     41s
+========================================================================
+
+2026-12-10T01:15:58 tools/replay_clean.py --apply: re-ran clean_actors, clean_interactions and helix on the existing LLM results (no LLM call); network.html not regenerated.

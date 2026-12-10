@@ -29,6 +29,36 @@
     "review_reason": ""
   },
   {
+    "entity": "A.M. Fitzgerald & Associates, LLC",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "small and medium-sized enterprises",
+    "role_in_text": "product development firm for micro electromechanical systems (MEMS) and silicon-based technologies",
+    "technology_area": "semiconductors",
+    "occurrence_sentence": "She has also served as the Chief Executive Officer and Managing Member of A.M. Fitzgerald & Associates, LLC, a product development firm for micro electromechanical systems (MEMS) and silicon-based technologies since 2003.",
+    "source_document": "https://www.rigetti.com/about-rigetti-computing",
+    "page": 8,
+    "confidence": "high",
+    "canonical_actor_key": "a m fitzgerald associates llc",
+    "aliases": [
+      "A.M. Fitzgerald & Associates, LLC"
+    ],
+    "pages": [
+      8
+    ],
+    "mentions": [
+      {
+        "entity": "A.M. Fitzgerald & Associates, LLC",
+        "page": 8,
+        "role_in_text": "product development firm for micro electromechanical systems (MEMS) and silicon-based technologies",
+        "occurrence_sentence": "She has also served as the Chief Executive Officer and Managing Member of A.M. Fitzgerald & Associates, LLC, a product development firm for micro electromechanical systems (MEMS) and silicon-based technologies since 2003.",
+        "source_document": "https://www.rigetti.com/about-rigetti-computing"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+  },
+  {
     "entity": "Abu Dhabi Investment Authority (ADIA)",
     "status": "entity",
     "excluded_reason": "Null",
@@ -754,6 +784,36 @@
     "review_reason": ""
   },
   {
+    "entity": "Bain & Company",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "management consulting",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "Dr. Bestwick began his career in management consulting at Bain & Company.",
+    "source_document": "https://www.rigetti.com/about-rigetti-computing",
+    "page": 15,
+    "confidence": "high",
+    "canonical_actor_key": "bain company",
+    "aliases": [
+      "Bain & Company"
+    ],
+    "pages": [
+      15
+    ],
+    "mentions": [
+      {
+        "entity": "Bain & Company",
+        "page": 15,
+        "role_in_text": "management consulting",
+        "occurrence_sentence": "Dr. Bestwick began his career in management consulting at Bain & Company.",
+        "source_document": "https://www.rigetti.com/about-rigetti-computing"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+  },
+  {
     "entity": "Bank of America Securities",
     "status": "entity",
     "excluded_reason": "Null",
@@ -1415,6 +1475,36 @@
     "review_reason": ""
   },
   {
+    "entity": "HM Revenue & Customs",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "regulatory authority",
+    "technology_area": "unknown",
+    "occurrence_sentence": "HM Revenue & Customs (for Canadian Applicants; the Canada Revenue Agency and for Australian Applicants; the Australian Taxation Office), regulators and other authorities",
+    "source_document": "https://www.rigetti.com/applicant-privacy-policy-non-us",
+    "page": 20,
+    "confidence": "high",
+    "canonical_actor_key": "hm revenue customs",
+    "aliases": [
+      "HM Revenue & Customs"
+    ],
+    "pages": [
+      20
+    ],
+    "mentions": [
+      {
+        "entity": "HM Revenue & Customs",
+        "page": 20,
+        "role_in_text": "regulatory authority",
+        "occurrence_sentence": "HM Revenue & Customs (for Canadian Applicants; the Canada Revenue Agency and for Australian Applicants; the Australian Taxation Office), regulators and other authorities",
+        "source_document": "https://www.rigetti.com/applicant-privacy-policy-non-us"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+  },
+  {
     "entity": "Horizon Quantum Computing",
     "status": "entity",
     "excluded_reason": "Null",
@@ -1890,10 +1980,13 @@
     "confidence": "high",
     "canonical_actor_key": "nasa",
     "aliases": [
-      "NASA"
+      "NASA",
+      "National Aeronautics and Space Administration",
+      "National Aeronautics and Space Administration (NASA)"
     ],
     "pages": [
-      7
+      7,
+      8
     ],
     "mentions": [
       {
@@ -1902,6 +1995,20 @@
         "role_in_text": "Collaborator in quantum approximate optimization",
         "occurrence_sentence": "Rigetti, NASA, USRA",
         "source_document": "https://www.rigetti.com/why-quantum"
+      },
+      {
+        "entity": "National Aeronautics and Space Administration (NASA)",
+        "page": 7,
+        "role_in_text": "Technology Partner",
+        "occurrence_sentence": "![Nasa logo",
+        "source_document": "https://www.rigetti.com"
+      },
+      {
+        "entity": "National Aeronautics and Space Administration (NASA)",
+        "page": 8,
+        "role_in_text": "Technology Partner",
+        "occurrence_sentence": "![Nasa logo",
+        "source_document": "https://www.rigetti.com"
       }
     ],
     "needs_review": false,
@@ -2416,7 +2523,9 @@
     "confidence": "high",
     "canonical_actor_key": "rigetti",
     "aliases": [
-      "Rigetti"
+      "Rigetti",
+      "Rigetti & Co, Inc.",
+      "Rigetti & Co, Inc. (Rigetti)"
     ],
     "pages": [
       1,
@@ -2516,6 +2625,13 @@
         "page": 2,
         "role_in_text": "Company",
         "occurrence_sentence": "[ Rigetti ](https://www.rigetti.com/)",
+        "source_document": "https://www.rigetti.com/applicant-privacy-policy-us"
+      },
+      {
+        "entity": "Rigetti & Co, Inc. (Rigetti)",
+        "page": 4,
+        "role_in_text": "Company that collects personal information from job applicants.",
+        "occurrence_sentence": "The purpose of this Notice for Applicants (“Notice”) is to inform individuals who inquire about and/or apply for employment with Rigetti & Co, Inc. (“Rigetti” or “we” or “us”) of the categories of Personal Information (as defined below) that we collect from applicants, the purposes for which we use such Personal Information, and our criteria used to determine the retention periods for such information.",
         "source_document": "https://www.rigetti.com/applicant-privacy-policy-us"
       },
       {
@@ -3254,6 +3370,20 @@
         "source_document": "https://www.rigetti.com/cookie-notice"
       },
       {
+        "entity": "Rigetti & Co, Inc. (Rigetti)",
+        "page": 3,
+        "role_in_text": "uses cookies and similar technologies in connection with the Rigetti website",
+        "occurrence_sentence": "This Cookie Notice explains how Rigetti & Co, Inc. (\"Rigetti\", \"we\", \"us\" or \"our\") uses cookies and similar technologies in connection with the Rigetti website and any other website that we own or control and which posts or links to this Cookie Notice (collectively, the \"Sites\").",
+        "source_document": "https://www.rigetti.com/cookie-notice"
+      },
+      {
+        "entity": "Rigetti & Co, Inc. (Rigetti)",
+        "page": 4,
+        "role_in_text": "uses cookies and similar technologies in connection with the Rigetti website",
+        "occurrence_sentence": "This Cookie Notice explains how Rigetti & Co, Inc. (\"Rigetti\", \"we\", \"us\" or \"our\") uses cookies and similar technologies in connection with the Rigetti website and any other website that we own or control and which posts or links to this Cookie Notice (collectively, the \"Sites\").",
+        "source_document": "https://www.rigetti.com/cookie-notice"
+      },
+      {
         "entity": "Rigetti",
         "page": 7,
         "role_in_text": "owner of the website",
@@ -3646,6 +3776,294 @@
         "role_in_text": "Quantum processor used for experimental runs",
         "occurrence_sentence": "We carried out experimental runs of a compilation-optimized implementation of fully-connected Sherrington-Kirkpatrick Hamiltonians on a 50",
         "source_document": "https://www.rigetti.com/research/p2"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+  },
+  {
+    "entity": "Rigetti & Co, Inc.",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "company",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "The purpose of this Notice for Applicants (“Notice”) is to inform individuals who inquire about and/or apply for employment with Rigetti & Co, Inc. (“Rigetti” or “we” or “us”) of the categories of Personal Information (as defined below) that we collect from applicants, the purposes for which we use such Personal Information, and our criteria used to determine the retention periods for such information.",
+    "source_document": "https://www.rigetti.com/applicant-privacy-policy-us",
+    "page": 3,
+    "confidence": "high",
+    "canonical_actor_key": "rigetti co inc",
+    "aliases": [
+      "Rigetti & Co, Inc."
+    ],
+    "pages": [
+      3
+    ],
+    "mentions": [
+      {
+        "entity": "Rigetti & Co, Inc.",
+        "page": 3,
+        "role_in_text": "company",
+        "occurrence_sentence": "The purpose of this Notice for Applicants (“Notice”) is to inform individuals who inquire about and/or apply for employment with Rigetti & Co, Inc. (“Rigetti” or “we” or “us”) of the categories of Personal Information (as defined below) that we collect from applicants, the purposes for which we use such Personal Information, and our criteria used to determine the retention periods for such information.",
+        "source_document": "https://www.rigetti.com/applicant-privacy-policy-us"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+  },
+  {
+    "entity": "Rigetti & Co, LLC",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "Company providing quantum computing services",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Ankaa️️™, Aspen™, Cepheus™, Forest®, Lyra™, Novera™, pyQuil®, QCS®, QVM™, Quil™, Quil-T™, Quilc™ and Rigetti® are trademarks or registered trademarks of Rigetti & Co, LLC.",
+    "source_document": "https://qcs.rigetti.com/qpus",
+    "page": 1,
+    "confidence": "high",
+    "canonical_actor_key": "rigetti co llc",
+    "aliases": [
+      "Rigetti & Co, LLC"
+    ],
+    "pages": [
+      1,
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      24,
+      31
+    ],
+    "mentions": [
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 1,
+        "role_in_text": "Company providing quantum computing services",
+        "occurrence_sentence": "Ankaa️️™, Aspen™, Cepheus™, Forest®, Lyra™, Novera™, pyQuil®, QCS®, QVM™, Quil™, Quil-T™, Quilc™ and Rigetti® are trademarks or registered trademarks of Rigetti & Co, LLC.",
+        "source_document": "https://qcs.rigetti.com/qpus"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 9,
+        "role_in_text": "owner of trademarks",
+        "occurrence_sentence": "Ankaa™, Aspen™, Cepheus™, Forest®, Lyra™, Novera™, pyQuil®, QCS®, QVM™, Quil™, Quil-T™, Quilc™ and Rigetti® are trademarks or registered trademarks of Rigetti & Co, LLC.",
+        "source_document": "https://www.rigetti.com/why-quantum"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 11,
+        "role_in_text": "owner of trademarks",
+        "occurrence_sentence": "Ankaa™, Aspen™, Cepheus™, Forest®, Lyra™, Novera™, pyQuil®, QCS®, QVM™, Quil™, Quil-T™, Quilc™ and Rigetti® are trademarks or registered trademarks of Rigetti & Co, LLC.",
+        "source_document": "https://www.rigetti.com/rigetti-computing-news"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 1,
+        "role_in_text": "company",
+        "occurrence_sentence": "[ ![Rigetti & Co, LLC logo](https://investors.rigetti.com/sites/g/files/knoqqb74976/themes/site/nir_pid7636/dist/images/logo_small.png) ](https://www.rigetti.com/)",
+        "source_document": "https://investors.rigetti.com/stock-information/stock-quote-chart"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 2,
+        "role_in_text": "company",
+        "occurrence_sentence": "[ ![Rigetti & Co, LLC logo](https://investors.rigetti.com/sites/g/files/knoqqb74976/themes/site/nir_pid7636/dist/images/logo_small.png) ](https://www.rigetti.com/)",
+        "source_document": "https://investors.rigetti.com/stock-information/stock-quote-chart"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 4,
+        "role_in_text": "company",
+        "occurrence_sentence": "Rigetti & Co, LLC",
+        "source_document": "https://investors.rigetti.com/stock-information/stock-quote-chart"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 24,
+        "role_in_text": "owner of trademarks",
+        "occurrence_sentence": "Ankaa™, Aspen™, Cepheus™, Forest®, Lyra™, Novera™, pyQuil®, QCS®, QVM™, Quil™, Quil-T™, Quilc™ and Rigetti® are trademarks or registered trademarks of Rigetti & Co, LLC.",
+        "source_document": "https://www.rigetti.com/novera"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 1,
+        "role_in_text": "company",
+        "occurrence_sentence": "[ ![Rigetti & Co, LLC logo](https://investors.rigetti.com/sites/g/files/knoqqb74976/themes/site/nir_pid7636/dist/images/logo_small.png) ](https://www.rigetti.com/)",
+        "source_document": "https://investors.rigetti.com/financial-information/sec-filings"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 2,
+        "role_in_text": "company",
+        "occurrence_sentence": "[ ![Rigetti & Co, LLC logo](https://investors.rigetti.com/sites/g/files/knoqqb74976/themes/site/nir_pid7636/dist/images/logo_small.png) ](https://www.rigetti.com/)",
+        "source_document": "https://investors.rigetti.com/financial-information/sec-filings"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 1,
+        "role_in_text": "Company involved in a collaboration agreement",
+        "occurrence_sentence": "Rigetti & Co, LLC logo",
+        "source_document": "https://investors.rigetti.com/news-releases/news-release-details/rigetti-and-adia-lab-sign-collaboration-agreement-develop"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 2,
+        "role_in_text": "company",
+        "occurrence_sentence": "Rigetti & Co, LLC logo",
+        "source_document": "https://investors.rigetti.com/news-releases/news-release-details/rigetti-and-adia-lab-sign-collaboration-agreement-develop"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 12,
+        "role_in_text": "owner of trademarks",
+        "occurrence_sentence": "Ankaa™, Aspen™, Cepheus™, Forest®, Lyra™, Novera™, pyQuil®, QCS®, QVM™, Quil™, Quil-T™, Quilc™ and Rigetti® are trademarks or registered trademarks of Rigetti & Co, LLC.",
+        "source_document": "https://www.rigetti.com/rigetti-computing-news/p2"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 1,
+        "role_in_text": "company",
+        "occurrence_sentence": "[ ![Rigetti & Co, LLC logo](https://investors.rigetti.com/sites/g/files/knoqqb74976/themes/site/nir_pid7636/dist/images/logo_small.png) ](https://www.rigetti.com/)",
+        "source_document": "https://investors.rigetti.com/investor-relations"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 2,
+        "role_in_text": "Company",
+        "occurrence_sentence": "[ ![Rigetti & Co, LLC logo](https://investors.rigetti.com/sites/g/files/knoqqb74976/themes/site/nir_pid7636/dist/images/logo_small.png) ](https://www.rigetti.com/)",
+        "source_document": "https://investors.rigetti.com/investor-relations"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 31,
+        "role_in_text": "Trademarks or registered trademarks",
+        "occurrence_sentence": "Ankaa™, Aspen™, Cepheus™, Forest®, Lyra™, Novera™, pyQuil®, QCS®, QVM™, Quil™, Quil-T™, Quilc™ and Rigetti® are trademarks or registered trademarks of Rigetti & Co, LLC",
+        "source_document": "https://www.rigetti.com/what-we-build"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 1,
+        "role_in_text": "company",
+        "occurrence_sentence": "[ ![Rigetti & Co, LLC logo](https://investors.rigetti.com/sites/g/files/knoqqb74976/themes/site/nir_pid7636/dist/images/logo_small.png) ](https://www.rigetti.com/)",
+        "source_document": "https://investors.rigetti.com/news-events/events"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 2,
+        "role_in_text": "Company",
+        "occurrence_sentence": "[ ![Rigetti & Co, LLC logo](https://investors.rigetti.com/sites/g/files/knoqqb74976/themes/site/nir_pid7636/dist/images/logo_small.png) ](https://www.rigetti.com/)",
+        "source_document": "https://investors.rigetti.com/news-events/events"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 1,
+        "role_in_text": "company",
+        "occurrence_sentence": "[ ![Rigetti & Co, LLC logo](https://investors.rigetti.com/sites/g/files/knoqqb74976/themes/site/nir_pid7636/dist/images/logo_small.png) ](https://www.rigetti.com/)",
+        "source_document": "https://investors.rigetti.com"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 2,
+        "role_in_text": "company",
+        "occurrence_sentence": "[ ![Rigetti & Co, LLC logo](https://investors.rigetti.com/sites/g/files/knoqqb74976/themes/site/nir_pid7636/dist/images/logo_small.png) ](https://www.rigetti.com/)",
+        "source_document": "https://investors.rigetti.com"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 1,
+        "role_in_text": "company",
+        "occurrence_sentence": "[ ![Rigetti & Co, LLC logo](https://investors.rigetti.com/sites/g/files/knoqqb74976/themes/site/nir_pid7636/dist/images/logo_small.png) ](https://www.rigetti.com/)",
+        "source_document": "https://investors.rigetti.com/news-events/news-releases"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 2,
+        "role_in_text": "company",
+        "occurrence_sentence": "[ ![Rigetti & Co, LLC logo](https://investors.rigetti.com/sites/g/files/knoqqb74976/themes/site/nir_pid7636/dist/images/logo_small.png) ](https://www.rigetti.com/)",
+        "source_document": "https://investors.rigetti.com/news-events/news-releases"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 9,
+        "role_in_text": "Company",
+        "occurrence_sentence": "Rigetti & Co, LLC",
+        "source_document": "https://investors.rigetti.com/news-events/news-releases"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 7,
+        "role_in_text": "owner of trademarks",
+        "occurrence_sentence": "Ankaa™, Aspen™, Cepheus™, Forest®, Lyra™, Novera™, pyQuil®, QCS®, QVM™, Quil™, Quil-T™, Quilc™ and Rigetti® are trademarks or registered trademarks of Rigetti & Co, LLC.",
+        "source_document": "https://www.rigetti.com/applications/p3"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 12,
+        "role_in_text": "owner of trademarks",
+        "occurrence_sentence": "Ankaa™, Aspen™, Cepheus™, Forest®, Lyra™, Novera™, pyQuil®, QCS®, QVM™, Quil™, Quil-T™, Quilc™ and Rigetti® are trademarks or registered trademarks of Rigetti & Co, LLC.",
+        "source_document": "https://www.rigetti.com/research/p2"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 11,
+        "role_in_text": "Trademarks and copyright holder",
+        "occurrence_sentence": "Ankaa™, Aspen™, Cepheus™, Forest®, Lyra™, Novera™, pyQuil®, QCS®, QVM™, Quil™, Quil-T™, Quilc™ and Rigetti® are trademarks or registered trademarks of Rigetti & Co, LLC.",
+        "source_document": "https://www.rigetti.com/search"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 9,
+        "role_in_text": "owner of trademarks",
+        "occurrence_sentence": "Ankaa™, Aspen™, Cepheus™, Forest®, Lyra™, Novera™, pyQuil®, QCS®, QVM™, Quil™, Quil-T™, Quilc™ and Rigetti® are trademarks or registered trademarks of Rigetti & Co, LLC.",
+        "source_document": "https://www.rigetti.com/rigetti-computing-news/p22"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 13,
+        "role_in_text": "Trademarks or registered trademarks",
+        "occurrence_sentence": "Ankaa™, Aspen™, Cepheus™, Forest®, Lyra™, Novera™, pyQuil®, QCS®, QVM™, Quil™, Quil-T™, Quilc™ and Rigetti® are trademarks or registered trademarks of Rigetti & Co, LLC.",
+        "source_document": "https://www.rigetti.com/careers"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 8,
+        "role_in_text": "Trademarks or registered trademarks",
+        "occurrence_sentence": "Ankaa™, Aspen™, Cepheus™, Forest®, Lyra™, Novera™, pyQuil®, QCS®, QVM™, Quil™, Quil-T™, Quilc™ and Rigetti® are trademarks or registered trademarks of Rigetti & Co, LLC.",
+        "source_document": "https://www.rigetti.com/research/p7"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 5,
+        "role_in_text": "Trademarks or registered trademarks",
+        "occurrence_sentence": "Ankaa™, Aspen™, Cepheus™, Forest®, Lyra™, Novera™, pyQuil®, QCS®, QVM™, Quil™, Quil-T™, Quilc™ and Rigetti® are trademarks or registered trademarks of Rigetti & Co, LLC.",
+        "source_document": "https://www.rigetti.com/get-quantum"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 1,
+        "role_in_text": "Company",
+        "occurrence_sentence": "[ ![Rigetti & Co, LLC logo](https://investors.rigetti.com/sites/g/files/knoqqb74976/themes/site/nir_pid7636/dist/images/logo_small.png) ](https://www.rigetti.com/)",
+        "source_document": "https://investors.rigetti.com/financial-information/quarterly-results"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 2,
+        "role_in_text": "Company",
+        "occurrence_sentence": "[ ![Rigetti & Co, LLC logo](https://investors.rigetti.com/sites/g/files/knoqqb74976/themes/site/nir_pid7636/dist/images/logo_small.png) ](https://www.rigetti.com/)",
+        "source_document": "https://investors.rigetti.com/financial-information/quarterly-results"
+      },
+      {
+        "entity": "Rigetti & Co, LLC",
+        "page": 12,
+        "role_in_text": "Company",
+        "occurrence_sentence": "Rigetti & Co, LLC",
+        "source_document": "https://investors.rigetti.com/financial-information/quarterly-results"
       }
     ],
     "needs_review": false,

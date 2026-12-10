@@ -1,0 +1,40 @@
+
+========================================================================
+RUN STARTED  2026-12-09 23:42:01
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-july-14-pqshield-selected-to-participate-in-aws-european-defence-accelerator-qci-awarded-subcontract-for-innovative-atmospheric-monitoring-technology-for-nasa-ames-google-claims/
+========================================================================
+
+[23:42:01 +0s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6] === 0 crawl site ===
+[23:42:02 +1s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6] [INIT].... → Crawl4AI 0.9.6 
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...nitoring-technology-for-nasa-ames-google-claims/  | ✓ | ⏱: 2.09s 
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...nitoring-technology-for-nasa-ames-google-claims/  | ✓ | ⏱: 0.04s 
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...nitoring-technology-for-nasa-ames-google-claims/  | ✓ | ⏱: 2.14s 
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6] Traceback (most recent call last):
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]   File "/Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/crawl_site.py", line 103, in <module>
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]     main()
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]   File "/Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/crawl_site.py", line 99, in main
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]     asyncio.run(crawl(args.url, args.crawl, args.max_pages))
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]   File "/Users/jz/miniconda3/lib/python3.11/asyncio/runners.py", line 190, in run
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]     return runner.run(main)
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]            ^^^^^^^^^^^^^^^^
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]   File "/Users/jz/miniconda3/lib/python3.11/asyncio/runners.py", line 118, in run
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]     return self._loop.run_until_complete(task)
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]   File "/Users/jz/miniconda3/lib/python3.11/asyncio/base_events.py", line 653, in run_until_complete
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]     return future.result()
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]            ^^^^^^^^^^^^^^^
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]   File "/Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/crawl_site.py", line 75, in crawl
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]     path.write_text(
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]   File "/Users/jz/miniconda3/lib/python3.11/pathlib.py", line 1078, in write_text
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]     with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]   File "/Users/jz/miniconda3/lib/python3.11/pathlib.py", line 1044, in open
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]     return io.open(self, mode, buffering, encoding, errors, newline)
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[23:42:04 +3s | insidequantumtechnology_news_archive_quantum_news_briefs_july_14_pqshield_selected_to_participa_47f90ab6] OSError: [Errno 63] File name too long: 'crawl_output/50eafe4a16_www.insidequantumtechnology.com_news-archive_quantum-news-briefs-july-14-pqshield-selected-to-participate-in-aws-european-defence-accelerator-qci-awarded-subcontract-for-innovative-atmospheric-monitoring-technology-for-nasa-ames-google-claims.json'
+
+========================================================================
+RUN FINISHED 2026-12-09 23:42:04  (FAILED)
+Started:     2026-12-09 23:42:01
+Elapsed:     3s
+========================================================================

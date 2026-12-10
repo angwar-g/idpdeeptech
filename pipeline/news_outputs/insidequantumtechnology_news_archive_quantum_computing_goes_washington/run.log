@@ -1,0 +1,60 @@
+
+========================================================================
+RUN STARTED  2026-12-09 23:29:45
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/quantum-computing-goes-washington/
+========================================================================
+
+[23:29:45 +0s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] === 0 crawl site ===
+[23:29:46 +1s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] [INIT].... → Crawl4AI 0.9.6 
+[23:29:48 +3s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-archive/quantum-computing-goes-washington/              | ✓ | ⏱: 2.03s 
+[23:29:48 +3s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-archive/quantum-computing-goes-washington/              | ✓ | ⏱: 0.03s 
+[23:29:48 +3s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] [COMPLETE] ● https://www.insidequantumtechnology.com/news-archive/quantum-computing-goes-washington/              | ✓ | ⏱: 2.08s 
+[23:29:48 +3s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] Saved: crawl_output/495b0aaeab_www.insidequantumtechnology.com_news-archive_quantum-computing-goes-washington.json
+
+[23:29:48 +3s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] === 1 actor extraction ===
+[23:29:48 +3s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/quantum-computing-goes-washington: 16901 -> 3248 chars (-81%)
+[23:29:48 +3s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/quantum-computing-goes-washington
+[23:29:48 +3s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-computing-goes-washington (1/1), chunk 1/3
+[23:29:58 +13s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-computing-goes-washington (1/1), chunk 2/3
+[23:30:07 +22s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-computing-goes-washington (1/1), chunk 3/3
+[23:30:10 +25s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] Saved 1_actor_results.json with 11 extracted records
+[23:30:10 +25s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] COMPLETE: all pages/URLs processed without failed LLM calls.
+[23:30:10 +25s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=7409 output_tokens=4361 cache_read_tokens=0 cache_write_tokens=0
+
+[23:30:10 +25s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] === 2 clean actors ===
+[23:30:10 +25s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] Loaded 11 extracted records
+[23:30:10 +25s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] Saved 2_actor_nodes.json with 6 canonical actor nodes
+
+[23:30:10 +25s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] === 3 interaction extraction ===
+[23:30:10 +25s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[23:30:10 +25s | insidequantumtechnology_news_archive_quantum_computing_goes_washington]   warnings.warn(
+[23:30:10 +25s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/quantum-computing-goes-washington: 16901 -> 3248 chars (-81%)
+[23:30:10 +25s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/quantum-computing-goes-washington (1/1), chunk 2/3
+[23:30:18 +33s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] Saved 3_interaction_results.json with 4 extracted interactions.
+[23:30:18 +33s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] COMPLETE: all pages/URLs processed without failed LLM calls.
+[23:30:18 +33s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=1 input_tokens=1543 output_tokens=1617 cache_read_tokens=0 cache_write_tokens=0
+
+[23:30:18 +33s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] === 4 clean interactions ===
+[23:30:18 +33s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] Saved 4_edges.json with 0 cleaned interactions.
+
+[23:30:18 +33s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] === 5 helix enrichment ===
+[23:30:18 +33s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] Wrote 5_nodes.json (6 actors)
+[23:30:18 +33s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] Wrote 5_edges.json (0 interactions)
+[23:30:18 +33s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] Actor helix counts: {'Civil Society': 1, 'Government': 3, 'Industry': 1, 'Unknown': 1}
+[23:30:18 +33s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] Functional-space counts: {}
+
+[23:30:18 +33s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] === 6 network visualisation ===
+[23:30:19 +34s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] Wrote quantum_network.html
+[23:30:19 +34s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] Nodes: 6
+[23:30:19 +34s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] Edges: 0
+
+[23:30:19 +34s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_quantum_computing_goes_washington
+[23:30:19 +34s | insidequantumtechnology_news_archive_quantum_computing_goes_washington] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_quantum_computing_goes_washington/run.log
+
+========================================================================
+RUN FINISHED 2026-12-09 23:30:19  (OK)
+Started:     2026-12-09 23:29:45
+Elapsed:     34s
+========================================================================
+
+2026-12-10T01:15:58 tools/replay_clean.py --apply: re-ran clean_actors, clean_interactions and helix on the existing LLM results (no LLM call); network.html not regenerated.

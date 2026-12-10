@@ -2072,11 +2072,14 @@
     "confidence": "medium",
     "canonical_actor_key": "ieee",
     "aliases": [
-      "IEEE"
+      "IEEE",
+      "Institute of Electrical and Electronics Engineers",
+      "Institute of Electrical and Electronics Engineers (IEEE)"
     ],
     "pages": [
       5,
-      6
+      6,
+      13
     ],
     "mentions": [
       {
@@ -2157,6 +2160,13 @@
         "source_document": "https://www.quera.com/gemini"
       },
       {
+        "entity": "Institute of Electrical and Electronics Engineers (IEEE)",
+        "page": 13,
+        "role_in_text": "Hosting IEEE Quantum Week 2026",
+        "occurrence_sentence": "Sept 13-Sept 18, 2026 | IEEE Quantum Week 2026",
+        "source_document": "https://www.quera.com/news"
+      },
+      {
         "entity": "IEEE",
         "page": 5,
         "role_in_text": "Host of IEEE Quantum Week",
@@ -2190,6 +2200,64 @@
     "helix": "Government",
     "sphere": "Single",
     "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Institute of Advanced Industrial Science and Technology (AIST)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "AIST's Quantum Vision & Japan's Quantum Innovation Strategy",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Putting Quantum to Work with Japan's Institute of Advanced Industrial Science and Technology (AIST)",
+    "source_document": "https://www.quera.com/hpc-centers",
+    "page": 9,
+    "confidence": "high",
+    "canonical_actor_key": "institute of advanced industrial science and technology",
+    "aliases": [
+      "AIST",
+      "Institute of Advanced Industrial Science and Technology",
+      "Institute of Advanced Industrial Science and Technology (AIST)",
+      "Japan's Institute of Advanced Industrial Science and Technology",
+      "Japan's Institute of Advanced Industrial Science and Technology (AIST)",
+      "National Institute of Advanced Industrial Science and Technology",
+      "National Institute of Advanced Industrial Science and Technology (AIST)"
+    ],
+    "pages": [
+      9,
+      10,
+      11
+    ],
+    "mentions": [
+      {
+        "entity": "Institute of Advanced Industrial Science and Technology (AIST)",
+        "page": 9,
+        "role_in_text": "AIST's Quantum Vision & Japan's Quantum Innovation Strategy",
+        "occurrence_sentence": "Putting Quantum to Work with Japan's Institute of Advanced Industrial Science and Technology (AIST)",
+        "source_document": "https://www.quera.com/hpc-centers"
+      },
+      {
+        "entity": "Japan's Institute of Advanced Industrial Science and Technology (AIST)",
+        "page": 10,
+        "role_in_text": "AIST's Quantum Vision & Japan's Quantum Innovation Strategy",
+        "occurrence_sentence": "Putting Quantum to Work with Japan's Institute of Advanced Industrial Science and Technology (AIST)",
+        "source_document": "https://www.quera.com/hpc-centers"
+      },
+      {
+        "entity": "National Institute of Advanced Industrial Science and Technology (AIST)",
+        "page": 11,
+        "role_in_text": "Research institute with ABCI-Q supercomputer",
+        "occurrence_sentence": "Deployed in 2025 and operational in early 202",
+        "source_document": "https://www.quera.com/hpc-centers"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
     "classification_rule_source": "category_rule",
     "classification_needs_review": false,
     "classification_review_reason": ""
@@ -3574,6 +3642,43 @@
     "classification_rule_source": "category_rule",
     "classification_needs_review": false,
     "classification_review_reason": ""
+  },
+  {
+    "entity": "Quantum Computing and Engineering (QCE)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "event",
+    "role_in_text": "Hosting IEEE Quantum Week 2026",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Sept 13-Sept 18, 2026 | IEEE Quantum Week 2026",
+    "source_document": "https://www.quera.com/news",
+    "page": 13,
+    "canonical_actor_key": "quantum computing and engineering",
+    "aliases": [
+      "QCE",
+      "Quantum Computing and Engineering",
+      "Quantum Computing and Engineering (QCE)"
+    ],
+    "pages": [
+      13
+    ],
+    "mentions": [
+      {
+        "entity": "Quantum Computing and Engineering (QCE)",
+        "page": 13,
+        "role_in_text": "Hosting IEEE Quantum Week 2026",
+        "occurrence_sentence": "Sept 13-Sept 18, 2026 | IEEE Quantum Week 2026",
+        "source_document": "https://www.quera.com/news"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Unknown",
+    "sphere": "Unknown",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "unknown_category",
+    "classification_needs_review": true,
+    "classification_review_reason": "unmapped_category:event"
   },
   {
     "entity": "Quantum Machines",

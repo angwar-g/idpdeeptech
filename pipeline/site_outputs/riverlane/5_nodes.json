@@ -267,6 +267,96 @@
     "classification_review_reason": "unmapped_category:individual; individual_requires_role_classification"
   },
   {
+    "entity": "Alice & Bob",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "quantum computing manufacturer",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Quantum computing manufacturers",
+    "source_document": "https://riverlane.com",
+    "page": 6,
+    "confidence": "high",
+    "canonical_actor_key": "alice bob",
+    "aliases": [
+      "Alice & Bob"
+    ],
+    "pages": [
+      2,
+      3,
+      6,
+      7,
+      19,
+      20
+    ],
+    "mentions": [
+      {
+        "entity": "Alice & Bob",
+        "page": 2,
+        "role_in_text": "partner",
+        "occurrence_sentence": "![Alice & Bob](https://www.riverlane.com/media/w0jdbiuo/alice-bob-logo.svg?rmode=max&width=600&v=1dc8971262b8b90)",
+        "source_document": "https://www.riverlane.com/error-corrected-with-riverlane"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 3,
+        "role_in_text": "partner",
+        "occurrence_sentence": "We partner with the world's leading quantum computing manufacturers, qubit control specialists, national labs and HPC centres.",
+        "source_document": "https://www.riverlane.com/error-corrected-with-riverlane"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 6,
+        "role_in_text": "quantum computing manufacturer",
+        "occurrence_sentence": "Quantum computing manufacturers",
+        "source_document": "https://riverlane.com"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 7,
+        "role_in_text": "Quantum computing manufacturer",
+        "occurrence_sentence": "Quantum computing manufacturers ![Alice & Bob](https://www.riverlane.com/media/w0jdbiuo/alice-bob-logo.svg?width=500&quality=80&v=1dc8971262b8b90)",
+        "source_document": "https://riverlane.com"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 19,
+        "role_in_text": "partner",
+        "occurrence_sentence": "![Alice & Bob](https://www.riverlane.com/media/w0jdbiuo/alice-bob-logo.svg?width=500&quality=80&v=1dc8971262b8b90)",
+        "source_document": "https://www.riverlane.com/quantum-error-correction-stack"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 20,
+        "role_in_text": "Partner",
+        "occurrence_sentence": "Riverlane and Alice & Bob Join Forces to Accelerate Quantum Error Correction",
+        "source_document": "https://www.riverlane.com/quantum-error-correction-stack"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 6,
+        "role_in_text": "quantum computer manufacturer",
+        "occurrence_sentence": "Quantum computing manufacturers",
+        "source_document": "https://www.riverlane.com"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 7,
+        "role_in_text": "Quantum computing manufacturer",
+        "occurrence_sentence": "Quantum computing manufacturers ![Alice & Bob](https://www.riverlane.com/media/w0jdbiuo/alice-bob-logo.svg?width=500&quality=80&v=1dc8971262b8b90)",
+        "source_document": "https://www.riverlane.com"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
     "entity": "Amadeus Capital Partners",
     "status": "entity",
     "excluded_reason": "Null",
@@ -936,6 +1026,49 @@
     "needs_review": false,
     "review_reason": "",
     "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Cambridge Independent Science and Technology Awards",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "media and cultural institutions",
+    "role_in_text": "awards",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "We are proud winners of the 'Employer of the Year' category at the 2024 Cambridge Independent Science and Technology Awards.",
+    "source_document": "https://www.riverlane.com/culture-careers",
+    "page": 2,
+    "canonical_actor_key": "cambridge independent science and technology awards",
+    "aliases": [
+      "Cambridge Independent Science and Technology Awards"
+    ],
+    "pages": [
+      2,
+      3
+    ],
+    "mentions": [
+      {
+        "entity": "Cambridge Independent Science and Technology Awards",
+        "page": 2,
+        "role_in_text": "awards",
+        "occurrence_sentence": "We are proud winners of the 'Employer of the Year' category at the 2024 Cambridge Independent Science and Technology Awards.",
+        "source_document": "https://www.riverlane.com/culture-careers"
+      },
+      {
+        "entity": "Cambridge Independent Science and Technology Awards",
+        "page": 3,
+        "role_in_text": "Awards event where Riverlane won 'Employer of the Year'",
+        "occurrence_sentence": "We are proud winners of the 'Employer of the Year' category at the 2024 Cambridge Independent Science and Technology Awards.",
+        "source_document": "https://www.riverlane.com/culture-careers"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Civil Society",
     "sphere": "Single",
     "r_and_d": "Assessed",
     "classification_rule_source": "category_rule",
@@ -2187,14 +2320,14 @@
         "source_document": "https://www.riverlane.com/press-release/riverlane-joins-uk-s-quantum-missions-pilot-to-advance-quantum-error-correction"
       }
     ],
-    "needs_review": true,
-    "review_reason": "possible_composite_actor",
+    "needs_review": false,
+    "review_reason": "",
     "helix": "Government",
     "sphere": "Single",
     "r_and_d": "Assessed",
     "classification_rule_source": "category_rule",
-    "classification_needs_review": true,
-    "classification_review_reason": "possible_composite_actor"
+    "classification_needs_review": false,
+    "classification_review_reason": ""
   },
   {
     "entity": "Diraq",
@@ -6403,41 +6536,6 @@
     "needs_review": false,
     "review_reason": "",
     "helix": "Industry",
-    "sphere": "Single",
-    "r_and_d": "Assessed",
-    "classification_rule_source": "category_rule",
-    "classification_needs_review": false,
-    "classification_review_reason": ""
-  },
-  {
-    "entity": "quantum programmers",
-    "status": "entity",
-    "excluded_reason": "generic_group",
-    "category": "user communities",
-    "role_in_text": "building essential tools, resources, and a supportive ecosystem",
-    "technology_area": "quantum computing",
-    "occurrence_sentence": "We're currently building essential tools, resources, and a supportive ecosystem for quantum programmers",
-    "source_document": "https://www.riverlane.com/blog/quantum-error-correction-is-crucial-but-the-ecosystem-isn-t-ready",
-    "page": 9,
-    "canonical_actor_key": "quantum programmers",
-    "aliases": [
-      "quantum programmers"
-    ],
-    "pages": [
-      9
-    ],
-    "mentions": [
-      {
-        "entity": "quantum programmers",
-        "page": 9,
-        "role_in_text": "building essential tools, resources, and a supportive ecosystem",
-        "occurrence_sentence": "We're currently building essential tools, resources, and a supportive ecosystem for quantum programmers",
-        "source_document": "https://www.riverlane.com/blog/quantum-error-correction-is-crucial-but-the-ecosystem-isn-t-ready"
-      }
-    ],
-    "needs_review": false,
-    "review_reason": "",
-    "helix": "Civil Society",
     "sphere": "Single",
     "r_and_d": "Assessed",
     "classification_rule_source": "category_rule",

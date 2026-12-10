@@ -1,0 +1,62 @@
+
+========================================================================
+RUN STARTED  2026-12-09 22:31:11
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/ibm-invests-in-cambridge-quantum-computing/
+========================================================================
+
+[22:31:11 +0s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] === 0 crawl site ===
+[22:31:13 +2s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] [INIT].... → Crawl4AI 0.9.6 
+[22:31:16 +5s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-archive/ibm-invests-in-cambridge-quantum-computing/     | ✓ | ⏱: 2.66s 
+[22:31:16 +5s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-archive/ibm-invests-in-cambridge-quantum-computing/     | ✓ | ⏱: 0.04s 
+[22:31:16 +5s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] [COMPLETE] ● https://www.insidequantumtechnology.com/news-archive/ibm-invests-in-cambridge-quantum-computing/     | ✓ | ⏱: 2.72s 
+[22:31:16 +5s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Saved: crawl_output/2acceb7302_www.insidequantumtechnology.com_news-archive_ibm-invests-in-cambridge-quantum-computing.json
+
+[22:31:16 +5s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] === 1 actor extraction ===
+[22:31:16 +5s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/ibm-invests-in-cambridge-quantum-computing: 17294 -> 3558 chars (-79%)
+[22:31:16 +5s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/ibm-invests-in-cambridge-quantum-computing
+[22:31:16 +5s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Extracting actors: https://www.insidequantumtechnology.com/news-archive/ibm-invests-in-cambridge-quantum-computing (1/1), chunk 1/4
+[22:31:26 +15s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Extracting actors: https://www.insidequantumtechnology.com/news-archive/ibm-invests-in-cambridge-quantum-computing (1/1), chunk 2/4
+[22:31:41 +30s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Extracting actors: https://www.insidequantumtechnology.com/news-archive/ibm-invests-in-cambridge-quantum-computing (1/1), chunk 3/4
+[22:31:55 +44s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Extracting actors: https://www.insidequantumtechnology.com/news-archive/ibm-invests-in-cambridge-quantum-computing (1/1), chunk 4/4
+[22:31:59 +49s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Saved 1_actor_results.json with 23 extracted records
+[22:31:59 +49s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] COMPLETE: all pages/URLs processed without failed LLM calls.
+[22:31:59 +49s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=4 input_tokens=10317 output_tokens=10391 cache_read_tokens=0 cache_write_tokens=0
+
+[22:32:00 +49s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] === 2 clean actors ===
+[22:32:00 +49s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Loaded 23 extracted records
+[22:32:00 +49s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Saved 2_actor_nodes.json with 7 canonical actor nodes
+
+[22:32:00 +49s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] === 3 interaction extraction ===
+[22:32:00 +49s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[22:32:00 +49s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing]   warnings.warn(
+[22:32:00 +49s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/ibm-invests-in-cambridge-quantum-computing: 17294 -> 3558 chars (-79%)
+[22:32:00 +49s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/ibm-invests-in-cambridge-quantum-computing (1/1), chunk 2/4
+[22:32:10 +1m 0s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/ibm-invests-in-cambridge-quantum-computing (1/1), chunk 3/4
+[22:32:20 +1m 9s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Saved 3_interaction_results.json with 11 extracted interactions.
+[22:32:20 +1m 9s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] COMPLETE: all pages/URLs processed without failed LLM calls.
+[22:32:20 +1m 9s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=2 input_tokens=3419 output_tokens=4967 cache_read_tokens=0 cache_write_tokens=0
+
+[22:32:21 +1m 10s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] === 4 clean interactions ===
+[22:32:21 +1m 10s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Saved 4_edges.json with 10 cleaned interactions.
+
+[22:32:21 +1m 10s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] === 5 helix enrichment ===
+[22:32:21 +1m 10s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Wrote 5_nodes.json (7 actors)
+[22:32:21 +1m 10s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Wrote 5_edges.json (10 interactions)
+[22:32:21 +1m 10s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Actor helix counts: {'Academia': 1, 'Industry': 4, 'Intermediary': 2}
+[22:32:21 +1m 10s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Functional-space counts: {'Innovation': 2, 'Intra-helix / Not classified': 8}
+
+[22:32:21 +1m 10s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] === 6 network visualisation ===
+[22:32:21 +1m 10s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Wrote quantum_network.html
+[22:32:21 +1m 10s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Nodes: 7
+[22:32:21 +1m 10s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Edges: 4
+
+[22:32:21 +1m 10s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing
+[22:32:21 +1m 10s | insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_ibm_invests_in_cambridge_quantum_computing/run.log
+
+========================================================================
+RUN FINISHED 2026-12-09 22:32:21  (OK)
+Started:     2026-12-09 22:31:11
+Elapsed:     1m 10s
+========================================================================
+
+2026-12-10T01:15:58 tools/replay_clean.py --apply: re-ran clean_actors, clean_interactions and helix on the existing LLM results (no LLM call); network.html not regenerated.

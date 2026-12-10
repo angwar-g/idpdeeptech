@@ -2,8 +2,16 @@
   {
     "source_actor": "World Economic Forum",
     "target_actor": "Accenture",
-    "interaction_phrase": "the World Economic Forum and Accenture have been collaborating to assess the current state of quantum applications in financial services and explore representative case studies across key domains",
+    "interaction_phrase": "have been collaborating",
     "occurrence_sentence": "In response to this need, the World Economic Forum and Accenture have been collaborating to assess the current state of quantum applications in financial services and explore representative case studies across key domains.",
+    "source_document": "WEF25.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "Quantum Applications Hub",
+    "target_actor": "Quantum Economy Network",
+    "interaction_phrase": "The Quantum Economy Network's Quantum Applications Hub",
+    "occurrence_sentence": "The Quantum Economy Network's Quantum Applications Hub and Industry Track present additional use cases and insights on quantum technology applications.",
     "source_document": "WEF25.pdf",
     "page": 3
   },
@@ -34,10 +42,18 @@
   {
     "source_actor": "HSBC",
     "target_actor": "Banco Sabadell",
-    "interaction_phrase": "are piloting quantum-secure infrastructure",
+    "interaction_phrase": "HSBC and Banco Sabadell (among others) are piloting quantum-secure infrastructure",
     "occurrence_sentence": "HSBC and Banco Sabadell (among others) are piloting quantum-secure infrastructure to mitigate future cyber threats.",
     "source_document": "WEF25.pdf",
     "page": 4
+  },
+  {
+    "source_actor": "JP Morgan Chase",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "JP Morgan Chase's collaboration with QC Ware for credit risk simulations",
+    "occurrence_sentence": "Such initiatives include, among others, Mastercard's exploration of post-quantum encryption (which boosts operational efficiency via quantum-enhanced optimization of settlement processes and fraud detection), JP Morgan Chase's collaboration with QC Ware for credit risk simulations (which strengthens long-term resilience through robust risk modelling and scenario analysis enabled by quantum algorithms) and HSBC's trials in secure quantum communications.8",
+    "source_document": "WEF25.pdf",
+    "page": 7
   },
   {
     "source_actor": "Arvinder Bharath",
@@ -48,6 +64,22 @@
     "page": 8
   },
   {
+    "source_actor": "Yapı Kredi",
+    "target_actor": "D-Wave",
+    "interaction_phrase": "used quantum computing technology from D-Wave",
+    "occurrence_sentence": "To overcome this, the R&D team used quantum computing technology from D-Wave, which allowed them to efficiently explore thousands of possible scenarios and pinpoint businesses at risk of financial distress.",
+    "source_document": "WEF25.pdf",
+    "page": 9
+  },
+  {
+    "source_actor": "Intesa Sanpaolo",
+    "target_actor": "IBM",
+    "interaction_phrase": "Using IBM's quantum tools",
+    "occurrence_sentence": "Using IBM's quantum tools, the quantum model outperformed traditional methods in identifying fraud and achieving better accuracy and efficiency with fewer data features.",
+    "source_document": "WEF25.pdf",
+    "page": 9
+  },
+  {
     "source_actor": "Gökhan Özdinç",
     "target_actor": "Yapı Kredi",
     "interaction_phrase": "Executive Vice President, Technology, Data and Process Management, Yapı Kredi",
@@ -56,12 +88,12 @@
     "page": 9
   },
   {
-    "source_actor": "HSBC",
-    "target_actor": "Quantinuum",
-    "interaction_phrase": "combines PQC and QRNG from Quantinuum",
-    "occurrence_sentence": "The bank's solution combines PQC and QRNG from Quantinuum, which are mature products that are ready for deployment.",
+    "source_actor": "Mike Silverman",
+    "target_actor": "Financial Services Information Sharing and Analysis Center (FS-ISAC)",
+    "interaction_phrase": "Chief Strategy and Innovation Officer, Financial Services Information Sharing and Analysis Center (FS-ISAC)",
+    "occurrence_sentence": "Mike Silverman, Chief Strategy and Innovation Officer, Financial Services Information Sharing and Analysis Center (FS-ISAC)",
     "source_document": "WEF25.pdf",
-    "page": 16
+    "page": 14
   },
   {
     "source_actor": "Banco Sabadell",
@@ -73,58 +105,218 @@
   },
   {
     "source_actor": "Banco Sabadell",
-    "target_actor": "Accenture",
-    "interaction_phrase": "in collaboration with",
+    "target_actor": "QuSecure",
+    "interaction_phrase": "in collaboration with Accenture and QuSecure",
     "occurrence_sentence": "Banco Sabadell, in collaboration with Accenture and QuSecure, recently completed a four-month project exploring the adoption of PQC technologies.",
     "source_document": "WEF25.pdf",
     "page": 17
   },
   {
-    "source_actor": "QuantFi",
-    "target_actor": "QURECA (Quantum Resources and Careers)",
-    "interaction_phrase": "have launched a training programme",
-    "occurrence_sentence": "For example, QuantFi and QURECA (Quantum Resources and Careers), in collaboration with Strangeworks, have launched a training programme in the field of quantum computing applications for the financial sector – covering areas such as quantitative asset management and trading, financial engineering, risk management and applied research.43",
+    "source_actor": "Joan Puig",
+    "target_actor": "Banco Sabadell",
+    "interaction_phrase": "Group Chief Information Security Officer of Banco Sabadell",
+    "occurrence_sentence": "According to Joan Puig, Group Chief Information Security Officer of Banco Sabadell, “This collaboration has allowed us to explore the impact of PQC adoption on the bank's infrastructure.”",
+    "source_document": "WEF25.pdf",
+    "page": 17
+  },
+  {
+    "source_actor": "Banco Sabadell",
+    "target_actor": "Accenture",
+    "interaction_phrase": "in collaboration with Accenture and QuSecure",
+    "occurrence_sentence": "Banco Sabadell, in collaboration with Accenture and QuSecure, recently completed a four-month project exploring the adoption of PQC technologies.",
+    "source_document": "WEF25.pdf",
+    "page": 17
+  },
+  {
+    "source_actor": "World Economic Forum",
+    "target_actor": "Quantum Economy Network",
+    "interaction_phrase": "World Economic Forum's Quantum Economy Network",
+    "occurrence_sentence": "Collaborative initiatives such as the World Economic Forum's Quantum Economy Network and the Financial Conduct Authority's (FCA) Emerging Technology Research Hub are helping to shape cross-industry standards and best practices for quantum governance and security.",
+    "source_document": "WEF25.pdf",
+    "page": 19
+  },
+  {
+    "source_actor": "Financial Conduct Authority (FCA)",
+    "target_actor": "Emerging Technology Research Hub",
+    "interaction_phrase": "Financial Conduct Authority's (FCA) Emerging Technology Research Hub",
+    "occurrence_sentence": "Collaborative initiatives such as the World Economic Forum's Quantum Economy Network and the Financial Conduct Authority's (FCA) Emerging Technology Research Hub are helping to shape cross-industry standards and best practices for quantum governance and security.",
+    "source_document": "WEF25.pdf",
+    "page": 19
+  },
+  {
+    "source_actor": "Quantum Economy Network",
+    "target_actor": "Emerging Technology Research Hub",
+    "interaction_phrase": "Quantum Economy Network and the Financial Conduct Authority's (FCA) Emerging Technology Research Hub are helping to shape",
+    "occurrence_sentence": "Collaborative initiatives such as the World Economic Forum's Quantum Economy Network and the Financial Conduct Authority's (FCA) Emerging Technology Research Hub are helping to shape cross-industry standards and best practices for quantum governance and security.",
+    "source_document": "WEF25.pdf",
+    "page": 19
+  },
+  {
+    "source_actor": "Toshiba Europe",
+    "target_actor": "HSBC",
+    "interaction_phrase": "a collaboration between Toshiba Europe, HSBC and British Telecom (BT)",
+    "occurrence_sentence": "More established organizations are also taking note. For instance, a collaboration between Toshiba Europe, HSBC and British Telecom (BT) aims to expand the capabilities of QKD networks.",
+    "source_document": "WEF25.pdf",
+    "page": 20
+  },
+  {
+    "source_actor": "Toshiba Europe",
+    "target_actor": "British Telecom (BT)",
+    "interaction_phrase": "a collaboration between Toshiba Europe, HSBC and British Telecom (BT)",
+    "occurrence_sentence": "More established organizations are also taking note. For instance, a collaboration between Toshiba Europe, HSBC and British Telecom (BT) aims to expand the capabilities of QKD networks.",
+    "source_document": "WEF25.pdf",
+    "page": 20
+  },
+  {
+    "source_actor": "HSBC",
+    "target_actor": "British Telecom (BT)",
+    "interaction_phrase": "a collaboration between Toshiba Europe, HSBC and British Telecom (BT)",
+    "occurrence_sentence": "More established organizations are also taking note. For instance, a collaboration between Toshiba Europe, HSBC and British Telecom (BT) aims to expand the capabilities of QKD networks.",
+    "source_document": "WEF25.pdf",
+    "page": 20
+  },
+  {
+    "source_actor": "Europol",
+    "target_actor": "Quantum Safe Financial Forum",
+    "interaction_phrase": "Europol's Quantum Safe Financial Forum",
+    "occurrence_sentence": "The FS-ISAC PQC working group, for example, has published multiple reports and guidelines, and Europol's Quantum Safe Financial Forum released a position paper in February 2025.",
+    "source_document": "WEF25.pdf",
+    "page": 20
+  },
+  {
+    "source_actor": "HSBC",
+    "target_actor": "IBM",
+    "interaction_phrase": "in collaboration with IBM",
+    "occurrence_sentence": "HSBC, in collaboration with IBM, has invested in internal training programmes to equip its employees with the necessary knowledge and skills to understand and harness quantum computing.45",
     "source_document": "WEF25.pdf",
     "page": 21
   },
   {
     "source_actor": "HDFC Bank",
     "target_actor": "National Centre of Excellence for Cybersecurity Technology Development (NCoE)",
-    "interaction_phrase": "have benefited from the Certified Quantum Technology & Security Professional (DCQTSP) programme, supported by India's National Centre of Excellence for Cybersecurity Technology Development (NCoE)",
+    "interaction_phrase": "executives at the HDFC Bank in India have benefited from the Certified Quantum Technology & Security Professional (DCQTSP) programme, supported by India's National Centre of Excellence for Cybersecurity Technology Development (NCoE)",
     "occurrence_sentence": "As an example of progress in this area, executives at the HDFC Bank in India have benefited from the Certified Quantum Technology & Security Professional (DCQTSP) programme, supported by India's National Centre of Excellence for Cybersecurity Technology Development (NCoE).",
     "source_document": "WEF25.pdf",
     "page": 22
   },
   {
+    "source_actor": "Stanford Law School's Center for Responsible Quantum Technology",
+    "target_actor": "Stanford Law School",
+    "interaction_phrase": "Stanford Law School's Center for Responsible Quantum Technology",
+    "occurrence_sentence": "Initiatives such as the Canadian Innovation Network's focus on responsible quantum computing, IBM Research's emphasis on ethical dimensions and Stanford Law School's Center for Responsible Quantum Technology demonstrate a commitment to cultivating ethical practices in quantum technology development.",
+    "source_document": "WEF25.pdf",
+    "page": 22
+  },
+  {
     "source_actor": "Monetary Authority of Singapore (MAS)",
-    "target_actor": "HSBC",
-    "interaction_phrase": "Quantum security collaboration involving",
+    "target_actor": "DBS",
+    "interaction_phrase": "Quantum security collaboration involving the Monetary Authority of Singapore (MAS), several banks – DBS",
     "occurrence_sentence": "Quantum security collaboration involving the Monetary Authority of Singapore (MAS), several banks – DBS, HSBC, Oversea-Chinese Banking Corporation (OCBC), United Overseas Bank (UOB) – and technology providers SPTel and SpeQtral, with a study on QKD for financial services applications55",
     "source_document": "WEF25.pdf",
     "page": 25
   },
   {
-    "source_actor": "Vikram Sharma",
-    "target_actor": "QuintessenceLabs",
-    "interaction_phrase": "Founder and Chief Executive Officer",
-    "occurrence_sentence": "Vikram Sharma\nFounder and Chief Executive Officer, \nQuintessenceLabs",
+    "source_actor": "Monetary Authority of Singapore (MAS)",
+    "target_actor": "HSBC",
+    "interaction_phrase": "Quantum security collaboration involving the Monetary Authority of Singapore (MAS), several banks – DBS, HSBC",
+    "occurrence_sentence": "Quantum security collaboration involving the Monetary Authority of Singapore (MAS), several banks – DBS, HSBC, Oversea-Chinese Banking Corporation (OCBC), United Overseas Bank (UOB) – and technology providers SPTel and SpeQtral, with a study on QKD for financial services applications55",
     "source_document": "WEF25.pdf",
-    "page": 28
+    "page": 25
   },
   {
-    "source_actor": "Mike Silverman",
-    "target_actor": "Financial Services Information Sharing and Analysis Center (FS-ISAC)",
-    "interaction_phrase": "Chief Strategy and Innovation Officer",
-    "occurrence_sentence": "Mike Silverman\nChief Strategy and Innovation Officer, Financial \nServices Information Sharing and Analysis Center \n(FS-ISAC)",
+    "source_actor": "Monetary Authority of Singapore (MAS)",
+    "target_actor": "Oversea-Chinese Banking Corporation (OCBC)",
+    "interaction_phrase": "Quantum security collaboration involving the Monetary Authority of Singapore (MAS), several banks – DBS, HSBC, Oversea-Chinese Banking Corporation (OCBC)",
+    "occurrence_sentence": "Quantum security collaboration involving the Monetary Authority of Singapore (MAS), several banks – DBS, HSBC, Oversea-Chinese Banking Corporation (OCBC), United Overseas Bank (UOB) – and technology providers SPTel and SpeQtral, with a study on QKD for financial services applications55",
     "source_document": "WEF25.pdf",
-    "page": 28
+    "page": 25
+  },
+  {
+    "source_actor": "Monetary Authority of Singapore (MAS)",
+    "target_actor": "United Overseas Bank (UOB)",
+    "interaction_phrase": "Quantum security collaboration involving the Monetary Authority of Singapore (MAS), several banks – DBS, HSBC, Oversea-Chinese Banking Corporation (OCBC), United Overseas Bank (UOB)",
+    "occurrence_sentence": "Quantum security collaboration involving the Monetary Authority of Singapore (MAS), several banks – DBS, HSBC, Oversea-Chinese Banking Corporation (OCBC), United Overseas Bank (UOB) – and technology providers SPTel and SpeQtral, with a study on QKD for financial services applications55",
+    "source_document": "WEF25.pdf",
+    "page": 25
+  },
+  {
+    "source_actor": "AME Chain",
+    "target_actor": "QNU",
+    "interaction_phrase": "by AME Chain and QNu Labs",
+    "occurrence_sentence": "Cryptographic protection of blockchain infrastructure using QRNG and PQC algorithms by AME Chain and QNu Labs56",
+    "source_document": "WEF25.pdf",
+    "page": 25
+  },
+  {
+    "source_actor": "D-Wave",
+    "target_actor": "Yapı Kredi Teknoloji",
+    "interaction_phrase": "D-Wave Customer Story: Yapı Kredi Teknoloji",
+    "occurrence_sentence": "D-Wave. (2024). D-Wave Customer Story: Yapı Kredi Teknoloji. YouTube. https://www.youtube.com/watch?v=bcNAe-TKmu0.",
+    "source_document": "WEF25.pdf",
+    "page": 29
+  },
+  {
+    "source_actor": "JP Morgan Chase",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "JPMorgan Chase and QC Ware Evolve Hedging for a Quantum Future",
+    "occurrence_sentence": "JPMorgan Chase. (2023). JPMorgan Chase and QC Ware Evolve Hedging for a Quantum Future. https://www.jpmorgan.com/technology/news/jpmorganchase-qcware-evolve-hedging-for-a-quantum-future",
+    "source_document": "WEF25.pdf",
+    "page": 29
   },
   {
     "source_actor": "Banco Sabadell",
     "target_actor": "Accenture",
-    "interaction_phrase": "Banco Sabadell Collaborates with Accenture",
-    "occurrence_sentence": "Accenture Newsroom. (2024). Banco Sabadell Collaborates with Accenture and QuSecure to Advance Quantum Safe Infrastructure. https://newsroom.accenture.com/news/2024/banco-sabadell-collaborates-with-accenture-and-qusecure-to-advance-quantum-safe-infrastructure.",
+    "interaction_phrase": "Collaborates with",
+    "occurrence_sentence": "Accenture Newsroom. (2024). Banco Sabadell Collaborates with Accenture and QuSecure to Advance Quantum Safe Infrastructure.",
     "source_document": "WEF25.pdf",
     "page": 30
+  },
+  {
+    "source_actor": "Banco Sabadell",
+    "target_actor": "QuSecure",
+    "interaction_phrase": "Collaborates with",
+    "occurrence_sentence": "Accenture Newsroom. (2024). Banco Sabadell Collaborates with Accenture and QuSecure to Advance Quantum Safe Infrastructure.",
+    "source_document": "WEF25.pdf",
+    "page": 30
+  },
+  {
+    "source_actor": "Accenture",
+    "target_actor": "QuSecure",
+    "interaction_phrase": "Collaborates with Accenture and QuSecure",
+    "occurrence_sentence": "Accenture Newsroom. (2024). Banco Sabadell Collaborates with Accenture and QuSecure to Advance Quantum Safe Infrastructure.",
+    "source_document": "WEF25.pdf",
+    "page": 30
+  },
+  {
+    "source_actor": "HSBC",
+    "target_actor": "IBM",
+    "interaction_phrase": "Working with",
+    "occurrence_sentence": "IBM Newsroom. (2022). HSBC Working with IBM to Accelerate Quantum Computing Readiness.",
+    "source_document": "WEF25.pdf",
+    "page": 30
+  },
+  {
+    "source_actor": "May Siksik",
+    "target_actor": "Canadian Innovation Network",
+    "interaction_phrase": "Chief Executive Officer",
+    "occurrence_sentence": "Inside Quantum Technology News. (2024). May Siksik, Chief Executive Officer on “Responsible Quantum Computing” at IQT Vancouver 2024 on June 6. https://www.insidequantumtechnology.com/news-archive/may-siksik-chief-executive-officer-canadian-innovation-network-will-speak-on-responsible-quantum-computing-at-iqt-vancouver-pacific-rim-2024-on-june-6/;",
+    "source_document": "WEF25.pdf",
+    "page": 31
+  },
+  {
+    "source_actor": "Mira Wolf-Bauwens",
+    "target_actor": "IBM Research",
+    "interaction_phrase": "Responsible Quantum Computing Lead at IBM Research",
+    "occurrence_sentence": "Inside Quantum Technolgy News. (2024). Mira Wolf-Bauwens, Responsible Quantum Computing Lead at IBM Research is an IQT the Hague 2024 Speaker. https://www.insidequantumtechnology.com/news-archive/mira-wolf-bauwens-responsible-quantum-computing-lead-at-ibm-research-is-an-iqt-the-hague-2024-speaker/.",
+    "source_document": "WEF25.pdf",
+    "page": 31
+  },
+  {
+    "source_actor": "Fidelity Center for Applied Technology (FCAT)",
+    "target_actor": "IonQ",
+    "interaction_phrase": "FCAT and IonQ Explore Machine Learning With Quantum Computing",
+    "occurrence_sentence": "Fidelity Center for Applied Technology (FCAT). (2021). FCAT and IonQ Explore Machine Learning With Quantum Computing. https://fcatalyst.com/blog/sept2021/FCAT_and_IonQ_explore_machine_learning_with_quantum_computing.",
+    "source_document": "WEF25.pdf",
+    "page": 31
   }
 ]

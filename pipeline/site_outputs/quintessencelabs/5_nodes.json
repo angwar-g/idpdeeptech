@@ -187,6 +187,52 @@
     "classification_review_reason": "unmapped_category:individual; individual_requires_role_classification"
   },
   {
+    "entity": "Armed Forces Communications and Electronics Association (AFCEA)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "non-governmental and non-profit organizations",
+    "role_in_text": "organizer of TechNet Cyber event",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "The Armed Forces Communications and Electronics Association (AFCEA) TechNet Cyber event is a leading forum for military, government, and industry to address global cybersecurity and network challenges.",
+    "source_document": "https://www.quintessencelabs.com/events",
+    "page": 9,
+    "confidence": "high",
+    "canonical_actor_key": "armed forces communications and electronics association",
+    "aliases": [
+      "AFCEA",
+      "Armed Forces Communications and Electronics Association",
+      "Armed Forces Communications and Electronics Association (AFCEA)"
+    ],
+    "pages": [
+      9,
+      10
+    ],
+    "mentions": [
+      {
+        "entity": "Armed Forces Communications and Electronics Association (AFCEA)",
+        "page": 9,
+        "role_in_text": "organizer of TechNet Cyber event",
+        "occurrence_sentence": "The Armed Forces Communications and Electronics Association (AFCEA) TechNet Cyber event is a leading forum for military, government, and industry to address global cybersecurity and network challenges.",
+        "source_document": "https://www.quintessencelabs.com/events"
+      },
+      {
+        "entity": "Armed Forces Communications and Electronics Association (AFCEA)",
+        "page": 10,
+        "role_in_text": "hosting event",
+        "occurrence_sentence": "The Armed Forces Communications and Electronics Association (AFCEA) TechNet Cyber event is a leading forum for military, government, and industry to address global cybersecurity and network challenges.",
+        "source_document": "https://www.quintessencelabs.com/events"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Civil Society",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
     "entity": "Arthur Herman",
     "status": "entity",
     "excluded_reason": "Null",
@@ -2377,13 +2423,23 @@
     "confidence": "high",
     "canonical_actor_key": "nist",
     "aliases": [
-      "NIST"
+      "NIST",
+      "National Institute of Standards and Technology",
+      "National Institute of Standards and Technology (NIST)"
     ],
     "pages": [
+      8,
       9,
       10,
       11,
-      12
+      12,
+      16,
+      17,
+      18,
+      23,
+      24,
+      25,
+      26
     ],
     "mentions": [
       {
@@ -2392,6 +2448,13 @@
         "role_in_text": "NIST PQC Standards",
         "occurrence_sentence": "Prepare Now for New NIST PQC Standards",
         "source_document": "https://www.quintessencelabs.com/blog"
+      },
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 8,
+        "role_in_text": "Provider of quantum-resistant algorithms",
+        "occurrence_sentence": "PQC Crypto-Agile Key Management supporting the latest NIST Quantum Resistant Algorithms",
+        "source_document": "https://www.quintessencelabs.com/products"
       },
       {
         "entity": "NIST",
@@ -2413,6 +2476,76 @@
         "role_in_text": "approved PQC algorithms",
         "occurrence_sentence": "qConnect provides quantum safe key distribution using NIST approved PQC algorithms and standard industry protocols.",
         "source_document": "https://www.quintessencelabs.com/products"
+      },
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 10,
+        "role_in_text": "NIST Special Publication 800-57 provides cryptographic key management guidance.",
+        "occurrence_sentence": "The Trusted Security Foundation Key & Policy Management application is 1",
+        "source_document": "https://www.quintessencelabs.com/compliance-and-certifications"
+      },
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 11,
+        "role_in_text": "provides cryptographic key management guidance",
+        "occurrence_sentence": "NIST Special Publication 800-57 provides cryptographic key management",
+        "source_document": "https://www.quintessencelabs.com/compliance-and-certifications"
+      },
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 12,
+        "role_in_text": "provides guidelines and validation for cryptographic modules",
+        "occurrence_sentence": "",
+        "source_document": "https://www.quintessencelabs.com/compliance-and-certifications"
+      },
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 16,
+        "role_in_text": "Providing content on post-quantum cryptography",
+        "occurrence_sentence": "Getting Ready for Post-Quantum Cryptography",
+        "source_document": "https://www.quintessencelabs.com/faqs"
+      },
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 17,
+        "role_in_text": "Publisher of a white paper on post-quantum cryptography",
+        "occurrence_sentence": "NIST: Getting Ready for Post-Quantum Cryptography White Paper",
+        "source_document": "https://www.quintessencelabs.com/quantum-101"
+      },
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 18,
+        "role_in_text": "Providing a white paper on post-quantum cryptography",
+        "occurrence_sentence": "[NIST: Getting Ready for Post-Quantum Cryptography White Paper",
+        "source_document": "https://www.quintessencelabs.com/quantum-101"
+      },
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 23,
+        "role_in_text": "Publisher of a whitepaper on post-quantum cryptography",
+        "occurrence_sentence": "NIST Whitepaper: Getting Ready for Post-Quantum Cryptography",
+        "source_document": "https://www.quintessencelabs.com/quantum-101"
+      },
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 24,
+        "role_in_text": "author of a whitepaper on post-quantum cryptography",
+        "occurrence_sentence": "NIST Whitepaper: Getting Ready for Post-Quantum Cryptography",
+        "source_document": "https://www.quintessencelabs.com/quantum-101"
+      },
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 25,
+        "role_in_text": "publisher of whitepapers on post-quantum cryptography",
+        "occurrence_sentence": "NIST Whitepaper: Getting Ready for Post-Quantum Cryptography",
+        "source_document": "https://www.quintessencelabs.com/quantum-101"
+      },
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 26,
+        "role_in_text": "publisher of a whitepaper on post-quantum cryptography",
+        "occurrence_sentence": "NIST Whitepaper: Getting Ready for Post-Quantum Cryptography",
+        "source_document": "https://www.quintessencelabs.com/quantum-101"
       }
     ],
     "needs_review": false,

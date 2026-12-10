@@ -159,3 +159,99 @@ RUN FINISHED 2026-12-06 20:40:41  (OK)
 Started:     2026-12-06 20:38:43
 Elapsed:     1m 58s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-09 23:53:52
+pdf_pipeline.py Luis_USA18.pdf
+========================================================================
+
+[23:53:52 +0s | Luis_USA18] === 1 actor extraction ===
+[23:53:52 +0s | Luis_USA18] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[23:53:52 +0s | Luis_USA18]   warnings.warn(
+[23:53:52 +0s | Luis_USA18] Reading PDF: Luis_USA18.pdf
+[23:53:52 +0s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 1/19, chunk 1/1
+[23:54:01 +9s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 2/19, chunk 1/2
+[23:54:04 +12s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 2/19, chunk 2/2
+[23:54:27 +35s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 3/19, chunk 1/1
+[23:54:59 +1m 7s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 4/19, chunk 1/1
+[23:55:10 +1m 18s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 5/19, chunk 1/1
+[23:55:16 +1m 24s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 6/19, chunk 1/2
+[23:55:19 +1m 27s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 6/19, chunk 2/2
+[23:55:27 +1m 35s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 7/19, chunk 1/2
+[23:55:30 +1m 38s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 7/19, chunk 2/2
+[23:55:38 +1m 46s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 8/19, chunk 1/2
+[23:55:41 +1m 49s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 8/19, chunk 2/2
+[23:55:53 +2m 1s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 9/19, chunk 1/2
+[23:55:56 +2m 4s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 9/19, chunk 2/2
+[23:56:04 +2m 12s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 10/19, chunk 1/2
+[23:56:07 +2m 15s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 10/19, chunk 2/2
+[23:56:19 +2m 27s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 11/19, chunk 1/2
+[23:56:22 +2m 30s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 11/19, chunk 2/2
+[23:56:40 +2m 48s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 12/19, chunk 1/2
+[23:56:43 +2m 51s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 12/19, chunk 2/2
+[23:56:56 +3m 4s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 13/19, chunk 1/1
+[23:57:08 +3m 16s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 14/19, chunk 1/2
+[23:57:11 +3m 19s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 14/19, chunk 2/2
+[23:57:26 +3m 34s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 15/19, chunk 1/1
+[23:57:31 +3m 39s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 16/19, chunk 1/2
+[23:57:33 +3m 41s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 16/19, chunk 2/2
+[23:57:44 +3m 52s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 17/19, chunk 1/1
+[23:57:50 +3m 58s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 18/19, chunk 1/2
+[23:57:52 +4m 0s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 18/19, chunk 2/2
+[23:58:15 +4m 23s | Luis_USA18] Extracting actors: Luis_USA18.pdf, page 19/19, chunk 1/1
+[23:58:27 +4m 35s | Luis_USA18] Saved 1_actor_results.json with 192 raw actor records
+[23:58:27 +4m 35s | Luis_USA18] COMPLETE: all pages/URLs processed without failed LLM calls.
+[23:58:27 +4m 35s | Luis_USA18] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=30 input_tokens=79717 output_tokens=67382 cache_read_tokens=0 cache_write_tokens=0
+
+[23:58:27 +4m 35s | Luis_USA18] === 2 clean actors ===
+[23:58:27 +4m 35s | Luis_USA18] Loaded 192 extracted records
+[23:58:27 +4m 35s | Luis_USA18] Saved 2_actor_nodes.json with 71 canonical actor nodes
+
+[23:58:27 +4m 35s | Luis_USA18] === 3 interaction extraction ===
+[23:58:27 +4m 35s | Luis_USA18] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[23:58:27 +4m 35s | Luis_USA18]   warnings.warn(
+[23:58:27 +4m 35s | Luis_USA18] Processing interactions for: Luis_USA18.pdf
+[23:58:27 +4m 35s | Luis_USA18] Extracting interactions: Luis_USA18.pdf, page 1/19, chunk 1/1
+[23:58:34 +4m 42s | Luis_USA18] Extracting interactions: Luis_USA18.pdf, page 2/19, chunk 2/2
+[23:58:55 +5m 3s | Luis_USA18] Extracting interactions: Luis_USA18.pdf, page 3/19, chunk 1/1
+[23:59:12 +5m 20s | Luis_USA18] Extracting interactions: Luis_USA18.pdf, page 4/19, chunk 1/1
+[23:59:14 +5m 22s | Luis_USA18] Extracting interactions: Luis_USA18.pdf, page 6/19, chunk 2/2
+[23:59:20 +5m 28s | Luis_USA18] Extracting interactions: Luis_USA18.pdf, page 7/19, chunk 2/2
+[23:59:26 +5m 34s | Luis_USA18] Extracting interactions: Luis_USA18.pdf, page 8/19, chunk 2/2
+[23:59:33 +5m 41s | Luis_USA18] Extracting interactions: Luis_USA18.pdf, page 9/19, chunk 2/2
+[23:59:37 +5m 45s | Luis_USA18] Extracting interactions: Luis_USA18.pdf, page 11/19, chunk 2/2
+[23:59:41 +5m 49s | Luis_USA18] Extracting interactions: Luis_USA18.pdf, page 12/19, chunk 2/2
+[23:59:45 +5m 53s | Luis_USA18] Extracting interactions: Luis_USA18.pdf, page 13/19, chunk 2/2
+[23:59:50 +5m 58s | Luis_USA18] Extracting interactions: Luis_USA18.pdf, page 14/19, chunk 2/2
+[23:59:56 +6m 4s | Luis_USA18] Extracting interactions: Luis_USA18.pdf, page 16/19, chunk 2/2
+[00:00:01 +6m 9s | Luis_USA18] Extracting interactions: Luis_USA18.pdf, page 18/19, chunk 2/2
+[00:00:08 +6m 16s | Luis_USA18] Extracting interactions: Luis_USA18.pdf, page 19/19, chunk 2/3
+[00:00:38 +6m 46s | Luis_USA18] Extracting interactions: Luis_USA18.pdf, page 19/19, chunk 3/3
+[00:01:11 +7m 19s | Luis_USA18] Saved 3_interaction_results.json with 135 extracted interactions.
+[00:01:11 +7m 19s | Luis_USA18] COMPLETE: all pages/URLs processed without failed LLM calls.
+[00:01:11 +7m 19s | Luis_USA18] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=16 input_tokens=32022 output_tokens=43555 cache_read_tokens=0 cache_write_tokens=0
+
+[00:01:11 +7m 19s | Luis_USA18] === 4 clean interactions ===
+[00:01:12 +7m 20s | Luis_USA18] Saved 4_edges.json with 59 cleaned interactions.
+
+[00:01:12 +7m 20s | Luis_USA18] === 5 helix enrichment ===
+[00:01:12 +7m 20s | Luis_USA18] Wrote 5_nodes.json (71 actors)
+[00:01:12 +7m 20s | Luis_USA18] Wrote 5_edges.json (59 interactions)
+[00:01:12 +7m 20s | Luis_USA18] Actor helix counts: {'Academia': 3, 'Government': 37, 'Industry': 7, 'Intermediary': 2, 'Unknown': 22}
+[00:01:12 +7m 20s | Luis_USA18] Functional-space counts: {'Intra-helix / Not classified': 59}
+
+[00:01:12 +7m 20s | Luis_USA18] === 6 network visualisation ===
+[00:01:12 +7m 20s | Luis_USA18] Wrote quantum_network.html
+[00:01:12 +7m 20s | Luis_USA18] Nodes: 71
+[00:01:12 +7m 20s | Luis_USA18] Edges: 36
+
+[00:01:12 +7m 20s | Luis_USA18] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Luis_USA18
+[00:01:12 +7m 20s | Luis_USA18] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Luis_USA18/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 00:01:12  (OK)
+Started:     2026-12-09 23:53:52
+Elapsed:     7m 20s
+========================================================================
+
+2026-12-10T01:15:58 tools/replay_clean.py --apply: re-ran clean_actors, clean_interactions and helix on the existing LLM results (no LLM call); network.html not regenerated.

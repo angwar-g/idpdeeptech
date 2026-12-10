@@ -1,8 +1,8 @@
 [
   {
-    "source_actor": "Ministry of Communications and Information Technology (MCIT)",
-    "target_actor": "Arthur D. Little",
-    "interaction_phrase": "was commissioned by the Ministry of Communications and Information Technology (MCIT)",
+    "source_actor": "Arthur D. Little (ADL)",
+    "target_actor": "Ministry of Communications and Information Technology (MCIT)",
+    "interaction_phrase": "commissioned by",
     "occurrence_sentence": "This report was commissioned by the Ministry of Communications and Information Technology (MCIT), Kingdom of Saudi Arabia (KSA) on terms specifically limiting the liability of Arthur D. Little.",
     "source_document": "SaudiArabia19.pdf",
     "page": 2,
@@ -10,22 +10,62 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "Kingdom of Saudi Arabia (KSA)",
-    "target_actor": "Arthur D. Little",
-    "interaction_phrase": "commissioned by the Ministry of Communications and Information Technology (MCIT), Kingdom of",
-    "occurrence_sentence": "This report was commissioned by the Ministry of Communications and Information Technology (MCIT), Kingdom of Saudi Arabia (KSA) on terms specifically limiting the liability of Arthur D. Little.",
+    "source_actor": "Volkswagen",
+    "target_actor": "D-Wave Systems",
+    "interaction_phrase": "have combined both technologies to develop",
+    "occurrence_sentence": "For example, Volkswagen and D-Wave systems have combined both technologies to develop a traffic management system which allows real-time passenger number prediction and route optimization.",
     "source_document": "SaudiArabia19.pdf",
-    "page": 2,
+    "page": 4,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Geordie Rose",
+    "target_actor": "D-Wave Systems",
+    "interaction_phrase": "founder of D-Wave Systems",
+    "occurrence_sentence": "Term coined by Geordie Rose, founder of D-Wave Systems",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 6,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
     "source_actor": "China",
     "target_actor": "National Laboratory for Quantum Information Services",
-    "interaction_phrase": "commitment to spending USD 11.4 billion of public investment on the National",
+    "interaction_phrase": "commitment to spending USD 11.4 billion of public investment on",
     "occurrence_sentence": "China's 2017 commitment to spending USD 11.4 billion of public investment on the National Laboratory for Quantum Information Services, which is currently under construction in the Anhui province9, dwarfs the spend of other countries.",
     "source_document": "SaudiArabia19.pdf",
     "page": 7,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dubai Electricity and Water Authority (DEWA)",
+    "target_actor": "Microsoft",
+    "interaction_phrase": "announced plans to work with Microsoft to develop",
+    "occurrence_sentence": "Additionally, in June 2018 the Dubai Electricity and Water Authority (DEWA) announced plans to work with Microsoft to develop quantum-based products to address energy optimization – an area where classical computers have serious limitations.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 8,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Singapore",
+    "target_actor": "UK",
+    "interaction_phrase": "such as Singapore and the UK, are promoting government-funded core research programs",
+    "occurrence_sentence": "Other countries, such as Singapore and the UK, are promoting government-funded core research programs with different approaches, ranging from distributing small grants to funding projects that support long-term QC research.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 10,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "King Abdullah University of Science and Technology (KAUST)",
+    "target_actor": "Shaheen Supercomputing Laboratory",
+    "interaction_phrase": "already possesses centers including the Shaheen Supercomputing Laboratory",
+    "occurrence_sentence": "Leading universities such as KAUST, which already possesses centers including the Shaheen Supercomputing Laboratory, could create a specific QC institute.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 13,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -50,10 +90,50 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "JP Morgan",
+    "target_actor": "IBM",
+    "interaction_phrase": "JP Morgan's and IBM's joint development of solutions related to risk assessment",
+    "occurrence_sentence": "Collaborations in place in other parts of the world include Volkswagen's and Google's work to develop batteries for electric vehicles, JP Morgan's and IBM's joint development of solutions related to risk assessment and portfolio optimization, and DEWA's alliance with Microsoft to develop energy optimization solutions.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 13,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dubai Electricity and Water Authority (DEWA)",
+    "target_actor": "Microsoft",
+    "interaction_phrase": "DEWA's alliance with Microsoft to develop energy optimization solutions",
+    "occurrence_sentence": "Collaborations in place in other parts of the world include Volkswagen's and Google's work to develop batteries for electric vehicles, JP Morgan's and IBM's joint development of solutions related to risk assessment and portfolio optimization, and DEWA's alliance with Microsoft to develop energy optimization solutions.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 13,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Alfonso Rubio Manzanares",
     "target_actor": "Entanglement Partners",
     "interaction_phrase": "Co-founder and CEO of Entanglement Partners",
     "occurrence_sentence": "Alfonso Rubio Manzanares, Co-founder and CEO of Entanglement Partners and President of Barcelonaqbit-bqb, the Quantum Information & CyberseQurity Think Tank",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 14,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Alfonso Rubio Manzanares",
+    "target_actor": "Barcelonaqbit-bqb",
+    "interaction_phrase": "President of Barcelonaqbit-bqb",
+    "occurrence_sentence": "Alfonso Rubio Manzanares, Co-founder and CEO of Entanglement Partners and President of Barcelonaqbit-bqb, the Quantum Information & CyberseQurity Think Tank",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 14,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Bhagvan Kommadi",
+    "target_actor": "Quantica Computacao",
+    "interaction_phrase": "Founder of Quantica Computacao",
+    "occurrence_sentence": "Bhagvan Kommadi, Founder of Quantica Computacao, the first Indian QC start-up",
     "source_document": "SaudiArabia19.pdf",
     "page": 14,
     "relation_label": "collaborative_leadership",

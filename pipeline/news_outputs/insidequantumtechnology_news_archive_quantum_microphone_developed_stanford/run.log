@@ -1,0 +1,61 @@
+
+========================================================================
+RUN STARTED  2026-12-09 22:43:57
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/quantum-microphone-developed-stanford/
+========================================================================
+
+[22:43:57 +0s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] === 0 crawl site ===
+[22:43:59 +2s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] [INIT].... → Crawl4AI 0.9.6 
+[22:44:01 +5s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-archive/quantum-microphone-developed-stanford/          | ✓ | ⏱: 2.61s 
+[22:44:01 +5s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-archive/quantum-microphone-developed-stanford/          | ✓ | ⏱: 0.04s 
+[22:44:01 +5s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] [COMPLETE] ● https://www.insidequantumtechnology.com/news-archive/quantum-microphone-developed-stanford/          | ✓ | ⏱: 2.67s 
+[22:44:01 +5s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Saved: crawl_output/e9988f8c34_www.insidequantumtechnology.com_news-archive_quantum-microphone-developed-stanford.json
+
+[22:44:02 +5s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] === 1 actor extraction ===
+[22:44:02 +5s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/quantum-microphone-developed-stanford: 16794 -> 3133 chars (-81%)
+[22:44:02 +5s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/quantum-microphone-developed-stanford
+[22:44:02 +5s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-microphone-developed-stanford (1/1), chunk 1/3
+[22:44:12 +15s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-microphone-developed-stanford (1/1), chunk 2/3
+[22:44:21 +24s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-microphone-developed-stanford (1/1), chunk 3/3
+[22:44:29 +32s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Saved 1_actor_results.json with 13 extracted records
+[22:44:29 +32s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] COMPLETE: all pages/URLs processed without failed LLM calls.
+[22:44:29 +32s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=7397 output_tokens=5761 cache_read_tokens=0 cache_write_tokens=0
+
+[22:44:29 +32s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] === 2 clean actors ===
+[22:44:29 +32s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Loaded 13 extracted records
+[22:44:29 +32s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Saved 2_actor_nodes.json with 5 canonical actor nodes
+
+[22:44:29 +32s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] === 3 interaction extraction ===
+[22:44:29 +32s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[22:44:29 +32s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford]   warnings.warn(
+[22:44:29 +32s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/quantum-microphone-developed-stanford: 16794 -> 3133 chars (-81%)
+[22:44:29 +32s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/quantum-microphone-developed-stanford (1/1), chunk 2/3
+[22:44:35 +38s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/quantum-microphone-developed-stanford (1/1), chunk 3/3
+[22:44:37 +41s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Saved 3_interaction_results.json with 1 extracted interactions.
+[22:44:37 +41s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] COMPLETE: all pages/URLs processed without failed LLM calls.
+[22:44:37 +41s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=2 input_tokens=2827 output_tokens=1048 cache_read_tokens=0 cache_write_tokens=0
+
+[22:44:38 +41s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] === 4 clean interactions ===
+[22:44:38 +41s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Saved 4_edges.json with 0 cleaned interactions.
+
+[22:44:38 +41s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] === 5 helix enrichment ===
+[22:44:38 +41s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Wrote 5_nodes.json (5 actors)
+[22:44:38 +41s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Wrote 5_edges.json (0 interactions)
+[22:44:38 +41s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Actor helix counts: {'Academia': 3, 'Civil Society': 1, 'Industry': 1}
+[22:44:38 +41s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Functional-space counts: {}
+
+[22:44:38 +41s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] === 6 network visualisation ===
+[22:44:38 +41s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Wrote quantum_network.html
+[22:44:38 +41s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Nodes: 5
+[22:44:38 +41s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Edges: 0
+
+[22:44:38 +41s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_quantum_microphone_developed_stanford
+[22:44:38 +41s | insidequantumtechnology_news_archive_quantum_microphone_developed_stanford] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_quantum_microphone_developed_stanford/run.log
+
+========================================================================
+RUN FINISHED 2026-12-09 22:44:38  (OK)
+Started:     2026-12-09 22:43:57
+Elapsed:     41s
+========================================================================
+
+2026-12-10T01:15:58 tools/replay_clean.py --apply: re-ran clean_actors, clean_interactions and helix on the existing LLM results (no LLM call); network.html not regenerated.

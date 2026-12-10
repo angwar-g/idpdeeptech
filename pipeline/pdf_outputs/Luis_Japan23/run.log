@@ -193,3 +193,108 @@ RUN FINISHED 2026-12-06 20:37:28  (OK)
 Started:     2026-12-06 20:35:52
 Elapsed:     1m 37s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-09 23:20:45
+pdf_pipeline.py Luis_Japan23.pdf
+========================================================================
+
+[23:20:45 +0s | Luis_Japan23] === 1 actor extraction ===
+[23:20:45 +0s | Luis_Japan23] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[23:20:45 +0s | Luis_Japan23]   warnings.warn(
+[23:20:45 +0s | Luis_Japan23] Reading PDF: Luis_Japan23.pdf
+[23:20:45 +0s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 1/35, chunk 1/1
+[23:20:51 +6s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 2/35, chunk 1/1
+[23:20:55 +10s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 3/35, chunk 1/1
+[23:21:02 +17s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 4/35, chunk 1/1
+[23:21:09 +24s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 5/35, chunk 1/1
+[23:21:17 +32s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 6/35, chunk 1/1
+[23:21:26 +41s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 7/35, chunk 1/1
+[23:21:41 +56s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 8/35, chunk 1/1
+[23:21:51 +1m 6s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 9/35, chunk 1/1
+[23:21:57 +1m 12s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 10/35, chunk 1/1
+[23:22:08 +1m 23s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 11/35, chunk 1/1
+[23:22:16 +1m 31s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 12/35, chunk 1/1
+[23:22:20 +1m 35s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 13/35, chunk 1/1
+[23:22:28 +1m 43s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 14/35, chunk 1/1
+[23:22:36 +1m 51s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 15/35, chunk 1/1
+[23:22:42 +1m 57s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 16/35, chunk 1/1
+[23:22:52 +2m 7s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 17/35, chunk 1/1
+[23:22:59 +2m 14s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 18/35, chunk 1/1
+[23:23:08 +2m 23s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 19/35, chunk 1/1
+[23:23:16 +2m 31s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 20/35, chunk 1/1
+[23:23:26 +2m 41s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 21/35, chunk 1/1
+[23:23:40 +2m 55s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 22/35, chunk 1/1
+[23:23:52 +3m 7s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 23/35, chunk 1/1
+[23:24:01 +3m 16s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 24/35, chunk 1/1
+[23:24:08 +3m 23s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 25/35, chunk 1/1
+[23:24:15 +3m 30s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 26/35, chunk 1/1
+[23:24:24 +3m 39s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 27/35, chunk 1/1
+[23:24:33 +3m 48s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 28/35, chunk 1/1
+[23:24:46 +4m 1s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 29/35, chunk 1/1
+[23:24:56 +4m 11s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 30/35, chunk 1/1
+[23:25:08 +4m 23s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 31/35, chunk 1/1
+[23:25:19 +4m 34s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 32/35, chunk 1/1
+[23:25:29 +4m 44s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 33/35, chunk 1/1
+[23:25:41 +4m 56s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 34/35, chunk 1/1
+[23:25:51 +5m 6s | Luis_Japan23] Extracting actors: Luis_Japan23.pdf, page 35/35, chunk 1/1
+[23:25:58 +5m 13s | Luis_Japan23] Saved 1_actor_results.json with 179 raw actor records
+[23:25:58 +5m 13s | Luis_Japan23] COMPLETE: all pages/URLs processed without failed LLM calls.
+[23:25:58 +5m 13s | Luis_Japan23] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=35 input_tokens=100623 output_tokens=73110 cache_read_tokens=0 cache_write_tokens=0
+
+[23:25:58 +5m 13s | Luis_Japan23] === 2 clean actors ===
+[23:25:58 +5m 13s | Luis_Japan23] Loaded 179 extracted records
+[23:25:58 +5m 13s | Luis_Japan23] Saved 2_actor_nodes.json with 38 canonical actor nodes
+
+[23:25:58 +5m 13s | Luis_Japan23] === 3 interaction extraction ===
+[23:25:58 +5m 13s | Luis_Japan23] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[23:25:58 +5m 13s | Luis_Japan23]   warnings.warn(
+[23:25:58 +5m 13s | Luis_Japan23] Processing interactions for: Luis_Japan23.pdf
+[23:25:58 +5m 13s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 3/35, chunk 1/1
+[23:26:03 +5m 18s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 8/35, chunk 1/1
+[23:26:08 +5m 23s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 11/35, chunk 1/1
+[23:26:15 +5m 30s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 12/35, chunk 1/1
+[23:26:17 +5m 32s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 14/35, chunk 1/1
+[23:26:21 +5m 36s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 16/35, chunk 1/1
+[23:26:27 +5m 42s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 17/35, chunk 1/1
+[23:26:29 +5m 44s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 18/35, chunk 1/1
+[23:26:32 +5m 47s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 19/35, chunk 1/1
+[23:26:37 +5m 52s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 20/35, chunk 1/1
+[23:26:44 +5m 59s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 21/35, chunk 1/1
+[23:26:47 +6m 2s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 22/35, chunk 1/1
+[23:26:55 +6m 10s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 25/35, chunk 1/1
+[23:26:59 +6m 14s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 26/35, chunk 1/1
+[23:27:06 +6m 21s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 27/35, chunk 1/1
+[23:27:16 +6m 31s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 28/35, chunk 1/1
+[23:27:25 +6m 40s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 29/35, chunk 1/1
+[23:27:31 +6m 46s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 31/35, chunk 1/1
+[23:27:37 +6m 52s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 33/35, chunk 1/1
+[23:27:45 +7m 0s | Luis_Japan23] Extracting interactions: Luis_Japan23.pdf, page 34/35, chunk 1/1
+[23:27:50 +7m 5s | Luis_Japan23] Saved 3_interaction_results.json with 36 extracted interactions.
+[23:27:50 +7m 5s | Luis_Japan23] COMPLETE: all pages/URLs processed without failed LLM calls.
+[23:27:50 +7m 5s | Luis_Japan23] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=20 input_tokens=37143 output_tokens=22715 cache_read_tokens=0 cache_write_tokens=0
+
+[23:27:50 +7m 5s | Luis_Japan23] === 4 clean interactions ===
+[23:27:50 +7m 5s | Luis_Japan23] Saved 4_edges.json with 18 cleaned interactions.
+
+[23:27:50 +7m 5s | Luis_Japan23] === 5 helix enrichment ===
+[23:27:50 +7m 5s | Luis_Japan23] Wrote 5_nodes.json (38 actors)
+[23:27:50 +7m 5s | Luis_Japan23] Wrote 5_edges.json (18 interactions)
+[23:27:50 +7m 5s | Luis_Japan23] Actor helix counts: {'Academia': 13, 'Government': 7, 'Industry': 10, 'Intermediary': 7, 'Unknown': 1}
+[23:27:50 +7m 5s | Luis_Japan23] Functional-space counts: {'Consensus': 4, 'Innovation': 3, 'Intra-helix / Not classified': 9, 'Knowledge': 1, 'Unknown': 1}
+
+[23:27:50 +7m 5s | Luis_Japan23] === 6 network visualisation ===
+[23:27:51 +7m 6s | Luis_Japan23] Wrote quantum_network.html
+[23:27:51 +7m 6s | Luis_Japan23] Nodes: 38
+[23:27:51 +7m 6s | Luis_Japan23] Edges: 14
+
+[23:27:51 +7m 6s | Luis_Japan23] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Luis_Japan23
+[23:27:51 +7m 6s | Luis_Japan23] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Luis_Japan23/run.log
+
+========================================================================
+RUN FINISHED 2026-12-09 23:27:51  (OK)
+Started:     2026-12-09 23:20:45
+Elapsed:     7m 6s
+========================================================================
+
+2026-12-10T01:15:58 tools/replay_clean.py --apply: re-ran clean_actors, clean_interactions and helix on the existing LLM results (no LLM call); network.html not regenerated.

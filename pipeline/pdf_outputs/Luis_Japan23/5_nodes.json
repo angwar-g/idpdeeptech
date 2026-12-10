@@ -4,11 +4,12 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "large enterprises",
-    "role_in_text": "leads with commercial services for machines around 5,000 qubits",
+    "role_in_text": "Canadian company currently leading with commercial quantum annealing machine services of around 5,000 qubits.",
     "technology_area": "quantum computing",
-    "occurrence_sentence": "Currently, Canada's D-Wave Systems leads with commercial services for machines around",
+    "occurrence_sentence": "Currently, Canada's D-Wave Systems leads with commercial services for machines around 5,000 qubits.",
     "source_document": "Luis_Japan23.pdf",
     "page": 21,
+    "confidence": "medium",
     "canonical_actor_key": "d wave systems",
     "aliases": [
       "D-Wave Systems"
@@ -20,8 +21,8 @@
       {
         "entity": "D-Wave Systems",
         "page": 21,
-        "role_in_text": "leads with commercial services for machines around 5,000 qubits",
-        "occurrence_sentence": "Currently, Canada's D-Wave Systems leads with commercial services for machines around",
+        "role_in_text": "Canadian company currently leading with commercial quantum annealing machine services of around 5,000 qubits.",
+        "occurrence_sentence": "Currently, Canada's D-Wave Systems leads with commercial services for machines around 5,000 qubits.",
         "source_document": "Luis_Japan23.pdf"
       }
     ],
@@ -35,28 +36,147 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "domestic vendor",
+    "entity": "European Quantum Industry Consortium (QuIC)",
     "status": "entity",
-    "excluded_reason": "not_specific",
-    "category": "small and medium-sized enterprises",
-    "role_in_text": "released a commercial quantum cryptography communication device",
-    "technology_area": "quantum cryptography",
-    "occurrence_sentence": "One domestic vendor has already released a commercial quantum cryptography communication device and is actively pursuing business development with an eye toward international expansion.",
+    "excluded_reason": "Null",
+    "category": "business support institutions",
+    "role_in_text": "Quantum industry consortium (Europe) that signed a memorandum of understanding to establish an international council promoting global quantum industry growth.",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "The four quantum industry consortia— (Q-STAR) (Japan), Quantum Economic Development Consortium (QED-C) (U.S.), Quantum Industry Canada (QIC) (Canada), and European Quantum Industry Consortium (QuIC) (Europe)—signed a memorandum of understanding to establish an international council aimed at promoting global quantum industry growth (February 1, 2023).",
     "source_document": "Luis_Japan23.pdf",
-    "page": 23,
-    "canonical_actor_key": "domestic vendor",
+    "page": 29,
+    "confidence": "high",
+    "canonical_actor_key": "european quantum industry consortium",
     "aliases": [
-      "domestic vendor"
+      "European Quantum Industry Consortium",
+      "European Quantum Industry Consortium (QuIC)",
+      "QuIC"
     ],
     "pages": [
-      23
+      22,
+      29
     ],
     "mentions": [
       {
-        "entity": "domestic vendor",
-        "page": 23,
-        "role_in_text": "released a commercial quantum cryptography communication device",
-        "occurrence_sentence": "One domestic vendor has already released a commercial quantum cryptography communication device and is actively pursuing business development with an eye toward international expansion.",
+        "entity": "European Quantum Industry Consortium (QuIC)",
+        "page": 22,
+        "role_in_text": "European quantum industry consortium that will jointly investigate and create a supply chain map with other quantum consortia.",
+        "occurrence_sentence": "The Quantum Technology-Based New Industry Creation Council (Q-STAR) (Japan), the Quantum Economic Development Consortium (Q E D - C ) ( U.S.), Quantum Industry Canada (QIC) (Canada), and the European Quantum Industry Consortium (QuIC) (Europe) will jointly investigate and create a supply chain map.",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "European Quantum Industry Consortium (QuIC)",
+        "page": 29,
+        "role_in_text": "Quantum industry consortium (Europe) that signed a memorandum of understanding to establish an international council promoting global quantum industry growth.",
+        "occurrence_sentence": "The four quantum industry consortia— (Q-STAR) (Japan), Quantum Economic Development Consortium (QED-C) (U.S.), Quantum Industry Canada (QIC) (Canada), and European Quantum Industry Consortium (QuIC) (Europe)—signed a memorandum of understanding to establish an international council aimed at promoting global quantum industry growth (February 1, 2023).",
+        "source_document": "Luis_Japan23.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Intermediary",
+    "sphere": "Multi",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Fujitsu",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "Japanese company that has published a development roadmap for quantum computers.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "In Japan, Fujitsu has published a development roadmap, while overseas companies such as IBM, Google, Rigetti Computing, IonQ, and Quantinuum have also released their roadmaps.",
+    "source_document": "Luis_Japan23.pdf",
+    "page": 21,
+    "confidence": "medium",
+    "canonical_actor_key": "fujitsu",
+    "aliases": [
+      "Fujitsu"
+    ],
+    "pages": [
+      21
+    ],
+    "mentions": [
+      {
+        "entity": "Fujitsu",
+        "page": 21,
+        "role_in_text": "Japanese company that has published a development roadmap for quantum computers.",
+        "occurrence_sentence": "In Japan, Fujitsu has published a development roadmap, while overseas companies such as IBM, Google, Rigetti Computing, IonQ, and Quantinuum have also released their roadmaps.",
+        "source_document": "Luis_Japan23.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Google",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "Overseas company that has released a quantum computer roadmap.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "In Japan, Fujitsu has published a development roadmap, while overseas companies such as IBM, Google, Rigetti Computing, IonQ, and Quantinuum have also released their roadmaps.",
+    "source_document": "Luis_Japan23.pdf",
+    "page": 21,
+    "confidence": "medium",
+    "canonical_actor_key": "google",
+    "aliases": [
+      "Google"
+    ],
+    "pages": [
+      21
+    ],
+    "mentions": [
+      {
+        "entity": "Google",
+        "page": 21,
+        "role_in_text": "Overseas company that has released a quantum computer roadmap.",
+        "occurrence_sentence": "In Japan, Fujitsu has published a development roadmap, while overseas companies such as IBM, Google, Rigetti Computing, IonQ, and Quantinuum have also released their roadmaps.",
+        "source_document": "Luis_Japan23.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "IBM",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "Overseas company that has released a quantum computer roadmap.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "In Japan, Fujitsu has published a development roadmap, while overseas companies such as IBM, Google, Rigetti Computing, IonQ, and Quantinuum have also released their roadmaps.",
+    "source_document": "Luis_Japan23.pdf",
+    "page": 21,
+    "confidence": "medium",
+    "canonical_actor_key": "ibm",
+    "aliases": [
+      "IBM"
+    ],
+    "pages": [
+      21
+    ],
+    "mentions": [
+      {
+        "entity": "IBM",
+        "page": 21,
+        "role_in_text": "Overseas company that has released a quantum computer roadmap.",
+        "occurrence_sentence": "In Japan, Fujitsu has published a development roadmap, while overseas companies such as IBM, Google, Rigetti Computing, IonQ, and Quantinuum have also released their roadmaps.",
         "source_document": "Luis_Japan23.pdf"
       }
     ],
@@ -74,33 +194,49 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "national government institutions",
-    "role_in_text": "outlines a vision for achieving a sustainable society, economy, and environment through the utilization of quantum technology",
-    "technology_area": "quantum computing",
+    "role_in_text": "Named publisher of the \"Quantum Future Society Vision\" (April 22, 2022), a national-level council that set quantum technology goals",
+    "technology_area": "deep tech general",
     "occurrence_sentence": "The \"Quantum Future Society Vision\"(Integrated Innovation Strategy Promotion Council, April 22, 2022) outlines a vision for achieving a sustainable society, economy, and environment through the utilization of quantum technology.",
     "source_document": "Luis_Japan23.pdf",
     "page": 3,
-    "confidence": "high",
+    "confidence": "medium",
     "canonical_actor_key": "integrated innovation strategy promotion council",
     "aliases": [
       "Integrated Innovation Strategy Promotion Council"
     ],
     "pages": [
       1,
-      3
+      3,
+      5,
+      16
     ],
     "mentions": [
       {
         "entity": "Integrated Innovation Strategy Promotion Council",
         "page": 1,
-        "role_in_text": "promoting integrated innovation strategy",
+        "role_in_text": "Named as the body issuing the Quantum Future Industry Creation Strategy, dated April 14, 2023.",
         "occurrence_sentence": "Integrated Innovation Strategy Promotion Council",
         "source_document": "Luis_Japan23.pdf"
       },
       {
         "entity": "Integrated Innovation Strategy Promotion Council",
         "page": 3,
-        "role_in_text": "outlines a vision for achieving a sustainable society, economy, and environment through the utilization of quantum technology",
+        "role_in_text": "Named publisher of the \"Quantum Future Society Vision\" (April 22, 2022), a national-level council that set quantum technology goals",
         "occurrence_sentence": "The \"Quantum Future Society Vision\"(Integrated Innovation Strategy Promotion Council, April 22, 2022) outlines a vision for achieving a sustainable society, economy, and environment through the utilization of quantum technology.",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "Integrated Innovation Strategy Promotion Council",
+        "page": 5,
+        "role_in_text": "Body that issued the Quantum Technology Innovation Strategy on January 21, 2020",
+        "occurrence_sentence": "The Quantum Future Society Vision complements the \"Quantum Technology Innovation Strategy\" (January 21, 2020, Integrated Innovation Strategy Promotion Council) (essentially a \"Quantum Technology R&D Strategy\").",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "Integrated Innovation Strategy Promotion Council",
+        "page": 16,
+        "role_in_text": "Government council that issued the Bio Strategy 2020 and the Strategy for Strengthening Resilience in Materials Innovation, with which the quantum computing initiatives are to be coordinated",
+        "occurrence_sentence": "Strategy for Strengthening Resilience in Materials Innovation\" (Integrated Innovation Strategy Promotion Council, April 27, 2021).",
         "source_document": "Luis_Japan23.pdf"
       }
     ],
@@ -114,99 +250,65 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "Japan",
+    "entity": "Intellectual Property Strategy Headquarters",
     "status": "entity",
     "excluded_reason": "Null",
-    "category": "country",
-    "role_in_text": "strategically capture the global market",
-    "technology_area": "quantum computing",
-    "occurrence_sentence": "Furthermore, it is expected that Japan will strategically capture the global market in areas where its industries have strengths, such as materials and devices, as well as in strategically important technology fields (choke point areas).",
+    "category": "national government institutions",
+    "role_in_text": "Government body that issued the Intellectual Property Promotion Plan 2022, cited in the footnote.",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "10 Intellectual Property Promotion Plan 2022 (June 3, 2022, Intellectual Property Strategy Headquarters)",
     "source_document": "Luis_Japan23.pdf",
-    "page": 6,
-    "confidence": "high",
-    "canonical_actor_key": "japan",
+    "page": 31,
+    "confidence": "medium",
+    "canonical_actor_key": "intellectual property strategy headquarters",
     "aliases": [
-      "Japan"
+      "Intellectual Property Strategy Headquarters"
     ],
     "pages": [
-      6,
-      9,
-      10,
-      12,
-      17,
-      18,
-      32,
-      35
+      31
     ],
     "mentions": [
       {
-        "entity": "Japan",
-        "page": 6,
-        "role_in_text": "strategically capture the global market",
-        "occurrence_sentence": "Furthermore, it is expected that Japan will strategically capture the global market in areas where its industries have strengths, such as materials and devices, as well as in strategically important technology fields (choke point areas).",
+        "entity": "Intellectual Property Strategy Headquarters",
+        "page": 31,
+        "role_in_text": "Government body that issued the Intellectual Property Promotion Plan 2022, cited in the footnote.",
+        "occurrence_sentence": "10 Intellectual Property Promotion Plan 2022 (June 3, 2022, Intellectual Property Strategy Headquarters)",
         "source_document": "Luis_Japan23.pdf"
-      },
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "IonQ",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "other",
+    "role_in_text": "Overseas quantum computing company that has released a quantum computer roadmap.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "In Japan, Fujitsu has published a development roadmap, while overseas companies such as IBM, Google, Rigetti Computing, IonQ, and Quantinuum have also released their roadmaps.",
+    "source_document": "Luis_Japan23.pdf",
+    "page": 21,
+    "confidence": "low",
+    "canonical_actor_key": "ionq",
+    "aliases": [
+      "IonQ"
+    ],
+    "pages": [
+      21
+    ],
+    "mentions": [
       {
-        "entity": "Japan",
-        "page": 9,
-        "role_in_text": "Policy and ecosystem actor",
-        "occurrence_sentence": "Moreover, as basic research and industrial applications grow increasingly intertwined, it is vital to further strengthen industry-academia-government collaboration at both organizational and individual levels.",
-        "source_document": "Luis_Japan23.pdf"
-      },
-      {
-        "entity": "Japan",
-        "page": 10,
-        "role_in_text": "country where startups and venture companies are emerging in both software and hardware sectors",
-        "occurrence_sentence": "In Japan too, startups and venture companies are emerging in both software and hardware sectors.",
-        "source_document": "Luis_Japan23.pdf"
-      },
-      {
-        "entity": "Japan",
-        "page": 12,
-        "role_in_text": "Japan's industrial sector",
-        "occurrence_sentence": "Particularly in Japan's industrial sector, there is a tendency for investment to be low in fields requiring such long-term investment.",
-        "source_document": "Luis_Japan23.pdf"
-      },
-      {
-        "entity": "Japan",
-        "page": 17,
-        "role_in_text": "many of these private companies are venture firms",
-        "occurrence_sentence": "In recent years",
-        "source_document": "Luis_Japan23.pdf"
-      },
-      {
-        "entity": "Japan",
-        "page": 18,
-        "role_in_text": "first domestically developed prototype machine",
-        "occurrence_sentence": "In March 2023, the National Institute for Basic Biology (hereinafter referred to as \"RIKEN",
-        "source_document": "Luis_Japan23.pdf"
-      },
-      {
-        "entity": "Japan",
-        "page": 32,
-        "role_in_text": "strategic actor",
-        "occurrence_sentence": "and components/materials that Japan should secure, develop a supply chain map, and build stable supply chains for these items from a strategic perspective.",
-        "source_document": "Luis_Japan23.pdf"
-      },
-      {
-        "entity": "Japan",
-        "page": 32,
-        "role_in_text": "strategic actor",
-        "occurrence_sentence": "In doing so, we will also examine the development of devices unique or common to quantum computers, quantum measurement/sensing, and quantum networks, as well as the utilization of off-the-shelf products, considering factors such as reducing business risks, building stable supply chains, and economic rationality.",
-        "source_document": "Luis_Japan23.pdf"
-      },
-      {
-        "entity": "Japan",
-        "page": 35,
-        "role_in_text": "policy, geopolitical, funding, strategic, or ecosystem actor",
-        "occurrence_sentence": "Considering this, quantum technology's growth can be expected to serve as a catalyst for realizing Japan's comprehensive growth.",
-        "source_document": "Luis_Japan23.pdf"
-      },
-      {
-        "entity": "Japan",
-        "page": 35,
-        "role_in_text": "policy, geopolitical, funding, strategic, or ecosystem actor",
-        "occurrence_sentence": "It is hoped that industries will leverage quantum technology to identify winning strategies for future growth and enrich economic and social systems.",
+        "entity": "IonQ",
+        "page": 21,
+        "role_in_text": "Overseas quantum computing company that has released a quantum computer roadmap.",
+        "occurrence_sentence": "In Japan, Fujitsu has published a development roadmap, while overseas companies such as IBM, Google, Rigetti Computing, IonQ, and Quantinuum have also released their roadmaps.",
         "source_document": "Luis_Japan23.pdf"
       }
     ],
@@ -220,13 +322,108 @@
     "classification_review_reason": ""
   },
   {
+    "entity": "Japan",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "country",
+    "role_in_text": "Acts as a strategic and policy actor that should secure components/materials, develop a supply chain map, and build stable supply chains for quantum technologies.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "and components/materials that Japan should secure, develop a supply chain map, and build stable supply chains for these items from a strategic perspective.",
+    "source_document": "Luis_Japan23.pdf",
+    "page": 32,
+    "confidence": "high",
+    "canonical_actor_key": "japan",
+    "aliases": [
+      "Japan"
+    ],
+    "pages": [
+      6,
+      13,
+      19,
+      20,
+      28,
+      31,
+      32,
+      35
+    ],
+    "mentions": [
+      {
+        "entity": "Japan",
+        "page": 6,
+        "role_in_text": "Acts as a strategic actor that is expected to capture global market share in areas of industrial strength and in strategically important technology fields, and to build resilient supply chains with like-minded nations.",
+        "occurrence_sentence": "Furthermore, it is expected that Japan will strategically capture the global market in areas where its industries have strengths, such as materials and devices, as well as in strategically important technology fields (choke point areas).",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "Japan",
+        "page": 13,
+        "role_in_text": "Named as the location of an investment environment; not acting as a policy, funding, or strategic actor in this sentence.",
+        "occurrence_sentence": "Furthermore, within Japan's investment environment, there are concerns that the total investment amount directed toward startups is insufficient, and that financial institutions tend to avoid investments with long payback periods.",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "Japan",
+        "page": 19,
+        "role_in_text": "Acts as a national policy actor advancing the development of a domestically produced quantum computer through integrated efforts of industry, academia, and government.",
+        "occurrence_sentence": "The superconducting approach is leading in quantum computer technology, and while overseas countries are actively advancing technological development and commercialization, Japan is also advancing the development of a domestically produced actual machine through integrated efforts by industry, academia, and government.",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "Japan",
+        "page": 20,
+        "role_in_text": "Acts as a policy actor by funding national projects, building partnerships with private companies, and enhancing support mechanisms for startups and ventures.",
+        "occurrence_sentence": "Overseas, private companies are leading commercialization efforts across various technical approaches. Japan will actively build partnerships with private companies, including startups, to promote their participation and activities, aiming for future practical application and industrialization.",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "Japan",
+        "page": 28,
+        "role_in_text": "Country acting as a strategic actor that must establish stable and strategic supply chains for key quantum materials.",
+        "occurrence_sentence": "It is crucial for Japan to establish stable and strategic supply chains for key quantum materials that must be secured.",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "Japan",
+        "page": 31,
+        "role_in_text": "Country that must pursue standardization and intellectual property protection to gain overseas markets and enhance international competitiveness through quantum technology.",
+        "occurrence_sentence": "Given the anticipated massive future market for the quantum industry, strategically pursuing standardization and intellectual property protection is crucial for Japan to gain overseas markets and leverage quantum technology as a driver of economic growth, thereby enhancing international competitiveness.",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "Japan",
+        "page": 32,
+        "role_in_text": "Acts as a strategic and policy actor that should secure components/materials, develop a supply chain map, and build stable supply chains for quantum technologies.",
+        "occurrence_sentence": "and components/materials that Japan should secure, develop a supply chain map, and build stable supply chains for these items from a strategic perspective.",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "Japan",
+        "page": 35,
+        "role_in_text": "Named country referenced as the economy whose comprehensive growth quantum technology may help realize; it is not described as acting in a policy, funding, or ecosystem role.",
+        "occurrence_sentence": "Considering this, quantum technology's growth can be expected to serve as a catalyst for realizing Japan's comprehensive growth.",
+        "source_document": "Luis_Japan23.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Unknown",
+    "sphere": "Unknown",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "unknown_category",
+    "classification_needs_review": true,
+    "classification_review_reason": "unmapped_category:country"
+  },
+  {
     "entity": "Japan Atomic Energy Agency",
     "status": "entity",
     "excluded_reason": "Null",
     "category": "national government institutions",
-    "role_in_text": "collaborate to identify quantum materials",
+    "role_in_text": "National agency hosting the planned Quantum Technology Infrastructure Center, involved in quantum materials supply chain efforts.",
+    "technology_area": "quantum materials",
+    "occurrence_sentence": "To this end, the Quantum and AI Convergence Technology Business Development Global Hub (AIST),the Quantum Technology Infrastructure Center (tentative name) (Japan Atomic Energy Agency), and the Quantum Materials Center (National Institute for Materials Science), among others.",
     "source_document": "Luis_Japan23.pdf",
     "page": 28,
+    "confidence": "high",
     "canonical_actor_key": "japan atomic energy agency",
     "aliases": [
       "Japan Atomic Energy Agency"
@@ -238,79 +435,8 @@
       {
         "entity": "Japan Atomic Energy Agency",
         "page": 28,
-        "role_in_text": "collaborate to identify quantum materials",
-        "occurrence_sentence": "",
-        "source_document": "Luis_Japan23.pdf"
-      }
-    ],
-    "needs_review": false,
-    "review_reason": "",
-    "helix": "Government",
-    "sphere": "Single",
-    "r_and_d": "Assessed",
-    "classification_rule_source": "category_rule",
-    "classification_needs_review": false,
-    "classification_review_reason": ""
-  },
-  {
-    "entity": "Japanese industry",
-    "status": "entity",
-    "excluded_reason": "Null",
-    "category": "large enterprises",
-    "role_in_text": "industry",
-    "technology_area": "deep tech general",
-    "occurrence_sentence": "to leverage quantum technology for creating growth opportunities for Japanese industry, solving societal challenges, and achieving transformation across society as a whole.",
-    "source_document": "Luis_Japan23.pdf",
-    "page": 5,
-    "canonical_actor_key": "japanese industry",
-    "aliases": [
-      "Japanese industry"
-    ],
-    "pages": [
-      5
-    ],
-    "mentions": [
-      {
-        "entity": "Japanese industry",
-        "page": 5,
-        "role_in_text": "industry",
-        "occurrence_sentence": "to leverage quantum technology for creating growth opportunities for Japanese industry, solving societal challenges, and achieving transformation across society as a whole.",
-        "source_document": "Luis_Japan23.pdf"
-      }
-    ],
-    "needs_review": false,
-    "review_reason": "",
-    "helix": "Industry",
-    "sphere": "Single",
-    "r_and_d": "Assessed",
-    "classification_rule_source": "category_rule",
-    "classification_needs_review": false,
-    "classification_review_reason": ""
-  },
-  {
-    "entity": "local governments",
-    "status": "entity",
-    "excluded_reason": "not_specific",
-    "category": "sub-national government institutions",
-    "role_in_text": "anchor tenants/early adopters",
-    "technology_area": "quantum cryptography",
-    "occurrence_sentence": "We will also support public institutions, such as local governments, in promoting adoption as anchor tenants/early adopters.",
-    "source_document": "Luis_Japan23.pdf",
-    "page": 23,
-    "confidence": "medium",
-    "canonical_actor_key": "local governments",
-    "aliases": [
-      "local governments"
-    ],
-    "pages": [
-      23
-    ],
-    "mentions": [
-      {
-        "entity": "local governments",
-        "page": 23,
-        "role_in_text": "anchor tenants/early adopters",
-        "occurrence_sentence": "We will also support public institutions, such as local governments, in promoting adoption as anchor tenants/early adopters.",
+        "role_in_text": "National agency hosting the planned Quantum Technology Infrastructure Center, involved in quantum materials supply chain efforts.",
+        "occurrence_sentence": "To this end, the Quantum and AI Convergence Technology Business Development Global Hub (AIST),the Quantum Technology Infrastructure Center (tentative name) (Japan Atomic Energy Agency), and the Quantum Materials Center (National Institute for Materials Science), among others.",
         "source_document": "Luis_Japan23.pdf"
       }
     ],
@@ -328,7 +454,7 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "national government institutions",
-    "role_in_text": "developed the wide-area testbed for quantum cryptographic communication",
+    "role_in_text": "Developed the wide-area testbed for quantum cryptographic communication (QKD network) together with NICT.",
     "technology_area": "quantum cryptography",
     "occurrence_sentence": "The wide-area testbed for quantum cryptographic communication (QKD network) developed by the Ministry of Internal Affairs and Communications and the National Institute of Information and Communications Technology (NICT) serves as a valuable platform accessible to a broad range of users for quantum cryptographic communication applications.",
     "source_document": "Luis_Japan23.pdf",
@@ -345,7 +471,7 @@
       {
         "entity": "Ministry of Internal Affairs and Communications",
         "page": 25,
-        "role_in_text": "developed the wide-area testbed for quantum cryptographic communication",
+        "role_in_text": "Developed the wide-area testbed for quantum cryptographic communication (QKD network) together with NICT.",
         "occurrence_sentence": "The wide-area testbed for quantum cryptographic communication (QKD network) developed by the Ministry of Internal Affairs and Communications and the National Institute of Information and Communications Technology (NICT) serves as a valuable platform accessible to a broad range of users for quantum cryptographic communication applications.",
         "source_document": "Luis_Japan23.pdf"
       }
@@ -364,7 +490,7 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "research institutes",
-    "role_in_text": "announced and began operating Japan's first domestically developed prototype machine",
+    "role_in_text": "Announced and began operating Japan's first domestically developed prototype superconducting quantum computer testbed in March 2023; will develop the Advanced Computation Hub.",
     "technology_area": "quantum computing",
     "occurrence_sentence": "In March 2023, the National Institute for Basic Biology (hereinafter referred to as \"RIKEN\") announced and began operating Japan's first domestically developed prototype machine (a superconducting quantum computer testbed).",
     "source_document": "Luis_Japan23.pdf",
@@ -380,42 +506,79 @@
       2,
       18,
       19,
-      20
+      20,
+      33
     ],
     "mentions": [
       {
         "entity": "RIKEN",
         "page": 2,
-        "role_in_text": "Provided by",
+        "role_in_text": "Provider of the cover photo (quantum computer chip)",
         "occurrence_sentence": "Cover Photo: Quantum Computer Chip (Provided by RIKEN)",
         "source_document": "Luis_Japan23.pdf"
       },
       {
         "entity": "National Institute for Basic Biology (RIKEN)",
         "page": 18,
-        "role_in_text": "announced and began operating Japan's first domestically developed prototype machine",
+        "role_in_text": "Announced and began operating Japan's first domestically developed prototype superconducting quantum computer testbed in March 2023; will develop the Advanced Computation Hub.",
         "occurrence_sentence": "In March 2023, the National Institute for Basic Biology (hereinafter referred to as \"RIKEN\") announced and began operating Japan's first domestically developed prototype machine (a superconducting quantum computer testbed).",
         "source_document": "Luis_Japan23.pdf"
       },
       {
         "entity": "RIKEN",
         "page": 19,
-        "role_in_text": "operating Japan's first domestically developed quantum computer",
+        "role_in_text": "Commenced operation of Japan's first domestically developed quantum computer in March 2023 and will lead research and development of core quantum control technologies.",
         "occurrence_sentence": "In March 2023, RIKEN commenced operation of Japan's first domestically developed quantum computer.",
         "source_document": "Luis_Japan23.pdf"
       },
       {
         "entity": "RIKEN",
-        "page": 19,
-        "role_in_text": "leading the research and development of core technologies",
-        "occurrence_sentence": "since controlling quantum computers requires insights from fundamental science, such as controlling quantum many-body systems and dissipative systems, RIKEN will lead the research and development of core technologies like quantum state control based on theoretical principles, while vendor companies will...",
+        "page": 20,
+        "role_in_text": "Main hub that will support research and development at the fundamental stage, cooperating with AIST to support private sector activities.",
+        "occurrence_sentence": "Furthermore, at the main hubs—RIKEN and AIST—RIKEN will support research and development at the fundamental stage, while AIST will support industry in the prototyping, testing, and evaluation processes for scaling up.",
         "source_document": "Luis_Japan23.pdf"
       },
       {
         "entity": "RIKEN",
-        "page": 20,
-        "role_in_text": "",
-        "occurrence_sentence": "",
+        "page": 33,
+        "role_in_text": "Host institution of the Quantum Computation Pioneer Base (Headquarters Base) and the planned Advanced Computation Hub",
+        "occurrence_sentence": "\"Quantum Computation Pioneer Base (Provisional Name) (Headquarters Base)\" (RIKEN) (Enhancement)",
+        "source_document": "Luis_Japan23.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "National Institute for Materials Science",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "Research institution hosting the Quantum Materials Center, involved in quantum materials supply chain efforts.",
+    "technology_area": "quantum materials",
+    "occurrence_sentence": "To this end, the Quantum and AI Convergence Technology Business Development Global Hub (AIST),the Quantum Technology Infrastructure Center (tentative name) (Japan Atomic Energy Agency), and the Quantum Materials Center (National Institute for Materials Science), among others.",
+    "source_document": "Luis_Japan23.pdf",
+    "page": 28,
+    "confidence": "high",
+    "canonical_actor_key": "national institute for materials science",
+    "aliases": [
+      "National Institute for Materials Science"
+    ],
+    "pages": [
+      28
+    ],
+    "mentions": [
+      {
+        "entity": "National Institute for Materials Science",
+        "page": 28,
+        "role_in_text": "Research institution hosting the Quantum Materials Center, involved in quantum materials supply chain efforts.",
+        "occurrence_sentence": "To this end, the Quantum and AI Convergence Technology Business Development Global Hub (AIST),the Quantum Technology Infrastructure Center (tentative name) (Japan Atomic Energy Agency), and the Quantum Materials Center (National Institute for Materials Science), among others.",
         "source_document": "Luis_Japan23.pdf"
       }
     ],
@@ -433,9 +596,9 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "research institutes",
-    "role_in_text": "Quantum Life Hub",
+    "role_in_text": "Institution associated with the Quantum Life Hub, which will take the lead in quantum measurement and sensing technology information and development",
     "technology_area": "quantum sensing",
-    "occurrence_sentence": "Quantum Technology Infrastructure Hub (tentative name), the Quantum Life Hub (National Institute for Quantum Science and Technology (QST),and the Quantum Sensor Hub (Tokyo Institute of Technology) will take the lead.",
+    "occurrence_sentence": "Therefore, key hubs such as the Quantum Technology Infrastructure Hub (tentative name), the Quantum Life Hub (National Institute for Quantum Science and Technology (QST),and the Quantum Sensor Hub (Tokyo Institute of Technology) will take the lead.",
     "source_document": "Luis_Japan23.pdf",
     "page": 26,
     "confidence": "high",
@@ -452,8 +615,8 @@
       {
         "entity": "National Institute for Quantum Science and Technology (QST)",
         "page": 26,
-        "role_in_text": "Quantum Life Hub",
-        "occurrence_sentence": "Quantum Technology Infrastructure Hub (tentative name), the Quantum Life Hub (National Institute for Quantum Science and Technology (QST),and the Quantum Sensor Hub (Tokyo Institute of Technology) will take the lead.",
+        "role_in_text": "Institution associated with the Quantum Life Hub, which will take the lead in quantum measurement and sensing technology information and development",
+        "occurrence_sentence": "Therefore, key hubs such as the Quantum Technology Infrastructure Hub (tentative name), the Quantum Life Hub (National Institute for Quantum Science and Technology (QST),and the Quantum Sensor Hub (Tokyo Institute of Technology) will take the lead.",
         "source_document": "Luis_Japan23.pdf"
       }
     ],
@@ -470,8 +633,8 @@
     "entity": "National Institute of Advanced Industrial Science and Technology (AIST)",
     "status": "entity",
     "excluded_reason": "Null",
-    "category": "national government institutions",
-    "role_in_text": "advance the creation of an environment that supports private sector activities in fundamental research on elemental technologies such as quantum chips, and in processes for prototyping, testing, and evaluation aimed at scaling up",
+    "category": "research institutes",
+    "role_in_text": "Will advance the creation of an environment supporting private sector activities in fundamental research, prototyping, testing, and evaluation for scaling up quantum technologies, and will support industry in prototyping, testing, and evaluation at the main hubs.",
     "technology_area": "quantum computing",
     "occurrence_sentence": "Therefore, the National Institute of Advanced Industrial Science and Technology (AIST) will advance the creation of an environment that supports private sector activities in fundamental research on elemental technologies such as quantum chips, and in processes for prototyping, testing, and evaluation aimed at scaling up (e.g., prototyping, testing, and evaluation of quantum chips; testing peripheral components under cryogenic conditions).",
     "source_document": "Luis_Japan23.pdf",
@@ -496,73 +659,36 @@
       {
         "entity": "National Institute of Advanced Industrial Science and Technology (AIST)",
         "page": 20,
-        "role_in_text": "advance the creation of an environment that supports private sector activities in fundamental research on elemental technologies such as quantum chips, and in processes for prototyping, testing, and evaluation aimed at scaling up",
+        "role_in_text": "Will advance the creation of an environment supporting private sector activities in fundamental research, prototyping, testing, and evaluation for scaling up quantum technologies, and will support industry in prototyping, testing, and evaluation at the main hubs.",
         "occurrence_sentence": "Therefore, the National Institute of Advanced Industrial Science and Technology (AIST) will advance the creation of an environment that supports private sector activities in fundamental research on elemental technologies such as quantum chips, and in processes for prototyping, testing, and evaluation aimed at scaling up (e.g., prototyping, testing, and evaluation of quantum chips; testing peripheral components under cryogenic conditions).",
         "source_document": "Luis_Japan23.pdf"
       },
       {
         "entity": "AIST",
         "page": 21,
-        "role_in_text": "collaborating with domestic companies to develop quantum annealing machines",
+        "role_in_text": "Collaborates with domestic companies to develop quantum annealing machines, with a prototype planned around fiscal year 2024.",
         "occurrence_sentence": "Domestic companies are collaborating with AIST to develop quantum annealing machines, with plans to unveil a prototype around fiscal year 2024 and aim for a 1,000-qubit-class machine by fiscal year 2027.",
         "source_document": "Luis_Japan23.pdf"
       },
       {
         "entity": "AIST",
         "page": 22,
-        "role_in_text": "promote the establishment of a global supply chain",
+        "role_in_text": "Promotes the establishment of a global quantum supply chain by supporting private companies through R&D on core technologies, control device prototyping, peripheral components, materials, and cryogenic evaluation.",
         "occurrence_sentence": "Therefore, AIST will promote the establishment of a global supply chain by supporting the activities of private companies, such as component and material suppliers and quantum computer vendors.",
         "source_document": "Luis_Japan23.pdf"
       },
       {
         "entity": "Quantum and AI Convergence Technology Business Development Global Hub (AIST)",
         "page": 28,
-        "role_in_text": "collaborate to identify quantum materials",
-        "occurrence_sentence": "To this end, the Quantum and AI Convergence Technology Business Development Global Hub (AIST),the Quantum Technology Infrastructure Center (tentative name) (Japan Atomic Energy Agency), and the Quantum Materials Center (National Institute for Materials Science), among others. Industry, academia, and government will collaborate to identify quantum materials Japan should strategically secure based on user needs, then establish a system for their stable supply.",
+        "role_in_text": "Named hub expected to participate in building a quantum materials supply chain, with industry, academia, and government collaborating through it to identify and secure quantum materials.",
+        "occurrence_sentence": "To this end, the Quantum and AI Convergence Technology Business Development Global Hub (AIST),the Quantum Technology Infrastructure Center (tentative name) (Japan Atomic Energy Agency), and the Quantum Materials Center (National Institute for Materials Science), among others.",
         "source_document": "Luis_Japan23.pdf"
       },
       {
-        "entity": "National Institute of Advanced Industrial Science and Technology (AIST)",
+        "entity": "AIST",
         "page": 33,
-        "role_in_text": "Establishing a global development hub for the industrialization of quantum technology.",
-        "occurrence_sentence": "This initiative will involve not only European and American vendor companies but also global enterprises and startups/ventures, including user companies from Southeast Asia and other regions.Specifically, it will rapidly establish and provide a practical quantum-AI hybrid computing environment for creating new businesses while utilizing available quantum computers, aiming to generate use cases and cultivate talent.Regarding the quantum computer supply chain, by pioneering the establishment and provision of cryogenic testing environments globally, we will collaborate with domestic and international quantum computer vendors to gather needs and expertise. This will support the systemization of quantum computers and the development and evaluation of components and materials, thereby enhancing the international competitiveness of domestic companies.Furthermore, for quantum computer chips, we will comprehensively support industrial activities. This includes not only research and development but also providing environments and services that offer development and prot",
-        "source_document": "Luis_Japan23.pdf"
-      }
-    ],
-    "needs_review": false,
-    "review_reason": "",
-    "helix": "Government",
-    "sphere": "Single",
-    "r_and_d": "Assessed",
-    "classification_rule_source": "category_rule",
-    "classification_needs_review": false,
-    "classification_review_reason": ""
-  },
-  {
-    "entity": "National Institute of Information and Communications Technology (NICT)",
-    "status": "entity",
-    "excluded_reason": "Null",
-    "category": "research institutes",
-    "role_in_text": "developed the wide-area testbed for quantum cryptographic communication",
-    "technology_area": "quantum cryptography",
-    "occurrence_sentence": "",
-    "source_document": "Luis_Japan23.pdf",
-    "page": 25,
-    "canonical_actor_key": "national institute of information and communications technology",
-    "aliases": [
-      "NICT",
-      "National Institute of Information and Communications Technology",
-      "National Institute of Information and Communications Technology (NICT)"
-    ],
-    "pages": [
-      25
-    ],
-    "mentions": [
-      {
-        "entity": "National Institute of Information and Communications Technology (NICT)",
-        "page": 25,
-        "role_in_text": "developed the wide-area testbed for quantum cryptographic communication",
-        "occurrence_sentence": "",
+        "role_in_text": "Host institution where a global development hub for the industrialization of quantum technology will be established",
+        "occurrence_sentence": "Aiming for Japan to become an international hub for the industrial application of quantum technology, particularly in Asia, we will establish a global development hub at AIST for the industrialization of quantum technology.",
         "source_document": "Luis_Japan23.pdf"
       }
     ],
@@ -576,58 +702,76 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "Q-STAR",
+    "entity": "National Institute of Information and Communications Technology (NICT)",
     "status": "entity",
     "excluded_reason": "Null",
-    "category": "business support institutions",
-    "role_in_text": "industry-led organization",
-    "technology_area": "deep tech general",
-    "occurrence_sentence": "To strengthen collaboration and work as one, it is expected that Q-STAR, an industry-led organization, and QIH, an organization centered on public research institutions and universities, will share information, interact, and collaborate more extensively than before.",
+    "category": "research institutes",
+    "role_in_text": "Co-developed the wide-area testbed for quantum cryptographic communication (QKD network), which serves as a platform for users.",
+    "technology_area": "quantum cryptography",
+    "occurrence_sentence": "The wide-area testbed for quantum cryptographic communication (QKD network) developed by the Ministry of Internal Affairs and Communications and the National Institute of Information and Communications Technology (NICT) serves as a valuable platform accessible to a broad range of users for quantum cryptographic communication applications.",
     "source_document": "Luis_Japan23.pdf",
-    "page": 31,
+    "page": 25,
     "confidence": "high",
-    "canonical_actor_key": "q star",
+    "canonical_actor_key": "national institute of information and communications technology",
     "aliases": [
-      "General Incorporated Association for New Industry Creation through Quantum Technology",
-      "General Incorporated Association for New Industry Creation through Quantum Technology (Q-STAR)",
-      "Q-STAR",
-      "Quantum Technology-Based New Industry Creation Council",
-      "Quantum Technology-Based New Industry Creation Council (Q-STAR)"
+      "NICT",
+      "National Institute of Information and Communications Technology",
+      "National Institute of Information and Communications Technology (NICT)"
     ],
     "pages": [
-      8,
-      22,
-      31
+      25
     ],
     "mentions": [
       {
-        "entity": "General Incorporated Association for New Industry Creation through Quantum Technology (Q-STAR)",
-        "page": 8,
-        "role_in_text": "collaborate systematically",
-        "occurrence_sentence": "Therefore, it is expected that organizations such as the General Incorporated Association for New Industry Creation through Quantum Technology (Q-STAR) and the Quantum Innovation Hub (QIH) will collaborate systematically.",
-        "source_document": "Luis_Japan23.pdf"
-      },
-      {
-        "entity": "Quantum Technology-Based New Industry Creation Council (Q-STAR)",
-        "page": 22,
-        "role_in_text": "jointly investigate and create a supply chain map",
-        "occurrence_sentence": "The Quantum Technology-Based New Industry Creation Council (Q-STAR) (Japan), the Quantum Economic Development Consortium (Q E D - C ) ( U.S.), Quantum",
-        "source_document": "Luis_Japan23.pdf"
-      },
-      {
-        "entity": "Q-STAR",
-        "page": 31,
-        "role_in_text": "industry-led organization",
-        "occurrence_sentence": "To strengthen collaboration and work as one, it is expected that Q-STAR, an industry-led organization, and QIH, an organization centered on public research institutions and universities, will share information, interact, and collaborate more extensively than before.",
+        "entity": "National Institute of Information and Communications Technology (NICT)",
+        "page": 25,
+        "role_in_text": "Co-developed the wide-area testbed for quantum cryptographic communication (QKD network), which serves as a platform for users.",
+        "occurrence_sentence": "The wide-area testbed for quantum cryptographic communication (QKD network) developed by the Ministry of Internal Affairs and Communications and the National Institute of Information and Communications Technology (NICT) serves as a valuable platform accessible to a broad range of users for quantum cryptographic communication applications.",
         "source_document": "Luis_Japan23.pdf"
       }
     ],
     "needs_review": false,
     "review_reason": "",
-    "helix": "Intermediary",
-    "sphere": "Multi",
-    "r_and_d": "Assessed",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
     "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Quantinuum",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "other",
+    "role_in_text": "Overseas quantum computing company that has released a quantum computer roadmap.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "In Japan, Fujitsu has published a development roadmap, while overseas companies such as IBM, Google, Rigetti Computing, IonQ, and Quantinuum have also released their roadmaps.",
+    "source_document": "Luis_Japan23.pdf",
+    "page": 21,
+    "confidence": "low",
+    "canonical_actor_key": "quantinuum",
+    "aliases": [
+      "Quantinuum"
+    ],
+    "pages": [
+      21
+    ],
+    "mentions": [
+      {
+        "entity": "Quantinuum",
+        "page": 21,
+        "role_in_text": "Overseas quantum computing company that has released a quantum computer roadmap.",
+        "occurrence_sentence": "In Japan, Fujitsu has published a development roadmap, while overseas companies such as IBM, Google, Rigetti Computing, IonQ, and Quantinuum have also released their roadmaps.",
+        "source_document": "Luis_Japan23.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "name_heuristic_industry",
     "classification_needs_review": false,
     "classification_review_reason": ""
   },
@@ -636,9 +780,9 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "business support institutions",
-    "role_in_text": "signed a memorandum of understanding to establish an international council aimed at promoting global quantum industry growth",
-    "technology_area": "quantum computing",
-    "occurrence_sentence": "The four quantum industry consortia—   (Q-STAR) (Japan), Quantum Economic Development Consortium (QED-C) (U.S.), Quantum Industry Canada (QIC) (Canada), and European Quantum Industry Consortium (QuIC) (Europe)—signed a memorandum of understanding to establish an international council aimed at promoting global quantum industry growth (February 1, 2023).",
+    "role_in_text": "Quantum industry consortium (U.S.) that signed a memorandum of understanding to establish an international council promoting global quantum industry growth.",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "The four quantum industry consortia— (Q-STAR) (Japan), Quantum Economic Development Consortium (QED-C) (U.S.), Quantum Industry Canada (QIC) (Canada), and European Quantum Industry Consortium (QuIC) (Europe)—signed a memorandum of understanding to establish an international council aimed at promoting global quantum industry growth (February 1, 2023).",
     "source_document": "Luis_Japan23.pdf",
     "page": 29,
     "confidence": "high",
@@ -649,14 +793,22 @@
       "Quantum Economic Development Consortium (QED-C)"
     ],
     "pages": [
+      22,
       29
     ],
     "mentions": [
       {
         "entity": "Quantum Economic Development Consortium (QED-C)",
+        "page": 22,
+        "role_in_text": "U.S.-based consortium that will jointly investigate and create a supply chain map with other quantum consortia.",
+        "occurrence_sentence": "The Quantum Technology-Based New Industry Creation Council (Q-STAR) (Japan), the Quantum Economic Development Consortium (Q E D - C ) ( U.S.), Quantum Industry Canada (QIC) (Canada), and the European Quantum Industry Consortium (QuIC) (Europe) will jointly investigate and create a supply chain map.",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "Quantum Economic Development Consortium (QED-C)",
         "page": 29,
-        "role_in_text": "signed a memorandum of understanding to establish an international council aimed at promoting global quantum industry growth",
-        "occurrence_sentence": "The four quantum industry consortia—   (Q-STAR) (Japan), Quantum Economic Development Consortium (QED-C) (U.S.), Quantum Industry Canada (QIC) (Canada), and European Quantum Industry Consortium (QuIC) (Europe)—signed a memorandum of understanding to establish an international council aimed at promoting global quantum industry growth (February 1, 2023).",
+        "role_in_text": "Quantum industry consortium (U.S.) that signed a memorandum of understanding to establish an international council promoting global quantum industry growth.",
+        "occurrence_sentence": "The four quantum industry consortia— (Q-STAR) (Japan), Quantum Economic Development Consortium (QED-C) (U.S.), Quantum Industry Canada (QIC) (Canada), and European Quantum Industry Consortium (QuIC) (Europe)—signed a memorandum of understanding to establish an international council aimed at promoting global quantum industry growth (February 1, 2023).",
         "source_document": "Luis_Japan23.pdf"
       }
     ],
@@ -674,12 +826,12 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "business support institutions",
-    "role_in_text": "Hub for promoting fundamental R&D and industrial support for quantum technology",
-    "technology_area": "deep tech general",
+    "role_in_text": "Proposed additional candidate hub that would pioneer new approaches to chemistry and materials technologies through integration with quantum technologies under industry-academia-government collaboration",
+    "technology_area": "quantum materials",
     "occurrence_sentence": "\"Quantum Frontier Industry Creation Hub (Provisional Name)\" (Tokai National University Organization) (Additional Candidate)",
     "source_document": "Luis_Japan23.pdf",
     "page": 34,
-    "confidence": "high",
+    "confidence": "medium",
     "canonical_actor_key": "quantum frontier industry creation hub",
     "aliases": [
       "Provisional Name",
@@ -693,7 +845,7 @@
       {
         "entity": "Quantum Frontier Industry Creation Hub (Provisional Name)",
         "page": 34,
-        "role_in_text": "Hub for promoting fundamental R&D and industrial support for quantum technology",
+        "role_in_text": "Proposed additional candidate hub that would pioneer new approaches to chemistry and materials technologies through integration with quantum technologies under industry-academia-government collaboration",
         "occurrence_sentence": "\"Quantum Frontier Industry Creation Hub (Provisional Name)\" (Tokai National University Organization) (Additional Candidate)",
         "source_document": "Luis_Japan23.pdf"
       }
@@ -712,9 +864,12 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "business support institutions",
-    "role_in_text": "signed a memor",
+    "role_in_text": "Quantum industry consortium (Canada) that signed a memorandum of understanding to establish an international council promoting global quantum industry growth.",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "The four quantum industry consortia— (Q-STAR) (Japan), Quantum Economic Development Consortium (QED-C) (U.S.), Quantum Industry Canada (QIC) (Canada), and European Quantum Industry Consortium (QuIC) (Europe)—signed a memorandum of understanding to establish an international council aimed at promoting global quantum industry growth (February 1, 2023).",
     "source_document": "Luis_Japan23.pdf",
     "page": 29,
+    "confidence": "high",
     "canonical_actor_key": "quantum industry canada",
     "aliases": [
       "QIC",
@@ -722,14 +877,22 @@
       "Quantum Industry Canada (QIC)"
     ],
     "pages": [
+      22,
       29
     ],
     "mentions": [
       {
         "entity": "Quantum Industry Canada (QIC)",
+        "page": 22,
+        "role_in_text": "Canadian quantum industry body that will jointly investigate and create a supply chain map with other quantum consortia.",
+        "occurrence_sentence": "The Quantum Technology-Based New Industry Creation Council (Q-STAR) (Japan), the Quantum Economic Development Consortium (Q E D - C ) ( U.S.), Quantum Industry Canada (QIC) (Canada), and the European Quantum Industry Consortium (QuIC) (Europe) will jointly investigate and create a supply chain map.",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "Quantum Industry Canada (QIC)",
         "page": 29,
-        "role_in_text": "signed a memor",
-        "occurrence_sentence": "",
+        "role_in_text": "Quantum industry consortium (Canada) that signed a memorandum of understanding to establish an international council promoting global quantum industry growth.",
+        "occurrence_sentence": "The four quantum industry consortia— (Q-STAR) (Japan), Quantum Economic Development Consortium (QED-C) (U.S.), Quantum Industry Canada (QIC) (Canada), and European Quantum Industry Consortium (QuIC) (Europe)—signed a memorandum of understanding to establish an international council aimed at promoting global quantum industry growth (February 1, 2023).",
         "source_document": "Luis_Japan23.pdf"
       }
     ],
@@ -747,11 +910,12 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "business support institutions",
-    "role_in_text": "collaborate systematically",
-    "technology_area": "quantum computing",
-    "occurrence_sentence": "Therefore, it is expected that organizations such as the General Incorporated Association for New Industry Creation through Quantum Technology (Q-STAR)",
+    "role_in_text": "Hub expected to collaborate systematically with Q-STAR to establish industry-academia-government collaboration frameworks",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "Therefore, it is expected that organizations such as the General Incorporated Association for New Industry Creation through Quantum Technology (Q-STAR) and the Quantum Innovation Hub (QIH) will collaborate systematically.",
     "source_document": "Luis_Japan23.pdf",
     "page": 8,
+    "confidence": "high",
     "canonical_actor_key": "quantum innovation hub",
     "aliases": [
       "QIH",
@@ -766,15 +930,15 @@
       {
         "entity": "Quantum Innovation Hub (QIH)",
         "page": 8,
-        "role_in_text": "collaborate systematically",
-        "occurrence_sentence": "Therefore, it is expected that organizations such as the General Incorporated Association for New Industry Creation through Quantum Technology (Q-STAR)",
+        "role_in_text": "Hub expected to collaborate systematically with Q-STAR to establish industry-academia-government collaboration frameworks",
+        "occurrence_sentence": "Therefore, it is expected that organizations such as the General Incorporated Association for New Industry Creation through Quantum Technology (Q-STAR) and the Quantum Innovation Hub (QIH) will collaborate systematically.",
         "source_document": "Luis_Japan23.pdf"
       },
       {
         "entity": "QIH",
         "page": 31,
-        "role_in_text": "organization centered on public research institutions and universities",
-        "occurrence_sentence": "To strengthen collaboration and work as one, it is expected that Q-STAR, an industry-led organization, and QIH, an organization centered",
+        "role_in_text": "Organization centered on public research institutions and universities that will share information and collaborate with Q-STAR; described as a quantum technology innovation hub.",
+        "occurrence_sentence": "To strengthen collaboration and work as one, it is expected that Q-STAR, an industry-led organization, and QIH, an organization centered on public research institutions and universities, will share information, interact, and collaborate more extensively than before.",
         "source_document": "Luis_Japan23.pdf"
       }
     ],
@@ -792,9 +956,12 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "business support institutions",
-    "role_in_text": "taking the lead in establishing",
+    "role_in_text": "Major hub that will take the lead in establishing and providing an open environment for companies to use and develop quantum measurement and sensing technologies, and will provide technical and application support.",
+    "technology_area": "quantum sensing",
+    "occurrence_sentence": "Therefore, major hubs such as the Quantum Technology Infrastructure Hub (tentative name) and the Quantum Life Hub (Quantum Research Organization) will take the lead in establishing and providing an open environment where numerous companies, including users and vendors, can easily utilize and develop quantum measurement and sensing technologies (particularly solid-state quantum sensors, hyperpolarization technology, optical lattice clock networks, etc., applicable to a wide range of industrial uses).",
     "source_document": "Luis_Japan23.pdf",
     "page": 27,
+    "confidence": "medium",
     "canonical_actor_key": "quantum life hub",
     "aliases": [
       "Quantum Life Hub",
@@ -802,49 +969,21 @@
       "Quantum Research Organization"
     ],
     "pages": [
+      26,
       27
     ],
     "mentions": [
+      {
+        "entity": "Quantum Life Hub",
+        "page": 26,
+        "role_in_text": "Named key hub that will take the lead in providing information and supporting technology development and commercialization in quantum measurement and sensing, associated with National Institute for Quantum Science and Technology (QST)",
+        "occurrence_sentence": "Therefore, key hubs such as the Quantum Technology Infrastructure Hub (tentative name), the Quantum Life Hub (National Institute for Quantum Science and Technology (QST),and the Quantum Sensor Hub (Tokyo Institute of Technology) will take the lead.",
+        "source_document": "Luis_Japan23.pdf"
+      },
       {
         "entity": "Quantum Life Hub (Quantum Research Organization)",
         "page": 27,
-        "role_in_text": "taking the lead in establishing",
-        "occurrence_sentence": "",
-        "source_document": "Luis_Japan23.pdf"
-      }
-    ],
-    "needs_review": false,
-    "review_reason": "",
-    "helix": "Intermediary",
-    "sphere": "Multi",
-    "r_and_d": "Assessed",
-    "classification_rule_source": "category_rule",
-    "classification_needs_review": false,
-    "classification_review_reason": ""
-  },
-  {
-    "entity": "Quantum Technology Infrastructure Hub",
-    "status": "entity",
-    "excluded_reason": "Null",
-    "category": "business support institutions",
-    "role_in_text": "taking the lead in establishing and providing an open environment",
-    "technology_area": "quantum sensing",
-    "occurrence_sentence": "Therefore, major hubs such as the Quantum Technology Infrastructure Hub (tentative name) and the Quantum Life Hub (Quantum Research Organization) will take the lead in establishing and providing an open environment where numerous companies, including users and vendors, can easily utilize and develop quantum measurement and sensing technologies (particularly solid-state quantum sensors, hyperpolarization technology, optical lattice clock networks, etc., applicable to a wide range of industrial uses).",
-    "source_document": "Luis_Japan23.pdf",
-    "page": 27,
-    "confidence": "high",
-    "canonical_actor_key": "quantum technology infrastructure hub",
-    "aliases": [
-      "Quantum Technology Infrastructure Hub"
-    ],
-    "pages": [
-      27
-    ],
-    "mentions": [
-      {
-        "entity": "Quantum Technology Infrastructure Hub",
-        "page": 27,
-        "role_in_text": "taking the lead in establishing and providing an open environment",
+        "role_in_text": "Major hub that will take the lead in establishing and providing an open environment for companies to use and develop quantum measurement and sensing technologies, and will provide technical and application support.",
         "occurrence_sentence": "Therefore, major hubs such as the Quantum Technology Infrastructure Hub (tentative name) and the Quantum Life Hub (Quantum Research Organization) will take the lead in establishing and providing an open environment where numerous companies, including users and vendors, can easily utilize and develop quantum measurement and sensing technologies (particularly solid-state quantum sensors, hyperpolarization technology, optical lattice clock networks, etc., applicable to a wide range of industrial uses).",
         "source_document": "Luis_Japan23.pdf"
       }
@@ -859,28 +998,29 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "research institutions",
+    "entity": "Quantum Materials Center",
     "status": "entity",
     "excluded_reason": "Null",
     "category": "research institutes",
-    "role_in_text": "provide educational programs",
-    "technology_area": "deep tech general",
-    "occurrence_sentence": "Industry and academia, including universities, research institutions, and industry, will work together to develop and provide educational programs for various fields, including industrial personnel and students.",
+    "role_in_text": "Named center, affiliated with the National Institute for Materials Science, participating in the effort to build a quantum materials supply chain.",
+    "technology_area": "quantum materials",
+    "occurrence_sentence": "To this end, the Quantum and AI Convergence Technology Business Development Global Hub (AIST),the Quantum Technology Infrastructure Center (tentative name) (Japan Atomic Energy Agency), and the Quantum Materials Center (National Institute for Materials Science), among others.",
     "source_document": "Luis_Japan23.pdf",
-    "page": 14,
-    "canonical_actor_key": "research institutions",
+    "page": 28,
+    "confidence": "high",
+    "canonical_actor_key": "quantum materials center",
     "aliases": [
-      "research institutions"
+      "Quantum Materials Center"
     ],
     "pages": [
-      14
+      28
     ],
     "mentions": [
       {
-        "entity": "research institutions",
-        "page": 14,
-        "role_in_text": "provide educational programs",
-        "occurrence_sentence": "Industry and academia, including universities, research institutions, and industry, will work together to develop and provide educational programs for various fields, including industrial personnel and students.",
+        "entity": "Quantum Materials Center",
+        "page": 28,
+        "role_in_text": "Named center, affiliated with the National Institute for Materials Science, participating in the effort to build a quantum materials supply chain.",
+        "occurrence_sentence": "To this end, the Quantum and AI Convergence Technology Business Development Global Hub (AIST),the Quantum Technology Infrastructure Center (tentative name) (Japan Atomic Energy Agency), and the Quantum Materials Center (National Institute for Materials Science), among others.",
         "source_document": "Luis_Japan23.pdf"
       }
     ],
@@ -894,34 +1034,143 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "SMEs",
+    "entity": "Quantum Research Institute",
     "status": "entity",
-    "excluded_reason": "generic_group",
-    "category": "small and medium-sized enterprises",
-    "role_in_text": "broad participation and co-creation are expected from a wide range of industries, including SMEs",
-    "technology_area": "quantum computing",
-    "occurrence_sentence": "When manufacturing hardware systems like quantum computers, broad participation and co-creation are expected from a wide range of industries",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "Host institution of the Quantum Technology Infrastructure Center (Provisional Name), providing quantum materials and measurement/sensing environments to industry",
+    "technology_area": "quantum materials",
+    "occurrence_sentence": "\"Quantum Technology Infrastructure Center (Provisional Name)\" (Quantum Research Institute) (Enhancement)",
     "source_document": "Luis_Japan23.pdf",
-    "page": 6,
-    "canonical_actor_key": "smes",
+    "page": 33,
+    "confidence": "high",
+    "canonical_actor_key": "quantum research institute",
     "aliases": [
-      "SMEs"
+      "Quantum Research Institute"
     ],
     "pages": [
-      6
+      33
     ],
     "mentions": [
       {
-        "entity": "SMEs",
-        "page": 6,
-        "role_in_text": "broad participation and co-creation are expected from a wide range of industries, including SMEs",
-        "occurrence_sentence": "When manufacturing hardware systems like quantum computers, broad participation and co-creation are expected from a wide range of industries",
+        "entity": "Quantum Research Institute",
+        "page": 33,
+        "role_in_text": "Host institution of the Quantum Technology Infrastructure Center (Provisional Name), providing quantum materials and measurement/sensing environments to industry",
+        "occurrence_sentence": "\"Quantum Technology Infrastructure Center (Provisional Name)\" (Quantum Research Institute) (Enhancement)",
         "source_document": "Luis_Japan23.pdf"
       }
     ],
     "needs_review": false,
     "review_reason": "",
-    "helix": "Industry",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Quantum Sensor Hub",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "business support institutions",
+    "role_in_text": "Named key hub, hosted at Tokyo Institute of Technology, that will take the lead in providing information and supporting technology development and commercialization in quantum measurement and sensing",
+    "technology_area": "quantum sensing",
+    "occurrence_sentence": "Therefore, key hubs such as the Quantum Technology Infrastructure Hub (tentative name), the Quantum Life Hub (National Institute for Quantum Science and Technology (QST),and the Quantum Sensor Hub (Tokyo Institute of Technology) will take the lead.",
+    "source_document": "Luis_Japan23.pdf",
+    "page": 26,
+    "confidence": "medium",
+    "canonical_actor_key": "quantum sensor hub",
+    "aliases": [
+      "Quantum Sensor Hub"
+    ],
+    "pages": [
+      26
+    ],
+    "mentions": [
+      {
+        "entity": "Quantum Sensor Hub",
+        "page": 26,
+        "role_in_text": "Named key hub, hosted at Tokyo Institute of Technology, that will take the lead in providing information and supporting technology development and commercialization in quantum measurement and sensing",
+        "occurrence_sentence": "Therefore, key hubs such as the Quantum Technology Infrastructure Hub (tentative name), the Quantum Life Hub (National Institute for Quantum Science and Technology (QST),and the Quantum Sensor Hub (Tokyo Institute of Technology) will take the lead.",
+        "source_document": "Luis_Japan23.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Intermediary",
+    "sphere": "Multi",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Quantum Technology-Based New Industry Creation Council (Q-STAR)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "Japanese council that will jointly investigate and create a supply chain map with other quantum consortia.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "The Quantum Technology-Based New Industry Creation Council (Q-STAR) (Japan), the Quantum Economic Development Consortium (Q E D - C ) ( U.S.), Quantum Industry Canada (QIC) (Canada), and the European Quantum Industry Consortium (QuIC) (Europe) will jointly investigate and create a supply chain map.",
+    "source_document": "Luis_Japan23.pdf",
+    "page": 22,
+    "confidence": "medium",
+    "canonical_actor_key": "quantum technology based new industry creation council",
+    "aliases": [
+      "General Incorporated Association for New Industry Creation through Quantum Technology",
+      "General Incorporated Association for New Industry Creation through Quantum Technology (Q-STAR)",
+      "Q-STAR",
+      "Quantum Technology-Based New Industry Creation Council",
+      "Quantum Technology-Based New Industry Creation Council (Q-STAR)"
+    ],
+    "pages": [
+      8,
+      16,
+      22,
+      29,
+      31
+    ],
+    "mentions": [
+      {
+        "entity": "General Incorporated Association for New Industry Creation through Quantum Technology (Q-STAR)",
+        "page": 8,
+        "role_in_text": "Organization expected to collaborate systematically with the Quantum Innovation Hub to enable industry-academia-government collaboration",
+        "occurrence_sentence": "Therefore, it is expected that organizations such as the General Incorporated Association for New Industry Creation through Quantum Technology (Q-STAR) and the Quantum Innovation Hub (QIH) will collaborate systematically.",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "Q-STAR",
+        "page": 16,
+        "role_in_text": "Consortium in which multiple user companies participate in each use case field and exchange information and opinions, supported by the initiative",
+        "occurrence_sentence": "Furthermore, we will support initiatives where multiple user companies exchange information and opinions within consortiums such as Q-STAR, where multiple companies participate in each use case field, and develop use cases in collaborative areas as necessary 4.",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "Quantum Technology-Based New Industry Creation Council (Q-STAR)",
+        "page": 22,
+        "role_in_text": "Japanese council that will jointly investigate and create a supply chain map with other quantum consortia.",
+        "occurrence_sentence": "The Quantum Technology-Based New Industry Creation Council (Q-STAR) (Japan), the Quantum Economic Development Consortium (Q E D - C ) ( U.S.), Quantum Industry Canada (QIC) (Canada), and the European Quantum Industry Consortium (QuIC) (Europe) will jointly investigate and create a supply chain map.",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "Q-STAR",
+        "page": 29,
+        "role_in_text": "Quantum industry consortium (Japan) that signed a memorandum of understanding with other consortia to establish an international council promoting global quantum industry growth.",
+        "occurrence_sentence": "The four quantum industry consortia— (Q-STAR) (Japan), Quantum Economic Development Consortium (QED-C) (U.S.), Quantum Industry Canada (QIC) (Canada), and European Quantum Industry Consortium (QuIC) (Europe)—signed a memorandum of understanding to establish an international council aimed at promoting global quantum industry growth (February 1, 2023).",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "Q-STAR",
+        "page": 31,
+        "role_in_text": "Industry-led organization that is expected to share information and collaborate more extensively with QIH within the industry-academia-government framework.",
+        "occurrence_sentence": "To strengthen collaboration and work as one, it is expected that Q-STAR, an industry-led organization, and QIH, an organization centered on public research institutions and universities, will share information, interact, and collaborate more extensively than before.",
+        "source_document": "Luis_Japan23.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
     "sphere": "Single",
     "r_and_d": "Assessed",
     "classification_rule_source": "category_rule",
@@ -929,29 +1178,121 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "startups",
+    "entity": "Quantum Technology Infrastructure Center (tentative name)",
     "status": "entity",
-    "excluded_reason": "not_specific",
-    "category": "small and medium-sized enterprises",
-    "role_in_text": "startups pioneering new markets",
-    "technology_area": "deep tech general",
-    "occurrence_sentence": "In emerging markets like the quantum technology sector, startups and venture companies pioneering unprecedented businesses and services can become key players.",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "Named planned center, affiliated with the Japan Atomic Energy Agency, participating in the effort to build a quantum materials supply chain.",
+    "technology_area": "quantum materials",
+    "occurrence_sentence": "To this end, the Quantum and AI Convergence Technology Business Development Global Hub (AIST),the Quantum Technology Infrastructure Center (tentative name) (Japan Atomic Energy Agency), and the Quantum Materials Center (National Institute for Materials Science), among others.",
     "source_document": "Luis_Japan23.pdf",
-    "page": 10,
+    "page": 28,
     "confidence": "medium",
-    "canonical_actor_key": "startups",
+    "canonical_actor_key": "quantum technology infrastructure center",
     "aliases": [
-      "startups"
+      "Quantum Technology Infrastructure Center",
+      "Quantum Technology Infrastructure Center (tentative name)",
+      "Quantum Technology Infrastructure Hub",
+      "Quantum Technology Infrastructure Hub (tentative name)",
+      "tentative name"
     ],
     "pages": [
-      10
+      26,
+      27,
+      28
     ],
     "mentions": [
       {
-        "entity": "startups",
-        "page": 10,
-        "role_in_text": "startups pioneering new markets",
-        "occurrence_sentence": "In emerging markets like the quantum technology sector, startups and venture companies pioneering unprecedented businesses and services can become key players.",
+        "entity": "Quantum Technology Infrastructure Hub",
+        "page": 26,
+        "role_in_text": "Named key hub (tentative name) that will take the lead in providing information on quantum measurement and sensing technologies and supporting their technology development and commercialization",
+        "occurrence_sentence": "Therefore, key hubs such as the Quantum Technology Infrastructure Hub (tentative name), the Quantum Life Hub (National Institute for Quantum Science and Technology (QST),and the Quantum Sensor Hub (Tokyo Institute of Technology) will take the lead.",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "Quantum Technology Infrastructure Hub (tentative name)",
+        "page": 27,
+        "role_in_text": "Major hub that will take the lead in establishing and providing an open environment for companies to use and develop quantum measurement and sensing technologies, and will provide technical and application support.",
+        "occurrence_sentence": "Therefore, major hubs such as the Quantum Technology Infrastructure Hub (tentative name) and the Quantum Life Hub (Quantum Research Organization) will take the lead in establishing and providing an open environment where numerous companies, including users and vendors, can easily utilize and develop quantum measurement and sensing technologies (particularly solid-state quantum sensors, hyperpolarization technology, optical lattice clock networks, etc., applicable to a wide range of industrial uses).",
+        "source_document": "Luis_Japan23.pdf"
+      },
+      {
+        "entity": "Quantum Technology Infrastructure Center (tentative name)",
+        "page": 28,
+        "role_in_text": "Named planned center, affiliated with the Japan Atomic Energy Agency, participating in the effort to build a quantum materials supply chain.",
+        "occurrence_sentence": "To this end, the Quantum and AI Convergence Technology Business Development Global Hub (AIST),the Quantum Technology Infrastructure Center (tentative name) (Japan Atomic Energy Agency), and the Quantum Materials Center (National Institute for Materials Science), among others.",
+        "source_document": "Luis_Japan23.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Quantum Technology Innovation Council",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "Body that will formally designate new Quantum Technology Innovation Hubs after confirming they meet requirements",
+    "technology_area": "other",
+    "occurrence_sentence": "Going forward, the Quantum Technology Innovation Council will formally designate new hubs after confirming they meet the necessary requirements for Quantum Technology Innovation Hubs.",
+    "source_document": "Luis_Japan23.pdf",
+    "page": 34,
+    "confidence": "medium",
+    "canonical_actor_key": "quantum technology innovation council",
+    "aliases": [
+      "Quantum Technology Innovation Council"
+    ],
+    "pages": [
+      34
+    ],
+    "mentions": [
+      {
+        "entity": "Quantum Technology Innovation Council",
+        "page": 34,
+        "role_in_text": "Body that will formally designate new Quantum Technology Innovation Hubs after confirming they meet requirements",
+        "occurrence_sentence": "Going forward, the Quantum Technology Innovation Council will formally designate new hubs after confirming they meet the necessary requirements for Quantum Technology Innovation Hubs.",
+        "source_document": "Luis_Japan23.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Rigetti Computing",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "other",
+    "role_in_text": "Overseas quantum computing company that has released a quantum computer roadmap.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "In Japan, Fujitsu has published a development roadmap, while overseas companies such as IBM, Google, Rigetti Computing, IonQ, and Quantinuum have also released their roadmaps.",
+    "source_document": "Luis_Japan23.pdf",
+    "page": 21,
+    "confidence": "low",
+    "canonical_actor_key": "rigetti computing",
+    "aliases": [
+      "Rigetti Computing"
+    ],
+    "pages": [
+      21
+    ],
+    "mentions": [
+      {
+        "entity": "Rigetti Computing",
+        "page": 21,
+        "role_in_text": "Overseas quantum computing company that has released a quantum computer roadmap.",
+        "occurrence_sentence": "In Japan, Fujitsu has published a development roadmap, while overseas companies such as IBM, Google, Rigetti Computing, IonQ, and Quantinuum have also released their roadmaps.",
         "source_document": "Luis_Japan23.pdf"
       }
     ],
@@ -960,7 +1301,7 @@
     "helix": "Industry",
     "sphere": "Single",
     "r_and_d": "Assessed",
-    "classification_rule_source": "category_rule",
+    "classification_rule_source": "name_heuristic_industry",
     "classification_needs_review": false,
     "classification_review_reason": ""
   },
@@ -969,11 +1310,12 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "universities",
-    "role_in_text": "Organization associated with the Quantum Frontier Industry Creation Hub",
-    "technology_area": "deep tech general",
+    "role_in_text": "Organization associated with the proposed Quantum Frontier Industry Creation Hub (Provisional Name)",
+    "technology_area": "quantum materials",
     "occurrence_sentence": "\"Quantum Frontier Industry Creation Hub (Provisional Name)\" (Tokai National University Organization) (Additional Candidate)",
     "source_document": "Luis_Japan23.pdf",
     "page": 34,
+    "confidence": "medium",
     "canonical_actor_key": "tokai national university organization",
     "aliases": [
       "Tokai National University Organization"
@@ -985,7 +1327,7 @@
       {
         "entity": "Tokai National University Organization",
         "page": 34,
-        "role_in_text": "Organization associated with the Quantum Frontier Industry Creation Hub",
+        "role_in_text": "Organization associated with the proposed Quantum Frontier Industry Creation Hub (Provisional Name)",
         "occurrence_sentence": "\"Quantum Frontier Industry Creation Hub (Provisional Name)\" (Tokai National University Organization) (Additional Candidate)",
         "source_document": "Luis_Japan23.pdf"
       }
@@ -1004,11 +1346,12 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "universities",
-    "role_in_text": "Quantum Sensor Hub",
+    "role_in_text": "Institution hosting the Quantum Sensor Hub, which will take the lead in quantum measurement and sensing technology development",
     "technology_area": "quantum sensing",
-    "occurrence_sentence": "Quantum Technology Infrastructure Hub (tentative name), the Quantum Life Hub (National Institute for Quantum Science and Technology (QST),and the Quantum Sensor Hub (Tokyo Institute",
+    "occurrence_sentence": "Therefore, key hubs such as the Quantum Technology Infrastructure Hub (tentative name), the Quantum Life Hub (National Institute for Quantum Science and Technology (QST),and the Quantum Sensor Hub (Tokyo Institute of Technology) will take the lead.",
     "source_document": "Luis_Japan23.pdf",
     "page": 26,
+    "confidence": "high",
     "canonical_actor_key": "tokyo institute of technology",
     "aliases": [
       "Tokyo Institute of Technology"
@@ -1020,8 +1363,8 @@
       {
         "entity": "Tokyo Institute of Technology",
         "page": 26,
-        "role_in_text": "Quantum Sensor Hub",
-        "occurrence_sentence": "Quantum Technology Infrastructure Hub (tentative name), the Quantum Life Hub (National Institute for Quantum Science and Technology (QST),and the Quantum Sensor Hub (Tokyo Institute",
+        "role_in_text": "Institution hosting the Quantum Sensor Hub, which will take the lead in quantum measurement and sensing technology development",
+        "occurrence_sentence": "Therefore, key hubs such as the Quantum Technology Infrastructure Hub (tentative name), the Quantum Life Hub (National Institute for Quantum Science and Technology (QST),and the Quantum Sensor Hub (Tokyo Institute of Technology) will take the lead.",
         "source_document": "Luis_Japan23.pdf"
       }
     ],
@@ -1030,86 +1373,6 @@
     "helix": "Academia",
     "sphere": "Single",
     "r_and_d": "R&D",
-    "classification_rule_source": "category_rule",
-    "classification_needs_review": false,
-    "classification_review_reason": ""
-  },
-  {
-    "entity": "universities",
-    "status": "entity",
-    "excluded_reason": "Null",
-    "category": "universities",
-    "role_in_text": "provide educational programs",
-    "technology_area": "deep tech general",
-    "occurrence_sentence": "Industry and academia, including universities, research institutions, and industry, will work together to develop and provide educational programs for various fields, including industrial personnel and students.",
-    "source_document": "Luis_Japan23.pdf",
-    "page": 14,
-    "confidence": "high",
-    "canonical_actor_key": "universities",
-    "aliases": [
-      "universities"
-    ],
-    "pages": [
-      3,
-      14
-    ],
-    "mentions": [
-      {
-        "entity": "universities",
-        "page": 3,
-        "role_in_text": "many private companies are developing businesses in close collaboration with universities and research institutions",
-        "occurrence_sentence": "Furthermore, as this is an industry requiring",
-        "source_document": "Luis_Japan23.pdf"
-      },
-      {
-        "entity": "universities",
-        "page": 14,
-        "role_in_text": "provide educational programs",
-        "occurrence_sentence": "Industry and academia, including universities, research institutions, and industry, will work together to develop and provide educational programs for various fields, including industrial personnel and students.",
-        "source_document": "Luis_Japan23.pdf"
-      }
-    ],
-    "needs_review": false,
-    "review_reason": "",
-    "helix": "Academia",
-    "sphere": "Single",
-    "r_and_d": "R&D",
-    "classification_rule_source": "category_rule",
-    "classification_needs_review": false,
-    "classification_review_reason": ""
-  },
-  {
-    "entity": "venture firms",
-    "status": "entity",
-    "excluded_reason": "not_specific",
-    "category": "small and medium-sized enterprises",
-    "role_in_text": "providing comprehensive usage support services",
-    "technology_area": "quantum computing",
-    "occurrence_sentence": "In recent years, private companies have become increasingly active in providing comprehensive usage support services, including consulting and education, alongside software services that offer applications, middleware, development environments, and other tools to assist users. In Japan, many of these private companies are venture firms. They are key players contributing to improving quantum computer usability and serving as hubs connecting users with quantum computing utilization.",
-    "source_document": "Luis_Japan23.pdf",
-    "page": 17,
-    "confidence": "medium",
-    "canonical_actor_key": "venture firms",
-    "aliases": [
-      "venture firms"
-    ],
-    "pages": [
-      17
-    ],
-    "mentions": [
-      {
-        "entity": "venture firms",
-        "page": 17,
-        "role_in_text": "providing comprehensive usage support services",
-        "occurrence_sentence": "In recent years, private companies have become increasingly active in providing comprehensive usage support services, including consulting and education, alongside software services that offer applications, middleware, development environments, and other tools to assist users. In Japan, many of these private companies are venture firms. They are key players contributing to improving quantum computer usability and serving as hubs connecting users with quantum computing utilization.",
-        "source_document": "Luis_Japan23.pdf"
-      }
-    ],
-    "needs_review": false,
-    "review_reason": "",
-    "helix": "Industry",
-    "sphere": "Single",
-    "r_and_d": "Assessed",
     "classification_rule_source": "category_rule",
     "classification_needs_review": false,
     "classification_review_reason": ""

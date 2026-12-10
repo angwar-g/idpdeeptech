@@ -1,0 +1,62 @@
+
+========================================================================
+RUN STARTED  2026-12-10 00:36:01
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/quantum-tech-industry-executives-leading-players-boston-iqts-future-quantum-computing-quantum-cryptography-quantum-sensors-3-19-20/
+========================================================================
+
+[00:36:01 +0s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] === 0 crawl site ===
+[00:36:03 +2s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] [INIT].... → Crawl4AI 0.9.6 
+[00:36:06 +5s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...ng-quantum-cryptography-quantum-sensors-3-19-20/  | ✓ | ⏱: 2.72s 
+[00:36:06 +5s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...ng-quantum-cryptography-quantum-sensors-3-19-20/  | ✓ | ⏱: 0.04s 
+[00:36:06 +5s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...ng-quantum-cryptography-quantum-sensors-3-19-20/  | ✓ | ⏱: 2.78s 
+[00:36:06 +5s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Saved: crawl_output/0be37864ee_www.insidequantumtechnology.com_news-archive_quantum-tech-industry-executives-leading-players-boston-iqts-future-quantum-computing-quantum-cryptography-quantum-sensors-3-19-20.json
+
+[00:36:06 +5s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] === 1 actor extraction ===
+[00:36:06 +5s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/quantum-tech-industry-executives-leading-players-boston-iqts-future-quantum-computing-quantum-cryptography-quantum-sensors-3-19-20: 17596 -> 3779 chars (-79%)
+[00:36:06 +5s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/quantum-tech-industry-executives-leading-players-boston-iqts-future-quantum-computing-quantum-cryptography-quantum-sensors-3-19-20
+[00:36:06 +5s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-tech-industry-executives-leading-players-boston-iqts-future-quantum-computing-quantum-cryptography-quantum-sensors-3-19-20 (1/1), chunk 1/4
+[00:36:15 +13s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-tech-industry-executives-leading-players-boston-iqts-future-quantum-computing-quantum-cryptography-quantum-sensors-3-19-20 (1/1), chunk 2/4
+[00:36:28 +27s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-tech-industry-executives-leading-players-boston-iqts-future-quantum-computing-quantum-cryptography-quantum-sensors-3-19-20 (1/1), chunk 3/4
+[00:36:41 +39s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-tech-industry-executives-leading-players-boston-iqts-future-quantum-computing-quantum-cryptography-quantum-sensors-3-19-20 (1/1), chunk 4/4
+[00:36:43 +42s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Saved 1_actor_results.json with 23 extracted records
+[00:36:43 +42s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] COMPLETE: all pages/URLs processed without failed LLM calls.
+[00:36:43 +42s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=4 input_tokens=10649 output_tokens=8769 cache_read_tokens=0 cache_write_tokens=0
+
+[00:36:43 +42s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] === 2 clean actors ===
+[00:36:43 +42s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Loaded 23 extracted records
+[00:36:43 +42s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Saved 2_actor_nodes.json with 7 canonical actor nodes
+
+[00:36:43 +42s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] === 3 interaction extraction ===
+[00:36:43 +42s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[00:36:43 +42s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b]   warnings.warn(
+[00:36:44 +42s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/quantum-tech-industry-executives-leading-players-boston-iqts-future-quantum-computing-quantum-cryptography-quantum-sensors-3-19-20: 17596 -> 3779 chars (-79%)
+[00:36:44 +42s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/quantum-tech-industry-executives-leading-players-boston-iqts-future-quantum-computing-quantum-cryptography-quantum-sensors-3-19-20 (1/1), chunk 2/4
+[00:36:49 +48s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/quantum-tech-industry-executives-leading-players-boston-iqts-future-quantum-computing-quantum-cryptography-quantum-sensors-3-19-20 (1/1), chunk 3/4
+[00:36:55 +53s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Saved 3_interaction_results.json with 4 extracted interactions.
+[00:36:55 +53s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] COMPLETE: all pages/URLs processed without failed LLM calls.
+[00:36:55 +53s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=2 input_tokens=3532 output_tokens=1995 cache_read_tokens=0 cache_write_tokens=0
+
+[00:36:55 +54s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] === 4 clean interactions ===
+[00:36:55 +54s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Saved 4_edges.json with 0 cleaned interactions.
+
+[00:36:55 +54s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] === 5 helix enrichment ===
+[00:36:56 +54s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Wrote 5_nodes.json (7 actors)
+[00:36:56 +54s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Wrote 5_edges.json (0 interactions)
+[00:36:56 +54s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Actor helix counts: {'Civil Society': 1, 'Industry': 2, 'Unknown': 4}
+[00:36:56 +54s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Functional-space counts: {}
+
+[00:36:56 +54s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] === 6 network visualisation ===
+[00:36:56 +54s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Wrote quantum_network.html
+[00:36:56 +54s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Nodes: 7
+[00:36:56 +54s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Edges: 0
+
+[00:36:56 +54s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b
+[00:36:56 +54s | insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_quantum_tech_industry_executives_leading_players_boston_iq_a97fb35b/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 00:36:56  (OK)
+Started:     2026-12-10 00:36:01
+Elapsed:     54s
+========================================================================
+
+2026-12-10T01:15:58 tools/replay_clean.py --apply: re-ran clean_actors, clean_interactions and helix on the existing LLM results (no LLM call); network.html not regenerated.

@@ -90,12 +90,72 @@
     "relation_label_confidence": "high"
   },
   {
-    "interaction_phrase": "the Digital Advertising Alliance",
-    "occurrence_sentence": "To learn more, visit the [Network Advertising Initiative](http://www.networkadvertising.org/managing/opt_out.asp), [the Digital Advertising Alliance](http://www.aboutads.info/choices/), and [the European Digital Advertising Alliance](https://www.youronlinechoices.eu/).",
-    "page": 27,
-    "source_actor": "Network Advertising Initiative",
+    "source_actor": "Turing Intelligence",
+    "target_actor": "Augment",
+    "interaction_phrase": "Augment Top 1–3% AI-native talent embedded in your workflows to accelerate delivery",
+    "occurrence_sentence": "## [Advise Strategic discovery and planning to align your AI investments with real business outcomes. Define your AI strategy ](https://www.turing.com/intelligence/advise)## [Augment Top 1–3% AI-native talent embedded in your workflows to accelerate delivery and scale. Discover AI-native talent ](https://www.turing.com/intelligence/talent)",
+    "source_document": "https://www.turing.com/intelligence",
+    "page": 4,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Turing Intelligence",
+    "occurrence_sentence": "](https://www.turing.com/intelligence/talent)[ Develop AI Strategy Align AI strategy to business outcomes and build a roadmap you can deliver on. ](https://www.turing.com/intelligence/advise)[ What is Turing Intelligence AI strategy, talent, and systems to move from roadmap to real-world outcomes ](https://www.turing.com/intelligence)",
+    "page": 3,
+    "source_actor": "Turing Intelligence",
     "source_document": "https://www.turing.com/policy",
-    "target_actor": "Digital Advertising Alliance",
+    "target_actor": "Turing",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Turing Enterprises, Inc. and its affiliates and subsidiaries (\"Turing\"",
+    "occurrence_sentence": "This Privacy Policy applies to the processing of personal information by Turing Enterprises, Inc. and its affiliates and subsidiaries (\"Turing\", \"we\", \"us\", or \"our\") in connection with our business including, but not limited to, when we interact with Affiliated Persons (defined below), through our website available at <https://www.turing.com/>, and through our other offerings which link to, or are otherwise subject to, this Privacy Policy (collectively, the \"Services\").",
+    "page": 5,
+    "source_actor": "Turing Enterprises, Inc.",
+    "source_document": "https://www.turing.com/policy",
+    "target_actor": "Turing",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Turing Enterprises, Inc. and its affiliates and subsidiaries (\"Turing\"",
+    "occurrence_sentence": "This Privacy Policy applies to the processing of personal information by Turing Enterprises, Inc. and its affiliates and subsidiaries (\"Turing\", \"we\", \"us\", or \"our\") in connection with our business including, but not limited to, when we interact with Affiliated Persons (defined below), through our website available at <https://www.turing.com/>, and through our other offerings which link to, or are otherwise subject to, this Privacy Policy (collectively, the \"Services\").",
+    "page": 5,
+    "source_actor": "Turing Enterprises",
+    "source_document": "https://www.turing.com/policy",
+    "target_actor": "Turing",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Turing Enterprises, Inc. and its affiliates and subsidiaries (\"Turing\"",
+    "occurrence_sentence": "This Privacy Policy applies to the processing of personal information by Turing Enterprises, Inc. and its affiliates and subsidiaries (\"Turing\", \"we\", \"us\", or \"our\") in connection with our business including, but not limited to, when we interact with Affiliated Persons (defined below), through our website available at <https://www.turing.com/>, and through our other offerings which link to, or are otherwise subject to, this Privacy Policy (collectively, the \"Services\").",
+    "page": 6,
+    "source_actor": "Turing Enterprises, Inc.",
+    "source_document": "https://www.turing.com/policy",
+    "target_actor": "Turing",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "like Slack",
+    "occurrence_sentence": "We may offer intra-Turing accessible sites, pages, messaging channels, blogs, or forums for Affiliated Persons to communicate and collaborate with each other, like Slack or Zoom (\"Intra-Turing Sites\").",
+    "page": 10,
+    "source_actor": "Turing",
+    "source_document": "https://www.turing.com/policy",
+    "target_actor": "Slack",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "like Slack",
+    "occurrence_sentence": "We may offer intra-Turing accessible sites, pages, messaging channels, blogs, or forums for Affiliated Persons to communicate and collaborate with each other, like Slack or Zoom (\"Intra-Turing Sites\").",
+    "page": 11,
+    "source_actor": "Turing",
+    "source_document": "https://www.turing.com/policy",
+    "target_actor": "Slack",
     "relation_label": "networking",
     "relation_label_confidence": "high"
   },
@@ -110,6 +170,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "and its affiliates",
+    "occurrence_sentence": "Turing Enterprises, Inc. and its affiliates are the controllers of the personal information we process under this Privacy Policy.",
+    "page": 33,
+    "source_actor": "Turing Enterprises, Inc.",
+    "source_document": "https://www.turing.com/policy",
+    "target_actor": "Turing",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "Turing CEO Jonathan Siddharth",
     "occurrence_sentence": "In a new post, Turing CEO Jonathan Siddharth highlights that the next axis of AI advantage isn't algorithms or compute alone; it's the speed of the loop between data and deployment.",
     "page": 6,
@@ -120,10 +190,30 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "deploying agentic solutions into Fortune 500 enterprises",
+    "occurrence_sentence": "Turing operates on both sides: generating training data, evals, and RL environments for frontier labs while deploying agentic solutions into Fortune 500 enterprises across financial services, life sciences, healthcare, and more.",
+    "page": 6,
+    "source_actor": "Turing",
+    "source_document": "https://www.turing.com/blog/agi-advance-newsletter-63",
+    "target_actor": "Fortune 50",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Jonathan Siddharth",
     "target_actor": "Turing",
     "interaction_phrase": "Turing CEO",
     "occurrence_sentence": "In a new post, Turing CEO Jonathan Siddharth highlights that the next axis of AI advantage isn't algorithms or compute alone; it's the speed of the loop between data and deployment.",
+    "source_document": "https://www.turing.com/blog/agi-advance-newsletter-63",
+    "page": 7,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Turing",
+    "target_actor": "Fortune 50",
+    "interaction_phrase": "deploying agentic solutions into Fortune 500 enterprises",
+    "occurrence_sentence": "Turing operates on both sides: generating training data, evals, and RL environments for frontier labs while deploying agentic solutions into Fortune 500 enterprises across financial services, life sciences, healthcare, and more.",
     "source_document": "https://www.turing.com/blog/agi-advance-newsletter-63",
     "page": 7,
     "relation_label": "technology_transfer",
@@ -150,22 +240,72 @@
     "relation_label_confidence": "high"
   },
   {
-    "interaction_phrase": "the Digital Advertising Alliance",
-    "occurrence_sentence": "To learn more, visit the [Network Advertising Initiative](http://www.networkadvertising.org/managing/opt_out.asp), [the Digital Advertising Alliance](http://www.aboutads.info/choices/), and [the European Digital Advertising Alliance](https://www.youronlinechoices.eu/).",
-    "page": 27,
-    "source_actor": "Network Advertising Initiative",
-    "source_document": "https://turing.com/policy",
-    "target_actor": "Digital Advertising Alliance",
+    "source_actor": "Turing Intelligence",
+    "target_actor": "Turing",
+    "interaction_phrase": "Turing Intelligence helps enterprises",
+    "occurrence_sentence": "Turing Intelligence helps enterprises move beyond pilots by co-creating real-world AI systems alongside their teams.",
+    "source_document": "https://www.turing.com/intelligence/build",
+    "page": 3,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Turing Intelligence works with enterprises",
+    "occurrence_sentence": "Turing Intelligence works with enterprises to build real-world AI systems.",
+    "page": 7,
+    "source_actor": "Turing Intelligence",
+    "source_document": "https://www.turing.com/intelligence/build",
+    "target_actor": "Turing",
     "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
-    "interaction_phrase": "the Network Advertising Initiative",
-    "occurrence_sentence": "To learn more, visit the [Network Advertising Initiative](http://www.networkadvertising.org/managing/opt_out.asp), [the Digital Advertising Alliance](http://www.aboutads.info/choices/), and [the European Digital Advertising Alliance](https://www.youronlinechoices.eu/).",
-    "page": 27,
-    "source_actor": "Digital Advertising Alliance",
+    "interaction_phrase": "Turing Intelligence works with enterprises",
+    "occurrence_sentence": "Turing Intelligence works with enterprises to build real-world AI systems.",
+    "page": 8,
+    "source_actor": "Turing",
+    "source_document": "https://www.turing.com/intelligence/build",
+    "target_actor": "Turing Intelligence",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Turing Enterprises, Inc. and its affiliates and subsidiaries (\"Turing\"",
+    "occurrence_sentence": "This Privacy Policy applies to the processing of personal information by Turing Enterprises, Inc. and its affiliates and subsidiaries (\"Turing\", \"we\", \"us\", or \"our\") in connection with our business including, but not limited to, when we interact with Affiliated Persons (defined below), through our website available at <https://www.turing.com/>, and through our other offerings which link to, or are otherwise subject to, this Privacy Policy (collectively, the \"Services\").",
+    "page": 5,
+    "source_actor": "Turing Enterprises, Inc.",
     "source_document": "https://turing.com/policy",
-    "target_actor": "Network Advertising Initiative",
+    "target_actor": "Turing",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Turing Enterprises, Inc.",
+    "target_actor": "Turing",
+    "interaction_phrase": "Turing Enterprises, Inc. and its affiliates and subsidiaries (\"Turing\"",
+    "occurrence_sentence": "This Privacy Policy applies to the processing of personal information by Turing Enterprises, Inc. and its affiliates and subsidiaries (\"Turing\", \"we\", \"us\", or \"our\") in connection with our business including, but not limited to, when we interact with Affiliated Persons (defined below), through our website available at <https://www.turing.com/>, and through our other offerings which link to, or are otherwise subject to, this Privacy Policy (collectively, the \"Services\").",
+    "source_document": "https://turing.com/policy",
+    "page": 6,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "like Slack",
+    "occurrence_sentence": "We may offer intra-Turing accessible sites, pages, messaging channels, blogs, or forums for Affiliated Persons to communicate and collaborate with each other, like Slack or Zoom (\"Intra-Turing Sites\").",
+    "page": 10,
+    "source_actor": "Turing",
+    "source_document": "https://turing.com/policy",
+    "target_actor": "Slack",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "like Slack",
+    "occurrence_sentence": "We may offer intra-Turing accessible sites, pages, messaging channels, blogs, or forums for Affiliated Persons to communicate and collaborate with each other, like Slack or Zoom (\"Intra-Turing Sites\").",
+    "page": 11,
+    "source_actor": "Turing",
+    "source_document": "https://turing.com/policy",
+    "target_actor": "Slack",
     "relation_label": "networking",
     "relation_label_confidence": "high"
   },
@@ -180,6 +320,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "and its affiliates",
+    "occurrence_sentence": "Turing Enterprises, Inc. and its affiliates are the controllers of the personal information we process under this Privacy Policy.",
+    "page": 33,
+    "source_actor": "Turing Enterprises, Inc.",
+    "source_document": "https://turing.com/policy",
+    "target_actor": "Turing",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "supports post-training and evaluation work for",
     "occurrence_sentence": "Turing AGI Advancement supports post-training and evaluation work for major frontier AI labs, including Gemini, Anthropic, NVIDIA, Snowflake, Character.ai, and Augment.",
     "page": 10,
@@ -257,6 +407,16 @@
     "source_document": "https://www.turing.com/advance",
     "page": 11,
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Google Antigravity and Gemini Enterprise",
+    "occurrence_sentence": "Designed for real-world agents, 3.5 Flash powers multi-step workflows, collaborative subagents, codebase maintenance, UI generation, and enterprise automation through Google Antigravity and Gemini Enterprise.",
+    "page": 9,
+    "source_actor": "Google",
+    "source_document": "https://www.turing.com/blog/agi-advance-newsletter-66",
+    "target_actor": "Gemini",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -272,11 +432,41 @@
   {
     "source_actor": "Google",
     "target_actor": "Gemini",
+    "interaction_phrase": "Google Antigravity and Gemini Enterprise",
+    "occurrence_sentence": "Designed for real-world agents, 3.5 Flash powers multi-step workflows, collaborative subagents, codebase maintenance, UI generation, and enterprise automation through Google Antigravity and Gemini Enterprise.",
+    "source_document": "https://www.turing.com/blog/agi-advance-newsletter-66",
+    "page": 10,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Google",
+    "target_actor": "Gemini",
     "interaction_phrase": "Gemini Spark",
     "occurrence_sentence": "Google also announced Gemini Spark, a persistent personal AI agent built on 3.5 Flash that can operate continuously on behalf of users.",
     "source_document": "https://www.turing.com/blog/agi-advance-newsletter-66",
     "page": 10,
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Are Developing AI 'Co-Workers'",
+    "occurrence_sentence": "How Anthropic and OpenAI Are Developing AI 'Co-Workers'",
+    "page": 6,
+    "source_actor": "Anthropic",
+    "source_document": "https://www.turing.com/press",
+    "target_actor": "OpenAI",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Anthropic",
+    "target_actor": "OpenAI",
+    "interaction_phrase": "Are Developing AI 'Co-Workers'",
+    "occurrence_sentence": "How Anthropic and OpenAI Are Developing AI 'Co-Workers'",
+    "source_document": "https://www.turing.com/press",
+    "page": 7,
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -286,7 +476,7 @@
     "source_actor": "James Raybould",
     "source_document": "https://www.turing.com/blog/75-years-of-the-turing-test-from-thought-experiment-to-applied-intelligence",
     "target_actor": "Turing Intelligence",
-    "relation_label": "networking",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {

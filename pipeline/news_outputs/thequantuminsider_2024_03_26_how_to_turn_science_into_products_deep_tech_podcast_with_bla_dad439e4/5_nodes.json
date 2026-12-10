@@ -75,18 +75,20 @@
     "classification_review_reason": "unmapped_category:country"
   },
   {
-    "entity": "Alice Bob",
+    "entity": "Alice & Bob",
     "status": "entity",
     "excluded_reason": "Null",
-    "category": "individual",
+    "category": "large enterprises",
     "role_in_text": "Podcast participant",
-    "technology_area": "deep tech general",
-    "occurrence_sentence": "Don't forget to like and subscribe for more insightful conversations on deep tech product management! ### **Key Takeaways:**",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "How to turn science into products?| Deep Tech Podcast with Blaise Vignon (Alice & Bob)",
     "source_document": "https://thequantuminsider.com/2024/03/26/how-to-turn-science-into-products-deep-tech-podcast-with-blaise-vignon-alice-bob",
-    "page": 15,
+    "page": 11,
     "canonical_actor_key": "alice bob",
     "aliases": [
-      "Alice Bob"
+      "Alice & Bob",
+      "Alice Bob",
+      "Alice&Bob"
     ],
     "pages": [
       1,
@@ -96,10 +98,16 @@
       7,
       8,
       10,
+      11,
+      12,
+      13,
       14,
       15,
       16,
       17,
+      19,
+      20,
+      22,
       34,
       35,
       36,
@@ -160,6 +168,27 @@
         "source_document": "https://thequantuminsider.com/2024/03/26/how-to-turn-science-into-products-deep-tech-podcast-with-blaise-vignon-alice-bob"
       },
       {
+        "entity": "Alice & Bob",
+        "page": 11,
+        "role_in_text": "Podcast participant",
+        "occurrence_sentence": "How to turn science into products?| Deep Tech Podcast with Blaise Vignon (Alice & Bob)",
+        "source_document": "https://thequantuminsider.com/2024/03/26/how-to-turn-science-into-products-deep-tech-podcast-with-blaise-vignon-alice-bob"
+      },
+      {
+        "entity": "Alice&Bob",
+        "page": 12,
+        "role_in_text": "French company driving the development of quantum computers",
+        "occurrence_sentence": "In this first episode of Deep Dive, we delve into the world of deep tech product management with Blaise Vignon, Chief Product Officer at Alice&Bob, a French company driving the development of quantum computers.",
+        "source_document": "https://thequantuminsider.com/2024/03/26/how-to-turn-science-into-products-deep-tech-podcast-with-blaise-vignon-alice-bob"
+      },
+      {
+        "entity": "Alice&Bob",
+        "page": 13,
+        "role_in_text": "French company driving the development of quantum computers",
+        "occurrence_sentence": "In this first episode of Deep Dive, we delve into the world of deep tech product management with Blaise Vignon, Chief Product Officer at Alice&Bob, a French company driving the development of quantum computers.",
+        "source_document": "https://thequantuminsider.com/2024/03/26/how-to-turn-science-into-products-deep-tech-podcast-with-blaise-vignon-alice-bob"
+      },
+      {
         "entity": "Alice Bob",
         "page": 14,
         "role_in_text": "Podcast guest",
@@ -185,6 +214,27 @@
         "page": 17,
         "role_in_text": "Podcast participant",
         "occurrence_sentence": "Deep tech podcast with Blaise Vignon, Alice Bob",
+        "source_document": "https://thequantuminsider.com/2024/03/26/how-to-turn-science-into-products-deep-tech-podcast-with-blaise-vignon-alice-bob"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 19,
+        "role_in_text": "Company mentioned in the podcast title",
+        "occurrence_sentence": "How to turn science into products deep tech podcast with Blaise Vignon Alice & Bob",
+        "source_document": "https://thequantuminsider.com/2024/03/26/how-to-turn-science-into-products-deep-tech-podcast-with-blaise-vignon-alice-bob"
+      },
+      {
+        "entity": "Alice&Bob",
+        "page": 20,
+        "role_in_text": "Company mentioned in the context of changing existing processes",
+        "occurrence_sentence": "Why was it important to change the existing process at Alice&Bob",
+        "source_document": "https://thequantuminsider.com/2024/03/26/how-to-turn-science-into-products-deep-tech-podcast-with-blaise-vignon-alice-bob"
+      },
+      {
+        "entity": "Alice&Bob",
+        "page": 22,
+        "role_in_text": "Podcast host",
+        "occurrence_sentence": "Topics * [Alice&Bob",
         "source_document": "https://thequantuminsider.com/2024/03/26/how-to-turn-science-into-products-deep-tech-podcast-with-blaise-vignon-alice-bob"
       },
       {
@@ -246,12 +296,12 @@
     ],
     "needs_review": false,
     "review_reason": "",
-    "helix": "Unknown",
-    "sphere": "Unknown",
+    "helix": "Industry",
+    "sphere": "Single",
     "r_and_d": "Assessed",
-    "classification_rule_source": "unknown_category",
-    "classification_needs_review": true,
-    "classification_review_reason": "unmapped_category:individual; individual_requires_role_classification"
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
   },
   {
     "entity": "Army Research Office",

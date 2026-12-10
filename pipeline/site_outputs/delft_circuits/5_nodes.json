@@ -2996,5 +2996,40 @@
     "classification_rule_source": "category_rule",
     "classification_needs_review": false,
     "classification_review_reason": ""
+  },
+  {
+    "entity": "U.S. Securities and Exchange Commission",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "Regulatory body",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "and other filings by the Company with the U.S. Securities and Exchange Commission.",
+    "source_document": "https://delft-circuits.com/dc_news_article/precision-measurement-at-scale",
+    "page": 8,
+    "canonical_actor_key": "u s securities and exchange commission",
+    "aliases": [
+      "U.S. Securities and Exchange Commission"
+    ],
+    "pages": [
+      8
+    ],
+    "mentions": [
+      {
+        "entity": "U.S. Securities and Exchange Commission",
+        "page": 8,
+        "role_in_text": "Regulatory body",
+        "occurrence_sentence": "and other filings by the Company with the U.S. Securities and Exchange Commission.",
+        "source_document": "https://delft-circuits.com/dc_news_article/precision-measurement-at-scale"
+      }
+    ],
+    "needs_review": true,
+    "review_reason": "possible_composite_actor",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": true,
+    "classification_review_reason": "possible_composite_actor"
   }
 ]

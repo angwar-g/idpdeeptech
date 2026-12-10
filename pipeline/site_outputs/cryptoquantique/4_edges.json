@@ -120,6 +120,46 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "all major IoT hubs, including AWS",
+    "occurrence_sentence": "QuarkLink™ securely connects devices to all major IoT hubs, including AWS, Azure, and other MQTT or message brokers, and is equally able to work with private clouds or other services.",
+    "page": 7,
+    "source_actor": "Quarklink",
+    "source_document": "https://www.cryptoquantique.com/products/quarklink",
+    "target_actor": "AWS",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "all major IoT hubs, including Azure",
+    "occurrence_sentence": "QuarkLink™ securely connects devices to all major IoT hubs, including AWS, Azure, and other MQTT or message brokers, and is equally able to work with private clouds or other services.",
+    "page": 7,
+    "source_actor": "Quarklink",
+    "source_document": "https://www.cryptoquantique.com/products/quarklink",
+    "target_actor": "Azure",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Quarklink",
+    "target_actor": "AWS",
+    "interaction_phrase": "all major IoT hubs, including AWS",
+    "occurrence_sentence": "QuarkLink™ securely connects devices to all major IoT hubs, including AWS, Azure, and other MQTT or message brokers, and is equally able to work with private clouds or other services.",
+    "source_document": "https://www.cryptoquantique.com/products/quarklink",
+    "page": 8,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Quarklink",
+    "target_actor": "Azure",
+    "interaction_phrase": "all major IoT hubs, including Azure",
+    "occurrence_sentence": "QuarkLink™ securely connects devices to all major IoT hubs, including AWS, Azure, and other MQTT or message brokers, and is equally able to work with private clouds or other services.",
+    "source_document": "https://www.cryptoquantique.com/products/quarklink",
+    "page": 8,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Quarklink",
     "target_actor": "cetome",
     "interaction_phrase": "independently evaluated by leading cybersecurity consultancy cetome",
@@ -200,12 +240,32 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "CryptoQuantique",
+    "target_actor": "cetome",
+    "interaction_phrase": "Crypto Quantique commissioned cetome",
+    "occurrence_sentence": "Crypto Quantique commissioned cetome, a respected cybersecurity advisory firm, to independently assess how QuarkLink™ supports CRA compliance.",
+    "source_document": "https://www.cryptoquantique.com/accelerating-cra-compliance-with-quarklink",
+    "page": 4,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Quarklink",
     "target_actor": "CRA",
     "interaction_phrase": "QuarkLink™ supports CRA compliance",
     "occurrence_sentence": "Crypto Quantique commissioned cetome, a respected cybersecurity advisory firm, to independently assess how QuarkLink™ supports CRA compliance.",
     "source_document": "https://www.cryptoquantique.com/accelerating-cra-compliance-with-quarklink",
     "page": 4,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "commissioned cetome",
+    "occurrence_sentence": "Crypto Quantique commissioned cetome, a respected cybersecurity advisory firm, to independently assess how QuarkLink™ supports CRA compliance.",
+    "page": 5,
+    "source_actor": "CryptoQuantique",
+    "source_document": "https://www.cryptoquantique.com/accelerating-cra-compliance-with-quarklink",
+    "target_actor": "cetome",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },

@@ -1,170 +1,482 @@
 [
   {
-    "source_actor": "Executive Branch",
-    "target_actor": "National Science and Technology Council (NSTC)",
-    "interaction_phrase": "is the principal means by which the Executive Branch coordinates",
-    "occurrence_sentence": "The National Science and Technology Council (NSTC) is the principal means by which the Executive Branch coordinates science and technology policy across the diverse entities that make up the Federal research and development (R&D) enterprise.",
-    "source_document": "Luis_USA22.pdf",
-    "page": 2
-  },
-  {
     "source_actor": "Office of Science and Technology Policy (OSTP)",
-    "target_actor": "Federal government",
-    "interaction_phrase": "serves as a source of scientific and technological analysis and judgment for the President with respect to major policies, plans, and programs of the Federal Government",
-    "occurrence_sentence": "OSTP leads interagency science and technology policy coordination efforts, assists the Office of Management and Budget with an annual review and analysis of Federal R&D in budgets, and serves as a source of scientific and technological analysis and judgment for the President with respect to major policies, plans, and programs of the Federal Government.",
+    "target_actor": "Executive Office of the President",
+    "interaction_phrase": "to provide the President and others within the Executive Office of the President with advice",
+    "occurrence_sentence": "The Office of Science and Technology Policy (OSTP) was established by the National Science and Technology Policy, Organization, and Priorities Act of 1976 to provide the President and others within the Executive Office of the President with advice on the scientific, engineering, and technological aspects of the economy, national security, homeland security, health, foreign relations, the environment, and the technological recovery and use of resources, among other topics.",
     "source_document": "Luis_USA22.pdf",
     "page": 2
   },
   {
-    "source_actor": "Subcommittee on Quantum Information Science (SCQIS)",
-    "target_actor": "National Science and Technology Council (NSTC)",
-    "interaction_phrase": "The National Science and Technology Council (NSTC) Subcommittee on Quantum Information Science (SCQIS)",
-    "occurrence_sentence": "The National Science and Technology Council (NSTC) Subcommittee on Quantum Information Science (SCQIS) was legislated by the National Quantum Initiative Act and coordinates Federal R&D in quantum information science and related technologies under the auspices of the NSTC Committee on Science.",
-    "source_document": "Luis_USA22.pdf",
-    "page": 2
-  },
-  {
-    "source_actor": "Subcommittee on Quantum Information Science (SCQIS)",
-    "target_actor": "National Quantum Initiative (NQI)",
-    "interaction_phrase": "was legislated by the National Quantum Initiative Act",
-    "occurrence_sentence": "The National Science and Technology Council (NSTC) Subcommittee on Quantum Information Science (SCQIS) was legislated by the National Quantum Initiative Act and coordinates Federal R&D in quantum information science and related technologies under the auspices of the NSTC Committee on Science.",
-    "source_document": "Luis_USA22.pdf",
-    "page": 2
-  },
-  {
-    "source_actor": "Subcommittee on Quantum Information Science (SCQIS)",
-    "target_actor": "Committee on Science",
+    "source_actor": "Subcommittee on QIS (SCQIS)",
+    "target_actor": "NSTC Committee on Science",
     "interaction_phrase": "under the auspices of the NSTC Committee on Science",
     "occurrence_sentence": "The National Science and Technology Council (NSTC) Subcommittee on Quantum Information Science (SCQIS) was legislated by the National Quantum Initiative Act and coordinates Federal R&D in quantum information science and related technologies under the auspices of the NSTC Committee on Science.",
     "source_document": "Luis_USA22.pdf",
     "page": 2
   },
   {
-    "source_actor": "Subcommittee on Quantum Information Science (SCQIS)",
-    "target_actor": "Federal government",
-    "interaction_phrase": "coordinates Federal R&D in quantum information science and related technologies",
-    "occurrence_sentence": "The National Science and Technology Council (NSTC) Subcommittee on Quantum Information Science (SCQIS) was legislated by the National Quantum Initiative Act and coordinates Federal R&D in quantum information science and related technologies under the auspices of the NSTC Committee on Science.",
-    "source_document": "Luis_USA22.pdf",
-    "page": 2
-  },
-  {
-    "source_actor": "Eric Lander",
+    "source_actor": "Francis Collins",
     "target_actor": "Committee on Science",
-    "interaction_phrase": "Co-Chairs",
-    "occurrence_sentence": "COMMITTEE ON SCIENCE \nCo-Chairs \nFrancis Collins, Director, NIH \nEric Lander, Director, OSTP \nSethuraman Panchanathan, Director, NSF",
+    "interaction_phrase": "Co-Chairs Francis Collins, Director, NIH",
+    "occurrence_sentence": "COMMITTEE ON SCIENCE Co-Chairs Francis Collins, Director, NIH Eric Lander, Director, OSTP Sethuraman Panchanathan, Director, NSF",
     "source_document": "Luis_USA22.pdf",
     "page": 3
   },
   {
-    "source_actor": "United States",
-    "target_actor": "National Quantum Initiative (NQI)",
-    "interaction_phrase": "as part of",
-    "occurrence_sentence": "Workforce development in Quantum Information Science and Technology (QIST) is a priority for the United States as part of the National Quantum Initiative.1",
+    "source_actor": "Sethuraman Panchanathan",
+    "target_actor": "Committee on Science",
+    "interaction_phrase": "Sethuraman Panchanathan, Director, NSF",
+    "occurrence_sentence": "COMMITTEE ON SCIENCE Co-Chairs Francis Collins, Director, NIH Eric Lander, Director, OSTP Sethuraman Panchanathan, Director, NSF",
+    "source_document": "Luis_USA22.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "J. Stephen Binkley",
+    "target_actor": "Subcommittee on QIS (SCQIS)",
+    "interaction_phrase": "Co-Chairs J. Stephen Binkley, DOE",
+    "occurrence_sentence": "SUBCOMMITTEE ON QUANTUM INFORMATION SCIENCE Co-Chairs J. Stephen Binkley, DOE Sean Jones, NSF James Kushmerick, NIST Charles Tahan, OSTP Executive Secretary Denise Caldwell, NSF",
+    "source_document": "Luis_USA22.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "James Kushmerick",
+    "target_actor": "Subcommittee on QIS (SCQIS)",
+    "interaction_phrase": "James Kushmerick, NIST",
+    "occurrence_sentence": "SUBCOMMITTEE ON QUANTUM INFORMATION SCIENCE Co-Chairs J. Stephen Binkley, DOE Sean Jones, NSF James Kushmerick, NIST Charles Tahan, OSTP Executive Secretary Denise Caldwell, NSF",
+    "source_document": "Luis_USA22.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "Denise Caldwell",
+    "target_actor": "Subcommittee on QIS (SCQIS)",
+    "interaction_phrase": "Executive Secretary Denise Caldwell, NSF",
+    "occurrence_sentence": "SUBCOMMITTEE ON QUANTUM INFORMATION SCIENCE Co-Chairs J. Stephen Binkley, DOE Sean Jones, NSF James Kushmerick, NIST Charles Tahan, OSTP Executive Secretary Denise Caldwell, NSF",
+    "source_document": "Luis_USA22.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "Nasser Barghouty",
+    "target_actor": "Subcommittee on QIS (SCQIS)",
+    "interaction_phrase": "Members Nasser Barghouty, NASA",
+    "occurrence_sentence": "Members Nasser Barghouty, NASA Rupak Biswas, NASA Tali Bar-Shalom, OMB Barry Barker, NSA John Beieler, ODNI Denise Caldwell, NSF Michael Hayduk, AFRL Barbara Helland, DOE Debora Katz, USPTO Jalal Mapar, DHS Catherine Marsh, IARPA Esha Mathew, DOS Yi Pei, OMB Geetha Senthil, NIH Matt Such, USPTO Tanya Trujillo, DOI Carl Williams, NIST (Through Dec. 2021)",
+    "source_document": "Luis_USA22.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "Tali Bar-Shalom",
+    "target_actor": "Subcommittee on QIS (SCQIS)",
+    "interaction_phrase": "Tali Bar-Shalom, OMB",
+    "occurrence_sentence": "Members Nasser Barghouty, NASA Rupak Biswas, NASA Tali Bar-Shalom, OMB Barry Barker, NSA John Beieler, ODNI Denise Caldwell, NSF Michael Hayduk, AFRL Barbara Helland, DOE Debora Katz, USPTO Jalal Mapar, DHS Catherine Marsh, IARPA Esha Mathew, DOS Yi Pei, OMB Geetha Senthil, NIH Matt Such, USPTO Tanya Trujillo, DOI Carl Williams, NIST (Through Dec. 2021)",
+    "source_document": "Luis_USA22.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "Michael Hayduk",
+    "target_actor": "Subcommittee on QIS (SCQIS)",
+    "interaction_phrase": "Michael Hayduk, AFRL",
+    "occurrence_sentence": "Members Nasser Barghouty, NASA Rupak Biswas, NASA Tali Bar-Shalom, OMB Barry Barker, NSA John Beieler, ODNI Denise Caldwell, NSF Michael Hayduk, AFRL Barbara Helland, DOE Debora Katz, USPTO Jalal Mapar, DHS Catherine Marsh, IARPA Esha Mathew, DOS Yi Pei, OMB Geetha Senthil, NIH Matt Such, USPTO Tanya Trujillo, DOI Carl Williams, NIST (Through Dec. 2021)",
+    "source_document": "Luis_USA22.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "Barbara Helland",
+    "target_actor": "Subcommittee on QIS (SCQIS)",
+    "interaction_phrase": "Barbara Helland, DOE",
+    "occurrence_sentence": "Members Nasser Barghouty, NASA Rupak Biswas, NASA Tali Bar-Shalom, OMB Barry Barker, NSA John Beieler, ODNI Denise Caldwell, NSF Michael Hayduk, AFRL Barbara Helland, DOE Debora Katz, USPTO Jalal Mapar, DHS Catherine Marsh, IARPA Esha Mathew, DOS Yi Pei, OMB Geetha Senthil, NIH Matt Such, USPTO Tanya Trujillo, DOI Carl Williams, NIST (Through Dec. 2021)",
+    "source_document": "Luis_USA22.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "Catherine Marsh",
+    "target_actor": "Subcommittee on QIS (SCQIS)",
+    "interaction_phrase": "Catherine Marsh, IARPA",
+    "occurrence_sentence": "Members Nasser Barghouty, NASA Rupak Biswas, NASA Tali Bar-Shalom, OMB Barry Barker, NSA John Beieler, ODNI Denise Caldwell, NSF Michael Hayduk, AFRL Barbara Helland, DOE Debora Katz, USPTO Jalal Mapar, DHS Catherine Marsh, IARPA Esha Mathew, DOS Yi Pei, OMB Geetha Senthil, NIH Matt Such, USPTO Tanya Trujillo, DOI Carl Williams, NIST (Through Dec. 2021)",
+    "source_document": "Luis_USA22.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "Geetha Senthil",
+    "target_actor": "Subcommittee on QIS (SCQIS)",
+    "interaction_phrase": "Geetha Senthil, NIH",
+    "occurrence_sentence": "Members Nasser Barghouty, NASA Rupak Biswas, NASA Tali Bar-Shalom, OMB Barry Barker, NSA John Beieler, ODNI Denise Caldwell, NSF Michael Hayduk, AFRL Barbara Helland, DOE Debora Katz, USPTO Jalal Mapar, DHS Catherine Marsh, IARPA Esha Mathew, DOS Yi Pei, OMB Geetha Senthil, NIH Matt Such, USPTO Tanya Trujillo, DOI Carl Williams, NIST (Through Dec. 2021)",
+    "source_document": "Luis_USA22.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "Tanya Trujillo",
+    "target_actor": "Subcommittee on QIS (SCQIS)",
+    "interaction_phrase": "Tanya Trujillo, DOI",
+    "occurrence_sentence": "Members Nasser Barghouty, NASA Rupak Biswas, NASA Tali Bar-Shalom, OMB Barry Barker, NSA John Beieler, ODNI Denise Caldwell, NSF Michael Hayduk, AFRL Barbara Helland, DOE Debora Katz, USPTO Jalal Mapar, DHS Catherine Marsh, IARPA Esha Mathew, DOS Yi Pei, OMB Geetha Senthil, NIH Matt Such, USPTO Tanya Trujillo, DOI Carl Williams, NIST (Through Dec. 2021)",
+    "source_document": "Luis_USA22.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "Tomasz Durakiewicz",
+    "target_actor": "Working Group on Workforce",
+    "interaction_phrase": "Co-Chairs Claire Cramer, DOE Tomasz Durakiewicz, NSF",
+    "occurrence_sentence": "Working Group on Workforce Co-Chairs Claire Cramer, DOE Tomasz Durakiewicz, NSF Chris Richardson, LPS Corey Stambaugh, OSTP Members Grace Metcalfe, AFOSR Wu He, NSF Tara Fortier, NIST Kathy-Anne Soderberg, AFRL Boyan Tabakov, AFOSR Sara Gamble, ARL-ARO Laura Wessing, AFRL",
+    "source_document": "Luis_USA22.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "Chris Richardson",
+    "target_actor": "Working Group on Workforce",
+    "interaction_phrase": "Chris Richardson, LPS",
+    "occurrence_sentence": "Working Group on Workforce Co-Chairs Claire Cramer, DOE Tomasz Durakiewicz, NSF Chris Richardson, LPS Corey Stambaugh, OSTP Members Grace Metcalfe, AFOSR Wu He, NSF Tara Fortier, NIST Kathy-Anne Soderberg, AFRL Boyan Tabakov, AFOSR Sara Gamble, ARL-ARO Laura Wessing, AFRL",
+    "source_document": "Luis_USA22.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "Corey Stambaugh",
+    "target_actor": "Working Group on Workforce",
+    "interaction_phrase": "Corey Stambaugh, OSTP",
+    "occurrence_sentence": "Working Group on Workforce Co-Chairs Claire Cramer, DOE Tomasz Durakiewicz, NSF Chris Richardson, LPS Corey Stambaugh, OSTP Members Grace Metcalfe, AFOSR Wu He, NSF Tara Fortier, NIST Kathy-Anne Soderberg, AFRL Boyan Tabakov, AFOSR Sara Gamble, ARL-ARO Laura Wessing, AFRL",
+    "source_document": "Luis_USA22.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "Grace Metcalfe",
+    "target_actor": "Working Group on Workforce",
+    "interaction_phrase": "Members Grace Metcalfe, AFOSR",
+    "occurrence_sentence": "Working Group on Workforce Co-Chairs Claire Cramer, DOE Tomasz Durakiewicz, NSF Chris Richardson, LPS Corey Stambaugh, OSTP Members Grace Metcalfe, AFOSR Wu He, NSF Tara Fortier, NIST Kathy-Anne Soderberg, AFRL Boyan Tabakov, AFOSR Sara Gamble, ARL-ARO Laura Wessing, AFRL",
+    "source_document": "Luis_USA22.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "Kathy-Anne Soderberg",
+    "target_actor": "Working Group on Workforce",
+    "interaction_phrase": "Kathy-Anne Soderberg, AFRL",
+    "occurrence_sentence": "Working Group on Workforce Co-Chairs Claire Cramer, DOE Tomasz Durakiewicz, NSF Chris Richardson, LPS Corey Stambaugh, OSTP Members Grace Metcalfe, AFOSR Wu He, NSF Tara Fortier, NIST Kathy-Anne Soderberg, AFRL Boyan Tabakov, AFOSR Sara Gamble, ARL-ARO Laura Wessing, AFRL",
+    "source_document": "Luis_USA22.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "Boyan Tabakov",
+    "target_actor": "Working Group on Workforce",
+    "interaction_phrase": "Boyan Tabakov, AFOSR",
+    "occurrence_sentence": "Working Group on Workforce Co-Chairs Claire Cramer, DOE Tomasz Durakiewicz, NSF Chris Richardson, LPS Corey Stambaugh, OSTP Members Grace Metcalfe, AFOSR Wu He, NSF Tara Fortier, NIST Kathy-Anne Soderberg, AFRL Boyan Tabakov, AFOSR Sara Gamble, ARL-ARO Laura Wessing, AFRL",
+    "source_document": "Luis_USA22.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "Alexander Cronin",
+    "target_actor": "National Quantum Coordination Office (NQCO)",
+    "interaction_phrase": "Staff Alexander Cronin, OSTP",
+    "occurrence_sentence": "NATIONAL QUANTUM COORDINATION OFFICE Director Charles Tahan, OSTP Staff Alexander Cronin, OSTP Corey Stambaugh, OSTP Tanner Crowder, OSTP",
+    "source_document": "Luis_USA22.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "Corey Stambaugh",
+    "target_actor": "National Quantum Coordination Office (NQCO)",
+    "interaction_phrase": "Staff Alexander Cronin, OSTP Corey Stambaugh, OSTP",
+    "occurrence_sentence": "NATIONAL QUANTUM COORDINATION OFFICE Director Charles Tahan, OSTP Staff Alexander Cronin, OSTP Corey Stambaugh, OSTP Tanner Crowder, OSTP",
+    "source_document": "Luis_USA22.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "Tanner Crowder",
+    "target_actor": "National Quantum Coordination Office (NQCO)",
+    "interaction_phrase": "Tanner Crowder, OSTP",
+    "occurrence_sentence": "NATIONAL QUANTUM COORDINATION OFFICE Director Charles Tahan, OSTP Staff Alexander Cronin, OSTP Corey Stambaugh, OSTP Tanner Crowder, OSTP",
+    "source_document": "Luis_USA22.pdf",
+    "page": 3
+  },
+  {
+    "source_actor": "U.S. Government",
+    "target_actor": "Agencies",
+    "interaction_phrase": "coordination among U.S. Government agencies",
+    "occurrence_sentence": "Building the Nation's QIST workforce will require coordination among U.S. Government agencies, academic institutions, professional societies, non-profit organizations, industry, and international partners.",
     "source_document": "Luis_USA22.pdf",
     "page": 6
   },
   {
-    "source_actor": "United States",
-    "target_actor": "National Quantum Initiative (NQI)",
-    "interaction_phrase": "as part of the National Quantum Initiative",
-    "occurrence_sentence": "Workforce development in Quantum Information Science and Technology (QIST) is a priority for the United States as part of the National Quantum Initiative.",
+    "source_actor": "U.S. Government",
+    "target_actor": "Agencies",
+    "interaction_phrase": "coordination among",
+    "occurrence_sentence": "Building the Nation's QIST workforce will require coordination among U.S. Government agencies, academic institutions, professional societies, non-profit organizations, industry, and international partners.",
     "source_document": "Luis_USA22.pdf",
     "page": 6
   },
   {
-    "source_actor": "United States",
-    "target_actor": "National Quantum Initiative (NQI)",
-    "interaction_phrase": "the Unites States launched its National Quantum Initiative",
-    "occurrence_sentence": "Building on decades of sustained Federal investments, the Unites States launched its National Quantum Initiative to accelerate the pace of QIST R&D.12,13 Concurrently, there has been a global increase in investment by academia, industry, and national-level programs.14",
+    "source_actor": "Subcommittee on QIS (SCQIS)",
+    "target_actor": "NSTC Committee on STEM Education (CO-STEM)",
+    "interaction_phrase": "should coordinate with",
+    "occurrence_sentence": "The National Science and Technology Council (NSTC) Subcommittee on QIS (SCQIS), through its Interagency Working Group on QIST Workforce, should coordinate with the NSTC Committee on STEM Education (CO-STEM) to align data collection efforts and on-going STEM activities across the Federal government, including implementation of the STEM Education Strategic Plan.",
     "source_document": "Luis_USA22.pdf",
-    "page": 8
+    "page": 15
   },
   {
-    "source_actor": "United States",
-    "target_actor": "National Quantum Initiative (NQI)",
-    "interaction_phrase": "launched its National Quantum Initiative",
-    "occurrence_sentence": "Building on decades of sustained Federal investments, the Unites States launched its National Quantum Initiative to accelerate the pace of QIST R&D.12,13",
+    "source_actor": "National Quantum Coordination Office (NQCO)",
+    "target_actor": "National Quantum Initiative Advisory Committee",
+    "interaction_phrase": "should encourage",
+    "occurrence_sentence": "The National Quantum Coordination Office (NQCO), SCQIS, and the Subcommittee on the Economic and Security Implications of Quantum Science (ESIX) should encourage the National Quantum Initiative Advisory Committee to develop and implement protocols to assess industry workforce needs and projections, with instruments that respect proprietary information.",
     "source_document": "Luis_USA22.pdf",
-    "page": 8
+    "page": 15
   },
   {
-    "source_actor": "National Science Foundation (NSF)",
-    "target_actor": "National Quantum Coordinating Office (NQCO)",
-    "interaction_phrase": "in coordination with",
-    "occurrence_sentence": "To start addressing teacher preparation, student access, and community awareness, NSF, in coordination with the NQCO, facilitated a workshop where a group of various stakeholders outlined nine key QIST concepts across computer science, mathematics, physics, and chemistry that could be further expanded and adapted for students as well as broader public audiences.",
+    "source_actor": "Subcommittee on QIS (SCQIS)",
+    "target_actor": "National Quantum Initiative Advisory Committee",
+    "interaction_phrase": "should encourage",
+    "occurrence_sentence": "The National Quantum Coordination Office (NQCO), SCQIS, and the Subcommittee on the Economic and Security Implications of Quantum Science (ESIX) should encourage the National Quantum Initiative Advisory Committee to develop and implement protocols to assess industry workforce needs and projections, with instruments that respect proprietary information.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 15
+  },
+  {
+    "source_actor": "Subcommittee on the Economic and Security Implications of Quantum Science (ESIX)",
+    "target_actor": "National Quantum Initiative Advisory Committee",
+    "interaction_phrase": "should encourage",
+    "occurrence_sentence": "The National Quantum Coordination Office (NQCO), SCQIS, and the Subcommittee on the Economic and Security Implications of Quantum Science (ESIX) should encourage the National Quantum Initiative Advisory Committee to develop and implement protocols to assess industry workforce needs and projections, with instruments that respect proprietary information.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 15
+  },
+  {
+    "source_actor": "NSF",
+    "target_actor": "National Quantum Coordination Office (NQCO)",
+    "interaction_phrase": "in coordination with the NQCO",
+    "occurrence_sentence": "To start addressing teacher preparation, student access, and community awareness, NSF, in coordination with the NQCO, facilitated a workshop where a group of various stakeholders outlined nine key QIST concepts across computer science, mathematics, physics, and chemistry that could be further expanded and adapted for students as well as broader public audiences.73",
     "source_document": "Luis_USA22.pdf",
     "page": 17
   },
   {
-    "source_actor": "National Science Foundation (NSF)",
-    "target_actor": "National Quantum Coordinating Office (NQCO)",
+    "source_actor": "NSF",
+    "target_actor": "National Quantum Coordination Office (NQCO)",
     "interaction_phrase": "in coordination with the NQCO, facilitated a workshop",
-    "occurrence_sentence": "To start addressing teacher preparation, student access, and community awareness, NSF, in coordination with the NQCO, facilitated a workshop where a group of various stakeholders outlined nine key QIST concepts across computer science, mathematics, physics, and chemistry that could be further expanded and adapted for students as well as broader public audiences.",
+    "occurrence_sentence": "To start addressing teacher preparation, student access, and community awareness, NSF, in coordination with the NQCO, facilitated a workshop where a group of various stakeholders outlined nine key QIST concepts across computer science, mathematics, physics, and chemistry that could be further expanded and adapted for students as well as broader public audiences.73",
     "source_document": "Luis_USA22.pdf",
     "page": 17
   },
   {
-    "source_actor": "National Science Foundation (NSF)",
-    "target_actor": "National Aeronautics and Space Administration (NASA)",
+    "source_actor": "NSF",
+    "target_actor": "Federal government",
+    "interaction_phrase": "between the Federal government, industry, professional societies, and the educational community",
+    "occurrence_sentence": "This partnership, between the Federal government, industry, professional societies, and the educational community, is working to expand access to K-12 quantum learning tools, and inspire the next generation of quantum leaders (See Figure 3).",
+    "source_document": "Luis_USA22.pdf",
+    "page": 18
+  },
+  {
+    "source_actor": "NSF",
+    "target_actor": "Education and Human Resources",
+    "interaction_phrase": "NSF's Education and Human Resources",
+    "occurrence_sentence": "NSF's Education and Human Resources",
+    "source_document": "Luis_USA22.pdf",
+    "page": 18
+  },
+  {
+    "source_actor": "NSF",
+    "target_actor": "NASA",
     "interaction_phrase": "Agencies such as NSF and NASA should support efforts",
     "occurrence_sentence": "Agencies such as NSF and NASA should support efforts that promote the development of QIST awareness, starting with K-12 age groups.",
     "source_document": "Luis_USA22.pdf",
     "page": 19
   },
   {
-    "source_actor": "community colleges",
-    "target_actor": "universities",
-    "interaction_phrase": "can connect with local industries and universities",
-    "occurrence_sentence": "To provide awareness of QIST concepts and career options, community colleges and other institutions that might not have formal QIST programs or courses can connect with local industries and universities to hold seminars, host speakers, and host outreach activities to highlight the need for vocational skills related to QIST, and showcase opportunities to pursue further studies through bridge programs, transfers, and higher education.",
+    "source_actor": "National Quantum Coordination Office (NQCO)",
+    "target_actor": "Agencies",
+    "interaction_phrase": "should work with Agencies",
+    "occurrence_sentence": "The NQCO should work with Agencies and the broader QIST ecosystem to amplify public outreach activities and incorporate clear and realistic descriptions of QIST advances, challenges, and opportunities.",
     "source_document": "Luis_USA22.pdf",
-    "page": 20
+    "page": 19
   },
   {
-    "source_actor": "community colleges",
-    "target_actor": "universities",
-    "interaction_phrase": "connect with local industries and universities to hold seminars",
-    "occurrence_sentence": "To provide awareness of QIST concepts and career options, community colleges and other institutions that might not have formal QIST programs or courses can connect with local industries and universities to hold seminars, host speakers, and host outreach activities to highlight the need for vocational skills related to QIST, and showcase opportunities to pursue further studies through bridge programs, transfers, and higher education.",
+    "source_actor": "NSF",
+    "target_actor": "QISE Centers",
+    "interaction_phrase": "helping build and maintain a close connection between new efforts and the existing impactful work done at the QISE Centers",
+    "occurrence_sentence": "The ExpandQISE program is designed to engage the full spectrum of research talent by helping build and maintain a close connection between new efforts and the existing impactful work done at the QISE Centers (shown in Fig. 4) and other leading QISE research Institutions, while creating and nurturing the necessary critical mass at institutions not yet fully involved in QISE.110",
     "source_document": "Luis_USA22.pdf",
-    "page": 20
+    "page": 26
   },
   {
-    "source_actor": "National Quantum Initiative (NQI)",
-    "target_actor": "National Defense Authorization Act (NDAA)",
-    "interaction_phrase": "The NQI and the FY20 NDAA authorized",
-    "occurrence_sentence": "The NQI and the FY20 NDAA authorized the creation of quantum institutes and centers to accelerate R&D in the United States.",
-    "source_document": "Luis_USA22.pdf",
-    "page": 22
-  },
-  {
-    "source_actor": "National Quantum Initiative (NQI)",
-    "target_actor": "National Defense Authorization Act (NDAA)",
-    "interaction_phrase": "The NQI and the FY20 NDAA authorized the creation of quantum institutes and centers",
-    "occurrence_sentence": "Figure 4: The NQI and the FY20 NDAA authorized the creation of quantum institutes and centers to accelerate R&D in the United States.",
-    "source_document": "Luis_USA22.pdf",
-    "page": 22
-  },
-  {
-    "source_actor": "National Institute of Standards and Technology - National Research Council (NIST-NRC)",
-    "target_actor": "Federal government",
-    "interaction_phrase": "brings in researchers as temporary federal employees",
-    "occurrence_sentence": "In some cases, this can serve as a bridge to federal employment. For example, the NIST-NRC Postdoctoral Research Associateship program brings in researchers as temporary federal employees, making the transition to a federal career easier.119",
+    "source_actor": "DOD",
+    "target_actor": "LPS",
+    "interaction_phrase": "in the DOD labs and the Laboratory for Physical Science (LPS)",
+    "occurrence_sentence": "Additionally, better public information campaigns are needed to highlight federal employment opportunities in QIST, for instance in the DOD labs and the Laboratory for Physical Science (LPS).",
     "source_document": "Luis_USA22.pdf",
     "page": 28
   },
   {
-    "source_actor": "Subcommittee on Quantum Information Science (SCQIS)",
-    "target_actor": "National Science and Technology Council (NSTC)",
-    "interaction_phrase": "should coordinate with the NSTC Committee on STEM Education",
+    "source_actor": "Subcommittee on QIS (SCQIS)",
+    "target_actor": "workforce IWG",
+    "interaction_phrase": "The SCQIS and its workforce IWG",
+    "occurrence_sentence": "The SCQIS and its workforce IWG should undertake a series of listening sessions and community engagements to develop an increased understanding of diversity, equity, and inclusion in QIST.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 29
+  },
+  {
+    "source_actor": "Subcommittee on QIS (SCQIS)",
+    "target_actor": "NSTC Committee on STEM Education (CO-STEM)",
+    "interaction_phrase": "The SCQIS and its workforce IWG should coordinate with the NSTC Committee on STEM Education (Co-STEM)",
     "occurrence_sentence": "The SCQIS and its workforce IWG should coordinate with the NSTC Committee on STEM Education (Co-STEM) as they implement the STEM Education Strategic Plan.",
     "source_document": "Luis_USA22.pdf",
     "page": 29
   },
   {
-    "source_actor": "Air Force Office of Scientific Research (AFOSR)",
-    "target_actor": "Army Research Office",
-    "interaction_phrase": "support QIST workforce development through existing programs",
-    "occurrence_sentence": "DOD: The DOD's basic research agencies in the individual services – the Air Force Office of Scientific Research (AFOSR), the Army Research Office (ARO), and the Office of Naval Research (ONR) – as well as the Office of the Secretary of Defense (OSD) and the three service labs, support QIST workforce development through existing programs such as the Vannevar Bush Faculty Fellowship Program (VBFF), the Multidisciplinary University Research Initiative (MURI), the Laboratory University Collaboration Initiative (LUCI), Single Investigator grants, the Science Math and Research for Transformation (SMART) program, and the National Defense Science and Engineering Graduate (NDSEG) Fellowship program.",
+    "source_actor": "workforce IWG",
+    "target_actor": "NSTC Committee on STEM Education (CO-STEM)",
+    "interaction_phrase": "The SCQIS and its workforce IWG should coordinate with the NSTC Committee on STEM Education (Co-STEM)",
+    "occurrence_sentence": "The SCQIS and its workforce IWG should coordinate with the NSTC Committee on STEM Education (Co-STEM) as they implement the STEM Education Strategic Plan.",
     "source_document": "Luis_USA22.pdf",
-    "page": 33
+    "page": 29
+  },
+  {
+    "source_actor": "Agencies",
+    "target_actor": "R2",
+    "interaction_phrase": "investments in MSI, R2, and community colleges",
+    "occurrence_sentence": "Agencies should continue to support and invest in core R&D programs that train experts in disciplines related to QIST. This includes research experiences and mentoring at a wide variety of colleges and universities, including investments in MSI, R2, and community colleges.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 29
+  },
+  {
+    "source_actor": "Agencies",
+    "target_actor": "Subcommittee on QIS (SCQIS)",
+    "interaction_phrase": "Agencies represented on the SCQIS and ESIX should collaborate",
+    "occurrence_sentence": "Agencies represented on the SCQIS and ESIX should collaborate to create QIST learning and training opportunities for Federal government staff.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 29
+  },
+  {
+    "source_actor": "Agencies",
+    "target_actor": "Subcommittee on the Economic and Security Implications of Quantum Science (ESIX)",
+    "interaction_phrase": "Agencies represented on the SCQIS and ESIX should collaborate",
+    "occurrence_sentence": "Agencies represented on the SCQIS and ESIX should collaborate to create QIST learning and training opportunities for Federal government staff.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 29
+  },
+  {
+    "source_actor": "Subcommittee on QIS (SCQIS)",
+    "target_actor": "NSTC Committee on STEM Education (CO-STEM)",
+    "interaction_phrase": "should coordinate with the NSTC Committee on STEM Education (Co-STEM)",
+    "occurrence_sentence": "The SCQIS and its workforce IWG should coordinate with the NSTC Committee on STEM Education (Co-STEM) as they implement the STEM Education Strategic Plan.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 29
+  },
+  {
+    "source_actor": "workforce IWG",
+    "target_actor": "NSTC Committee on STEM Education (CO-STEM)",
+    "interaction_phrase": "should coordinate with the NSTC Committee on STEM Education (Co-STEM)",
+    "occurrence_sentence": "The SCQIS and its workforce IWG should coordinate with the NSTC Committee on STEM Education (Co-STEM) as they implement the STEM Education Strategic Plan.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 29
+  },
+  {
+    "source_actor": "Federal government",
+    "target_actor": "NSF Quantum Leap Challenge Institutes",
+    "interaction_phrase": "leveraging Research Experiences for Undergraduates (REU) and Research Experiences for Teachers (RET) activities at",
+    "occurrence_sentence": "The Government should strive to increase access to hands-on learning opportunities – especially for students and faculty at institutions that do not have extensive research infrastructure – by leveraging Research Experiences for Undergraduates (REU) and Research Experiences for Teachers (RET) activities at NSF–funded university sites, NSF Quantum Leap Challenge Institutes, NIST, and the DOE-supported National QIS Research Centers, and also in research facilities operated by DOD, including its designated DOD QIST Centers.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 30
+  },
+  {
+    "source_actor": "Federal government",
+    "target_actor": "NIST",
+    "interaction_phrase": "leveraging Research Experiences for Undergraduates (REU) and Research Experiences for Teachers (RET) activities at",
+    "occurrence_sentence": "The Government should strive to increase access to hands-on learning opportunities – especially for students and faculty at institutions that do not have extensive research infrastructure – by leveraging Research Experiences for Undergraduates (REU) and Research Experiences for Teachers (RET) activities at NSF–funded university sites, NSF Quantum Leap Challenge Institutes, NIST, and the DOE-supported National QIS Research Centers, and also in research facilities operated by DOD, including its designated DOD QIST Centers.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 30
+  },
+  {
+    "source_actor": "Federal government",
+    "target_actor": "National QIS Research Centers",
+    "interaction_phrase": "leveraging Research Experiences for Undergraduates (REU) and Research Experiences for Teachers (RET) activities at",
+    "occurrence_sentence": "The Government should strive to increase access to hands-on learning opportunities – especially for students and faculty at institutions that do not have extensive research infrastructure – by leveraging Research Experiences for Undergraduates (REU) and Research Experiences for Teachers (RET) activities at NSF–funded university sites, NSF Quantum Leap Challenge Institutes, NIST, and the DOE-supported National QIS Research Centers, and also in research facilities operated by DOD, including its designated DOD QIST Centers.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 30
+  },
+  {
+    "source_actor": "DOE",
+    "target_actor": "National QIS Research Centers",
+    "interaction_phrase": "DOE-supported National QIS Research Centers",
+    "occurrence_sentence": "The Government should strive to increase access to hands-on learning opportunities – especially for students and faculty at institutions that do not have extensive research infrastructure – by leveraging Research Experiences for Undergraduates (REU) and Research Experiences for Teachers (RET) activities at NSF–funded university sites, NSF Quantum Leap Challenge Institutes, NIST, and the DOE-supported National QIS Research Centers, and also in research facilities operated by DOD, including its designated DOD QIST Centers.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 30
+  },
+  {
+    "source_actor": "DOD",
+    "target_actor": "DOD QIST Centers",
+    "interaction_phrase": "research facilities operated by DOD, including its designated DOD QIST Centers",
+    "occurrence_sentence": "The Government should strive to increase access to hands-on learning opportunities – especially for students and faculty at institutions that do not have extensive research infrastructure – by leveraging Research Experiences for Undergraduates (REU) and Research Experiences for Teachers (RET) activities at NSF–funded university sites, NSF Quantum Leap Challenge Institutes, NIST, and the DOE-supported National QIS Research Centers, and also in research facilities operated by DOD, including its designated DOD QIST Centers.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 30
+  },
+  {
+    "source_actor": "Agencies",
+    "target_actor": "NIST",
+    "interaction_phrase": "through programs like the NIST-NRC Postdoctoral Research Associateship",
+    "occurrence_sentence": "Agencies should strive to expand opportunities for post-graduate QIST work within Federal laboratories through programs like the NIST-NRC Postdoctoral Research Associateship that provide a bridge to Federal government employment.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 30
+  },
+  {
+    "source_actor": "Federal government",
+    "target_actor": "NSF Quantum Leap Challenge Institutes",
+    "interaction_phrase": "by leveraging Research Experiences for Undergraduates (REU) and Research Experiences for Teachers (RET) activities at",
+    "occurrence_sentence": "The Government should strive to increase access to hands-on learning opportunities – especially for students and faculty at institutions that do not have extensive research infrastructure – by leveraging Research Experiences for Undergraduates (REU) and Research Experiences for Teachers (RET) activities at NSF–funded university sites, NSF Quantum Leap Challenge Institutes, NIST, and the DOE-supported National QIS Research Centers, and also in research facilities operated by DOD, including its designated DOD QIST Centers.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 30
+  },
+  {
+    "source_actor": "Federal government",
+    "target_actor": "NIST",
+    "interaction_phrase": "by leveraging Research Experiences for Undergraduates (REU) and Research Experiences for Teachers (RET) activities at",
+    "occurrence_sentence": "The Government should strive to increase access to hands-on learning opportunities – especially for students and faculty at institutions that do not have extensive research infrastructure – by leveraging Research Experiences for Undergraduates (REU) and Research Experiences for Teachers (RET) activities at NSF–funded university sites, NSF Quantum Leap Challenge Institutes, NIST, and the DOE-supported National QIS Research Centers, and also in research facilities operated by DOD, including its designated DOD QIST Centers.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 30
+  },
+  {
+    "source_actor": "Federal government",
+    "target_actor": "National QIS Research Centers",
+    "interaction_phrase": "by leveraging Research Experiences for Undergraduates (REU) and Research Experiences for Teachers (RET) activities at",
+    "occurrence_sentence": "The Government should strive to increase access to hands-on learning opportunities – especially for students and faculty at institutions that do not have extensive research infrastructure – by leveraging Research Experiences for Undergraduates (REU) and Research Experiences for Teachers (RET) activities at NSF–funded university sites, NSF Quantum Leap Challenge Institutes, NIST, and the DOE-supported National QIS Research Centers, and also in research facilities operated by DOD, including its designated DOD QIST Centers.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 30
+  },
+  {
+    "source_actor": "Federal government",
+    "target_actor": "DOD QIST Centers",
+    "interaction_phrase": "in research facilities operated by DOD, including its designated DOD QIST Centers",
+    "occurrence_sentence": "The Government should strive to increase access to hands-on learning opportunities – especially for students and faculty at institutions that do not have extensive research infrastructure – by leveraging Research Experiences for Undergraduates (REU) and Research Experiences for Teachers (RET) activities at NSF–funded university sites, NSF Quantum Leap Challenge Institutes, NIST, and the DOE-supported National QIS Research Centers, and also in research facilities operated by DOD, including its designated DOD QIST Centers.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 30
+  },
+  {
+    "source_actor": "Agencies",
+    "target_actor": "Quantum Economic Development Consortium (QED-C)",
+    "interaction_phrase": "expand support for efforts that build communities such as the QED-C",
+    "occurrence_sentence": "Agencies should expand support for efforts that build communities such as the QED-C, NSF-industry partnerships, TRIPLETS, INTERN, Convergence Accelerator, DOD MURI programs, and other approaches.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 30
+  },
+  {
+    "source_actor": "Agencies",
+    "target_actor": "Federal government",
+    "interaction_phrase": "connect with and leverage the larger list of STEM activities supported across the Federal government",
+    "occurrence_sentence": "Agencies should work to ensure that QIST education and workforce activities connect with and leverage the larger list of STEM activities supported across the Federal government.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 30
+  },
+  {
+    "source_actor": "NASA",
+    "target_actor": "Quantum Artificial Intelligence Lab (QuAIL)",
+    "interaction_phrase": "Through the Quantum Artificial Intelligence Lab (QuAIL) group, NASA mentors",
+    "occurrence_sentence": "Through the Quantum Artificial Intelligence Lab (QuAIL) group, NASA mentors' students at all levels in quantum computing, quantum sensing, and quantum-enhanced machine learning, that includes seeking physics insights in order to co-design robust quantum hardware, developing high performance quantum circuit simulators, designing quantum software tools and algorithms, and implementing end-user applications on emerging quantum hardware.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 34
+  },
+  {
+    "source_actor": "NSA",
+    "target_actor": "DOD",
+    "interaction_phrase": "participating in most of DOD's workforce programs",
+    "occurrence_sentence": "In addition to participating in most of DOD's workforce programs, NSA offers a range of STEM-focused opportunities that are regularly used for QIST workforce development.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 34
+  },
+  {
+    "source_actor": "NASA",
+    "target_actor": "Quantum Artificial Intelligence Lab (QuAIL)",
+    "interaction_phrase": "Through the Quantum Artificial Intelligence Lab (QuAIL) group, NASA mentors' students",
+    "occurrence_sentence": "Through the Quantum Artificial Intelligence Lab (QuAIL) group, NASA mentors' students at all levels in quantum computing, quantum sensing, and quantum-enhanced machine learning, that includes seeking physics insights in order to co-design robust quantum hardware, developing high performance quantum circuit simulators, designing quantum software tools and algorithms, and implementing end-user applications on emerging quantum hardware.",
+    "source_document": "Luis_USA22.pdf",
+    "page": 34
   }
 ]

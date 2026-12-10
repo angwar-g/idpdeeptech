@@ -993,43 +993,6 @@
     "review_reason": ""
   },
   {
-    "entity": "FDA",
-    "status": "entity",
-    "excluded_reason": "Null",
-    "category": "national government institutions",
-    "role_in_text": "Regulatory body granting fast track designation",
-    "technology_area": "deep tech general",
-    "occurrence_sentence": "ProteinQure receives regulatory clearance to initiate phase I trial for PQ203 in the U.S. and Canada; Granted FDA Fast Track Designation",
-    "source_document": "https://www.proteinqure.com/news",
-    "page": 6,
-    "canonical_actor_key": "fda",
-    "aliases": [
-      "FDA"
-    ],
-    "pages": [
-      1,
-      6
-    ],
-    "mentions": [
-      {
-        "entity": "FDA",
-        "page": 1,
-        "role_in_text": "Granted Fast Track designation",
-        "occurrence_sentence": "ProteinQure receives regulatory",
-        "source_document": "https://www.proteinqure.com/proteinqure-receives-regulatory-clearance-to-initiate-phase-i-trial-for-pq203-in-the-u-s-and-canada-granted-fda-fast-track-designation"
-      },
-      {
-        "entity": "FDA",
-        "page": 6,
-        "role_in_text": "Regulatory body granting fast track designation",
-        "occurrence_sentence": "ProteinQure receives regulatory clearance to initiate phase I trial for PQ203 in the U.S. and Canada; Granted FDA Fast Track Designation",
-        "source_document": "https://www.proteinqure.com/news"
-      }
-    ],
-    "needs_review": false,
-    "review_reason": ""
-  },
-  {
     "entity": "FedDev Ontario",
     "status": "entity",
     "excluded_reason": "Null",
@@ -1179,6 +1142,53 @@
         "page": 4,
         "role_in_text": "provides funding to ProteinQure",
         "occurrence_sentence": "ProteinQure Receives $1.8M from FedDev Ontario to Advance AI-Powered Drug Delivery",
+        "source_document": "https://www.proteinqure.com/news"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+  },
+  {
+    "entity": "Food and Drug Administration (FDA)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "Regulatory body granting fast track designation",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "ProteinQure receives Regulatory Clearance to Initiate Phase I Trial for PQ203 in the U.S. and Canada; Granted FDA Fast Track Designation",
+    "source_document": "https://proteinqure.com/news",
+    "page": 5,
+    "canonical_actor_key": "food and drug administration",
+    "aliases": [
+      "FDA",
+      "Food and Drug Administration",
+      "Food and Drug Administration (FDA)"
+    ],
+    "pages": [
+      1,
+      5,
+      6
+    ],
+    "mentions": [
+      {
+        "entity": "FDA",
+        "page": 1,
+        "role_in_text": "Granted Fast Track designation",
+        "occurrence_sentence": "ProteinQure receives regulatory",
+        "source_document": "https://www.proteinqure.com/proteinqure-receives-regulatory-clearance-to-initiate-phase-i-trial-for-pq203-in-the-u-s-and-canada-granted-fda-fast-track-designation"
+      },
+      {
+        "entity": "Food and Drug Administration (FDA)",
+        "page": 5,
+        "role_in_text": "Regulatory body granting fast track designation",
+        "occurrence_sentence": "ProteinQure receives Regulatory Clearance to Initiate Phase I Trial for PQ203 in the U.S. and Canada; Granted FDA Fast Track Designation",
+        "source_document": "https://proteinqure.com/news"
+      },
+      {
+        "entity": "FDA",
+        "page": 6,
+        "role_in_text": "Regulatory body granting fast track designation",
+        "occurrence_sentence": "ProteinQure receives regulatory clearance to initiate phase I trial for PQ203 in the U.S. and Canada; Granted FDA Fast Track Designation",
         "source_document": "https://www.proteinqure.com/news"
       }
     ],

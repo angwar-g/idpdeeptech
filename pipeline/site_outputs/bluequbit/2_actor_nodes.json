@@ -3122,6 +3122,35 @@
     "review_reason": ""
   },
   {
+    "entity": "Caltech's Institute of Quantum Information and Matter",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "research experience",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Rhik is a graduating Carnegie Mellon computer science student with research experience at Caltech's Institute of Quantum Information and Matter and Carnegie Mellon Quantum Technologies Group",
+    "source_document": "https://www.bluequbit.io/blog-author/arul-rhik-mazumder",
+    "page": 2,
+    "canonical_actor_key": "caltech s institute of quantum information and matter",
+    "aliases": [
+      "Caltech's Institute of Quantum Information and Matter"
+    ],
+    "pages": [
+      2
+    ],
+    "mentions": [
+      {
+        "entity": "Caltech's Institute of Quantum Information and Matter",
+        "page": 2,
+        "role_in_text": "research experience",
+        "occurrence_sentence": "Rhik is a graduating Carnegie Mellon computer science student with research experience at Caltech's Institute of Quantum Information and Matter and Carnegie Mellon Quantum Technologies Group",
+        "source_document": "https://www.bluequbit.io/blog-author/arul-rhik-mazumder"
+      }
+    ],
+    "needs_review": true,
+    "review_reason": "possible_composite_actor"
+  },
+  {
     "entity": "Carnegie Mellon",
     "status": "entity",
     "excluded_reason": "Null",
@@ -6815,6 +6844,54 @@
     "review_reason": ""
   },
   {
+    "entity": "National Institute of Standards and Technology (NIST)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "developing and standardizing new quantum-resistant cryptographic algorithms",
+    "technology_area": "quantum cryptography",
+    "occurrence_sentence": "National Institute of Standards and Technology (NIST) has been developing and standardizing new quantum-resistant cryptographic algorithms designed to remain secure even against future quantum attacks.",
+    "source_document": "https://www.bluequbit.io/blog/quantum-computing-vs-classical-computing",
+    "page": 16,
+    "confidence": "high",
+    "canonical_actor_key": "national institute of standards and technology",
+    "aliases": [
+      "NIST",
+      "National Institute of Standards and Technology",
+      "National Institute of Standards and Technology (NIST)"
+    ],
+    "pages": [
+      15,
+      16,
+      17
+    ],
+    "mentions": [
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 16,
+        "role_in_text": "developing and standardizing new quantum-resistant cryptographic algorithms",
+        "occurrence_sentence": "National Institute of Standards and Technology (NIST) has been developing and standardizing new quantum-resistant cryptographic algorithms designed to remain secure even against future quantum attacks.",
+        "source_document": "https://www.bluequbit.io/blog/quantum-computing-vs-classical-computing"
+      },
+      {
+        "entity": "National Institute of Standards and Technology (NIST)",
+        "page": 17,
+        "role_in_text": "developing and standardizing new quantum-resistant cryptographic algorithms",
+        "occurrence_sentence": "National Institute of Standards and Technology (NIST) has been developing and standardizing new quantum-resistant cryptographic algorithms designed to remain secure even against future quantum attacks.",
+        "source_document": "https://www.bluequbit.io/blog/quantum-computing-vs-classical-computing"
+      },
+      {
+        "entity": "NIST",
+        "page": 15,
+        "role_in_text": "NIST standards ML-KEM and ML-DSA",
+        "occurrence_sentence": "Standard post-quantum cryptography (like the NIST standards ML-KEM and ML-DSA) consists of classical algorithms believed to resist quantum attacks.",
+        "source_document": "https://www.bluequbit.io/blog/quantum-advantage-inside-peaked-circuits"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+  },
+  {
     "entity": "Niels Bohr",
     "status": "entity",
     "excluded_reason": "Null",
@@ -6862,36 +6939,6 @@
         "role_in_text": "Quantum mechanics observer",
         "occurrence_sentence": "According to Niels Bohr's observation, \"When it comes to atoms, language can only be used as in poetry.\"",
         "source_document": "https://www.bluequbit.io/blog/quantum-mechanical-model"
-      }
-    ],
-    "needs_review": false,
-    "review_reason": ""
-  },
-  {
-    "entity": "NIST",
-    "status": "entity",
-    "excluded_reason": "Null",
-    "category": "supranational government institutions",
-    "role_in_text": "NIST standards ML-KEM and ML-DSA",
-    "technology_area": "quantum cryptography",
-    "occurrence_sentence": "Standard post-quantum cryptography (like the NIST standards ML-KEM and ML-DSA) consists of classical algorithms believed to resist quantum attacks.",
-    "source_document": "https://www.bluequbit.io/blog/quantum-advantage-inside-peaked-circuits",
-    "page": 15,
-    "confidence": "high",
-    "canonical_actor_key": "nist",
-    "aliases": [
-      "NIST"
-    ],
-    "pages": [
-      15
-    ],
-    "mentions": [
-      {
-        "entity": "NIST",
-        "page": 15,
-        "role_in_text": "NIST standards ML-KEM and ML-DSA",
-        "occurrence_sentence": "Standard post-quantum cryptography (like the NIST standards ML-KEM and ML-DSA) consists of classical algorithms believed to resist quantum attacks.",
-        "source_document": "https://www.bluequbit.io/blog/quantum-advantage-inside-peaked-circuits"
       }
     ],
     "needs_review": false,
@@ -7669,36 +7716,6 @@
         "role_in_text": "Co-Founder and CEO @ Quantum Art",
         "occurrence_sentence": "**Tal David** Co-Founder and CEO @ Quantum Art",
         "source_document": "https://www.bluequbit.io"
-      }
-    ],
-    "needs_review": false,
-    "review_reason": ""
-  },
-  {
-    "entity": "quantum computing companies",
-    "status": "entity",
-    "excluded_reason": "Null",
-    "category": "large enterprises",
-    "role_in_text": "Advancing quantum mechanics and quantum chemistry",
-    "technology_area": "quantum computing",
-    "occurrence_sentence": "In quantum mechanics, significant advancements made by quantum computing companies are reshaping our understanding of chemistry.",
-    "source_document": "https://www.bluequbit.io/quantum-mechanical-model",
-    "page": 13,
-    "confidence": "high",
-    "canonical_actor_key": "quantum computing companies",
-    "aliases": [
-      "quantum computing companies"
-    ],
-    "pages": [
-      13
-    ],
-    "mentions": [
-      {
-        "entity": "quantum computing companies",
-        "page": 13,
-        "role_in_text": "Advancing quantum mechanics and quantum chemistry",
-        "occurrence_sentence": "In quantum mechanics, significant advancements made by quantum computing companies are reshaping our understanding of chemistry.",
-        "source_document": "https://www.bluequbit.io/quantum-mechanical-model"
       }
     ],
     "needs_review": false,

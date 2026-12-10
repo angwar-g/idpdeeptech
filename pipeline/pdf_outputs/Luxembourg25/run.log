@@ -95,3 +95,64 @@ RUN FINISHED 2026-12-06 20:40:50  (OK)
 Started:     2026-12-06 20:40:43
 Elapsed:     7s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-10 00:00:27
+pdf_pipeline.py Luxembourg25.pdf
+========================================================================
+
+[00:00:27 +0s | Luxembourg25] === 1 actor extraction ===
+[00:00:27 +0s | Luxembourg25] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[00:00:27 +0s | Luxembourg25]   warnings.warn(
+[00:00:27 +0s | Luxembourg25] Reading PDF: Luxembourg25.pdf
+[00:00:27 +0s | Luxembourg25] Extracting actors: Luxembourg25.pdf, page 1/9, chunk 1/1
+[00:00:31 +4s | Luxembourg25] Extracting actors: Luxembourg25.pdf, page 2/9, chunk 1/1
+[00:00:36 +9s | Luxembourg25] Extracting actors: Luxembourg25.pdf, page 3/9, chunk 1/1
+[00:00:42 +15s | Luxembourg25] Extracting actors: Luxembourg25.pdf, page 4/9, chunk 1/1
+[00:00:48 +21s | Luxembourg25] Extracting actors: Luxembourg25.pdf, page 5/9, chunk 1/1
+[00:00:55 +28s | Luxembourg25] Extracting actors: Luxembourg25.pdf, page 6/9, chunk 1/1
+[00:01:01 +34s | Luxembourg25] Extracting actors: Luxembourg25.pdf, page 7/9, chunk 1/1
+[00:01:09 +42s | Luxembourg25] Extracting actors: Luxembourg25.pdf, page 8/9, chunk 1/1
+[00:01:16 +49s | Luxembourg25] Extracting actors: Luxembourg25.pdf, page 9/9, chunk 1/1
+[00:01:19 +52s | Luxembourg25] Saved 1_actor_results.json with 23 raw actor records
+[00:01:19 +52s | Luxembourg25] COMPLETE: all pages/URLs processed without failed LLM calls.
+[00:01:19 +52s | Luxembourg25] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=9 input_tokens=20257 output_tokens=9355 cache_read_tokens=0 cache_write_tokens=0
+
+[00:01:19 +52s | Luxembourg25] === 2 clean actors ===
+[00:01:19 +52s | Luxembourg25] Loaded 23 extracted records
+[00:01:19 +52s | Luxembourg25] Saved 2_actor_nodes.json with 2 canonical actor nodes
+
+[00:01:19 +52s | Luxembourg25] === 3 interaction extraction ===
+[00:01:19 +52s | Luxembourg25] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[00:01:19 +52s | Luxembourg25]   warnings.warn(
+[00:01:19 +52s | Luxembourg25] Processing interactions for: Luxembourg25.pdf
+[00:01:19 +52s | Luxembourg25] Extracting interactions: Luxembourg25.pdf, page 2/9, chunk 1/1
+[00:01:23 +56s | Luxembourg25] Extracting interactions: Luxembourg25.pdf, page 5/9, chunk 1/1
+[00:01:26 +59s | Luxembourg25] Saved 3_interaction_results.json with 1 extracted interactions.
+[00:01:26 +59s | Luxembourg25] COMPLETE: all pages/URLs processed without failed LLM calls.
+[00:01:26 +59s | Luxembourg25] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=2 input_tokens=2247 output_tokens=844 cache_read_tokens=0 cache_write_tokens=0
+
+[00:01:27 +1m 0s | Luxembourg25] === 4 clean interactions ===
+[00:01:27 +1m 0s | Luxembourg25] Saved 4_edges.json with 0 cleaned interactions.
+
+[00:01:27 +1m 0s | Luxembourg25] === 5 helix enrichment ===
+[00:01:27 +1m 0s | Luxembourg25] Wrote 5_nodes.json (2 actors)
+[00:01:27 +1m 0s | Luxembourg25] Wrote 5_edges.json (0 interactions)
+[00:01:27 +1m 0s | Luxembourg25] Actor helix counts: {'Government': 1, 'Industry': 1}
+[00:01:27 +1m 0s | Luxembourg25] Functional-space counts: {}
+
+[00:01:27 +1m 0s | Luxembourg25] === 6 network visualisation ===
+[00:01:27 +1m 0s | Luxembourg25] Wrote quantum_network.html
+[00:01:27 +1m 0s | Luxembourg25] Nodes: 2
+[00:01:27 +1m 0s | Luxembourg25] Edges: 0
+
+[00:01:27 +1m 0s | Luxembourg25] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Luxembourg25
+[00:01:27 +1m 0s | Luxembourg25] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/Luxembourg25/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 00:01:27  (OK)
+Started:     2026-12-10 00:00:27
+Elapsed:     1m 0s
+========================================================================
+
+2026-12-10T01:15:58 tools/replay_clean.py --apply: re-ran clean_actors, clean_interactions and helix on the existing LLM results (no LLM call); network.html not regenerated.

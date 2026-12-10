@@ -1,0 +1,40 @@
+
+========================================================================
+RUN STARTED  2026-12-10 00:21:45
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/idelfonso-tafur-monroy-full-professor-in-the-electro-optical-communication-group-and-the-institute-for-integrated-photonics-tu-eindhoven-university-of-technology-will-speak-on-quantum-technologie/
+========================================================================
+
+[00:21:45 +0s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9] === 0 crawl site ===
+[00:21:45 +1s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9] [INIT].... → Crawl4AI 0.9.6 
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...of-technology-will-speak-on-quantum-technologie/  | ✓ | ⏱: 1.53s 
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...of-technology-will-speak-on-quantum-technologie/  | ✓ | ⏱: 0.04s 
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...of-technology-will-speak-on-quantum-technologie/  | ✓ | ⏱: 1.59s 
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9] Traceback (most recent call last):
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]   File "/Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/crawl_site.py", line 103, in <module>
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]     main()
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]   File "/Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/crawl_site.py", line 99, in main
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]     asyncio.run(crawl(args.url, args.crawl, args.max_pages))
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]   File "/Users/jz/miniconda3/lib/python3.11/asyncio/runners.py", line 190, in run
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]     return runner.run(main)
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]            ^^^^^^^^^^^^^^^^
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]   File "/Users/jz/miniconda3/lib/python3.11/asyncio/runners.py", line 118, in run
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]     return self._loop.run_until_complete(task)
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]   File "/Users/jz/miniconda3/lib/python3.11/asyncio/base_events.py", line 653, in run_until_complete
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]     return future.result()
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]            ^^^^^^^^^^^^^^^
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]   File "/Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/crawl_site.py", line 75, in crawl
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]     path.write_text(
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]   File "/Users/jz/miniconda3/lib/python3.11/pathlib.py", line 1078, in write_text
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]     with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]   File "/Users/jz/miniconda3/lib/python3.11/pathlib.py", line 1044, in open
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]     return io.open(self, mode, buffering, encoding, errors, newline)
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[00:21:47 +3s | insidequantumtechnology_news_archive_idelfonso_tafur_monroy_full_professor_in_the_electro_optic_c4147ce9] OSError: [Errno 63] File name too long: 'crawl_output/7dceab9686_www.insidequantumtechnology.com_news-archive_idelfonso-tafur-monroy-full-professor-in-the-electro-optical-communication-group-and-the-institute-for-integrated-photonics-tu-eindhoven-university-of-technology-will-speak-on-quantum-technologie.json'
+
+========================================================================
+RUN FINISHED 2026-12-10 00:21:47  (FAILED)
+Started:     2026-12-10 00:21:45
+Elapsed:     3s
+========================================================================

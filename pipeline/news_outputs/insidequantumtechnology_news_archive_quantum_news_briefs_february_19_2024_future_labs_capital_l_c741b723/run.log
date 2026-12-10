@@ -1,0 +1,40 @@
+
+========================================================================
+RUN STARTED  2026-12-09 23:44:15
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-february-19-2024-future-labs-capital-leads-qbraid-investment-round-to-further-expand-quantum-computing-leadership-position-tu-darmstadt-researchers-count-1000-atomic-qubits-an/
+========================================================================
+
+[23:44:15 +0s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723] === 0 crawl site ===
+[23:44:17 +2s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723] [INIT].... → Crawl4AI 0.9.6 
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...rmstadt-researchers-count-1000-atomic-qubits-an/  | ✓ | ⏱: 2.26s 
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...rmstadt-researchers-count-1000-atomic-qubits-an/  | ✓ | ⏱: 0.04s 
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...rmstadt-researchers-count-1000-atomic-qubits-an/  | ✓ | ⏱: 2.32s 
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723] Traceback (most recent call last):
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]   File "/Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/crawl_site.py", line 103, in <module>
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]     main()
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]   File "/Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/crawl_site.py", line 99, in main
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]     asyncio.run(crawl(args.url, args.crawl, args.max_pages))
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]   File "/Users/jz/miniconda3/lib/python3.11/asyncio/runners.py", line 190, in run
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]     return runner.run(main)
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]            ^^^^^^^^^^^^^^^^
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]   File "/Users/jz/miniconda3/lib/python3.11/asyncio/runners.py", line 118, in run
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]     return self._loop.run_until_complete(task)
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]   File "/Users/jz/miniconda3/lib/python3.11/asyncio/base_events.py", line 653, in run_until_complete
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]     return future.result()
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]            ^^^^^^^^^^^^^^^
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]   File "/Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/crawl_site.py", line 75, in crawl
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]     path.write_text(
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]   File "/Users/jz/miniconda3/lib/python3.11/pathlib.py", line 1078, in write_text
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]     with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]   File "/Users/jz/miniconda3/lib/python3.11/pathlib.py", line 1044, in open
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]     return io.open(self, mode, buffering, encoding, errors, newline)
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[23:44:20 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_february_19_2024_future_labs_capital_l_c741b723] OSError: [Errno 63] File name too long: 'crawl_output/ce36db7634_www.insidequantumtechnology.com_news-archive_quantum-news-briefs-february-19-2024-future-labs-capital-leads-qbraid-investment-round-to-further-expand-quantum-computing-leadership-position-tu-darmstadt-researchers-count-1000-atomic-qubits-an.json'
+
+========================================================================
+RUN FINISHED 2026-12-09 23:44:20  (FAILED)
+Started:     2026-12-09 23:44:15
+Elapsed:     5s
+========================================================================

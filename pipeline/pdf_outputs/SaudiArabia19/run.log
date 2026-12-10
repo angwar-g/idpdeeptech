@@ -157,3 +157,95 @@ RUN FINISHED 2026-12-06 20:45:45  (OK)
 Started:     2026-12-06 20:44:17
 Elapsed:     1m 29s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-10 00:05:47
+pdf_pipeline.py SaudiArabia19.pdf
+========================================================================
+
+[00:05:47 +0s | SaudiArabia19] === 1 actor extraction ===
+[00:05:48 +0s | SaudiArabia19] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[00:05:48 +0s | SaudiArabia19]   warnings.warn(
+[00:05:48 +0s | SaudiArabia19] Reading PDF: SaudiArabia19.pdf
+[00:05:50 +3s | SaudiArabia19] OCR: SaudiArabia19.pdf page 1: no text layer, 120 chars recovered by tesseract.
+[00:05:51 +4s | SaudiArabia19] OCR: SaudiArabia19.pdf page 16: no text layer, tesseract found no usable text (0 chars); page kept as is.
+[00:05:51 +4s | SaudiArabia19] Extracting actors: SaudiArabia19.pdf, page 1/16, chunk 1/1
+[00:05:55 +8s | SaudiArabia19] Extracting actors: SaudiArabia19.pdf, page 2/16, chunk 1/1
+[00:06:04 +17s | SaudiArabia19] Extracting actors: SaudiArabia19.pdf, page 3/16, chunk 1/1
+[00:06:13 +25s | SaudiArabia19] Extracting actors: SaudiArabia19.pdf, page 4/16, chunk 1/2
+[00:06:20 +32s | SaudiArabia19] Extracting actors: SaudiArabia19.pdf, page 4/16, chunk 2/2
+[00:06:31 +43s | SaudiArabia19] Extracting actors: SaudiArabia19.pdf, page 5/16, chunk 1/1
+[00:06:39 +51s | SaudiArabia19] Extracting actors: SaudiArabia19.pdf, page 6/16, chunk 1/2
+[00:06:45 +58s | SaudiArabia19] Extracting actors: SaudiArabia19.pdf, page 6/16, chunk 2/2
+[00:06:58 +1m 10s | SaudiArabia19] Extracting actors: SaudiArabia19.pdf, page 7/16, chunk 1/1
+[00:07:13 +1m 26s | SaudiArabia19] Extracting actors: SaudiArabia19.pdf, page 8/16, chunk 1/1
+[00:07:31 +1m 43s | SaudiArabia19] Extracting actors: SaudiArabia19.pdf, page 9/16, chunk 1/2
+[00:07:39 +1m 51s | SaudiArabia19] Extracting actors: SaudiArabia19.pdf, page 9/16, chunk 2/2
+[00:07:50 +2m 3s | SaudiArabia19] Extracting actors: SaudiArabia19.pdf, page 10/16, chunk 1/1
+[00:07:59 +2m 12s | SaudiArabia19] Extracting actors: SaudiArabia19.pdf, page 11/16, chunk 1/1
+[00:08:10 +2m 22s | SaudiArabia19] Extracting actors: SaudiArabia19.pdf, page 12/16, chunk 1/1
+[00:08:19 +2m 32s | SaudiArabia19] Extracting actors: SaudiArabia19.pdf, page 13/16, chunk 1/2
+[00:08:27 +2m 40s | SaudiArabia19] Extracting actors: SaudiArabia19.pdf, page 13/16, chunk 2/2
+[00:08:44 +2m 57s | SaudiArabia19] Extracting actors: SaudiArabia19.pdf, page 14/16, chunk 1/1
+[00:09:00 +3m 13s | SaudiArabia19] Extracting actors: SaudiArabia19.pdf, page 15/16, chunk 1/1
+[00:09:13 +3m 25s | SaudiArabia19] Saved 1_actor_results.json with 124 raw actor records
+[00:09:13 +3m 25s | SaudiArabia19] COMPLETE: all pages/URLs processed without failed LLM calls.
+[00:09:13 +3m 25s | SaudiArabia19] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=19 input_tokens=51536 output_tokens=49658 cache_read_tokens=0 cache_write_tokens=0
+
+[00:09:13 +3m 26s | SaudiArabia19] === 2 clean actors ===
+[00:09:13 +3m 26s | SaudiArabia19] Loaded 124 extracted records
+[00:09:13 +3m 26s | SaudiArabia19] Saved 2_actor_nodes.json with 53 canonical actor nodes
+
+[00:09:13 +3m 26s | SaudiArabia19] === 3 interaction extraction ===
+[00:09:13 +3m 26s | SaudiArabia19] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[00:09:13 +3m 26s | SaudiArabia19]   warnings.warn(
+[00:09:13 +3m 26s | SaudiArabia19] Processing interactions for: SaudiArabia19.pdf
+[00:09:16 +3m 28s | SaudiArabia19] OCR: SaudiArabia19.pdf page 1: no text layer, 120 chars recovered by tesseract.
+[00:09:17 +3m 29s | SaudiArabia19] OCR: SaudiArabia19.pdf page 16: no text layer, tesseract found no usable text (0 chars); page kept as is.
+[00:09:17 +3m 29s | SaudiArabia19] Extracting interactions: SaudiArabia19.pdf, page 2/16, chunk 2/2
+[00:09:26 +3m 38s | SaudiArabia19] Extracting interactions: SaudiArabia19.pdf, page 4/16, chunk 1/2
+[00:09:28 +3m 41s | SaudiArabia19] Extracting interactions: SaudiArabia19.pdf, page 4/16, chunk 2/2
+[00:09:32 +3m 44s | SaudiArabia19] Extracting interactions: SaudiArabia19.pdf, page 6/16, chunk 3/3
+[00:09:36 +3m 48s | SaudiArabia19] Extracting interactions: SaudiArabia19.pdf, page 7/16, chunk 1/1
+[00:09:40 +3m 53s | SaudiArabia19] Extracting interactions: SaudiArabia19.pdf, page 8/16, chunk 1/3
+[00:09:48 +4m 1s | SaudiArabia19] Extracting interactions: SaudiArabia19.pdf, page 8/16, chunk 2/3
+[00:09:55 +4m 7s | SaudiArabia19] Extracting interactions: SaudiArabia19.pdf, page 9/16, chunk 2/2
+[00:09:57 +4m 10s | SaudiArabia19] Extracting interactions: SaudiArabia19.pdf, page 10/16, chunk 1/3
+[00:10:03 +4m 15s | SaudiArabia19] Extracting interactions: SaudiArabia19.pdf, page 10/16, chunk 2/3
+[00:10:07 +4m 20s | SaudiArabia19] Extracting interactions: SaudiArabia19.pdf, page 11/16, chunk 1/2
+[00:10:10 +4m 23s | SaudiArabia19] Extracting interactions: SaudiArabia19.pdf, page 11/16, chunk 2/2
+[00:10:13 +4m 25s | SaudiArabia19] Extracting interactions: SaudiArabia19.pdf, page 12/16, chunk 1/2
+[00:10:20 +4m 33s | SaudiArabia19] Extracting interactions: SaudiArabia19.pdf, page 12/16, chunk 2/2
+[00:10:28 +4m 40s | SaudiArabia19] Extracting interactions: SaudiArabia19.pdf, page 13/16, chunk 1/3
+[00:10:34 +4m 47s | SaudiArabia19] Extracting interactions: SaudiArabia19.pdf, page 13/16, chunk 2/3
+[00:10:38 +4m 51s | SaudiArabia19] Extracting interactions: SaudiArabia19.pdf, page 13/16, chunk 3/3
+[00:10:47 +4m 59s | SaudiArabia19] Extracting interactions: SaudiArabia19.pdf, page 14/16, chunk 1/1
+[00:10:56 +5m 8s | SaudiArabia19] Extracting interactions: SaudiArabia19.pdf, page 15/16, chunk 1/1
+[00:10:58 +5m 11s | SaudiArabia19] Saved 3_interaction_results.json with 28 extracted interactions.
+[00:10:58 +5m 11s | SaudiArabia19] COMPLETE: all pages/URLs processed without failed LLM calls.
+[00:10:58 +5m 11s | SaudiArabia19] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=19 input_tokens=30351 output_tokens=19752 cache_read_tokens=0 cache_write_tokens=0
+
+[00:10:58 +5m 11s | SaudiArabia19] === 4 clean interactions ===
+[00:10:58 +5m 11s | SaudiArabia19] Saved 4_edges.json with 15 cleaned interactions.
+
+[00:10:58 +5m 11s | SaudiArabia19] === 5 helix enrichment ===
+[00:10:58 +5m 11s | SaudiArabia19] Wrote 5_nodes.json (53 actors)
+[00:10:58 +5m 11s | SaudiArabia19] Wrote 5_edges.json (15 interactions)
+[00:10:58 +5m 11s | SaudiArabia19] Actor helix counts: {'Academia': 9, 'Civil Society': 6, 'Government': 9, 'Industry': 16, 'Intermediary': 3, 'Unknown': 10}
+[00:10:58 +5m 11s | SaudiArabia19] Functional-space counts: {'Consensus': 4, 'Innovation': 2, 'Intra-helix / Not classified': 7, 'Public': 1, 'Unknown': 1}
+
+[00:10:58 +5m 11s | SaudiArabia19] === 6 network visualisation ===
+[00:10:59 +5m 11s | SaudiArabia19] Wrote quantum_network.html
+[00:10:59 +5m 11s | SaudiArabia19] Nodes: 53
+[00:10:59 +5m 11s | SaudiArabia19] Edges: 13
+
+[00:10:59 +5m 11s | SaudiArabia19] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/SaudiArabia19
+[00:10:59 +5m 11s | SaudiArabia19] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/SaudiArabia19/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 00:10:59  (OK)
+Started:     2026-12-10 00:05:47
+Elapsed:     5m 11s
+========================================================================
+
+2026-12-10T01:15:58 tools/replay_clean.py --apply: re-ran clean_actors, clean_interactions and helix on the existing LLM results (no LLM call); network.html not regenerated.

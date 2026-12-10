@@ -186,3 +186,108 @@ RUN FINISHED 2026-12-06 20:49:46  (OK)
 Started:     2026-12-06 20:48:13
 Elapsed:     1m 33s
 ========================================================================
+
+========================================================================
+RUN STARTED  2026-12-10 00:40:30
+pdf_pipeline.py WEF25.pdf
+========================================================================
+
+[00:40:30 +0s | WEF25] === 1 actor extraction ===
+[00:40:30 +0s | WEF25] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[00:40:30 +0s | WEF25]   warnings.warn(
+[00:40:30 +0s | WEF25] Reading PDF: WEF25.pdf
+[00:40:30 +0s | WEF25] Extracting actors: WEF25.pdf, page 1/32, chunk 1/1
+[00:40:37 +7s | WEF25] Extracting actors: WEF25.pdf, page 2/32, chunk 1/1
+[00:40:43 +13s | WEF25] Extracting actors: WEF25.pdf, page 3/32, chunk 1/1
+[00:40:56 +26s | WEF25] Extracting actors: WEF25.pdf, page 4/32, chunk 1/1
+[00:41:07 +38s | WEF25] Extracting actors: WEF25.pdf, page 5/32, chunk 1/1
+[00:41:11 +41s | WEF25] Extracting actors: WEF25.pdf, page 6/32, chunk 1/1
+[00:41:17 +47s | WEF25] Extracting actors: WEF25.pdf, page 7/32, chunk 1/1
+[00:41:25 +55s | WEF25] Extracting actors: WEF25.pdf, page 8/32, chunk 1/1
+[00:41:34 +1m 4s | WEF25] Extracting actors: WEF25.pdf, page 9/32, chunk 1/1
+[00:41:44 +1m 14s | WEF25] Extracting actors: WEF25.pdf, page 10/32, chunk 1/1
+[00:41:48 +1m 19s | WEF25] Extracting actors: WEF25.pdf, page 11/32, chunk 1/1
+[00:41:55 +1m 26s | WEF25] Extracting actors: WEF25.pdf, page 12/32, chunk 1/1
+[00:42:06 +1m 36s | WEF25] Extracting actors: WEF25.pdf, page 13/32, chunk 1/1
+[00:42:11 +1m 42s | WEF25] Extracting actors: WEF25.pdf, page 14/32, chunk 1/1
+[00:42:19 +1m 50s | WEF25] Extracting actors: WEF25.pdf, page 15/32, chunk 1/1
+[00:42:26 +1m 56s | WEF25] Extracting actors: WEF25.pdf, page 16/32, chunk 1/1
+[00:42:37 +2m 7s | WEF25] Extracting actors: WEF25.pdf, page 17/32, chunk 1/2
+[00:42:50 +2m 20s | WEF25] Extracting actors: WEF25.pdf, page 17/32, chunk 2/2
+[00:43:07 +2m 37s | WEF25] Extracting actors: WEF25.pdf, page 18/32, chunk 1/1
+[00:43:15 +2m 45s | WEF25] Extracting actors: WEF25.pdf, page 19/32, chunk 1/1
+[00:43:30 +3m 0s | WEF25] Extracting actors: WEF25.pdf, page 20/32, chunk 1/1
+[00:43:55 +3m 25s | WEF25] Extracting actors: WEF25.pdf, page 21/32, chunk 1/1
+[00:44:08 +3m 38s | WEF25] Extracting actors: WEF25.pdf, page 22/32, chunk 1/1
+[00:44:22 +3m 52s | WEF25] Extracting actors: WEF25.pdf, page 23/32, chunk 1/1
+[00:44:34 +4m 4s | WEF25] Extracting actors: WEF25.pdf, page 24/32, chunk 1/1
+[00:44:37 +4m 7s | WEF25] Extracting actors: WEF25.pdf, page 25/32, chunk 1/1
+[00:44:56 +4m 26s | WEF25] Extracting actors: WEF25.pdf, page 26/32, chunk 1/1
+[00:45:23 +4m 53s | WEF25] Extracting actors: WEF25.pdf, page 27/32, chunk 1/1
+[00:46:02 +5m 32s | WEF25] Extracting actors: WEF25.pdf, page 28/32, chunk 1/1
+[00:46:28 +5m 58s | WEF25] Extracting actors: WEF25.pdf, page 29/32, chunk 1/1
+[00:46:49 +6m 19s | WEF25] Extracting actors: WEF25.pdf, page 30/32, chunk 1/1
+[00:47:13 +6m 43s | WEF25] Extracting actors: WEF25.pdf, page 31/32, chunk 1/1
+[00:47:33 +7m 3s | WEF25] Extracting actors: WEF25.pdf, page 32/32, chunk 1/1
+[00:47:39 +7m 9s | WEF25] Saved 1_actor_results.json with 368 raw actor records
+[00:47:39 +7m 9s | WEF25] COMPLETE: all pages/URLs processed without failed LLM calls.
+[00:47:39 +7m 9s | WEF25] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=33 input_tokens=103826 output_tokens=113503 cache_read_tokens=0 cache_write_tokens=0
+
+[00:47:40 +7m 10s | WEF25] === 2 clean actors ===
+[00:47:40 +7m 10s | WEF25] Loaded 368 extracted records
+[00:47:40 +7m 10s | WEF25] Saved 2_actor_nodes.json with 202 canonical actor nodes
+
+[00:47:40 +7m 10s | WEF25] === 3 interaction extraction ===
+[00:47:41 +7m 11s | WEF25] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[00:47:41 +7m 11s | WEF25]   warnings.warn(
+[00:47:41 +7m 11s | WEF25] Processing interactions for: WEF25.pdf
+[00:47:41 +7m 11s | WEF25] Extracting interactions: WEF25.pdf, page 3/32, chunk 1/1
+[00:47:47 +7m 17s | WEF25] Extracting interactions: WEF25.pdf, page 4/32, chunk 1/1
+[00:47:53 +7m 23s | WEF25] Extracting interactions: WEF25.pdf, page 6/32, chunk 1/1
+[00:47:56 +7m 26s | WEF25] Extracting interactions: WEF25.pdf, page 7/32, chunk 1/1
+[00:48:01 +7m 31s | WEF25] Extracting interactions: WEF25.pdf, page 8/32, chunk 1/1
+[00:48:05 +7m 36s | WEF25] Extracting interactions: WEF25.pdf, page 9/32, chunk 1/1
+[00:48:11 +7m 41s | WEF25] Extracting interactions: WEF25.pdf, page 10/32, chunk 1/1
+[00:48:13 +7m 43s | WEF25] Extracting interactions: WEF25.pdf, page 12/32, chunk 1/1
+[00:48:16 +7m 46s | WEF25] Extracting interactions: WEF25.pdf, page 14/32, chunk 1/1
+[00:48:21 +7m 51s | WEF25] Extracting interactions: WEF25.pdf, page 17/32, chunk 1/2
+[00:48:27 +7m 57s | WEF25] Extracting interactions: WEF25.pdf, page 17/32, chunk 2/2
+[00:48:33 +8m 3s | WEF25] Extracting interactions: WEF25.pdf, page 19/32, chunk 1/1
+[00:48:41 +8m 11s | WEF25] Extracting interactions: WEF25.pdf, page 20/32, chunk 1/1
+[00:48:49 +8m 20s | WEF25] Extracting interactions: WEF25.pdf, page 21/32, chunk 1/1
+[00:48:53 +8m 23s | WEF25] Extracting interactions: WEF25.pdf, page 22/32, chunk 1/1
+[00:49:01 +8m 31s | WEF25] Extracting interactions: WEF25.pdf, page 25/32, chunk 1/1
+[00:49:10 +8m 40s | WEF25] Extracting interactions: WEF25.pdf, page 26/32, chunk 1/1
+[00:49:14 +8m 44s | WEF25] Extracting interactions: WEF25.pdf, page 27/32, chunk 1/1
+[00:49:17 +8m 47s | WEF25] Extracting interactions: WEF25.pdf, page 28/32, chunk 1/1
+[00:49:21 +8m 51s | WEF25] Extracting interactions: WEF25.pdf, page 29/32, chunk 1/1
+[00:49:29 +8m 59s | WEF25] Extracting interactions: WEF25.pdf, page 30/32, chunk 1/1
+[00:49:37 +9m 7s | WEF25] Extracting interactions: WEF25.pdf, page 31/32, chunk 1/1
+[00:49:48 +9m 18s | WEF25] Saved 3_interaction_results.json with 40 extracted interactions.
+[00:49:48 +9m 18s | WEF25] COMPLETE: all pages/URLs processed without failed LLM calls.
+[00:49:48 +9m 18s | WEF25] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=22 input_tokens=50762 output_tokens=25338 cache_read_tokens=0 cache_write_tokens=0
+
+[00:49:48 +9m 18s | WEF25] === 4 clean interactions ===
+[00:49:48 +9m 18s | WEF25] Saved 4_edges.json with 25 cleaned interactions.
+
+[00:49:48 +9m 19s | WEF25] === 5 helix enrichment ===
+[00:49:48 +9m 19s | WEF25] Wrote 5_nodes.json (202 actors)
+[00:49:48 +9m 19s | WEF25] Wrote 5_edges.json (25 interactions)
+[00:49:48 +9m 19s | WEF25] Actor helix counts: {'Academia': 26, 'Civil Society': 12, 'Government': 24, 'Industry': 69, 'Intermediary': 10, 'Unknown': 61}
+[00:49:48 +9m 19s | WEF25] Functional-space counts: {'Consensus': 5, 'Innovation': 2, 'Intra-helix / Not classified': 12, 'Knowledge': 1, 'Public': 2, 'Unknown': 3}
+
+[00:49:48 +9m 19s | WEF25] === 6 network visualisation ===
+[00:49:49 +9m 19s | WEF25] Wrote quantum_network.html
+[00:49:49 +9m 19s | WEF25] Nodes: 202
+[00:49:49 +9m 19s | WEF25] Edges: 21
+
+[00:49:49 +9m 19s | WEF25] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/WEF25
+[00:49:49 +9m 19s | WEF25] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/pdf_outputs/WEF25/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 00:49:49  (OK)
+Started:     2026-12-10 00:40:30
+Elapsed:     9m 19s
+========================================================================
+
+2026-12-10T01:15:58 tools/replay_clean.py --apply: re-ran clean_actors, clean_interactions and helix on the existing LLM results (no LLM call); network.html not regenerated.

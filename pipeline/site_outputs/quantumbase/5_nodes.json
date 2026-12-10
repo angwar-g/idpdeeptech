@@ -1165,21 +1165,25 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "OECD",
+    "entity": "Organisation for Economic Co-operation and Development (OECD)",
     "status": "entity",
     "excluded_reason": "Null",
     "category": "supranational government institutions",
-    "role_in_text": "Organization that estimated the value of counterfeit and pirated products",
+    "role_in_text": "Provides statistics on counterfeit trade",
     "technology_area": "deep tech general",
-    "occurrence_sentence": "In 2019 the OECD estimated that the global amount of counterfeit and pirated products reached a value of USD 464 billion, or 2.5% of all global trade, that year.",
-    "source_document": "https://quantumbase.com/brand-protection",
+    "occurrence_sentence": "According to the Organisation for Economic Co-operation and Development (OECD), fake optical products (including sunglasses) make up a significant portion of the global counterfeit trade, with eyewear accounting for over 5% of all counterfeit fashion goods.",
+    "source_document": "https://quantumbase.com/anti-counterfeiting-for-eyewear-sunglasses",
     "page": 6,
-    "canonical_actor_key": "oecd",
+    "confidence": "high",
+    "canonical_actor_key": "organisation for economic co operation and development",
     "aliases": [
-      "OECD"
+      "OECD",
+      "Organisation for Economic Co-operation and Development",
+      "Organisation for Economic Co-operation and Development (OECD)"
     ],
     "pages": [
-      6
+      6,
+      7
     ],
     "mentions": [
       {
@@ -1188,6 +1192,27 @@
         "role_in_text": "Organization that estimated the value of counterfeit and pirated products",
         "occurrence_sentence": "In 2019 the OECD estimated that the global amount of counterfeit and pirated products reached a value of USD 464 billion, or 2.5% of all global trade, that year.",
         "source_document": "https://quantumbase.com/brand-protection"
+      },
+      {
+        "entity": "Organisation for Economic Co-operation and Development (OECD)",
+        "page": 7,
+        "role_in_text": "Provided an estimate on the value of counterfeit and pirated products",
+        "occurrence_sentence": "In 2019 the [OECD",
+        "source_document": "https://quantumbase.com/brand-protection"
+      },
+      {
+        "entity": "Organisation for Economic Co-operation and Development (OECD)",
+        "page": 6,
+        "role_in_text": "Provides statistics on counterfeit trade",
+        "occurrence_sentence": "According to the Organisation for Economic Co-operation and Development (OECD), fake optical products (including sunglasses) make up a significant portion of the global counterfeit trade, with eyewear accounting for over 5% of all counterfeit fashion goods.",
+        "source_document": "https://quantumbase.com/anti-counterfeiting-for-eyewear-sunglasses"
+      },
+      {
+        "entity": "Organisation for Economic Co-operation and Development (OECD)",
+        "page": 7,
+        "role_in_text": "Provides statistics on global counterfeit trade",
+        "occurrence_sentence": "According to the Organisation for Economic Co-operation and Development (OECD), fake optical products (including sunglasses) make up a significant portion of the global counterfeit trade, with eyewear accounting for over 5% of all counterfeit fashion goods.",
+        "source_document": "https://quantumbase.com/anti-counterfeiting-for-eyewear-sunglasses"
       }
     ],
     "needs_review": false,

@@ -1,0 +1,40 @@
+
+========================================================================
+RUN STARTED  2026-12-10 00:03:00
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-january-30-2024-orca-computing-leaps-forward-in-quantum-computing-race-with-acquisition-cisco-announces-new-quantum-networking-collaboration-with-uk-startup-nuquantum-nasdaq-a/
+========================================================================
+
+[00:03:00 +0s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa] === 0 crawl site ===
+[00:03:01 +2s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa] [INIT].... → Crawl4AI 0.9.6 
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...ollaboration-with-uk-startup-nuquantum-nasdaq-a/  | ✓ | ⏱: 2.28s 
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...ollaboration-with-uk-startup-nuquantum-nasdaq-a/  | ✓ | ⏱: 0.04s 
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...ollaboration-with-uk-startup-nuquantum-nasdaq-a/  | ✓ | ⏱: 2.34s 
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa] Traceback (most recent call last):
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]   File "/Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/crawl_site.py", line 103, in <module>
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]     main()
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]   File "/Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/crawl_site.py", line 99, in main
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]     asyncio.run(crawl(args.url, args.crawl, args.max_pages))
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]   File "/Users/jz/miniconda3/lib/python3.11/asyncio/runners.py", line 190, in run
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]     return runner.run(main)
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]            ^^^^^^^^^^^^^^^^
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]   File "/Users/jz/miniconda3/lib/python3.11/asyncio/runners.py", line 118, in run
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]     return self._loop.run_until_complete(task)
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]   File "/Users/jz/miniconda3/lib/python3.11/asyncio/base_events.py", line 653, in run_until_complete
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]     return future.result()
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]            ^^^^^^^^^^^^^^^
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]   File "/Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/crawl_site.py", line 75, in crawl
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]     path.write_text(
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]   File "/Users/jz/miniconda3/lib/python3.11/pathlib.py", line 1078, in write_text
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]     with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]   File "/Users/jz/miniconda3/lib/python3.11/pathlib.py", line 1044, in open
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]     return io.open(self, mode, buffering, encoding, errors, newline)
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[00:03:04 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_january_30_2024_orca_computing_leaps_f_6f307bfa] OSError: [Errno 63] File name too long: 'crawl_output/58ae5e983d_www.insidequantumtechnology.com_news-archive_quantum-news-briefs-january-30-2024-orca-computing-leaps-forward-in-quantum-computing-race-with-acquisition-cisco-announces-new-quantum-networking-collaboration-with-uk-startup-nuquantum-nasdaq-a.json'
+
+========================================================================
+RUN FINISHED 2026-12-10 00:03:04  (FAILED)
+Started:     2026-12-10 00:03:00
+Elapsed:     4s
+========================================================================
