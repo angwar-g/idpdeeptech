@@ -144,7 +144,7 @@ python3 pdf_pipeline_batch.py --workers 4 --force
 python3 merge_all.py
 ```
 
-Walks `pdf_outputs/`, `site_outputs/`, and `news_outputs/`, dedupes actors cross-document, applies per-source rewrites from `merge_rewrites.json` (e.g. `"We"` → `"Japan"` in `Japan25.pdf`), and writes `merged_outputs/{combined_nodes.json, combined_edges.json, merge_report.json}`. `--dry-run` to preview without writing.
+Walks `pdf_outputs/`, `site_outputs/`, and `news_outputs/`, dedupes actors cross-document, applies per-source rewrites from `merge_rewrites.json` (e.g. `"We"` → `"Japan"` in `Japan25.pdf`), and writes `merged_outputs/{combined_nodes.json, combined_edges.json, combined_manifest.json, merge_report.json}`. A combined file whose JSON would exceed `MAX_COMBINED_FILE_BYTES` (~80 MB; GitHub rejects files over 100 MB) is written as `combined_<kind>.part1.json`, `.part2.json`, ... instead; the manifest lists the files in order. `--dry-run` to preview without writing.
 
 Edges are collapsed into one logical record per `(source_actor, target_actor, relation_label, directional)` tuple, with an `occurrences[]` list of every mention. Symmetric relations (`networking`, `collaboration_conflict_moderation`, `no_explicit_relation`) collapse `(A,B)` and `(B,A)` together.
 Directional ones (`technology_transfer`, `collaborative_leadership`, `substitution`) stay separate.

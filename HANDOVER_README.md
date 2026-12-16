@@ -81,9 +81,14 @@ or selected.
 The UI reads these files:
 
 ```text
-docs/data/combined_nodes.json
-docs/data/combined_edges.json
+docs/data/combined_manifest.json
+docs/data/combined_nodes.json   (or combined_nodes.part1.json, .part2.json, ...)
+docs/data/combined_edges.json   (or combined_edges.part1.json, ...)
 ```
+
+GitHub rejects files over 100 MB, so `merge_all.py` splits a list whose JSON
+is larger than about 80 MB (`MAX_COMBINED_FILE_BYTES`) into numbered parts.
+`combined_manifest.json` lists the files in order and the UI reads them all.
 
 They are created automatically when the final merge is run:
 
@@ -114,7 +119,7 @@ Make sure:
 
 - the local server was started from the main project folder;
 - the address is `http://localhost:8000/docs/`;
-- both files exist in `docs/data/`.
+- `combined_manifest.json` and every file it lists exist in `docs/data/`.
 
 ### New pipeline results are not visible
 
@@ -535,12 +540,15 @@ python merge_all.py
 This creates:
 
 ```text
-pipeline/merged_outputs/combined_nodes.json
-pipeline/merged_outputs/combined_edges.json
+pipeline/merged_outputs/combined_manifest.json
+pipeline/merged_outputs/combined_nodes.json  (or .part1.json, .part2.json, ... above ~80 MB)
+pipeline/merged_outputs/combined_edges.json  (or .part1.json, ... above ~80 MB)
 pipeline/merged_outputs/merge_report.json
 ```
 
-It also copies the combined nodes and edges into `docs/data/` for the UI.
+It also copies the manifest and the combined nodes and edges files into
+`docs/data/` for the UI, and removes old combined files that are no longer
+listed in the manifest.
 
 News article dates are taken from the `/YYYY/MM/DD/` part of the article URL
 when there is one, otherwise from the date at the start of the `news.json`

@@ -13,11 +13,17 @@ source_countries.json (written by tag_countries.py), and writes:
       combined_edges.json       <- one record per logical edge, with
                                    occurrences[] listing every (source, page,
                                    sentence, date) mention
+      combined_manifest.json    <- ordered file names (and record counts) for
+                                   nodes and edges; see below
       merge_report.json         <- diagnostics: rewrite counts, helix conflicts
 
-After writing, the two combined_*.json files are also copied to docs/data/
-(configurable via --publish-to) so the UI can fetch them when served locally
-or via GitHub Pages. The merge_report.json is NOT copied -- it's a
+A combined list whose JSON would exceed MAX_COMBINED_FILE_BYTES (GitHub
+rejects files over 100 MB) is written as combined_<kind>.part1.json,
+.part2.json, ... instead; combined_manifest.json lists the files in order.
+
+After writing, the combined_*.json files and the manifest are also copied to
+docs/data/ (configurable via --publish-to) so the UI can fetch them when served
+locally or via GitHub Pages. The merge_report.json is NOT copied -- it's a
 development/audit artifact and doesn't belong on the public site.
 
 The output is consumed by the frontend UI (vis-network) directly. We do not
@@ -39,7 +45,9 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
+import math
 import re
 import shutil
 import sys
@@ -1285,26 +1293,133 @@ def inject_fixtures(
 
 
 # --------------------------------------------------------------------------
+# Writing combined_*.json (split into parts above the size limit)
+# --------------------------------------------------------------------------
+# GitHub rejects files over 100 MB. A combined list whose JSON is larger than
+# MAX_COMBINED_FILE_BYTES (UTF-8) is written as combined_<kind>.part1.json,
+# .part2.json, ... of about equal size. Every part is a JSON array; the parts
+# concatenated in order give the full list. The number of parts follows from
+# the size. combined_manifest.json names the files in order, with a content
+# version (used by the UI as a cache-busting query) and the record count.
+
+MAX_COMBINED_FILE_BYTES = 80 * 1024 * 1024
+COMBINED_KINDS = ("nodes", "edges")
+COMBINED_MANIFEST = "combined_manifest.json"
+# The only file names the stale-file cleanup may delete.
+_COMBINED_FILE_RE = re.compile(r"^combined_(?:nodes|edges)(?:\.part\d+)?\.json$")
+
+
+def _dump_json(data: Any) -> str:
+    return json.dumps(data, indent=2, ensure_ascii=False)
+
+
+def _utf8_len(text: str) -> int:
+    return len(text.encode("utf-8"))
+
+
+def _chunk_by_size(items: list, sizes: list[int], n_parts: int) -> list[list]:
+    """Cut items into at most n_parts contiguous runs of about equal byte size.
+
+    Each cut goes at the item edge nearest to the next k * total/n_parts mark.
+    """
+    target = sum(sizes) / n_parts
+    chunks: list[list] = []
+    start, running = 0, 0
+    for i, size in enumerate(sizes):
+        mark = target * (len(chunks) + 1)
+        if len(chunks) < n_parts - 1 and running + size >= mark:
+            cut = i if i > start and mark - running < running + size - mark else i + 1
+            chunks.append(items[start:cut])
+            start = cut
+        running += size
+    if start < len(items):
+        chunks.append(items[start:])
+    return chunks
+
+
+def split_combined(kind: str, items: list,
+                   limit: int = MAX_COMBINED_FILE_BYTES) -> list[tuple[str, str]]:
+    """Serialize one combined list as [(filename, json_text), ...].
+
+    One file (combined_<kind>.json) if the JSON fits in `limit` bytes,
+    otherwise the fewest combined_<kind>.partN.json files that each fit.
+    """
+    text = _dump_json(items)
+    total = _utf8_len(text)
+    if total <= limit:
+        return [(f"combined_{kind}.json", text)]
+
+    sizes = [_utf8_len(_dump_json(item)) for item in items]
+    n_parts = math.ceil(total / limit)
+    while n_parts <= len(items):
+        texts = [_dump_json(chunk) for chunk in _chunk_by_size(items, sizes, n_parts)]
+        if all(_utf8_len(t) <= limit for t in texts):
+            return [(f"combined_{kind}.part{i}.json", t) for i, t in enumerate(texts, 1)]
+        n_parts += 1
+    raise ValueError(f"combined_{kind}: a single record exceeds {limit} bytes; cannot split")
+
+
+def remove_stale_combined(directory: Path, keep: set[str]) -> None:
+    """Delete combined_{nodes,edges}[.partN].json files not named in `keep`."""
+    for path in sorted(directory.iterdir()):
+        if _COMBINED_FILE_RE.match(path.name) and path.name not in keep:
+            path.unlink()
+            print(f"Removed stale {path}")
+
+
+def write_combined(out_dir: Path, lists: dict[str, list],
+                   limit: int = MAX_COMBINED_FILE_BYTES) -> dict:
+    """Write combined_<kind> file(s) and the manifest; remove stale files.
+
+    New files are written before stale ones are removed. Returns the manifest.
+    """
+    files = {kind: split_combined(kind, lists[kind], limit) for kind in COMBINED_KINDS}
+    digest = hashlib.sha256()
+    for kind in COMBINED_KINDS:
+        for name, text in files[kind]:
+            (out_dir / name).write_text(text, encoding="utf-8")
+            digest.update(text.encode("utf-8"))
+            print(f"Wrote {out_dir / name}")
+    manifest = {"version": digest.hexdigest()[:16]}
+    for kind in COMBINED_KINDS:
+        manifest[kind] = {"files": [name for name, _ in files[kind]],
+                          "count": len(lists[kind])}
+    (out_dir / COMBINED_MANIFEST).write_text(_dump_json(manifest) + "\n", encoding="utf-8")
+    print(f"Wrote {out_dir / COMBINED_MANIFEST}")
+    remove_stale_combined(out_dir, {name for kind in COMBINED_KINDS
+                                    for name in manifest[kind]["files"]})
+    return manifest
+
+
+# --------------------------------------------------------------------------
 # Publishing (copy combined_*.json to the UI's data directory)
 # --------------------------------------------------------------------------
 
 def publish_to_ui(out_dir: Path, publish_dir: Path) -> None:
-    """Copy combined_nodes.json and combined_edges.json to the UI data folder.
+    """Copy the combined files listed in combined_manifest.json, and the
+    manifest itself, to the UI data folder; then remove stale combined files
+    there.
 
     Does not copy merge_report.json -- that's a development/audit artifact
     and doesn't belong on the public site.
 
     Creates publish_dir (and parents) if missing.
     """
+    manifest_path = out_dir / COMBINED_MANIFEST
+    if not manifest_path.exists():
+        print(f"WARNING: {manifest_path} missing; nothing published.")
+        return
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    filenames = [name for kind in COMBINED_KINDS for name in manifest[kind]["files"]]
+    missing = [name for name in filenames if not (out_dir / name).exists()]
+    if missing:
+        print(f"WARNING: {', '.join(missing)} missing in {out_dir}; nothing published.")
+        return
     publish_dir.mkdir(parents=True, exist_ok=True)
-    for filename in ("combined_nodes.json", "combined_edges.json"):
-        src = out_dir / filename
-        dst = publish_dir / filename
-        if not src.exists():
-            print(f"WARNING: {src} missing; skipping publish of this file.")
-            continue
-        shutil.copy2(src, dst)
-        print(f"Published {src.name} -> {dst}")
+    for filename in filenames + [COMBINED_MANIFEST]:
+        shutil.copy2(out_dir / filename, publish_dir / filename)
+        print(f"Published {filename} -> {publish_dir / filename}")
+    remove_stale_combined(publish_dir, set(filenames))
 
 
 # --------------------------------------------------------------------------
@@ -1549,12 +1664,7 @@ def main():
     out_dir = root / args.out if not Path(args.out).is_absolute() else Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    (out_dir / "combined_nodes.json").write_text(
-        json.dumps(merged_nodes, indent=2, ensure_ascii=False), encoding="utf-8"
-    )
-    (out_dir / "combined_edges.json").write_text(
-        json.dumps(merged_edges, indent=2, ensure_ascii=False), encoding="utf-8"
-    )
+    write_combined(out_dir, {"nodes": merged_nodes, "edges": merged_edges})
     # Strip the non-serializable internal set from diagnostics before writing.
     report_diagnostics = {k: v for k, v in diagnostics.items() if not k.startswith("_")}
 
@@ -1572,8 +1682,6 @@ def main():
         encoding="utf-8",
     )
 
-    print(f"\nWrote {out_dir / 'combined_nodes.json'}")
-    print(f"Wrote {out_dir / 'combined_edges.json'}")
     print(f"Wrote {out_dir / 'merge_report.json'}")
 
     # Publish to the UI data folder. Default target is <repo_root>/docs/data/

@@ -1,6 +1,6 @@
 # HelixNet - Network Explorer UI
 
-Browser-based viewer for the merged ecosystem graph. Reads `combined_nodes.json` and `combined_edges.json` from `pipeline/merged_outputs/` and renders an interactive network with filters for source, actor, and year.
+Browser-based viewer for the merged ecosystem graph. Reads `combined_manifest.json` from `data/`, then the `combined_nodes*.json` and `combined_edges*.json` files it lists, in order (a file over ~80 MB is split into `.part1.json`, `.part2.json`, ... because GitHub rejects files over 100 MB), and renders an interactive network with filters for source, actor, and year.
 
 ## Run it locally
 
@@ -40,7 +40,7 @@ You need merged graph data on disk. From `pipeline/`:
 python3 merge_all.py
 ```
 
-This writes `combined_nodes.json` and `combined_edges.json` into `pipeline/merged_outputs/`. If you haven't run `merge_all.py` yet, or you've deleted the merge folder, the UI will load with an error in the details panel telling you it couldn't fetch the data.
+This writes `combined_manifest.json` and the `combined_nodes*.json` / `combined_edges*.json` files into `pipeline/merged_outputs/` and copies them to `docs/data/`. If you haven't run `merge_all.py` yet, or you've deleted the merge folder, the UI will load with an error in the details panel telling you it couldn't fetch the data.
 
 ## What the UI does
 
@@ -85,7 +85,7 @@ The vis-network library is loaded from a CDN (`unpkg.com/vis-network`). If you'r
 
 ## Common issues
 
-**Page loads but no graph.** Open the browser dev console (F12). If you see `Failed to load graph data: 404`, the fetch path is wrong - either the dev server isn't rooted at the parent directory, or your folder isn't named `graph_ui`. Easiest fix: confirm the URL is `http://localhost:8000/graph_ui/index.html` and that `http://localhost:8000/pipeline/merged_outputs/combined_nodes.json` returns JSON.
+**Page loads but no graph.** Open the browser dev console (F12). If you see `Failed to load graph data: 404`, the fetch path is wrong - either the dev server isn't rooted at the parent directory, or your folder isn't named `graph_ui`. Easiest fix: confirm the URL is `http://localhost:8000/graph_ui/index.html` and that `http://localhost:8000/pipeline/merged_outputs/combined_manifest.json` and the files it lists return JSON.
 
 **`fetch() failed: file://` error.** You're opening `index.html` by double-clicking instead of via the local server. Browsers block local file fetches for security. Use the `python3 -m http.server` command above.
 
@@ -99,7 +99,7 @@ The vis-network library is loaded from a CDN (`unpkg.com/vis-network`). If you'r
 
 If you want to query the merged data outside the UI, the JSON shapes are:
 
-**`combined_nodes.json`** - one record per canonical actor:
+**`combined_nodes.json`** - one record per canonical actor (when split, concatenate the arrays of the files listed in `combined_manifest.json`, in order):
 ```json
 {
   "canonical_actor_key": "ionq",
