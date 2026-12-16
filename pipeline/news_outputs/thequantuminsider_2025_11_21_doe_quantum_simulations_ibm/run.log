@@ -1,0 +1,60 @@
+
+========================================================================
+RUN STARTED  2026-12-15 03:14:24
+site_pipeline.py https://thequantuminsider.com/2025/11/21/doe-quantum-simulations-ibm/
+========================================================================
+
+[03:14:24 +0s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] === 0 crawl site ===
+[03:14:25 +1s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] [INIT].... → Crawl4AI 0.9.6 
+[03:14:26 +2s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] [FETCH]... ↓ https://thequantuminsider.com/2025/11/21/doe-quantum-simulations-ibm/                                | ✓ | ⏱: 0.72s 
+[03:14:26 +2s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] [SCRAPE].. ◆ https://thequantuminsider.com/2025/11/21/doe-quantum-simulations-ibm/                                | ✓ | ⏱: 0.02s 
+[03:14:26 +2s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] [COMPLETE] ● https://thequantuminsider.com/2025/11/21/doe-quantum-simulations-ibm/                                | ✓ | ⏱: 0.76s 
+[03:14:26 +2s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Saved: crawl_output/8cc946d96a_thequantuminsider.com_2025_11_21_doe-quantum-simulations-ibm.json
+
+[03:14:26 +2s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] === 1 actor extraction ===
+[03:14:26 +2s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] [boilerplate] article/thequantuminsider.com https://thequantuminsider.com/2025/11/21/doe-quantum-simulations-ibm: 15818 -> 3632 chars (-77%)
+[03:14:26 +2s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Reading page (1/1): https://thequantuminsider.com/2025/11/21/doe-quantum-simulations-ibm
+[03:14:26 +2s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Extracting actors: https://thequantuminsider.com/2025/11/21/doe-quantum-simulations-ibm (1/1), chunk 1/3
+[03:14:37 +13s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Extracting actors: https://thequantuminsider.com/2025/11/21/doe-quantum-simulations-ibm (1/1), chunk 2/3
+[03:14:44 +19s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Extracting actors: https://thequantuminsider.com/2025/11/21/doe-quantum-simulations-ibm (1/1), chunk 3/3
+[03:14:52 +28s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Saved 1_actor_results.json with 11 extracted records
+[03:14:52 +28s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] COMPLETE: all pages/URLs processed without failed LLM calls.
+[03:14:52 +28s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=8185 output_tokens=5759 cache_read_tokens=0 cache_write_tokens=0
+
+[03:14:53 +28s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] === 2 clean actors ===
+[03:14:53 +28s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Loaded 11 extracted records
+[03:14:53 +28s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Saved 2_actor_nodes.json with 6 canonical actor nodes
+
+[03:14:53 +28s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] === 3 interaction extraction ===
+[03:14:53 +28s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[03:14:53 +28s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm]   warnings.warn(
+[03:14:53 +28s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] [boilerplate] article/thequantuminsider.com https://thequantuminsider.com/2025/11/21/doe-quantum-simulations-ibm: 15818 -> 3632 chars (-77%)
+[03:14:53 +28s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Extracting interactions: https://thequantuminsider.com/2025/11/21/doe-quantum-simulations-ibm (1/1), chunk 1/3
+[03:14:57 +33s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Extracting interactions: https://thequantuminsider.com/2025/11/21/doe-quantum-simulations-ibm (1/1), chunk 2/3
+[03:15:01 +36s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Extracting interactions: https://thequantuminsider.com/2025/11/21/doe-quantum-simulations-ibm (1/1), chunk 3/3
+[03:15:03 +39s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Saved 3_interaction_results.json with 0 extracted interactions.
+[03:15:03 +39s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] COMPLETE: all pages/URLs processed without failed LLM calls.
+[03:15:03 +39s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=5284 output_tokens=1309 cache_read_tokens=0 cache_write_tokens=0
+
+[03:15:03 +39s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] === 4 clean interactions ===
+[03:15:04 +39s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Saved 4_edges.json with 0 cleaned interactions.
+
+[03:15:04 +39s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] === 5 helix enrichment ===
+[03:15:04 +39s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Wrote 5_nodes.json (6 actors)
+[03:15:04 +39s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Wrote 5_edges.json (0 interactions)
+[03:15:04 +39s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Actor helix counts: {'Government': 1, 'Industry': 1, 'Unknown': 4}
+[03:15:04 +39s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Functional-space counts: {}
+
+[03:15:04 +39s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] === 6 network visualisation ===
+[03:15:04 +39s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Wrote quantum_network.html
+[03:15:04 +39s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Nodes: 6
+[03:15:04 +39s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Edges: 0
+
+[03:15:04 +39s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/thequantuminsider_2025_11_21_doe_quantum_simulations_ibm
+[03:15:04 +39s | thequantuminsider_2025_11_21_doe_quantum_simulations_ibm] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/thequantuminsider_2025_11_21_doe_quantum_simulations_ibm/run.log
+
+========================================================================
+RUN FINISHED 2026-12-15 03:15:04  (OK)
+Started:     2026-12-15 03:14:24
+Elapsed:     39s
+========================================================================

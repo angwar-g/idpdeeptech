@@ -1,0 +1,60 @@
+
+========================================================================
+RUN STARTED  2026-12-10 10:31:37
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/quantum-technology-baden-wurttemberg-network-established/
+========================================================================
+
+[10:31:37 +0s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] === 0 crawl site ===
+[10:31:39 +2s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] [INIT].... → Crawl4AI 0.9.6 
+[10:31:41 +4s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...echnology-baden-wurttemberg-network-established/  | ✓ | ⏱: 2.19s 
+[10:31:41 +4s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...echnology-baden-wurttemberg-network-established/  | ✓ | ⏱: 0.04s 
+[10:31:41 +4s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...echnology-baden-wurttemberg-network-established/  | ✓ | ⏱: 2.24s 
+[10:31:41 +4s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Saved: crawl_output/da36a863de_www.insidequantumtechnology.com_news-archive_quantum-technology-baden-wurttemberg-network-established.json
+
+[10:31:41 +4s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] === 1 actor extraction ===
+[10:31:41 +4s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/quantum-technology-baden-wurttemberg-network-established: 17554 -> 3854 chars (-78%)
+[10:31:41 +4s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/quantum-technology-baden-wurttemberg-network-established
+[10:31:41 +4s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-technology-baden-wurttemberg-network-established (1/1), chunk 1/4
+[10:31:51 +14s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-technology-baden-wurttemberg-network-established (1/1), chunk 2/4
+[10:32:01 +24s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-technology-baden-wurttemberg-network-established (1/1), chunk 3/4
+[10:32:14 +38s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-technology-baden-wurttemberg-network-established (1/1), chunk 4/4
+[10:32:22 +45s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Saved 1_actor_results.json with 22 extracted records
+[10:32:22 +45s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] COMPLETE: all pages/URLs processed without failed LLM calls.
+[10:32:22 +45s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=4 input_tokens=10189 output_tokens=9485 cache_read_tokens=0 cache_write_tokens=0
+
+[10:32:22 +45s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] === 2 clean actors ===
+[10:32:22 +45s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Loaded 22 extracted records
+[10:32:22 +45s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Saved 2_actor_nodes.json with 8 canonical actor nodes
+
+[10:32:22 +45s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] === 3 interaction extraction ===
+[10:32:22 +46s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[10:32:22 +46s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established]   warnings.warn(
+[10:32:23 +46s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/quantum-technology-baden-wurttemberg-network-established: 17554 -> 3854 chars (-78%)
+[10:32:23 +46s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/quantum-technology-baden-wurttemberg-network-established (1/1), chunk 2/4
+[10:32:29 +52s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/quantum-technology-baden-wurttemberg-network-established (1/1), chunk 3/4
+[10:32:35 +58s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Saved 3_interaction_results.json with 6 extracted interactions.
+[10:32:35 +58s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] COMPLETE: all pages/URLs processed without failed LLM calls.
+[10:32:35 +58s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=2 input_tokens=3214 output_tokens=2397 cache_read_tokens=0 cache_write_tokens=0
+
+[10:32:35 +58s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] === 4 clean interactions ===
+[10:32:35 +58s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Saved 4_edges.json with 2 cleaned interactions.
+
+[10:32:35 +58s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] === 5 helix enrichment ===
+[10:32:35 +58s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Wrote 5_nodes.json (8 actors)
+[10:32:35 +58s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Wrote 5_edges.json (2 interactions)
+[10:32:35 +58s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Actor helix counts: {'Academia': 3, 'Civil Society': 1, 'Government': 3, 'Intermediary': 1}
+[10:32:35 +58s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Functional-space counts: {'Public': 2}
+
+[10:32:35 +58s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] === 6 network visualisation ===
+[10:32:35 +58s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Wrote quantum_network.html
+[10:32:35 +58s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Nodes: 8
+[10:32:35 +58s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Edges: 1
+
+[10:32:35 +58s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established
+[10:32:35 +58s | insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_quantum_technology_baden_wurttemberg_network_established/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 10:32:35  (OK)
+Started:     2026-12-10 10:31:37
+Elapsed:     58s
+========================================================================

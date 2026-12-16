@@ -1,0 +1,61 @@
+
+========================================================================
+RUN STARTED  2026-12-10 06:11:10
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/new-york-times-tours-ibms-quantum-research-lab-yorktown-heights/
+========================================================================
+
+[06:11:10 +0s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] === 0 crawl site ===
+[06:11:11 +1s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] [INIT].... → Crawl4AI 0.9.6 
+[06:11:13 +3s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...ours-ibms-quantum-research-lab-yorktown-heights/  | ✓ | ⏱: 2.00s 
+[06:11:13 +3s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...ours-ibms-quantum-research-lab-yorktown-heights/  | ✓ | ⏱: 0.03s 
+[06:11:13 +3s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...ours-ibms-quantum-research-lab-yorktown-heights/  | ✓ | ⏱: 2.05s 
+[06:11:13 +3s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Saved: crawl_output/691391a17f_www.insidequantumtechnology.com_news-archive_new-york-times-tours-ibms-quantum-research-lab-yorktown-heights.json
+
+[06:11:13 +3s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] === 1 actor extraction ===
+[06:11:13 +3s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/new-york-times-tours-ibms-quantum-research-lab-yorktown-heights: 17803 -> 4123 chars (-77%)
+[06:11:13 +3s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/new-york-times-tours-ibms-quantum-research-lab-yorktown-heights
+[06:11:13 +3s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Extracting actors: https://www.insidequantumtechnology.com/news-archive/new-york-times-tours-ibms-quantum-research-lab-yorktown-heights (1/1), chunk 1/4
+[06:11:21 +11s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Extracting actors: https://www.insidequantumtechnology.com/news-archive/new-york-times-tours-ibms-quantum-research-lab-yorktown-heights (1/1), chunk 2/4
+[06:11:31 +21s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Extracting actors: https://www.insidequantumtechnology.com/news-archive/new-york-times-tours-ibms-quantum-research-lab-yorktown-heights (1/1), chunk 3/4
+[06:11:42 +32s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Extracting actors: https://www.insidequantumtechnology.com/news-archive/new-york-times-tours-ibms-quantum-research-lab-yorktown-heights (1/1), chunk 4/4
+[06:11:50 +40s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Saved 1_actor_results.json with 18 extracted records
+[06:11:50 +40s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] COMPLETE: all pages/URLs processed without failed LLM calls.
+[06:11:50 +40s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=4 input_tokens=10623 output_tokens=8502 cache_read_tokens=0 cache_write_tokens=0
+
+[06:11:50 +40s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] === 2 clean actors ===
+[06:11:50 +40s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Loaded 18 extracted records
+[06:11:50 +40s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Saved 2_actor_nodes.json with 5 canonical actor nodes
+
+[06:11:50 +40s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] === 3 interaction extraction ===
+[06:11:50 +41s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[06:11:50 +41s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights]   warnings.warn(
+[06:11:50 +41s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/new-york-times-tours-ibms-quantum-research-lab-yorktown-heights: 17803 -> 4123 chars (-77%)
+[06:11:50 +41s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/new-york-times-tours-ibms-quantum-research-lab-yorktown-heights (1/1), chunk 2/4
+[06:11:58 +49s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/new-york-times-tours-ibms-quantum-research-lab-yorktown-heights (1/1), chunk 3/4
+[06:12:05 +55s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/new-york-times-tours-ibms-quantum-research-lab-yorktown-heights (1/1), chunk 4/4
+[06:12:08 +58s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Saved 3_interaction_results.json with 4 extracted interactions.
+[06:12:08 +58s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] COMPLETE: all pages/URLs processed without failed LLM calls.
+[06:12:08 +58s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=5052 output_tokens=2981 cache_read_tokens=0 cache_write_tokens=0
+
+[06:12:08 +58s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] === 4 clean interactions ===
+[06:12:08 +58s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Saved 4_edges.json with 0 cleaned interactions.
+
+[06:12:08 +58s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] === 5 helix enrichment ===
+[06:12:08 +58s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Wrote 5_nodes.json (5 actors)
+[06:12:08 +58s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Wrote 5_edges.json (0 interactions)
+[06:12:08 +58s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Actor helix counts: {'Academia': 1, 'Civil Society': 1, 'Industry': 2, 'Unknown': 1}
+[06:12:08 +58s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Functional-space counts: {}
+
+[06:12:08 +58s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] === 6 network visualisation ===
+[06:12:08 +59s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Wrote quantum_network.html
+[06:12:08 +59s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Nodes: 5
+[06:12:08 +59s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Edges: 0
+
+[06:12:08 +59s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights
+[06:12:08 +59s | insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_new_york_times_tours_ibms_quantum_research_lab_yorktown_heights/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 06:12:08  (OK)
+Started:     2026-12-10 06:11:10
+Elapsed:     59s
+========================================================================

@@ -1,0 +1,58 @@
+
+========================================================================
+RUN STARTED  2026-12-10 12:15:13
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/nist-physicists-teleport-logic-operation-separated-ions/
+========================================================================
+
+[12:15:13 +0s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] === 0 crawl site ===
+[12:15:14 +1s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] [INIT].... → Crawl4AI 0.9.6 
+[12:15:16 +3s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...sicists-teleport-logic-operation-separated-ions/  | ✓ | ⏱: 1.92s 
+[12:15:16 +3s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...sicists-teleport-logic-operation-separated-ions/  | ✓ | ⏱: 0.03s 
+[12:15:16 +3s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...sicists-teleport-logic-operation-separated-ions/  | ✓ | ⏱: 1.97s 
+[12:15:16 +3s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] Saved: crawl_output/92040c170e_www.insidequantumtechnology.com_news-archive_nist-physicists-teleport-logic-operation-separated-ions.json
+
+[12:15:16 +3s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] === 1 actor extraction ===
+[12:15:17 +3s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/nist-physicists-teleport-logic-operation-separated-ions: 17033 -> 3335 chars (-80%)
+[12:15:17 +3s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/nist-physicists-teleport-logic-operation-separated-ions
+[12:15:17 +3s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] Extracting actors: https://www.insidequantumtechnology.com/news-archive/nist-physicists-teleport-logic-operation-separated-ions (1/1), chunk 1/3
+[12:15:23 +10s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] Extracting actors: https://www.insidequantumtechnology.com/news-archive/nist-physicists-teleport-logic-operation-separated-ions (1/1), chunk 2/3
+[12:15:29 +16s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] Extracting actors: https://www.insidequantumtechnology.com/news-archive/nist-physicists-teleport-logic-operation-separated-ions (1/1), chunk 3/3
+[12:15:34 +20s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] Saved 1_actor_results.json with 7 extracted records
+[12:15:34 +20s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] COMPLETE: all pages/URLs processed without failed LLM calls.
+[12:15:34 +20s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=7510 output_tokens=3311 cache_read_tokens=0 cache_write_tokens=0
+
+[12:15:34 +21s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] === 2 clean actors ===
+[12:15:34 +21s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] Loaded 7 extracted records
+[12:15:34 +21s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] Saved 2_actor_nodes.json with 4 canonical actor nodes
+
+[12:15:34 +21s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] === 3 interaction extraction ===
+[12:15:34 +21s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[12:15:34 +21s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions]   warnings.warn(
+[12:15:34 +21s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/nist-physicists-teleport-logic-operation-separated-ions: 17033 -> 3335 chars (-80%)
+[12:15:34 +21s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/nist-physicists-teleport-logic-operation-separated-ions (1/1), chunk 3/3
+[12:15:37 +24s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] Saved 3_interaction_results.json with 0 extracted interactions.
+[12:15:37 +24s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] COMPLETE: all pages/URLs processed without failed LLM calls.
+[12:15:37 +24s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=1 input_tokens=1425 output_tokens=137 cache_read_tokens=0 cache_write_tokens=0
+
+[12:15:37 +24s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] === 4 clean interactions ===
+[12:15:37 +24s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] Saved 4_edges.json with 0 cleaned interactions.
+
+[12:15:37 +24s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] === 5 helix enrichment ===
+[12:15:37 +24s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] Wrote 5_nodes.json (4 actors)
+[12:15:37 +24s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] Wrote 5_edges.json (0 interactions)
+[12:15:37 +24s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] Actor helix counts: {'Academia': 1, 'Civil Society': 1, 'Government': 1, 'Unknown': 1}
+[12:15:37 +24s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] Functional-space counts: {}
+
+[12:15:37 +24s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] === 6 network visualisation ===
+[12:15:38 +24s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] Wrote quantum_network.html
+[12:15:38 +24s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] Nodes: 4
+[12:15:38 +24s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] Edges: 0
+
+[12:15:38 +24s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions
+[12:15:38 +24s | insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_nist_physicists_teleport_logic_operation_separated_ions/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 12:15:38  (OK)
+Started:     2026-12-10 12:15:13
+Elapsed:     24s
+========================================================================

@@ -1,0 +1,62 @@
+
+========================================================================
+RUN STARTED  2026-12-10 07:48:18
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/ibm-partners-with-u-k-on-300m-quantum-computing-research-initiative/
+========================================================================
+
+[07:48:18 +0s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] === 0 crawl site ===
+[07:48:19 +1s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] [INIT].... → Crawl4AI 0.9.6 
+[07:48:21 +4s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...k-on-300m-quantum-computing-research-initiative/  | ✓ | ⏱: 2.45s 
+[07:48:21 +4s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...k-on-300m-quantum-computing-research-initiative/  | ✓ | ⏱: 0.04s 
+[07:48:21 +4s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...k-on-300m-quantum-computing-research-initiative/  | ✓ | ⏱: 2.51s 
+[07:48:21 +4s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Saved: crawl_output/919af427bc_www.insidequantumtechnology.com_news-archive_ibm-partners-with-u-k-on-300m-quantum-computing-research-initiative.json
+
+[07:48:22 +4s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] === 1 actor extraction ===
+[07:48:22 +4s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/ibm-partners-with-u-k-on-300m-quantum-computing-research-initiative: 18105 -> 4384 chars (-76%)
+[07:48:22 +4s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/ibm-partners-with-u-k-on-300m-quantum-computing-research-initiative
+[07:48:22 +4s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Extracting actors: https://www.insidequantumtechnology.com/news-archive/ibm-partners-with-u-k-on-300m-quantum-computing-research-initiative (1/1), chunk 1/5
+[07:48:29 +12s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Extracting actors: https://www.insidequantumtechnology.com/news-archive/ibm-partners-with-u-k-on-300m-quantum-computing-research-initiative (1/1), chunk 2/5
+[07:48:44 +27s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Extracting actors: https://www.insidequantumtechnology.com/news-archive/ibm-partners-with-u-k-on-300m-quantum-computing-research-initiative (1/1), chunk 3/5
+[07:49:01 +43s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Extracting actors: https://www.insidequantumtechnology.com/news-archive/ibm-partners-with-u-k-on-300m-quantum-computing-research-initiative (1/1), chunk 4/5
+[07:49:08 +50s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Extracting actors: https://www.insidequantumtechnology.com/news-archive/ibm-partners-with-u-k-on-300m-quantum-computing-research-initiative (1/1), chunk 5/5
+[07:49:13 +55s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Saved 1_actor_results.json with 26 extracted records
+[07:49:13 +55s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] COMPLETE: all pages/URLs processed without failed LLM calls.
+[07:49:13 +55s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=5 input_tokens=12849 output_tokens=11949 cache_read_tokens=0 cache_write_tokens=0
+
+[07:49:13 +55s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] === 2 clean actors ===
+[07:49:13 +55s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Loaded 26 extracted records
+[07:49:13 +55s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Saved 2_actor_nodes.json with 11 canonical actor nodes
+
+[07:49:13 +55s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] === 3 interaction extraction ===
+[07:49:13 +55s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[07:49:13 +55s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative]   warnings.warn(
+[07:49:13 +55s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/ibm-partners-with-u-k-on-300m-quantum-computing-research-initiative: 18105 -> 4384 chars (-76%)
+[07:49:13 +55s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/ibm-partners-with-u-k-on-300m-quantum-computing-research-initiative (1/1), chunk 2/5
+[07:49:19 +1m 2s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/ibm-partners-with-u-k-on-300m-quantum-computing-research-initiative (1/1), chunk 3/5
+[07:49:30 +1m 13s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/ibm-partners-with-u-k-on-300m-quantum-computing-research-initiative (1/1), chunk 4/5
+[07:49:35 +1m 18s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Saved 3_interaction_results.json with 8 extracted interactions.
+[07:49:35 +1m 18s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] COMPLETE: all pages/URLs processed without failed LLM calls.
+[07:49:35 +1m 18s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=4926 output_tokens=5176 cache_read_tokens=0 cache_write_tokens=0
+
+[07:49:36 +1m 18s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] === 4 clean interactions ===
+[07:49:36 +1m 18s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Saved 4_edges.json with 4 cleaned interactions.
+
+[07:49:36 +1m 18s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] === 5 helix enrichment ===
+[07:49:36 +1m 18s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Wrote 5_nodes.json (11 actors)
+[07:49:36 +1m 18s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Wrote 5_edges.json (4 interactions)
+[07:49:36 +1m 18s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Actor helix counts: {'Academia': 2, 'Civil Society': 2, 'Government': 2, 'Industry': 2, 'Intermediary': 1, 'Unknown': 2}
+[07:49:36 +1m 18s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Functional-space counts: {'Consensus': 2, 'Public': 2}
+
+[07:49:36 +1m 18s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] === 6 network visualisation ===
+[07:49:36 +1m 18s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Wrote quantum_network.html
+[07:49:36 +1m 18s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Nodes: 11
+[07:49:36 +1m 18s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Edges: 2
+
+[07:49:36 +1m 18s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative
+[07:49:36 +1m 18s | insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_ibm_partners_with_u_k_on_300m_quantum_computing_research_initiative/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 07:49:36  (OK)
+Started:     2026-12-10 07:48:18
+Elapsed:     1m 18s
+========================================================================

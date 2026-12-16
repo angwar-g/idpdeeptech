@@ -1,0 +1,58 @@
+
+========================================================================
+RUN STARTED  2026-12-10 05:45:36
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/us-army-funded-research-brings-quantum-internet-closer/
+========================================================================
+
+[05:45:36 +0s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] === 0 crawl site ===
+[05:45:38 +2s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] [INIT].... → Crawl4AI 0.9.6 
+[05:45:40 +4s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...-funded-research-brings-quantum-internet-closer/  | ✓ | ⏱: 2.11s 
+[05:45:40 +4s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...-funded-research-brings-quantum-internet-closer/  | ✓ | ⏱: 0.04s 
+[05:45:40 +4s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...-funded-research-brings-quantum-internet-closer/  | ✓ | ⏱: 2.16s 
+[05:45:40 +4s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] Saved: crawl_output/2e8d9f1d7f_www.insidequantumtechnology.com_news-archive_us-army-funded-research-brings-quantum-internet-closer.json
+
+[05:45:41 +4s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] === 1 actor extraction ===
+[05:45:41 +4s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/us-army-funded-research-brings-quantum-internet-closer: 17197 -> 3502 chars (-80%)
+[05:45:41 +4s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/us-army-funded-research-brings-quantum-internet-closer
+[05:45:41 +4s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] Extracting actors: https://www.insidequantumtechnology.com/news-archive/us-army-funded-research-brings-quantum-internet-closer (1/1), chunk 1/3
+[05:45:49 +13s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] Extracting actors: https://www.insidequantumtechnology.com/news-archive/us-army-funded-research-brings-quantum-internet-closer (1/1), chunk 2/3
+[05:45:59 +22s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] Extracting actors: https://www.insidequantumtechnology.com/news-archive/us-army-funded-research-brings-quantum-internet-closer (1/1), chunk 3/3
+[05:46:06 +29s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] Saved 1_actor_results.json with 11 extracted records
+[05:46:06 +29s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] COMPLETE: all pages/URLs processed without failed LLM calls.
+[05:46:06 +29s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=7559 output_tokens=5186 cache_read_tokens=0 cache_write_tokens=0
+
+[05:46:06 +29s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] === 2 clean actors ===
+[05:46:06 +29s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] Loaded 11 extracted records
+[05:46:06 +29s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] Saved 2_actor_nodes.json with 5 canonical actor nodes
+
+[05:46:06 +29s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] === 3 interaction extraction ===
+[05:46:06 +29s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[05:46:06 +29s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer]   warnings.warn(
+[05:46:06 +30s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/us-army-funded-research-brings-quantum-internet-closer: 17197 -> 3502 chars (-80%)
+[05:46:06 +30s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/us-army-funded-research-brings-quantum-internet-closer (1/1), chunk 2/3
+[05:46:11 +34s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] Saved 3_interaction_results.json with 2 extracted interactions.
+[05:46:11 +34s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] COMPLETE: all pages/URLs processed without failed LLM calls.
+[05:46:11 +34s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=1 input_tokens=1552 output_tokens=842 cache_read_tokens=0 cache_write_tokens=0
+
+[05:46:11 +35s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] === 4 clean interactions ===
+[05:46:11 +35s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] Saved 4_edges.json with 2 cleaned interactions.
+
+[05:46:11 +35s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] === 5 helix enrichment ===
+[05:46:11 +35s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] Wrote 5_nodes.json (5 actors)
+[05:46:11 +35s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] Wrote 5_edges.json (2 interactions)
+[05:46:11 +35s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] Actor helix counts: {'Academia': 2, 'Civil Society': 1, 'Government': 1, 'Industry': 1}
+[05:46:11 +35s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] Functional-space counts: {'Consensus': 1, 'Knowledge': 1}
+
+[05:46:11 +35s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] === 6 network visualisation ===
+[05:46:11 +35s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] Wrote quantum_network.html
+[05:46:11 +35s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] Nodes: 5
+[05:46:11 +35s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] Edges: 2
+
+[05:46:11 +35s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer
+[05:46:11 +35s | insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_us_army_funded_research_brings_quantum_internet_closer/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 05:46:11  (OK)
+Started:     2026-12-10 05:45:36
+Elapsed:     35s
+========================================================================

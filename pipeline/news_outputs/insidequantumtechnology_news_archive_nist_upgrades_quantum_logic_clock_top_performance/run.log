@@ -1,0 +1,58 @@
+
+========================================================================
+RUN STARTED  2026-12-10 10:13:10
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/nist-upgrades-quantum-logic-clock-top-performance/
+========================================================================
+
+[10:13:10 +0s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] === 0 crawl site ===
+[10:13:11 +2s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] [INIT].... → Crawl4AI 0.9.6 
+[10:13:14 +4s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...st-upgrades-quantum-logic-clock-top-performance/  | ✓ | ⏱: 2.14s 
+[10:13:14 +4s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...st-upgrades-quantum-logic-clock-top-performance/  | ✓ | ⏱: 0.03s 
+[10:13:14 +4s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...st-upgrades-quantum-logic-clock-top-performance/  | ✓ | ⏱: 2.19s 
+[10:13:14 +4s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] Saved: crawl_output/441edeea18_www.insidequantumtechnology.com_news-archive_nist-upgrades-quantum-logic-clock-top-performance.json
+
+[10:13:14 +4s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] === 1 actor extraction ===
+[10:13:14 +4s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/nist-upgrades-quantum-logic-clock-top-performance: 16742 -> 3056 chars (-82%)
+[10:13:14 +4s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/nist-upgrades-quantum-logic-clock-top-performance
+[10:13:14 +4s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] Extracting actors: https://www.insidequantumtechnology.com/news-archive/nist-upgrades-quantum-logic-clock-top-performance (1/1), chunk 1/3
+[10:13:22 +13s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] Extracting actors: https://www.insidequantumtechnology.com/news-archive/nist-upgrades-quantum-logic-clock-top-performance (1/1), chunk 2/3
+[10:13:29 +19s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] Extracting actors: https://www.insidequantumtechnology.com/news-archive/nist-upgrades-quantum-logic-clock-top-performance (1/1), chunk 3/3
+[10:13:34 +25s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] Saved 1_actor_results.json with 8 extracted records
+[10:13:34 +25s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] COMPLETE: all pages/URLs processed without failed LLM calls.
+[10:13:34 +25s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=7440 output_tokens=3865 cache_read_tokens=0 cache_write_tokens=0
+
+[10:13:34 +25s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] === 2 clean actors ===
+[10:13:34 +25s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] Loaded 8 extracted records
+[10:13:34 +25s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] Saved 2_actor_nodes.json with 4 canonical actor nodes
+
+[10:13:34 +25s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] === 3 interaction extraction ===
+[10:13:35 +25s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[10:13:35 +25s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance]   warnings.warn(
+[10:13:35 +25s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/nist-upgrades-quantum-logic-clock-top-performance: 16742 -> 3056 chars (-82%)
+[10:13:35 +25s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/nist-upgrades-quantum-logic-clock-top-performance (1/1), chunk 3/3
+[10:13:39 +30s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] Saved 3_interaction_results.json with 1 extracted interactions.
+[10:13:39 +30s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] COMPLETE: all pages/URLs processed without failed LLM calls.
+[10:13:39 +30s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=1 input_tokens=1401 output_tokens=488 cache_read_tokens=0 cache_write_tokens=0
+
+[10:13:39 +30s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] === 4 clean interactions ===
+[10:13:39 +30s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] Saved 4_edges.json with 1 cleaned interactions.
+
+[10:13:39 +30s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] === 5 helix enrichment ===
+[10:13:39 +30s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] Wrote 5_nodes.json (4 actors)
+[10:13:39 +30s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] Wrote 5_edges.json (1 interactions)
+[10:13:39 +30s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] Actor helix counts: {'Academia': 1, 'Civil Society': 1, 'Government': 2}
+[10:13:39 +30s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] Functional-space counts: {'Knowledge': 1}
+
+[10:13:39 +30s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] === 6 network visualisation ===
+[10:13:40 +30s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] Wrote quantum_network.html
+[10:13:40 +30s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] Nodes: 4
+[10:13:40 +30s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] Edges: 1
+
+[10:13:40 +30s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance
+[10:13:40 +30s | insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_nist_upgrades_quantum_logic_clock_top_performance/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 10:13:40  (OK)
+Started:     2026-12-10 10:13:10
+Elapsed:     30s
+========================================================================

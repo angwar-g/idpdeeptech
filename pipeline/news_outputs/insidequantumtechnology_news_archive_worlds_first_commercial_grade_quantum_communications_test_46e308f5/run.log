@@ -1,0 +1,74 @@
+
+========================================================================
+RUN STARTED  2026-12-10 15:56:13
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/worlds-first-commercial-grade-quantum-communications-test-link-launched-uk/
+========================================================================
+
+[15:56:13 +0s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] === 0 crawl site ===
+[15:56:16 +2s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] [INIT].... → Crawl4AI 0.9.6 
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] [ANTIBOT]. ℹ https://www.insidequant...-test-link-launched-uk/  | Error: Proxy direct failed: Failed on navigating ACS-GOTO:
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Page.goto: Timeout 60000ms exceeded.
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Call log:
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5]   - navigating to "https://www.insidequantumtechnology.com/news-archive/worlds-first-commercial-grade-quantum-communications-test-link-launched-uk/", waiting until "domcontentloaded"
+ 
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] [ERROR]... × https://www.insidequant...-test-link-launched-uk/  | Error: Unexpected error in _crawl_web at line 799 in _crawl_web 
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] (../../../.venv/lib/python3.11/site-packages/crawl4ai/async_crawler_strategy.py):
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Error: Failed on navigating ACS-GOTO:
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Page.goto: Timeout 60000ms exceeded.
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Call log:
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5]   - navigating to "https://www.insidequantumtechnology.com/news-archive/worlds-first-commercial-grade-quantum-communications-test-link-launched-uk/", waiting until "domcontentloaded"
+
+
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Code context:
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5]  794                                   tag="GOTO",
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5]  795                                   params={"url": url},
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5]  796                               )
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5]  797                               response = None
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5]  798                           else:
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5]  799 →                             raise RuntimeError(f"Failed on navigating ACS-GOTO:\n{str(e)}")
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5]  800   
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5]  801                       # ──────────────────────────────────────────────────────────────
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5]  802                       # Walk the redirect chain.  Playwright returns only the last
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5]  803                       # hop, so we trace the `request.redirected_from` links until the
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5]  804                       # first response that differs from the final one and surface its 
+[16:01:39 +5s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Saved: crawl_output/0510f17865_www.insidequantumtechnology.com_news-archive_worlds-first-commercial-grade-quantum-communications-test-link-launched-uk.json
+
+[16:01:58 +23s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] === 1 actor extraction ===
+[16:01:58 +24s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/worlds-first-commercial-grade-quantum-communications-test-link-launched-uk: 4 -> 4 chars (-0%)
+[16:01:58 +24s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/worlds-first-commercial-grade-quantum-communications-test-link-launched-uk
+[16:01:58 +24s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Extracting actors: https://www.insidequantumtechnology.com/news-archive/worlds-first-commercial-grade-quantum-communications-test-link-launched-uk (1/1), chunk 1/1
+[16:02:02 +28s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Saved 1_actor_results.json with 0 extracted records
+[16:02:02 +28s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] COMPLETE: all pages/URLs processed without failed LLM calls.
+[16:02:02 +28s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=1 input_tokens=2067 output_tokens=31 cache_read_tokens=0 cache_write_tokens=0
+
+[16:02:02 +28s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] === 2 clean actors ===
+[16:02:02 +28s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Loaded 0 extracted records
+[16:02:02 +28s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Saved 2_actor_nodes.json with 0 canonical actor nodes
+
+[16:02:02 +28s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] === 3 interaction extraction ===
+[16:02:03 +28s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[16:02:03 +28s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5]   warnings.warn(
+[16:02:03 +28s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] No valid actors found, skipping.
+
+[16:02:03 +28s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] === 4 clean interactions ===
+[16:02:03 +28s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] No input (3_interaction_results.json missing -- upstream produced no edges). Wrote empty 4_edges.json.
+
+[16:02:03 +28s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] === 5 helix enrichment ===
+[16:02:03 +28s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Wrote 5_nodes.json (0 actors)
+[16:02:03 +28s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Wrote 5_edges.json (0 interactions)
+[16:02:03 +28s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Actor helix counts: {}
+[16:02:03 +28s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Functional-space counts: {}
+
+[16:02:03 +28s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] === 6 network visualisation ===
+[16:02:03 +29s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Wrote quantum_network.html
+[16:02:03 +29s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Nodes: 0
+[16:02:03 +29s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Edges: 0
+
+[16:02:03 +29s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5
+[16:02:03 +29s | insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_worlds_first_commercial_grade_quantum_communications_test_46e308f5/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 16:02:03  (OK)
+Started:     2026-12-10 15:56:13
+Elapsed:     29s
+========================================================================

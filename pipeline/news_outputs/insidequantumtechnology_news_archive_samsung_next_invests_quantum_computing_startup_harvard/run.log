@@ -1,0 +1,59 @@
+
+========================================================================
+RUN STARTED  2026-12-10 01:38:01
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/samsung-next-invests-quantum-computing-startup-harvard/
+========================================================================
+
+[01:38:01 +0s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] === 0 crawl site ===
+[01:38:03 +2s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] [INIT].... → Crawl4AI 0.9.6 
+[01:38:06 +4s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...-next-invests-quantum-computing-startup-harvard/  | ✓ | ⏱: 2.50s 
+[01:38:06 +4s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...-next-invests-quantum-computing-startup-harvard/  | ✓ | ⏱: 0.04s 
+[01:38:06 +4s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...-next-invests-quantum-computing-startup-harvard/  | ✓ | ⏱: 2.55s 
+[01:38:06 +4s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Saved: crawl_output/f5ddfdb8e0_www.insidequantumtechnology.com_news-archive_samsung-next-invests-quantum-computing-startup-harvard.json
+
+[01:38:06 +5s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] === 1 actor extraction ===
+[01:38:06 +5s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/samsung-next-invests-quantum-computing-startup-harvard: 16880 -> 3185 chars (-81%)
+[01:38:06 +5s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/samsung-next-invests-quantum-computing-startup-harvard
+[01:38:06 +5s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Extracting actors: https://www.insidequantumtechnology.com/news-archive/samsung-next-invests-quantum-computing-startup-harvard (1/1), chunk 1/3
+[01:38:15 +13s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Extracting actors: https://www.insidequantumtechnology.com/news-archive/samsung-next-invests-quantum-computing-startup-harvard (1/1), chunk 2/3
+[01:38:24 +22s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Extracting actors: https://www.insidequantumtechnology.com/news-archive/samsung-next-invests-quantum-computing-startup-harvard (1/1), chunk 3/3
+[01:38:34 +33s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Saved 1_actor_results.json with 15 extracted records
+[01:38:34 +33s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] COMPLETE: all pages/URLs processed without failed LLM calls.
+[01:38:34 +33s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=7476 output_tokens=6417 cache_read_tokens=0 cache_write_tokens=0
+
+[01:38:35 +33s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] === 2 clean actors ===
+[01:38:35 +33s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Loaded 15 extracted records
+[01:38:35 +33s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Saved 2_actor_nodes.json with 11 canonical actor nodes
+
+[01:38:35 +33s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] === 3 interaction extraction ===
+[01:38:35 +33s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[01:38:35 +33s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard]   warnings.warn(
+[01:38:35 +33s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/samsung-next-invests-quantum-computing-startup-harvard: 16880 -> 3185 chars (-81%)
+[01:38:35 +33s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/samsung-next-invests-quantum-computing-startup-harvard (1/1), chunk 2/3
+[01:38:43 +42s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/samsung-next-invests-quantum-computing-startup-harvard (1/1), chunk 3/3
+[01:38:47 +46s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Saved 3_interaction_results.json with 3 extracted interactions.
+[01:38:47 +46s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] COMPLETE: all pages/URLs processed without failed LLM calls.
+[01:38:47 +46s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=2 input_tokens=2928 output_tokens=2227 cache_read_tokens=0 cache_write_tokens=0
+
+[01:38:47 +46s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] === 4 clean interactions ===
+[01:38:47 +46s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Saved 4_edges.json with 1 cleaned interactions.
+
+[01:38:47 +46s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] === 5 helix enrichment ===
+[01:38:47 +46s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Wrote 5_nodes.json (11 actors)
+[01:38:47 +46s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Wrote 5_edges.json (1 interactions)
+[01:38:47 +46s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Actor helix counts: {'Academia': 3, 'Civil Society': 2, 'Industry': 4, 'Intermediary': 2}
+[01:38:47 +46s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Functional-space counts: {'Innovation': 1}
+
+[01:38:47 +46s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] === 6 network visualisation ===
+[01:38:48 +46s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Wrote quantum_network.html
+[01:38:48 +46s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Nodes: 11
+[01:38:48 +46s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Edges: 1
+
+[01:38:48 +46s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard
+[01:38:48 +46s | insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_samsung_next_invests_quantum_computing_startup_harvard/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 01:38:48  (OK)
+Started:     2026-12-10 01:38:01
+Elapsed:     46s
+========================================================================

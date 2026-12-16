@@ -1,0 +1,59 @@
+
+========================================================================
+RUN STARTED  2026-12-10 16:33:50
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/zurich-instruments-joins-the-chicago-quantum-exchange/
+========================================================================
+
+[16:33:50 +0s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] === 0 crawl site ===
+[16:33:52 +2s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] [INIT].... → Crawl4AI 0.9.6 
+[16:33:54 +4s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...-instruments-joins-the-chicago-quantum-exchange/  | ✓ | ⏱: 2.42s 
+[16:33:54 +4s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...-instruments-joins-the-chicago-quantum-exchange/  | ✓ | ⏱: 0.04s 
+[16:33:54 +4s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...-instruments-joins-the-chicago-quantum-exchange/  | ✓ | ⏱: 2.48s 
+[16:33:54 +4s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Saved: crawl_output/5e0fb29341_www.insidequantumtechnology.com_news-archive_zurich-instruments-joins-the-chicago-quantum-exchange.json
+
+[16:33:54 +4s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] === 1 actor extraction ===
+[16:33:55 +5s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/zurich-instruments-joins-the-chicago-quantum-exchange: 16961 -> 3524 chars (-79%)
+[16:33:55 +5s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/zurich-instruments-joins-the-chicago-quantum-exchange
+[16:33:55 +5s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Extracting actors: https://www.insidequantumtechnology.com/news-archive/zurich-instruments-joins-the-chicago-quantum-exchange (1/1), chunk 1/4
+[16:34:05 +15s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Extracting actors: https://www.insidequantumtechnology.com/news-archive/zurich-instruments-joins-the-chicago-quantum-exchange (1/1), chunk 2/4
+[16:34:17 +27s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Extracting actors: https://www.insidequantumtechnology.com/news-archive/zurich-instruments-joins-the-chicago-quantum-exchange (1/1), chunk 3/4
+[16:34:28 +38s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Extracting actors: https://www.insidequantumtechnology.com/news-archive/zurich-instruments-joins-the-chicago-quantum-exchange (1/1), chunk 4/4
+[16:34:32 +42s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Saved 1_actor_results.json with 20 extracted records
+[16:34:32 +42s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] COMPLETE: all pages/URLs processed without failed LLM calls.
+[16:34:32 +42s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=4 input_tokens=10321 output_tokens=8656 cache_read_tokens=0 cache_write_tokens=0
+
+[16:34:32 +42s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] === 2 clean actors ===
+[16:34:32 +42s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Loaded 20 extracted records
+[16:34:32 +42s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Saved 2_actor_nodes.json with 7 canonical actor nodes
+
+[16:34:32 +42s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] === 3 interaction extraction ===
+[16:34:32 +42s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[16:34:32 +42s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange]   warnings.warn(
+[16:34:32 +42s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/zurich-instruments-joins-the-chicago-quantum-exchange: 16961 -> 3524 chars (-79%)
+[16:34:32 +42s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/zurich-instruments-joins-the-chicago-quantum-exchange (1/1), chunk 3/4
+[16:34:41 +51s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Saved 3_interaction_results.json with 4 extracted interactions.
+[16:34:41 +51s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] COMPLETE: all pages/URLs processed without failed LLM calls.
+[16:34:41 +51s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=1 input_tokens=1572 output_tokens=2018 cache_read_tokens=0 cache_write_tokens=0
+
+[16:34:41 +51s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] === 4 clean interactions ===
+[16:34:41 +52s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Saved 4_edges.json with 4 cleaned interactions.
+
+[16:34:41 +52s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] === 5 helix enrichment ===
+[16:34:42 +52s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Wrote 5_nodes.json (7 actors)
+[16:34:42 +52s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Wrote 5_edges.json (4 interactions)
+[16:34:42 +52s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Actor helix counts: {'Academia': 3, 'Government': 1, 'Industry': 1, 'Intermediary': 1, 'Unknown': 1}
+[16:34:42 +52s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Functional-space counts: {'Innovation': 3, 'Knowledge': 1}
+
+[16:34:42 +52s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] === 6 network visualisation ===
+[16:34:42 +52s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Wrote quantum_network.html
+[16:34:42 +52s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Nodes: 7
+[16:34:42 +52s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Edges: 4
+
+[16:34:42 +52s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange
+[16:34:42 +52s | insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_zurich_instruments_joins_the_chicago_quantum_exchange/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 16:34:42  (OK)
+Started:     2026-12-10 16:33:50
+Elapsed:     52s
+========================================================================

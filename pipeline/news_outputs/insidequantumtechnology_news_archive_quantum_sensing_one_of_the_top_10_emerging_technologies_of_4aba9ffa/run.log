@@ -1,0 +1,61 @@
+
+========================================================================
+RUN STARTED  2026-12-10 02:46:11
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/quantum-sensing-one-of-the-top-10-emerging-technologies-of-2020-by-world-economic-forum-scientific-american/
+========================================================================
+
+[02:46:11 +0s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] === 0 crawl site ===
+[02:46:13 +2s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] [INIT].... → Crawl4AI 0.9.6 
+[02:46:14 +3s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...020-by-world-economic-forum-scientific-american/  | ✓ | ⏱: 1.43s 
+[02:46:14 +3s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...020-by-world-economic-forum-scientific-american/  | ✓ | ⏱: 0.04s 
+[02:46:14 +3s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...020-by-world-economic-forum-scientific-american/  | ✓ | ⏱: 1.48s 
+[02:46:14 +3s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Saved: crawl_output/2e17736845_www.insidequantumtechnology.com_news-archive_quantum-sensing-one-of-the-top-10-emerging-technologies-of-2020-by-world-economic-forum-scientific-american.json
+
+[02:46:14 +3s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] === 1 actor extraction ===
+[02:46:15 +4s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/quantum-sensing-one-of-the-top-10-emerging-technologies-of-2020-by-world-economic-forum-scientific-american: 17601 -> 3919 chars (-78%)
+[02:46:15 +4s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/quantum-sensing-one-of-the-top-10-emerging-technologies-of-2020-by-world-economic-forum-scientific-american
+[02:46:15 +4s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-sensing-one-of-the-top-10-emerging-technologies-of-2020-by-world-economic-forum-scientific-american (1/1), chunk 1/4
+[02:46:24 +14s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-sensing-one-of-the-top-10-emerging-technologies-of-2020-by-world-economic-forum-scientific-american (1/1), chunk 2/4
+[02:46:32 +21s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-sensing-one-of-the-top-10-emerging-technologies-of-2020-by-world-economic-forum-scientific-american (1/1), chunk 3/4
+[02:46:39 +28s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-sensing-one-of-the-top-10-emerging-technologies-of-2020-by-world-economic-forum-scientific-american (1/1), chunk 4/4
+[02:46:49 +38s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Saved 1_actor_results.json with 13 extracted records
+[02:46:49 +38s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] COMPLETE: all pages/URLs processed without failed LLM calls.
+[02:46:49 +38s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=4 input_tokens=10596 output_tokens=7165 cache_read_tokens=0 cache_write_tokens=0
+
+[02:46:49 +38s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] === 2 clean actors ===
+[02:46:49 +38s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Loaded 13 extracted records
+[02:46:49 +38s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Saved 2_actor_nodes.json with 5 canonical actor nodes
+
+[02:46:49 +38s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] === 3 interaction extraction ===
+[02:46:49 +38s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[02:46:49 +38s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa]   warnings.warn(
+[02:46:49 +38s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/quantum-sensing-one-of-the-top-10-emerging-technologies-of-2020-by-world-economic-forum-scientific-american: 17601 -> 3919 chars (-78%)
+[02:46:49 +38s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/quantum-sensing-one-of-the-top-10-emerging-technologies-of-2020-by-world-economic-forum-scientific-american (1/1), chunk 2/4
+[02:46:53 +42s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/quantum-sensing-one-of-the-top-10-emerging-technologies-of-2020-by-world-economic-forum-scientific-american (1/1), chunk 3/4
+[02:46:57 +46s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/quantum-sensing-one-of-the-top-10-emerging-technologies-of-2020-by-world-economic-forum-scientific-american (1/1), chunk 4/4
+[02:47:02 +51s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Saved 3_interaction_results.json with 3 extracted interactions.
+[02:47:02 +51s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] COMPLETE: all pages/URLs processed without failed LLM calls.
+[02:47:02 +51s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=4918 output_tokens=1817 cache_read_tokens=0 cache_write_tokens=0
+
+[02:47:02 +51s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] === 4 clean interactions ===
+[02:47:02 +51s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Saved 4_edges.json with 0 cleaned interactions.
+
+[02:47:02 +51s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] === 5 helix enrichment ===
+[02:47:02 +51s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Wrote 5_nodes.json (5 actors)
+[02:47:02 +51s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Wrote 5_edges.json (0 interactions)
+[02:47:02 +51s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Actor helix counts: {'Civil Society': 3, 'Industry': 1, 'Unknown': 1}
+[02:47:02 +51s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Functional-space counts: {}
+
+[02:47:02 +51s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] === 6 network visualisation ===
+[02:47:02 +51s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Wrote quantum_network.html
+[02:47:02 +51s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Nodes: 5
+[02:47:02 +51s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Edges: 0
+
+[02:47:02 +51s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa
+[02:47:02 +51s | insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_quantum_sensing_one_of_the_top_10_emerging_technologies_of_4aba9ffa/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 02:47:02  (OK)
+Started:     2026-12-10 02:46:11
+Elapsed:     51s
+========================================================================

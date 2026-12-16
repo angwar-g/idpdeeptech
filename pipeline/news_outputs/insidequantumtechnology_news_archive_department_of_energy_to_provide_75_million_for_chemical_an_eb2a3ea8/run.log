@@ -1,0 +1,60 @@
+
+========================================================================
+RUN STARTED  2026-12-10 02:37:21
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/department-of-energy-to-provide-75-million-for-chemical-and-materials-research-in-quantum-information-science/
+========================================================================
+
+[02:37:21 +0s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] === 0 crawl site ===
+[02:37:22 +1s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] [INIT].... → Crawl4AI 0.9.6 
+[02:37:24 +3s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...terials-research-in-quantum-information-science/  | ✓ | ⏱: 2.00s 
+[02:37:24 +3s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...terials-research-in-quantum-information-science/  | ✓ | ⏱: 0.03s 
+[02:37:24 +3s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...terials-research-in-quantum-information-science/  | ✓ | ⏱: 2.05s 
+[02:37:24 +3s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Saved: crawl_output/4be792d3e0_www.insidequantumtechnology.com_news-archive_department-of-energy-to-provide-75-million-for-chemical-and-materials-research-in-quantum-information-science.json
+
+[02:37:24 +3s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] === 1 actor extraction ===
+[02:37:24 +3s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/department-of-energy-to-provide-75-million-for-chemical-and-materials-research-in-quantum-information-science: 17985 -> 4180 chars (-77%)
+[02:37:24 +3s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/department-of-energy-to-provide-75-million-for-chemical-and-materials-research-in-quantum-information-science
+[02:37:24 +3s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Extracting actors: https://www.insidequantumtechnology.com/news-archive/department-of-energy-to-provide-75-million-for-chemical-and-materials-research-in-quantum-information-science (1/1), chunk 1/4
+[02:37:34 +13s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Extracting actors: https://www.insidequantumtechnology.com/news-archive/department-of-energy-to-provide-75-million-for-chemical-and-materials-research-in-quantum-information-science (1/1), chunk 2/4
+[02:37:42 +21s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Extracting actors: https://www.insidequantumtechnology.com/news-archive/department-of-energy-to-provide-75-million-for-chemical-and-materials-research-in-quantum-information-science (1/1), chunk 3/4
+[02:37:53 +32s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Extracting actors: https://www.insidequantumtechnology.com/news-archive/department-of-energy-to-provide-75-million-for-chemical-and-materials-research-in-quantum-information-science (1/1), chunk 4/4
+[02:37:58 +37s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Saved 1_actor_results.json with 13 extracted records
+[02:37:58 +37s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] COMPLETE: all pages/URLs processed without failed LLM calls.
+[02:37:58 +37s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=4 input_tokens=10545 output_tokens=7315 cache_read_tokens=0 cache_write_tokens=0
+
+[02:37:58 +37s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] === 2 clean actors ===
+[02:37:58 +37s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Loaded 13 extracted records
+[02:37:58 +37s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Saved 2_actor_nodes.json with 7 canonical actor nodes
+
+[02:37:58 +37s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] === 3 interaction extraction ===
+[02:37:59 +37s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[02:37:59 +37s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8]   warnings.warn(
+[02:37:59 +38s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/department-of-energy-to-provide-75-million-for-chemical-and-materials-research-in-quantum-information-science: 17985 -> 4180 chars (-77%)
+[02:37:59 +38s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/department-of-energy-to-provide-75-million-for-chemical-and-materials-research-in-quantum-information-science (1/1), chunk 2/4
+[02:38:06 +45s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/department-of-energy-to-provide-75-million-for-chemical-and-materials-research-in-quantum-information-science (1/1), chunk 3/4
+[02:38:13 +52s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Saved 3_interaction_results.json with 4 extracted interactions.
+[02:38:13 +52s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] COMPLETE: all pages/URLs processed without failed LLM calls.
+[02:38:13 +52s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=2 input_tokens=3361 output_tokens=2790 cache_read_tokens=0 cache_write_tokens=0
+
+[02:38:13 +52s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] === 4 clean interactions ===
+[02:38:13 +52s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Saved 4_edges.json with 0 cleaned interactions.
+
+[02:38:13 +52s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] === 5 helix enrichment ===
+[02:38:13 +52s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Wrote 5_nodes.json (7 actors)
+[02:38:13 +52s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Wrote 5_edges.json (0 interactions)
+[02:38:13 +52s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Actor helix counts: {'Government': 5, 'Unknown': 2}
+[02:38:13 +52s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Functional-space counts: {}
+
+[02:38:13 +52s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] === 6 network visualisation ===
+[02:38:13 +52s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Wrote quantum_network.html
+[02:38:13 +52s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Nodes: 7
+[02:38:13 +52s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Edges: 0
+
+[02:38:13 +52s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8
+[02:38:13 +52s | insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_department_of_energy_to_provide_75_million_for_chemical_an_eb2a3ea8/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 02:38:13  (OK)
+Started:     2026-12-10 02:37:21
+Elapsed:     52s
+========================================================================

@@ -1,0 +1,58 @@
+
+========================================================================
+RUN STARTED  2026-12-10 10:52:12
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/imperial-college-supporting-the-uk-quantum-technology-industry/
+========================================================================
+
+[10:52:12 +0s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] === 0 crawl site ===
+[10:52:14 +2s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] [INIT].... → Crawl4AI 0.9.6 
+[10:52:17 +5s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...e-supporting-the-uk-quantum-technology-industry/  | ✓ | ⏱: 2.95s 
+[10:52:17 +5s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...e-supporting-the-uk-quantum-technology-industry/  | ✓ | ⏱: 0.04s 
+[10:52:17 +5s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...e-supporting-the-uk-quantum-technology-industry/  | ✓ | ⏱: 3.00s 
+[10:52:17 +5s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] Saved: crawl_output/a06bb73667_www.insidequantumtechnology.com_news-archive_imperial-college-supporting-the-uk-quantum-technology-industry.json
+
+[10:52:18 +5s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] === 1 actor extraction ===
+[10:52:18 +5s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/imperial-college-supporting-the-uk-quantum-technology-industry: 17273 -> 3497 chars (-80%)
+[10:52:18 +5s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/imperial-college-supporting-the-uk-quantum-technology-industry
+[10:52:18 +5s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] Extracting actors: https://www.insidequantumtechnology.com/news-archive/imperial-college-supporting-the-uk-quantum-technology-industry (1/1), chunk 1/3
+[10:52:26 +14s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] Extracting actors: https://www.insidequantumtechnology.com/news-archive/imperial-college-supporting-the-uk-quantum-technology-industry (1/1), chunk 2/3
+[10:52:38 +26s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] Extracting actors: https://www.insidequantumtechnology.com/news-archive/imperial-college-supporting-the-uk-quantum-technology-industry (1/1), chunk 3/3
+[10:52:43 +30s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] Saved 1_actor_results.json with 12 extracted records
+[10:52:43 +30s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] COMPLETE: all pages/URLs processed without failed LLM calls.
+[10:52:43 +30s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=7584 output_tokens=5288 cache_read_tokens=0 cache_write_tokens=0
+
+[10:52:43 +31s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] === 2 clean actors ===
+[10:52:43 +31s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] Loaded 12 extracted records
+[10:52:43 +31s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] Saved 2_actor_nodes.json with 8 canonical actor nodes
+
+[10:52:43 +31s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] === 3 interaction extraction ===
+[10:52:43 +31s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[10:52:43 +31s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry]   warnings.warn(
+[10:52:43 +31s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/imperial-college-supporting-the-uk-quantum-technology-industry: 17273 -> 3497 chars (-80%)
+[10:52:43 +31s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/imperial-college-supporting-the-uk-quantum-technology-industry (1/1), chunk 2/3
+[10:52:53 +40s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] Saved 3_interaction_results.json with 5 extracted interactions.
+[10:52:53 +40s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] COMPLETE: all pages/URLs processed without failed LLM calls.
+[10:52:53 +40s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=1 input_tokens=1605 output_tokens=2158 cache_read_tokens=0 cache_write_tokens=0
+
+[10:52:53 +41s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] === 4 clean interactions ===
+[10:52:53 +41s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] Saved 4_edges.json with 2 cleaned interactions.
+
+[10:52:53 +41s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] === 5 helix enrichment ===
+[10:52:53 +41s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] Wrote 5_nodes.json (8 actors)
+[10:52:53 +41s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] Wrote 5_edges.json (2 interactions)
+[10:52:53 +41s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] Actor helix counts: {'Academia': 3, 'Government': 2, 'Industry': 1, 'Intermediary': 2}
+[10:52:53 +41s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] Functional-space counts: {'Innovation': 1, 'Intra-helix / Not classified': 1}
+
+[10:52:53 +41s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] === 6 network visualisation ===
+[10:52:53 +41s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] Wrote quantum_network.html
+[10:52:53 +41s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] Nodes: 8
+[10:52:53 +41s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] Edges: 2
+
+[10:52:53 +41s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry
+[10:52:53 +41s | insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_imperial_college_supporting_the_uk_quantum_technology_industry/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 10:52:53  (OK)
+Started:     2026-12-10 10:52:12
+Elapsed:     41s
+========================================================================

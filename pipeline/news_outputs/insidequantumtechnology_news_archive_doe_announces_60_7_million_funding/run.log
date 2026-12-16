@@ -1,0 +1,60 @@
+
+========================================================================
+RUN STARTED  2026-12-10 08:16:30
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/doe-announces-60-7-million-funding/
+========================================================================
+
+[08:16:30 +0s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] === 0 crawl site ===
+[08:16:32 +2s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] [INIT].... → Crawl4AI 0.9.6 
+[08:16:34 +4s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-archive/doe-announces-60-7-million-funding/             | ✓ | ⏱: 2.10s 
+[08:16:34 +4s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-archive/doe-announces-60-7-million-funding/             | ✓ | ⏱: 0.04s 
+[08:16:34 +4s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] [COMPLETE] ● https://www.insidequantumtechnology.com/news-archive/doe-announces-60-7-million-funding/             | ✓ | ⏱: 2.16s 
+[08:16:34 +4s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Saved: crawl_output/0af19aab41_www.insidequantumtechnology.com_news-archive_doe-announces-60-7-million-funding.json
+
+[08:16:35 +4s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] === 1 actor extraction ===
+[08:16:35 +4s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/doe-announces-60-7-million-funding: 17208 -> 3553 chars (-79%)
+[08:16:35 +4s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/doe-announces-60-7-million-funding
+[08:16:35 +4s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Extracting actors: https://www.insidequantumtechnology.com/news-archive/doe-announces-60-7-million-funding (1/1), chunk 1/4
+[08:16:42 +12s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Extracting actors: https://www.insidequantumtechnology.com/news-archive/doe-announces-60-7-million-funding (1/1), chunk 2/4
+[08:16:49 +19s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Extracting actors: https://www.insidequantumtechnology.com/news-archive/doe-announces-60-7-million-funding (1/1), chunk 3/4
+[08:16:56 +26s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Extracting actors: https://www.insidequantumtechnology.com/news-archive/doe-announces-60-7-million-funding (1/1), chunk 4/4
+[08:17:02 +31s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Saved 1_actor_results.json with 11 extracted records
+[08:17:02 +31s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] COMPLETE: all pages/URLs processed without failed LLM calls.
+[08:17:02 +31s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=4 input_tokens=10030 output_tokens=5343 cache_read_tokens=0 cache_write_tokens=0
+
+[08:17:02 +31s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] === 2 clean actors ===
+[08:17:02 +31s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Loaded 11 extracted records
+[08:17:02 +31s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Saved 2_actor_nodes.json with 3 canonical actor nodes
+
+[08:17:02 +31s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] === 3 interaction extraction ===
+[08:17:02 +32s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[08:17:02 +32s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding]   warnings.warn(
+[08:17:02 +32s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/doe-announces-60-7-million-funding: 17208 -> 3553 chars (-79%)
+[08:17:02 +32s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/doe-announces-60-7-million-funding (1/1), chunk 2/4
+[08:17:06 +36s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/doe-announces-60-7-million-funding (1/1), chunk 3/4
+[08:17:10 +40s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Saved 3_interaction_results.json with 2 extracted interactions.
+[08:17:10 +40s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] COMPLETE: all pages/URLs processed without failed LLM calls.
+[08:17:10 +40s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=2 input_tokens=3082 output_tokens=1196 cache_read_tokens=0 cache_write_tokens=0
+
+[08:17:10 +40s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] === 4 clean interactions ===
+[08:17:10 +40s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Saved 4_edges.json with 2 cleaned interactions.
+
+[08:17:10 +40s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] === 5 helix enrichment ===
+[08:17:10 +40s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Wrote 5_nodes.json (3 actors)
+[08:17:10 +40s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Wrote 5_edges.json (2 interactions)
+[08:17:10 +40s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Actor helix counts: {'Civil Society': 1, 'Government': 1, 'Intermediary': 1}
+[08:17:10 +40s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Functional-space counts: {'Public': 2}
+
+[08:17:10 +40s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] === 6 network visualisation ===
+[08:17:11 +40s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Wrote quantum_network.html
+[08:17:11 +40s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Nodes: 3
+[08:17:11 +40s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Edges: 1
+
+[08:17:11 +40s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_doe_announces_60_7_million_funding
+[08:17:11 +40s | insidequantumtechnology_news_archive_doe_announces_60_7_million_funding] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_doe_announces_60_7_million_funding/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 08:17:11  (OK)
+Started:     2026-12-10 08:16:30
+Elapsed:     40s
+========================================================================

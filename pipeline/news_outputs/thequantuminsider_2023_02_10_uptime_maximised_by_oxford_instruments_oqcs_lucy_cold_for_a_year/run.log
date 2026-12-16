@@ -1,0 +1,74 @@
+
+========================================================================
+RUN STARTED  2026-12-10 14:29:24
+site_pipeline.py https://thequantuminsider.com/2023/02/10/uptime-maximised-by-oxford-instruments-oqcs-lucy-cold-for-a-year/
+========================================================================
+
+[14:29:24 +0s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] === 0 crawl site ===
+[14:29:25 +2s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] [INIT].... → Crawl4AI 0.9.6 
+[14:40:45 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] [ANTIBOT]. ℹ https://thequantuminsid...s-lucy-cold-for-a-year/  | Error: Proxy direct failed: Failed on navigating ACS-GOTO:
+[14:40:45 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Page.goto: net::ERR_INTERNET_DISCONNECTED at https://thequantuminsider.com/2023/02/10/uptime-maximised-by-oxford-instruments-oqcs-lucy-cold-for-a-year/
+[14:40:45 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Call log:
+[14:40:45 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year]   - navigating to "https://thequantuminsider.com/2023/02/10/uptime-maximised-by-oxford-instruments-oqcs-lucy-cold-for-a-year/", waiting until "domcontentloaded"
+ 
+[14:40:46 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] [ERROR]... × https://thequantuminsid...s-lucy-cold-for-a-year/  | Error: Unexpected error in _crawl_web at line 799 in _crawl_web 
+[14:40:46 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] (../../../.venv/lib/python3.11/site-packages/crawl4ai/async_crawler_strategy.py):
+[14:40:46 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Error: Failed on navigating ACS-GOTO:
+[14:40:46 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Page.goto: net::ERR_INTERNET_DISCONNECTED at https://thequantuminsider.com/2023/02/10/uptime-maximised-by-oxford-instruments-oqcs-lucy-cold-for-a-year/
+[14:40:46 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Call log:
+[14:40:46 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year]   - navigating to "https://thequantuminsider.com/2023/02/10/uptime-maximised-by-oxford-instruments-oqcs-lucy-cold-for-a-year/", waiting until "domcontentloaded"
+
+
+[14:40:46 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Code context:
+[14:40:46 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year]  794                                   tag="GOTO",
+[14:40:46 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year]  795                                   params={"url": url},
+[14:40:46 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year]  796                               )
+[14:40:46 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year]  797                               response = None
+[14:40:46 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year]  798                           else:
+[14:40:46 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year]  799 →                             raise RuntimeError(f"Failed on navigating ACS-GOTO:\n{str(e)}")
+[14:40:46 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year]  800   
+[14:40:46 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year]  801                       # ──────────────────────────────────────────────────────────────
+[14:40:46 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year]  802                       # Walk the redirect chain.  Playwright returns only the last
+[14:40:46 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year]  803                       # hop, so we trace the `request.redirected_from` links until the
+[14:40:46 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year]  804                       # first response that differs from the final one and surface its 
+[14:40:46 +3s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Saved: crawl_output/7fc8c734c1_thequantuminsider.com_2023_02_10_uptime-maximised-by-oxford-instruments-oqcs-lucy-cold-for-a-year.json
+
+[14:40:48 +5s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] === 1 actor extraction ===
+[14:40:48 +6s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] [boilerplate] article/thequantuminsider.com https://thequantuminsider.com/2023/02/10/uptime-maximised-by-oxford-instruments-oqcs-lucy-cold-for-a-year: 4 -> 4 chars (-0%)
+[14:40:48 +6s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Reading page (1/1): https://thequantuminsider.com/2023/02/10/uptime-maximised-by-oxford-instruments-oqcs-lucy-cold-for-a-year
+[14:40:48 +6s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Extracting actors: https://thequantuminsider.com/2023/02/10/uptime-maximised-by-oxford-instruments-oqcs-lucy-cold-for-a-year (1/1), chunk 1/1
+[14:41:01 +18s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Saved 1_actor_results.json with 0 extracted records
+[14:41:01 +18s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] COMPLETE: all pages/URLs processed without failed LLM calls.
+[14:41:01 +18s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=1 input_tokens=2075 output_tokens=50 cache_read_tokens=0 cache_write_tokens=0
+
+[14:41:07 +24s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] === 2 clean actors ===
+[14:41:07 +24s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Loaded 0 extracted records
+[14:41:07 +24s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Saved 2_actor_nodes.json with 0 canonical actor nodes
+
+[14:41:07 +24s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] === 3 interaction extraction ===
+[14:41:09 +26s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[14:41:09 +26s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year]   warnings.warn(
+[14:41:10 +27s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] No valid actors found, skipping.
+
+[14:41:10 +27s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] === 4 clean interactions ===
+[14:41:10 +28s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] No input (3_interaction_results.json missing -- upstream produced no edges). Wrote empty 4_edges.json.
+
+[14:41:10 +28s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] === 5 helix enrichment ===
+[14:41:11 +28s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Wrote 5_nodes.json (0 actors)
+[14:41:11 +28s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Wrote 5_edges.json (0 interactions)
+[14:41:11 +28s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Actor helix counts: {}
+[14:41:11 +28s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Functional-space counts: {}
+
+[14:41:11 +28s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] === 6 network visualisation ===
+[14:41:13 +31s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Wrote quantum_network.html
+[14:41:13 +31s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Nodes: 0
+[14:41:13 +31s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Edges: 0
+
+[14:41:14 +31s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year
+[14:41:14 +31s | thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/thequantuminsider_2023_02_10_uptime_maximised_by_oxford_instruments_oqcs_lucy_cold_for_a_year/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 14:41:14  (OK)
+Started:     2026-12-10 14:29:24
+Elapsed:     31s
+========================================================================

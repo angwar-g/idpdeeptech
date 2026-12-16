@@ -1,0 +1,59 @@
+
+========================================================================
+RUN STARTED  2026-12-10 12:02:40
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/doe-funding-quantum-technology-wisely/
+========================================================================
+
+[12:02:40 +0s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] === 0 crawl site ===
+[12:02:42 +2s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] [INIT].... → Crawl4AI 0.9.6 
+[12:02:45 +5s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-archive/doe-funding-quantum-technology-wisely/          | ✓ | ⏱: 3.36s 
+[12:02:46 +5s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-archive/doe-funding-quantum-technology-wisely/          | ✓ | ⏱: 0.04s 
+[12:02:46 +5s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] [COMPLETE] ● https://www.insidequantumtechnology.com/news-archive/doe-funding-quantum-technology-wisely/          | ✓ | ⏱: 3.42s 
+[12:02:46 +5s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Saved: crawl_output/7859ddd2c3_www.insidequantumtechnology.com_news-archive_doe-funding-quantum-technology-wisely.json
+
+[12:02:46 +5s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] === 1 actor extraction ===
+[12:02:46 +5s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/doe-funding-quantum-technology-wisely: 16888 -> 3227 chars (-81%)
+[12:02:46 +5s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/doe-funding-quantum-technology-wisely
+[12:02:46 +5s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Extracting actors: https://www.insidequantumtechnology.com/news-archive/doe-funding-quantum-technology-wisely (1/1), chunk 1/3
+[12:02:53 +12s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Extracting actors: https://www.insidequantumtechnology.com/news-archive/doe-funding-quantum-technology-wisely (1/1), chunk 2/3
+[12:03:01 +20s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Extracting actors: https://www.insidequantumtechnology.com/news-archive/doe-funding-quantum-technology-wisely (1/1), chunk 3/3
+[12:03:07 +27s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Saved 1_actor_results.json with 10 extracted records
+[12:03:07 +27s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] COMPLETE: all pages/URLs processed without failed LLM calls.
+[12:03:07 +27s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=7461 output_tokens=4278 cache_read_tokens=0 cache_write_tokens=0
+
+[12:03:08 +27s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] === 2 clean actors ===
+[12:03:08 +27s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Loaded 10 extracted records
+[12:03:08 +27s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Saved 2_actor_nodes.json with 5 canonical actor nodes
+
+[12:03:08 +27s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] === 3 interaction extraction ===
+[12:03:08 +27s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[12:03:08 +27s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely]   warnings.warn(
+[12:03:08 +27s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/doe-funding-quantum-technology-wisely: 16888 -> 3227 chars (-81%)
+[12:03:08 +27s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/doe-funding-quantum-technology-wisely (1/1), chunk 2/3
+[12:03:14 +34s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/doe-funding-quantum-technology-wisely (1/1), chunk 3/3
+[12:03:18 +37s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Saved 3_interaction_results.json with 2 extracted interactions.
+[12:03:18 +37s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] COMPLETE: all pages/URLs processed without failed LLM calls.
+[12:03:18 +37s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=2 input_tokens=2904 output_tokens=1481 cache_read_tokens=0 cache_write_tokens=0
+
+[12:03:18 +38s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] === 4 clean interactions ===
+[12:03:18 +38s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Saved 4_edges.json with 2 cleaned interactions.
+
+[12:03:18 +38s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] === 5 helix enrichment ===
+[12:03:18 +38s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Wrote 5_nodes.json (5 actors)
+[12:03:18 +38s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Wrote 5_edges.json (2 interactions)
+[12:03:18 +38s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Actor helix counts: {'Academia': 1, 'Civil Society': 1, 'Government': 2, 'Industry': 1}
+[12:03:18 +38s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Functional-space counts: {'Innovation': 1, 'Intra-helix / Not classified': 1}
+
+[12:03:18 +38s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] === 6 network visualisation ===
+[12:03:18 +38s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Wrote quantum_network.html
+[12:03:18 +38s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Nodes: 5
+[12:03:18 +38s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Edges: 2
+
+[12:03:18 +38s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely
+[12:03:18 +38s | insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_doe_funding_quantum_technology_wisely/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 12:03:18  (OK)
+Started:     2026-12-10 12:02:40
+Elapsed:     38s
+========================================================================

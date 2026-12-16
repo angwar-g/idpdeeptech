@@ -1,0 +1,61 @@
+
+========================================================================
+RUN STARTED  2026-12-10 16:56:22
+site_pipeline.py https://thequantuminsider.com/2022/06/05/pasqal-opens-north-american-offices/
+========================================================================
+
+[16:56:22 +0s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] === 0 crawl site ===
+[16:56:25 +2s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] [INIT].... → Crawl4AI 0.9.6 
+[16:56:26 +4s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] [FETCH]... ↓ https://thequantuminsider.com/2022/06/05/pasqal-opens-north-american-offices/                        | ✓ | ⏱: 1.60s 
+[16:56:26 +4s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] [SCRAPE].. ◆ https://thequantuminsider.com/2022/06/05/pasqal-opens-north-american-offices/                        | ✓ | ⏱: 0.03s 
+[16:56:26 +4s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] [COMPLETE] ● https://thequantuminsider.com/2022/06/05/pasqal-opens-north-american-offices/                        | ✓ | ⏱: 1.64s 
+[16:56:26 +4s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Saved: crawl_output/6a929379f8_thequantuminsider.com_2022_06_05_pasqal-opens-north-american-offices.json
+
+[16:56:26 +4s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] === 1 actor extraction ===
+[16:56:27 +4s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] [boilerplate] article/thequantuminsider.com https://thequantuminsider.com/2022/06/05/pasqal-opens-north-american-offices: 16773 -> 3593 chars (-79%)
+[16:56:27 +4s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Reading page (1/1): https://thequantuminsider.com/2022/06/05/pasqal-opens-north-american-offices
+[16:56:27 +4s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Extracting actors: https://thequantuminsider.com/2022/06/05/pasqal-opens-north-american-offices (1/1), chunk 1/4
+[16:56:30 +8s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Extracting actors: https://thequantuminsider.com/2022/06/05/pasqal-opens-north-american-offices (1/1), chunk 2/4
+[16:56:46 +23s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Extracting actors: https://thequantuminsider.com/2022/06/05/pasqal-opens-north-american-offices (1/1), chunk 3/4
+[16:57:03 +40s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Extracting actors: https://thequantuminsider.com/2022/06/05/pasqal-opens-north-american-offices (1/1), chunk 4/4
+[16:57:21 +58s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Saved 1_actor_results.json with 33 extracted records
+[16:57:21 +58s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] COMPLETE: all pages/URLs processed without failed LLM calls.
+[16:57:21 +58s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=4 input_tokens=10518 output_tokens=13979 cache_read_tokens=0 cache_write_tokens=0
+
+[16:57:21 +58s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] === 2 clean actors ===
+[16:57:21 +58s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Loaded 33 extracted records
+[16:57:21 +58s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Saved 2_actor_nodes.json with 18 canonical actor nodes
+
+[16:57:21 +58s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] === 3 interaction extraction ===
+[16:57:21 +58s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[16:57:21 +58s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices]   warnings.warn(
+[16:57:21 +59s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] [boilerplate] article/thequantuminsider.com https://thequantuminsider.com/2022/06/05/pasqal-opens-north-american-offices: 16773 -> 3593 chars (-79%)
+[16:57:21 +59s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Extracting interactions: https://thequantuminsider.com/2022/06/05/pasqal-opens-north-american-offices (1/1), chunk 2/4
+[16:57:31 +1m 8s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Extracting interactions: https://thequantuminsider.com/2022/06/05/pasqal-opens-north-american-offices (1/1), chunk 3/4
+[16:57:41 +1m 19s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Extracting interactions: https://thequantuminsider.com/2022/06/05/pasqal-opens-north-american-offices (1/1), chunk 4/4
+[16:57:55 +1m 32s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Saved 3_interaction_results.json with 23 extracted interactions.
+[16:57:55 +1m 32s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] COMPLETE: all pages/URLs processed without failed LLM calls.
+[16:57:55 +1m 32s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=5622 output_tokens=8920 cache_read_tokens=0 cache_write_tokens=0
+
+[16:57:55 +1m 32s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] === 4 clean interactions ===
+[16:57:55 +1m 32s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Saved 4_edges.json with 4 cleaned interactions.
+
+[16:57:55 +1m 32s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] === 5 helix enrichment ===
+[16:57:55 +1m 32s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Wrote 5_nodes.json (18 actors)
+[16:57:55 +1m 32s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Wrote 5_edges.json (4 interactions)
+[16:57:55 +1m 32s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Actor helix counts: {'Government': 1, 'Industry': 14, 'Intermediary': 1, 'Unknown': 2}
+[16:57:55 +1m 32s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Functional-space counts: {'Intra-helix / Not classified': 2, 'Unknown': 2}
+
+[16:57:55 +1m 32s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] === 6 network visualisation ===
+[16:57:55 +1m 33s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Wrote quantum_network.html
+[16:57:55 +1m 33s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Nodes: 18
+[16:57:55 +1m 33s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Edges: 2
+
+[16:57:55 +1m 33s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/thequantuminsider_2022_06_05_pasqal_opens_north_american_offices
+[16:57:55 +1m 33s | thequantuminsider_2022_06_05_pasqal_opens_north_american_offices] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/thequantuminsider_2022_06_05_pasqal_opens_north_american_offices/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 16:57:55  (OK)
+Started:     2026-12-10 16:56:22
+Elapsed:     1m 33s
+========================================================================

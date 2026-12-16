@@ -1,0 +1,65 @@
+
+========================================================================
+RUN STARTED  2026-12-10 11:46:59
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-may-18-2024-news-from-aws-and-harvard-university-isc-2024-and-mckinsey-and-company/
+========================================================================
+
+[11:46:59 +0s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] === 0 crawl site ===
+[11:47:00 +1s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] [INIT].... → Crawl4AI 0.9.6 
+[11:47:03 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...rd-university-isc-2024-and-mckinsey-and-company/  | ✓ | ⏱: 2.28s 
+[11:47:03 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...rd-university-isc-2024-and-mckinsey-and-company/  | ✓ | ⏱: 0.04s 
+[11:47:03 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...rd-university-isc-2024-and-mckinsey-and-company/  | ✓ | ⏱: 2.33s 
+[11:47:03 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Saved: crawl_output/a0d6ff0297_www.insidequantumtechnology.com_news-archive_quantum-news-briefs-may-18-2024-news-from-aws-and-harvard-university-isc-2024-and-mckinsey-and-company.json
+
+[11:47:03 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] === 1 actor extraction ===
+[11:47:03 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-may-18-2024-news-from-aws-and-harvard-university-isc-2024-and-mckinsey-and-company: 21056 -> 6849 chars (-67%)
+[11:47:03 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-may-18-2024-news-from-aws-and-harvard-university-isc-2024-and-mckinsey-and-company
+[11:47:03 +4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-may-18-2024-news-from-aws-and-harvard-university-isc-2024-and-mckinsey-and-company (1/1), chunk 1/6
+[11:47:13 +14s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-may-18-2024-news-from-aws-and-harvard-university-isc-2024-and-mckinsey-and-company (1/1), chunk 2/6
+[11:47:19 +20s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-may-18-2024-news-from-aws-and-harvard-university-isc-2024-and-mckinsey-and-company (1/1), chunk 3/6
+[11:47:36 +37s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-may-18-2024-news-from-aws-and-harvard-university-isc-2024-and-mckinsey-and-company (1/1), chunk 4/6
+[11:47:56 +56s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-may-18-2024-news-from-aws-and-harvard-university-isc-2024-and-mckinsey-and-company (1/1), chunk 5/6
+[11:48:02 +1m 3s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-may-18-2024-news-from-aws-and-harvard-university-isc-2024-and-mckinsey-and-company (1/1), chunk 6/6
+[11:48:15 +1m 16s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Saved 1_actor_results.json with 43 extracted records
+[11:48:15 +1m 16s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] COMPLETE: all pages/URLs processed without failed LLM calls.
+[11:48:15 +1m 16s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=6 input_tokens=16957 output_tokens=19238 cache_read_tokens=0 cache_write_tokens=0
+
+[11:48:15 +1m 16s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] === 2 clean actors ===
+[11:48:15 +1m 16s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Loaded 43 extracted records
+[11:48:15 +1m 16s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Saved 2_actor_nodes.json with 18 canonical actor nodes
+
+[11:48:15 +1m 16s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] === 3 interaction extraction ===
+[11:48:16 +1m 17s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[11:48:16 +1m 17s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb]   warnings.warn(
+[11:48:16 +1m 17s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-may-18-2024-news-from-aws-and-harvard-university-isc-2024-and-mckinsey-and-company: 21056 -> 6849 chars (-67%)
+[11:48:16 +1m 17s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-may-18-2024-news-from-aws-and-harvard-university-isc-2024-and-mckinsey-and-company (1/1), chunk 2/6
+[11:48:21 +1m 21s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-may-18-2024-news-from-aws-and-harvard-university-isc-2024-and-mckinsey-and-company (1/1), chunk 3/6
+[11:48:39 +1m 40s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-may-18-2024-news-from-aws-and-harvard-university-isc-2024-and-mckinsey-and-company (1/1), chunk 4/6
+[11:48:56 +1m 57s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-may-18-2024-news-from-aws-and-harvard-university-isc-2024-and-mckinsey-and-company (1/1), chunk 5/6
+[11:49:01 +2m 1s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-may-18-2024-news-from-aws-and-harvard-university-isc-2024-and-mckinsey-and-company (1/1), chunk 6/6
+[11:49:03 +2m 4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Saved 3_interaction_results.json with 33 extracted interactions.
+[11:49:03 +2m 4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] COMPLETE: all pages/URLs processed without failed LLM calls.
+[11:49:03 +2m 4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=5 input_tokens=9559 output_tokens=12572 cache_read_tokens=0 cache_write_tokens=0
+
+[11:49:03 +2m 4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] === 4 clean interactions ===
+[11:49:03 +2m 4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Saved 4_edges.json with 2 cleaned interactions.
+
+[11:49:03 +2m 4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] === 5 helix enrichment ===
+[11:49:03 +2m 4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Wrote 5_nodes.json (18 actors)
+[11:49:03 +2m 4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Wrote 5_edges.json (2 interactions)
+[11:49:03 +2m 4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Actor helix counts: {'Academia': 5, 'Government': 1, 'Industry': 11, 'Unknown': 1}
+[11:49:03 +2m 4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Functional-space counts: {'Innovation': 2}
+
+[11:49:03 +2m 4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] === 6 network visualisation ===
+[11:49:03 +2m 4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Wrote quantum_network.html
+[11:49:03 +2m 4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Nodes: 18
+[11:49:03 +2m 4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Edges: 1
+
+[11:49:03 +2m 4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb
+[11:49:03 +2m 4s | insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_quantum_news_briefs_may_18_2024_news_from_aws_and_harvard_862013cb/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 11:49:03  (OK)
+Started:     2026-12-10 11:46:59
+Elapsed:     2m 4s
+========================================================================

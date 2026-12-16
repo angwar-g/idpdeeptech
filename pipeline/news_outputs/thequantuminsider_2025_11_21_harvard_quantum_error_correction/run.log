@@ -1,0 +1,62 @@
+
+========================================================================
+RUN STARTED  2026-12-10 06:27:12
+site_pipeline.py https://thequantuminsider.com/2025/11/21/harvard-quantum-error-correction/
+========================================================================
+
+[06:27:12 +0s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] === 0 crawl site ===
+[06:27:13 +2s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] [INIT].... → Crawl4AI 0.9.6 
+[06:27:14 +3s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] [FETCH]... ↓ https://thequantuminsider.com/2025/11/21/harvard-quantum-error-correction/                           | ✓ | ⏱: 0.99s 
+[06:27:14 +3s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] [SCRAPE].. ◆ https://thequantuminsider.com/2025/11/21/harvard-quantum-error-correction/                           | ✓ | ⏱: 0.03s 
+[06:27:14 +3s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] [COMPLETE] ● https://thequantuminsider.com/2025/11/21/harvard-quantum-error-correction/                           | ✓ | ⏱: 1.03s 
+[06:27:14 +3s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Saved: crawl_output/b84218a501_thequantuminsider.com_2025_11_21_harvard-quantum-error-correction.json
+
+[06:27:15 +3s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] === 1 actor extraction ===
+[06:27:15 +3s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] [boilerplate] article/thequantuminsider.com https://thequantuminsider.com/2025/11/21/harvard-quantum-error-correction: 16144 -> 4787 chars (-70%)
+[06:27:15 +3s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Reading page (1/1): https://thequantuminsider.com/2025/11/21/harvard-quantum-error-correction
+[06:27:15 +3s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Extracting actors: https://thequantuminsider.com/2025/11/21/harvard-quantum-error-correction (1/1), chunk 1/4
+[06:27:24 +12s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Extracting actors: https://thequantuminsider.com/2025/11/21/harvard-quantum-error-correction (1/1), chunk 2/4
+[06:27:31 +20s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Extracting actors: https://thequantuminsider.com/2025/11/21/harvard-quantum-error-correction (1/1), chunk 3/4
+[06:27:42 +30s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Extracting actors: https://thequantuminsider.com/2025/11/21/harvard-quantum-error-correction (1/1), chunk 4/4
+[06:27:55 +44s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Saved 1_actor_results.json with 22 extracted records
+[06:27:55 +44s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] COMPLETE: all pages/URLs processed without failed LLM calls.
+[06:27:55 +44s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=4 input_tokens=10979 output_tokens=9370 cache_read_tokens=0 cache_write_tokens=0
+
+[06:27:56 +44s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] === 2 clean actors ===
+[06:27:56 +44s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Loaded 22 extracted records
+[06:27:56 +44s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Saved 2_actor_nodes.json with 10 canonical actor nodes
+
+[06:27:56 +44s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] === 3 interaction extraction ===
+[06:27:56 +44s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[06:27:56 +44s | thequantuminsider_2025_11_21_harvard_quantum_error_correction]   warnings.warn(
+[06:27:56 +44s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] [boilerplate] article/thequantuminsider.com https://thequantuminsider.com/2025/11/21/harvard-quantum-error-correction: 16144 -> 4787 chars (-70%)
+[06:27:56 +44s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Extracting interactions: https://thequantuminsider.com/2025/11/21/harvard-quantum-error-correction (1/1), chunk 1/4
+[06:28:00 +48s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Extracting interactions: https://thequantuminsider.com/2025/11/21/harvard-quantum-error-correction (1/1), chunk 2/4
+[06:28:03 +52s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Extracting interactions: https://thequantuminsider.com/2025/11/21/harvard-quantum-error-correction (1/1), chunk 3/4
+[06:28:08 +57s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Extracting interactions: https://thequantuminsider.com/2025/11/21/harvard-quantum-error-correction (1/1), chunk 4/4
+[06:28:16 +1m 4s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Saved 3_interaction_results.json with 6 extracted interactions.
+[06:28:16 +1m 4s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] COMPLETE: all pages/URLs processed without failed LLM calls.
+[06:28:16 +1m 4s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=4 input_tokens=7126 output_tokens=3613 cache_read_tokens=0 cache_write_tokens=0
+
+[06:28:16 +1m 5s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] === 4 clean interactions ===
+[06:28:16 +1m 5s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Saved 4_edges.json with 3 cleaned interactions.
+
+[06:28:16 +1m 5s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] === 5 helix enrichment ===
+[06:28:16 +1m 5s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Wrote 5_nodes.json (10 actors)
+[06:28:16 +1m 5s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Wrote 5_edges.json (3 interactions)
+[06:28:16 +1m 5s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Actor helix counts: {'Academia': 5, 'Civil Society': 1, 'Industry': 1, 'Unknown': 3}
+[06:28:16 +1m 5s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Functional-space counts: {'Intra-helix / Not classified': 1, 'Unknown': 2}
+
+[06:28:16 +1m 5s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] === 6 network visualisation ===
+[06:28:17 +1m 5s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Wrote quantum_network.html
+[06:28:17 +1m 5s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Nodes: 10
+[06:28:17 +1m 5s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Edges: 3
+
+[06:28:17 +1m 5s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/thequantuminsider_2025_11_21_harvard_quantum_error_correction
+[06:28:17 +1m 5s | thequantuminsider_2025_11_21_harvard_quantum_error_correction] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/thequantuminsider_2025_11_21_harvard_quantum_error_correction/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 06:28:17  (OK)
+Started:     2026-12-10 06:27:12
+Elapsed:     1m 5s
+========================================================================

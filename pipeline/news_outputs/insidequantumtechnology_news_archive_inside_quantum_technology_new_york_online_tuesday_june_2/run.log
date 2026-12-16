@@ -1,0 +1,64 @@
+
+========================================================================
+RUN STARTED  2026-12-15 03:28:31
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/inside-quantum-technology-new-york-online-tuesday-june-2/
+========================================================================
+
+[03:28:31 +0s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] === 0 crawl site ===
+[03:28:32 +1s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] [INIT].... → Crawl4AI 0.9.6 
+[03:28:34 +3s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...antum-technology-new-york-online-tuesday-june-2/  | ✓ | ⏱: 2.43s 
+[03:28:34 +3s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...antum-technology-new-york-online-tuesday-june-2/  | ✓ | ⏱: 0.03s 
+[03:28:34 +3s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...antum-technology-new-york-online-tuesday-june-2/  | ✓ | ⏱: 2.48s 
+[03:28:34 +3s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Saved: crawl_output/03fd7a354e_www.insidequantumtechnology.com_news-archive_inside-quantum-technology-new-york-online-tuesday-june-2.json
+
+[03:28:35 +3s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] === 1 actor extraction ===
+[03:28:35 +4s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/inside-quantum-technology-new-york-online-tuesday-june-2: 18950 -> 5591 chars (-70%)
+[03:28:35 +4s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/inside-quantum-technology-new-york-online-tuesday-june-2
+[03:28:35 +4s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Extracting actors: https://www.insidequantumtechnology.com/news-archive/inside-quantum-technology-new-york-online-tuesday-june-2 (1/1), chunk 1/7
+[03:28:47 +16s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Extracting actors: https://www.insidequantumtechnology.com/news-archive/inside-quantum-technology-new-york-online-tuesday-june-2 (1/1), chunk 2/7
+[03:28:56 +25s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Extracting actors: https://www.insidequantumtechnology.com/news-archive/inside-quantum-technology-new-york-online-tuesday-june-2 (1/1), chunk 3/7
+[03:29:00 +29s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Extracting actors: https://www.insidequantumtechnology.com/news-archive/inside-quantum-technology-new-york-online-tuesday-june-2 (1/1), chunk 4/7
+[03:29:07 +36s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Extracting actors: https://www.insidequantumtechnology.com/news-archive/inside-quantum-technology-new-york-online-tuesday-june-2 (1/1), chunk 5/7
+[03:29:28 +57s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Extracting actors: https://www.insidequantumtechnology.com/news-archive/inside-quantum-technology-new-york-online-tuesday-june-2 (1/1), chunk 6/7
+[03:29:45 +1m 14s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Extracting actors: https://www.insidequantumtechnology.com/news-archive/inside-quantum-technology-new-york-online-tuesday-june-2 (1/1), chunk 7/7
+[03:29:52 +1m 21s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Saved 1_actor_results.json with 57 extracted records
+[03:29:52 +1m 21s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] COMPLETE: all pages/URLs processed without failed LLM calls.
+[03:29:52 +1m 21s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=7 input_tokens=18650 output_tokens=19795 cache_read_tokens=0 cache_write_tokens=0
+
+[03:29:52 +1m 21s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] === 2 clean actors ===
+[03:29:52 +1m 21s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Loaded 57 extracted records
+[03:29:52 +1m 21s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Saved 2_actor_nodes.json with 22 canonical actor nodes
+
+[03:29:52 +1m 21s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] === 3 interaction extraction ===
+[03:29:53 +1m 21s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[03:29:53 +1m 21s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2]   warnings.warn(
+[03:29:53 +1m 22s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/inside-quantum-technology-new-york-online-tuesday-june-2: 18950 -> 5591 chars (-70%)
+[03:29:53 +1m 22s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/inside-quantum-technology-new-york-online-tuesday-june-2 (1/1), chunk 4/7
+[03:29:59 +1m 28s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/inside-quantum-technology-new-york-online-tuesday-june-2 (1/1), chunk 5/7
+[03:30:21 +1m 50s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/inside-quantum-technology-new-york-online-tuesday-june-2 (1/1), chunk 6/7
+[03:30:41 +2m 10s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Saved 3_interaction_results.json with 42 extracted interactions.
+[03:30:41 +2m 10s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] COMPLETE: all pages/URLs processed without failed LLM calls.
+[03:30:41 +2m 10s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=6067 output_tokens=14093 cache_read_tokens=0 cache_write_tokens=0
+
+[03:30:42 +2m 10s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] === 4 clean interactions ===
+[03:30:42 +2m 11s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Saved 4_edges.json with 19 cleaned interactions.
+
+[03:30:42 +2m 11s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] === 5 helix enrichment ===
+[03:30:42 +2m 11s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Wrote 5_nodes.json (22 actors)
+[03:30:42 +2m 11s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Wrote 5_edges.json (19 interactions)
+[03:30:42 +2m 11s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Actor helix counts: {'Academia': 3, 'Civil Society': 2, 'Industry': 11, 'Unknown': 6}
+[03:30:42 +2m 11s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Functional-space counts: {'Innovation': 2, 'Intra-helix / Not classified': 8, 'Public': 2, 'Unknown': 7}
+
+[03:30:42 +2m 11s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] === 6 network visualisation ===
+[03:30:42 +2m 11s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Wrote quantum_network.html
+[03:30:42 +2m 11s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Nodes: 22
+[03:30:42 +2m 11s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Edges: 15
+
+[03:30:42 +2m 11s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2
+[03:30:42 +2m 11s | insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_inside_quantum_technology_new_york_online_tuesday_june_2/run.log
+
+========================================================================
+RUN FINISHED 2026-12-15 03:30:42  (OK)
+Started:     2026-12-15 03:28:31
+Elapsed:     2m 11s
+========================================================================

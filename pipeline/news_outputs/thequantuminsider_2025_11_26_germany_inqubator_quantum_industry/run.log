@@ -1,0 +1,60 @@
+
+========================================================================
+RUN STARTED  2026-12-10 01:48:02
+site_pipeline.py https://thequantuminsider.com/2025/11/26/germany-inqubator-quantum-industry/
+========================================================================
+
+[01:48:02 +0s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] === 0 crawl site ===
+[01:48:04 +2s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] [INIT].... → Crawl4AI 0.9.6 
+[01:48:05 +3s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] [FETCH]... ↓ https://thequantuminsider.com/2025/11/26/germany-inqubator-quantum-industry/                         | ✓ | ⏱: 1.26s 
+[01:48:05 +3s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] [SCRAPE].. ◆ https://thequantuminsider.com/2025/11/26/germany-inqubator-quantum-industry/                         | ✓ | ⏱: 0.03s 
+[01:48:05 +3s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] [COMPLETE] ● https://thequantuminsider.com/2025/11/26/germany-inqubator-quantum-industry/                         | ✓ | ⏱: 1.31s 
+[01:48:05 +3s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Saved: crawl_output/56b2823a64_thequantuminsider.com_2025_11_26_germany-inqubator-quantum-industry.json
+
+[01:48:05 +3s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] === 1 actor extraction ===
+[01:48:06 +3s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] [boilerplate] article/thequantuminsider.com https://thequantuminsider.com/2025/11/26/germany-inqubator-quantum-industry: 15016 -> 3647 chars (-76%)
+[01:48:06 +3s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Reading page (1/1): https://thequantuminsider.com/2025/11/26/germany-inqubator-quantum-industry
+[01:48:06 +3s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Extracting actors: https://thequantuminsider.com/2025/11/26/germany-inqubator-quantum-industry (1/1), chunk 1/3
+[01:48:14 +12s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Extracting actors: https://thequantuminsider.com/2025/11/26/germany-inqubator-quantum-industry (1/1), chunk 2/3
+[01:48:26 +24s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Extracting actors: https://thequantuminsider.com/2025/11/26/germany-inqubator-quantum-industry (1/1), chunk 3/3
+[01:48:38 +36s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Saved 1_actor_results.json with 19 extracted records
+[01:48:38 +36s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] COMPLETE: all pages/URLs processed without failed LLM calls.
+[01:48:38 +36s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=8004 output_tokens=7718 cache_read_tokens=0 cache_write_tokens=0
+
+[01:48:38 +36s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] === 2 clean actors ===
+[01:48:38 +36s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Loaded 19 extracted records
+[01:48:38 +36s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Saved 2_actor_nodes.json with 7 canonical actor nodes
+
+[01:48:38 +36s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] === 3 interaction extraction ===
+[01:48:39 +36s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[01:48:39 +36s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry]   warnings.warn(
+[01:48:39 +36s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] [boilerplate] article/thequantuminsider.com https://thequantuminsider.com/2025/11/26/germany-inqubator-quantum-industry: 15016 -> 3647 chars (-76%)
+[01:48:39 +36s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Extracting interactions: https://thequantuminsider.com/2025/11/26/germany-inqubator-quantum-industry (1/1), chunk 1/3
+[01:48:43 +41s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Extracting interactions: https://thequantuminsider.com/2025/11/26/germany-inqubator-quantum-industry (1/1), chunk 2/3
+[01:48:52 +50s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Extracting interactions: https://thequantuminsider.com/2025/11/26/germany-inqubator-quantum-industry (1/1), chunk 3/3
+[01:49:02 +1m 0s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Saved 3_interaction_results.json with 9 extracted interactions.
+[01:49:02 +1m 0s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] COMPLETE: all pages/URLs processed without failed LLM calls.
+[01:49:02 +1m 0s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=5141 output_tokens=5305 cache_read_tokens=0 cache_write_tokens=0
+
+[01:49:03 +1m 0s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] === 4 clean interactions ===
+[01:49:03 +1m 0s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Saved 4_edges.json with 7 cleaned interactions.
+
+[01:49:03 +1m 0s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] === 5 helix enrichment ===
+[01:49:03 +1m 0s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Wrote 5_nodes.json (7 actors)
+[01:49:03 +1m 0s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Wrote 5_edges.json (7 interactions)
+[01:49:03 +1m 0s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Actor helix counts: {'Academia': 5, 'Government': 1, 'Unknown': 1}
+[01:49:03 +1m 0s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Functional-space counts: {'Intra-helix / Not classified': 4, 'Knowledge': 2, 'Unknown': 1}
+
+[01:49:03 +1m 0s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] === 6 network visualisation ===
+[01:49:03 +1m 1s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Wrote quantum_network.html
+[01:49:03 +1m 1s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Nodes: 7
+[01:49:03 +1m 1s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Edges: 4
+
+[01:49:03 +1m 1s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/thequantuminsider_2025_11_26_germany_inqubator_quantum_industry
+[01:49:03 +1m 1s | thequantuminsider_2025_11_26_germany_inqubator_quantum_industry] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/thequantuminsider_2025_11_26_germany_inqubator_quantum_industry/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 01:49:03  (OK)
+Started:     2026-12-10 01:48:02
+Elapsed:     1m 1s
+========================================================================

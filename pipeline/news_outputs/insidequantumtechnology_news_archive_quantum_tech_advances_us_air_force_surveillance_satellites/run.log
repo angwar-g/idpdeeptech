@@ -1,0 +1,56 @@
+
+========================================================================
+RUN STARTED  2026-12-10 10:03:07
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/quantum-tech-advances-us-air-force-surveillance-satellites/
+========================================================================
+
+[10:03:07 +0s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] === 0 crawl site ===
+[10:03:08 +2s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] [INIT].... → Crawl4AI 0.9.6 
+[10:03:11 +4s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...h-advances-us-air-force-surveillance-satellites/  | ✓ | ⏱: 2.38s 
+[10:03:11 +4s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...h-advances-us-air-force-surveillance-satellites/  | ✓ | ⏱: 0.03s 
+[10:03:11 +4s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...h-advances-us-air-force-surveillance-satellites/  | ✓ | ⏱: 2.43s 
+[10:03:11 +4s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] Saved: crawl_output/1fa6559fe1_www.insidequantumtechnology.com_news-archive_quantum-tech-advances-us-air-force-surveillance-satellites.json
+
+[10:03:11 +4s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] === 1 actor extraction ===
+[10:03:11 +5s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/quantum-tech-advances-us-air-force-surveillance-satellites: 16871 -> 3168 chars (-81%)
+[10:03:11 +5s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/quantum-tech-advances-us-air-force-surveillance-satellites
+[10:03:11 +5s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-tech-advances-us-air-force-surveillance-satellites (1/1), chunk 1/3
+[10:03:19 +13s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-tech-advances-us-air-force-surveillance-satellites (1/1), chunk 2/3
+[10:03:26 +20s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-tech-advances-us-air-force-surveillance-satellites (1/1), chunk 3/3
+[10:03:30 +23s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] Saved 1_actor_results.json with 7 extracted records
+[10:03:30 +23s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] COMPLETE: all pages/URLs processed without failed LLM calls.
+[10:03:30 +23s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=7491 output_tokens=3449 cache_read_tokens=0 cache_write_tokens=0
+
+[10:03:30 +23s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] === 2 clean actors ===
+[10:03:30 +23s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] Loaded 7 extracted records
+[10:03:30 +23s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] Saved 2_actor_nodes.json with 2 canonical actor nodes
+
+[10:03:30 +23s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] === 3 interaction extraction ===
+[10:03:30 +23s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[10:03:30 +23s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites]   warnings.warn(
+[10:03:30 +23s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/quantum-tech-advances-us-air-force-surveillance-satellites: 16871 -> 3168 chars (-81%)
+[10:03:30 +23s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] Saved 3_interaction_results.json with 0 extracted interactions.
+[10:03:30 +23s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[10:03:30 +23s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] === 4 clean interactions ===
+[10:03:30 +23s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] Saved 4_edges.json with 0 cleaned interactions.
+
+[10:03:30 +23s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] === 5 helix enrichment ===
+[10:03:30 +23s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] Wrote 5_nodes.json (2 actors)
+[10:03:30 +23s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] Wrote 5_edges.json (0 interactions)
+[10:03:30 +23s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] Actor helix counts: {'Civil Society': 1, 'Government': 1}
+[10:03:30 +23s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] Functional-space counts: {}
+
+[10:03:30 +23s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] === 6 network visualisation ===
+[10:03:30 +24s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] Wrote quantum_network.html
+[10:03:30 +24s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] Nodes: 2
+[10:03:30 +24s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] Edges: 0
+
+[10:03:30 +24s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites
+[10:03:30 +24s | insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_quantum_tech_advances_us_air_force_surveillance_satellites/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 10:03:30  (OK)
+Started:     2026-12-10 10:03:07
+Elapsed:     24s
+========================================================================

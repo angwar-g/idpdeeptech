@@ -1,0 +1,63 @@
+
+========================================================================
+RUN STARTED  2026-12-10 02:37:19
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/two-years-into-the-us-governments-national-quantum-initiative-nqi-act/
+========================================================================
+
+[02:37:19 +0s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] === 0 crawl site ===
+[02:37:20 +1s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] [INIT].... → Crawl4AI 0.9.6 
+[02:37:22 +3s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...governments-national-quantum-initiative-nqi-act/  | ✓ | ⏱: 1.97s 
+[02:37:22 +3s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...governments-national-quantum-initiative-nqi-act/  | ✓ | ⏱: 0.04s 
+[02:37:22 +3s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...governments-national-quantum-initiative-nqi-act/  | ✓ | ⏱: 2.03s 
+[02:37:22 +3s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Saved: crawl_output/0b5a72e462_www.insidequantumtechnology.com_news-archive_two-years-into-the-us-governments-national-quantum-initiative-nqi-act.json
+
+[02:37:22 +3s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] === 1 actor extraction ===
+[02:37:22 +3s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/two-years-into-the-us-governments-national-quantum-initiative-nqi-act: 19203 -> 5478 chars (-71%)
+[02:37:22 +3s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/two-years-into-the-us-governments-national-quantum-initiative-nqi-act
+[02:37:22 +3s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Extracting actors: https://www.insidequantumtechnology.com/news-archive/two-years-into-the-us-governments-national-quantum-initiative-nqi-act (1/1), chunk 1/5
+[02:37:31 +13s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Extracting actors: https://www.insidequantumtechnology.com/news-archive/two-years-into-the-us-governments-national-quantum-initiative-nqi-act (1/1), chunk 2/5
+[02:37:47 +29s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Extracting actors: https://www.insidequantumtechnology.com/news-archive/two-years-into-the-us-governments-national-quantum-initiative-nqi-act (1/1), chunk 3/5
+[02:38:13 +54s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Extracting actors: https://www.insidequantumtechnology.com/news-archive/two-years-into-the-us-governments-national-quantum-initiative-nqi-act (1/1), chunk 4/5
+[02:38:30 +1m 12s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Extracting actors: https://www.insidequantumtechnology.com/news-archive/two-years-into-the-us-governments-national-quantum-initiative-nqi-act (1/1), chunk 5/5
+[02:38:37 +1m 18s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Saved 1_actor_results.json with 58 extracted records
+[02:38:37 +1m 18s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] COMPLETE: all pages/URLs processed without failed LLM calls.
+[02:38:37 +1m 18s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=5 input_tokens=13406 output_tokens=20727 cache_read_tokens=0 cache_write_tokens=0
+
+[02:38:37 +1m 18s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] === 2 clean actors ===
+[02:38:37 +1m 18s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Loaded 58 extracted records
+[02:38:37 +1m 18s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Saved 2_actor_nodes.json with 23 canonical actor nodes
+
+[02:38:37 +1m 18s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] === 3 interaction extraction ===
+[02:38:37 +1m 19s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[02:38:37 +1m 19s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390]   warnings.warn(
+[02:38:37 +1m 19s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/two-years-into-the-us-governments-national-quantum-initiative-nqi-act: 19203 -> 5478 chars (-71%)
+[02:38:37 +1m 19s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/two-years-into-the-us-governments-national-quantum-initiative-nqi-act (1/1), chunk 2/5
+[02:38:50 +1m 31s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/two-years-into-the-us-governments-national-quantum-initiative-nqi-act (1/1), chunk 3/5
+[02:39:05 +1m 46s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/two-years-into-the-us-governments-national-quantum-initiative-nqi-act (1/1), chunk 4/5
+[02:39:11 +1m 53s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/two-years-into-the-us-governments-national-quantum-initiative-nqi-act (1/1), chunk 5/5
+[02:39:14 +1m 56s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Saved 3_interaction_results.json with 18 extracted interactions.
+[02:39:14 +1m 56s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] COMPLETE: all pages/URLs processed without failed LLM calls.
+[02:39:14 +1m 56s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=4 input_tokens=7065 output_tokens=9303 cache_read_tokens=0 cache_write_tokens=0
+
+[02:39:14 +1m 56s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] === 4 clean interactions ===
+[02:39:15 +1m 56s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Saved 4_edges.json with 11 cleaned interactions.
+
+[02:39:15 +1m 56s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] === 5 helix enrichment ===
+[02:39:15 +1m 56s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Wrote 5_nodes.json (23 actors)
+[02:39:15 +1m 56s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Wrote 5_edges.json (11 interactions)
+[02:39:15 +1m 56s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Actor helix counts: {'Academia': 13, 'Civil Society': 1, 'Government': 7, 'Industry': 1, 'Intermediary': 1}
+[02:39:15 +1m 56s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Functional-space counts: {'Intra-helix / Not classified': 1, 'Knowledge': 10}
+
+[02:39:15 +1m 56s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] === 6 network visualisation ===
+[02:39:15 +1m 56s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Wrote quantum_network.html
+[02:39:15 +1m 56s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Nodes: 23
+[02:39:15 +1m 56s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Edges: 6
+
+[02:39:15 +1m 56s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390
+[02:39:15 +1m 56s | insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_two_years_into_the_us_governments_national_quantum_initiat_c06a5390/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 02:39:15  (OK)
+Started:     2026-12-10 02:37:19
+Elapsed:     1m 56s
+========================================================================

@@ -1,0 +1,60 @@
+
+========================================================================
+RUN STARTED  2026-12-10 12:31:50
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/can-sydney-build-silicon-valley-quantum-computing/
+========================================================================
+
+[12:31:50 +0s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] === 0 crawl site ===
+[12:31:51 +1s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] [INIT].... → Crawl4AI 0.9.6 
+[12:31:53 +3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...n-sydney-build-silicon-valley-quantum-computing/  | ✓ | ⏱: 1.93s 
+[12:31:53 +3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...n-sydney-build-silicon-valley-quantum-computing/  | ✓ | ⏱: 0.03s 
+[12:31:53 +3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...n-sydney-build-silicon-valley-quantum-computing/  | ✓ | ⏱: 1.97s 
+[12:31:53 +3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Saved: crawl_output/09cf7dd6a1_www.insidequantumtechnology.com_news-archive_can-sydney-build-silicon-valley-quantum-computing.json
+
+[12:31:53 +3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] === 1 actor extraction ===
+[12:31:53 +3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/can-sydney-build-silicon-valley-quantum-computing: 17652 -> 3901 chars (-78%)
+[12:31:53 +3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/can-sydney-build-silicon-valley-quantum-computing
+[12:31:53 +3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Extracting actors: https://www.insidequantumtechnology.com/news-archive/can-sydney-build-silicon-valley-quantum-computing (1/1), chunk 1/4
+[12:32:01 +11s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Extracting actors: https://www.insidequantumtechnology.com/news-archive/can-sydney-build-silicon-valley-quantum-computing (1/1), chunk 2/4
+[12:32:14 +24s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Extracting actors: https://www.insidequantumtechnology.com/news-archive/can-sydney-build-silicon-valley-quantum-computing (1/1), chunk 3/4
+[12:32:29 +39s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Extracting actors: https://www.insidequantumtechnology.com/news-archive/can-sydney-build-silicon-valley-quantum-computing (1/1), chunk 4/4
+[12:32:35 +45s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Saved 1_actor_results.json with 28 extracted records
+[12:32:35 +45s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] COMPLETE: all pages/URLs processed without failed LLM calls.
+[12:32:35 +45s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=4 input_tokens=10374 output_tokens=9994 cache_read_tokens=0 cache_write_tokens=0
+
+[12:32:35 +45s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] === 2 clean actors ===
+[12:32:35 +46s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Loaded 28 extracted records
+[12:32:35 +46s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Saved 2_actor_nodes.json with 12 canonical actor nodes
+
+[12:32:35 +46s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] === 3 interaction extraction ===
+[12:32:36 +46s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[12:32:36 +46s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing]   warnings.warn(
+[12:32:36 +46s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/can-sydney-build-silicon-valley-quantum-computing: 17652 -> 3901 chars (-78%)
+[12:32:36 +46s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/can-sydney-build-silicon-valley-quantum-computing (1/1), chunk 2/4
+[12:32:45 +55s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/can-sydney-build-silicon-valley-quantum-computing (1/1), chunk 3/4
+[12:32:52 +1m 2s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Saved 3_interaction_results.json with 9 extracted interactions.
+[12:32:52 +1m 2s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] COMPLETE: all pages/URLs processed without failed LLM calls.
+[12:32:52 +1m 2s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=2 input_tokens=3459 output_tokens=3755 cache_read_tokens=0 cache_write_tokens=0
+
+[12:32:53 +1m 3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] === 4 clean interactions ===
+[12:32:53 +1m 3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Saved 4_edges.json with 7 cleaned interactions.
+
+[12:32:53 +1m 3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] === 5 helix enrichment ===
+[12:32:53 +1m 3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Wrote 5_nodes.json (12 actors)
+[12:32:53 +1m 3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Wrote 5_edges.json (7 interactions)
+[12:32:53 +1m 3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Actor helix counts: {'Academia': 4, 'Civil Society': 1, 'Government': 2, 'Industry': 3, 'Unknown': 2}
+[12:32:53 +1m 3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Functional-space counts: {'Intra-helix / Not classified': 7}
+
+[12:32:53 +1m 3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] === 6 network visualisation ===
+[12:32:53 +1m 3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Wrote quantum_network.html
+[12:32:53 +1m 3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Nodes: 12
+[12:32:53 +1m 3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Edges: 4
+
+[12:32:53 +1m 3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing
+[12:32:53 +1m 3s | insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_can_sydney_build_silicon_valley_quantum_computing/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 12:32:53  (OK)
+Started:     2026-12-10 12:31:50
+Elapsed:     1m 3s
+========================================================================

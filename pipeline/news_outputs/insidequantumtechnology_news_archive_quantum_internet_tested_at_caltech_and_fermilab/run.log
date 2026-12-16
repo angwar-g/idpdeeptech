@@ -1,0 +1,58 @@
+
+========================================================================
+RUN STARTED  2026-12-10 11:20:16
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/quantum-internet-tested-at-caltech-and-fermilab/
+========================================================================
+
+[11:20:16 +0s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] === 0 crawl site ===
+[11:20:18 +2s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] [INIT].... → Crawl4AI 0.9.6 
+[11:20:20 +5s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...quantum-internet-tested-at-caltech-and-fermilab/  | ✓ | ⏱: 2.34s 
+[11:20:20 +5s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...quantum-internet-tested-at-caltech-and-fermilab/  | ✓ | ⏱: 0.03s 
+[11:20:20 +5s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...quantum-internet-tested-at-caltech-and-fermilab/  | ✓ | ⏱: 2.39s 
+[11:20:20 +5s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] Saved: crawl_output/38b7dddf19_www.insidequantumtechnology.com_news-archive_quantum-internet-tested-at-caltech-and-fermilab.json
+
+[11:20:20 +5s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] === 1 actor extraction ===
+[11:20:21 +5s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/quantum-internet-tested-at-caltech-and-fermilab: 17020 -> 3338 chars (-80%)
+[11:20:21 +5s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/quantum-internet-tested-at-caltech-and-fermilab
+[11:20:21 +5s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-internet-tested-at-caltech-and-fermilab (1/1), chunk 1/3
+[11:20:29 +13s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-internet-tested-at-caltech-and-fermilab (1/1), chunk 2/3
+[11:20:42 +26s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] Extracting actors: https://www.insidequantumtechnology.com/news-archive/quantum-internet-tested-at-caltech-and-fermilab (1/1), chunk 3/3
+[11:20:48 +32s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] Saved 1_actor_results.json with 13 extracted records
+[11:20:48 +32s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] COMPLETE: all pages/URLs processed without failed LLM calls.
+[11:20:48 +32s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=7538 output_tokens=6431 cache_read_tokens=0 cache_write_tokens=0
+
+[11:20:48 +32s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] === 2 clean actors ===
+[11:20:48 +32s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] Loaded 13 extracted records
+[11:20:48 +32s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] Saved 2_actor_nodes.json with 7 canonical actor nodes
+
+[11:20:48 +32s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] === 3 interaction extraction ===
+[11:20:48 +33s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[11:20:48 +33s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab]   warnings.warn(
+[11:20:48 +33s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/quantum-internet-tested-at-caltech-and-fermilab: 17020 -> 3338 chars (-80%)
+[11:20:48 +33s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/quantum-internet-tested-at-caltech-and-fermilab (1/1), chunk 2/3
+[11:21:00 +44s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] Saved 3_interaction_results.json with 4 extracted interactions.
+[11:21:00 +44s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] COMPLETE: all pages/URLs processed without failed LLM calls.
+[11:21:00 +44s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=1 input_tokens=1590 output_tokens=2711 cache_read_tokens=0 cache_write_tokens=0
+
+[11:21:00 +44s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] === 4 clean interactions ===
+[11:21:00 +44s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] Saved 4_edges.json with 3 cleaned interactions.
+
+[11:21:00 +44s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] === 5 helix enrichment ===
+[11:21:00 +44s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] Wrote 5_nodes.json (7 actors)
+[11:21:00 +44s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] Wrote 5_edges.json (3 interactions)
+[11:21:00 +44s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] Actor helix counts: {'Academia': 3, 'Civil Society': 1, 'Government': 1, 'Industry': 1, 'Unknown': 1}
+[11:21:00 +44s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] Functional-space counts: {'Intra-helix / Not classified': 3}
+
+[11:21:00 +44s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] === 6 network visualisation ===
+[11:21:00 +44s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] Wrote quantum_network.html
+[11:21:00 +44s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] Nodes: 7
+[11:21:00 +44s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] Edges: 3
+
+[11:21:00 +44s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab
+[11:21:00 +44s | insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_quantum_internet_tested_at_caltech_and_fermilab/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 11:21:00  (OK)
+Started:     2026-12-10 11:20:16
+Elapsed:     44s
+========================================================================

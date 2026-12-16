@@ -1,0 +1,59 @@
+
+========================================================================
+RUN STARTED  2026-12-10 11:28:10
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/qutech-develops-first-quantum-internet-protocol/
+========================================================================
+
+[11:28:10 +0s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] === 0 crawl site ===
+[11:28:12 +2s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] [INIT].... → Crawl4AI 0.9.6 
+[11:28:14 +4s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...qutech-develops-first-quantum-internet-protocol/  | ✓ | ⏱: 2.22s 
+[11:28:14 +4s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...qutech-develops-first-quantum-internet-protocol/  | ✓ | ⏱: 0.04s 
+[11:28:14 +4s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...qutech-develops-first-quantum-internet-protocol/  | ✓ | ⏱: 2.27s 
+[11:28:14 +4s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Saved: crawl_output/e55732c1c7_www.insidequantumtechnology.com_news-archive_qutech-develops-first-quantum-internet-protocol.json
+
+[11:28:15 +4s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] === 1 actor extraction ===
+[11:28:15 +4s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/qutech-develops-first-quantum-internet-protocol: 17005 -> 3323 chars (-80%)
+[11:28:15 +4s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/qutech-develops-first-quantum-internet-protocol
+[11:28:15 +4s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Extracting actors: https://www.insidequantumtechnology.com/news-archive/qutech-develops-first-quantum-internet-protocol (1/1), chunk 1/3
+[11:28:23 +12s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Extracting actors: https://www.insidequantumtechnology.com/news-archive/qutech-develops-first-quantum-internet-protocol (1/1), chunk 2/3
+[11:28:29 +19s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Extracting actors: https://www.insidequantumtechnology.com/news-archive/qutech-develops-first-quantum-internet-protocol (1/1), chunk 3/3
+[11:28:35 +25s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Saved 1_actor_results.json with 7 extracted records
+[11:28:35 +25s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] COMPLETE: all pages/URLs processed without failed LLM calls.
+[11:28:35 +25s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=7492 output_tokens=3933 cache_read_tokens=0 cache_write_tokens=0
+
+[11:28:35 +25s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] === 2 clean actors ===
+[11:28:35 +25s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Loaded 7 extracted records
+[11:28:35 +25s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Saved 2_actor_nodes.json with 5 canonical actor nodes
+
+[11:28:35 +25s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] === 3 interaction extraction ===
+[11:28:36 +25s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[11:28:36 +25s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol]   warnings.warn(
+[11:28:36 +25s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/qutech-develops-first-quantum-internet-protocol: 17005 -> 3323 chars (-80%)
+[11:28:36 +25s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/qutech-develops-first-quantum-internet-protocol (1/1), chunk 2/3
+[11:28:40 +30s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/qutech-develops-first-quantum-internet-protocol (1/1), chunk 3/3
+[11:28:43 +32s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Saved 3_interaction_results.json with 1 extracted interactions.
+[11:28:43 +32s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] COMPLETE: all pages/URLs processed without failed LLM calls.
+[11:28:43 +32s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=2 input_tokens=2900 output_tokens=731 cache_read_tokens=0 cache_write_tokens=0
+
+[11:28:43 +32s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] === 4 clean interactions ===
+[11:28:43 +32s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Saved 4_edges.json with 0 cleaned interactions.
+
+[11:28:43 +32s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] === 5 helix enrichment ===
+[11:28:43 +33s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Wrote 5_nodes.json (5 actors)
+[11:28:43 +33s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Wrote 5_edges.json (0 interactions)
+[11:28:43 +33s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Actor helix counts: {'Academia': 1, 'Civil Society': 1, 'Government': 1, 'Industry': 1, 'Unknown': 1}
+[11:28:43 +33s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Functional-space counts: {}
+
+[11:28:43 +33s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] === 6 network visualisation ===
+[11:28:43 +33s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Wrote quantum_network.html
+[11:28:43 +33s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Nodes: 5
+[11:28:43 +33s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Edges: 0
+
+[11:28:43 +33s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol
+[11:28:43 +33s | insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_qutech_develops_first_quantum_internet_protocol/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 11:28:43  (OK)
+Started:     2026-12-10 11:28:10
+Elapsed:     33s
+========================================================================

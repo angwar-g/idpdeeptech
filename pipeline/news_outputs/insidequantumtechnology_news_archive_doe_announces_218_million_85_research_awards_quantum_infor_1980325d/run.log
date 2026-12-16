@@ -1,0 +1,56 @@
+
+========================================================================
+RUN STARTED  2026-12-10 04:42:20
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/doe-announces-218-million-85-research-awards-quantum-information-science/
+========================================================================
+
+[04:42:20 +0s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] === 0 crawl site ===
+[04:42:21 +2s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] [INIT].... → Crawl4AI 0.9.6 
+[04:42:23 +4s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...-85-research-awards-quantum-information-science/  | ✓ | ⏱: 1.98s 
+[04:42:23 +4s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...-85-research-awards-quantum-information-science/  | ✓ | ⏱: 0.03s 
+[04:42:23 +4s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...-85-research-awards-quantum-information-science/  | ✓ | ⏱: 2.03s 
+[04:42:23 +4s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] Saved: crawl_output/5adec862f8_www.insidequantumtechnology.com_news-archive_doe-announces-218-million-85-research-awards-quantum-information-science.json
+
+[04:42:24 +4s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] === 1 actor extraction ===
+[04:42:24 +4s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/doe-announces-218-million-85-research-awards-quantum-information-science: 16755 -> 3021 chars (-82%)
+[04:42:24 +4s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/doe-announces-218-million-85-research-awards-quantum-information-science
+[04:42:24 +4s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] Extracting actors: https://www.insidequantumtechnology.com/news-archive/doe-announces-218-million-85-research-awards-quantum-information-science (1/1), chunk 1/3
+[04:42:35 +15s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] Extracting actors: https://www.insidequantumtechnology.com/news-archive/doe-announces-218-million-85-research-awards-quantum-information-science (1/1), chunk 2/3
+[04:42:43 +24s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] Extracting actors: https://www.insidequantumtechnology.com/news-archive/doe-announces-218-million-85-research-awards-quantum-information-science (1/1), chunk 3/3
+[04:42:48 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] Saved 1_actor_results.json with 10 extracted records
+[04:42:48 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] COMPLETE: all pages/URLs processed without failed LLM calls.
+[04:42:48 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=7405 output_tokens=5267 cache_read_tokens=0 cache_write_tokens=0
+
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] === 2 clean actors ===
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] Loaded 10 extracted records
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] Saved 2_actor_nodes.json with 2 canonical actor nodes
+
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] === 3 interaction extraction ===
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d]   warnings.warn(
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/doe-announces-218-million-85-research-awards-quantum-information-science: 16755 -> 3021 chars (-82%)
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] Saved 3_interaction_results.json with 0 extracted interactions.
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] === 4 clean interactions ===
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] Saved 4_edges.json with 0 cleaned interactions.
+
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] === 5 helix enrichment ===
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] Wrote 5_nodes.json (2 actors)
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] Wrote 5_edges.json (0 interactions)
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] Actor helix counts: {'Civil Society': 1, 'Government': 1}
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] Functional-space counts: {}
+
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] === 6 network visualisation ===
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] Wrote quantum_network.html
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] Nodes: 2
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] Edges: 0
+
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d
+[04:42:49 +29s | insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_doe_announces_218_million_85_research_awards_quantum_infor_1980325d/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 04:42:49  (OK)
+Started:     2026-12-10 04:42:20
+Elapsed:     29s
+========================================================================

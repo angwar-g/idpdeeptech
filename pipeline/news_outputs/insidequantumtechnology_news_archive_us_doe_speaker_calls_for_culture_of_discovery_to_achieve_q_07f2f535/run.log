@@ -1,0 +1,61 @@
+
+========================================================================
+RUN STARTED  2026-12-10 01:31:50
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/us-doe-speaker-calls-for-culture-of-discovery-to-achieve-quantum-computings-potential/
+========================================================================
+
+[01:31:50 +0s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] === 0 crawl site ===
+[01:31:52 +2s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] [INIT].... → Crawl4AI 0.9.6 
+[01:31:54 +4s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...scovery-to-achieve-quantum-computings-potential/  | ✓ | ⏱: 2.13s 
+[01:31:54 +4s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...scovery-to-achieve-quantum-computings-potential/  | ✓ | ⏱: 0.04s 
+[01:31:54 +4s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...scovery-to-achieve-quantum-computings-potential/  | ✓ | ⏱: 2.18s 
+[01:31:54 +4s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Saved: crawl_output/bf0aa3fc15_www.insidequantumtechnology.com_news-archive_us-doe-speaker-calls-for-culture-of-discovery-to-achieve-quantum-computings-potential.json
+
+[01:31:54 +4s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] === 1 actor extraction ===
+[01:31:54 +4s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/us-doe-speaker-calls-for-culture-of-discovery-to-achieve-quantum-computings-potential: 17881 -> 4152 chars (-77%)
+[01:31:54 +4s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/us-doe-speaker-calls-for-culture-of-discovery-to-achieve-quantum-computings-potential
+[01:31:54 +4s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Extracting actors: https://www.insidequantumtechnology.com/news-archive/us-doe-speaker-calls-for-culture-of-discovery-to-achieve-quantum-computings-potential (1/1), chunk 1/4
+[01:32:06 +16s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Extracting actors: https://www.insidequantumtechnology.com/news-archive/us-doe-speaker-calls-for-culture-of-discovery-to-achieve-quantum-computings-potential (1/1), chunk 2/4
+[01:32:15 +26s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Extracting actors: https://www.insidequantumtechnology.com/news-archive/us-doe-speaker-calls-for-culture-of-discovery-to-achieve-quantum-computings-potential (1/1), chunk 3/4
+[01:32:30 +40s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Extracting actors: https://www.insidequantumtechnology.com/news-archive/us-doe-speaker-calls-for-culture-of-discovery-to-achieve-quantum-computings-potential (1/1), chunk 4/4
+[01:32:35 +45s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Saved 1_actor_results.json with 20 extracted records
+[01:32:35 +45s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] COMPLETE: all pages/URLs processed without failed LLM calls.
+[01:32:35 +45s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=4 input_tokens=10643 output_tokens=9628 cache_read_tokens=0 cache_write_tokens=0
+
+[01:32:35 +46s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] === 2 clean actors ===
+[01:32:36 +46s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Loaded 20 extracted records
+[01:32:36 +46s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Saved 2_actor_nodes.json with 7 canonical actor nodes
+
+[01:32:36 +46s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] === 3 interaction extraction ===
+[01:32:36 +46s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[01:32:36 +46s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535]   warnings.warn(
+[01:32:36 +46s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/us-doe-speaker-calls-for-culture-of-discovery-to-achieve-quantum-computings-potential: 17881 -> 4152 chars (-77%)
+[01:32:36 +46s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/us-doe-speaker-calls-for-culture-of-discovery-to-achieve-quantum-computings-potential (1/1), chunk 2/4
+[01:32:41 +51s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/us-doe-speaker-calls-for-culture-of-discovery-to-achieve-quantum-computings-potential (1/1), chunk 3/4
+[01:32:47 +57s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/us-doe-speaker-calls-for-culture-of-discovery-to-achieve-quantum-computings-potential (1/1), chunk 4/4
+[01:32:49 +1m 0s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Saved 3_interaction_results.json with 6 extracted interactions.
+[01:32:49 +1m 0s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] COMPLETE: all pages/URLs processed without failed LLM calls.
+[01:32:49 +1m 0s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=5063 output_tokens=2501 cache_read_tokens=0 cache_write_tokens=0
+
+[01:32:50 +1m 0s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] === 4 clean interactions ===
+[01:32:50 +1m 0s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Saved 4_edges.json with 4 cleaned interactions.
+
+[01:32:50 +1m 0s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] === 5 helix enrichment ===
+[01:32:50 +1m 0s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Wrote 5_nodes.json (7 actors)
+[01:32:50 +1m 0s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Wrote 5_edges.json (4 interactions)
+[01:32:50 +1m 0s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Actor helix counts: {'Academia': 1, 'Civil Society': 1, 'Government': 2, 'Industry': 2, 'Intermediary': 1}
+[01:32:50 +1m 0s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Functional-space counts: {'Consensus': 2, 'Innovation': 2}
+
+[01:32:50 +1m 0s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] === 6 network visualisation ===
+[01:32:50 +1m 0s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Wrote quantum_network.html
+[01:32:50 +1m 0s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Nodes: 7
+[01:32:50 +1m 0s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Edges: 2
+
+[01:32:50 +1m 0s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535
+[01:32:50 +1m 0s | insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_us_doe_speaker_calls_for_culture_of_discovery_to_achieve_q_07f2f535/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 01:32:50  (OK)
+Started:     2026-12-10 01:31:50
+Elapsed:     1m 0s
+========================================================================

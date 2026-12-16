@@ -1,0 +1,59 @@
+
+========================================================================
+RUN STARTED  2026-12-10 06:41:54
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/pentagon-trying-secure-networks-quantum-codebreakers/
+========================================================================
+
+[06:41:54 +0s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] === 0 crawl site ===
+[06:41:56 +2s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] [INIT].... → Crawl4AI 0.9.6 
+[06:41:58 +4s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...gon-trying-secure-networks-quantum-codebreakers/  | ✓ | ⏱: 2.18s 
+[06:41:58 +4s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...gon-trying-secure-networks-quantum-codebreakers/  | ✓ | ⏱: 0.04s 
+[06:41:58 +4s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...gon-trying-secure-networks-quantum-codebreakers/  | ✓ | ⏱: 2.23s 
+[06:41:58 +4s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Saved: crawl_output/a8a038421a_www.insidequantumtechnology.com_news-archive_pentagon-trying-secure-networks-quantum-codebreakers.json
+
+[06:41:58 +4s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] === 1 actor extraction ===
+[06:41:58 +4s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/pentagon-trying-secure-networks-quantum-codebreakers: 17200 -> 3511 chars (-80%)
+[06:41:58 +4s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/pentagon-trying-secure-networks-quantum-codebreakers
+[06:41:58 +4s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Extracting actors: https://www.insidequantumtechnology.com/news-archive/pentagon-trying-secure-networks-quantum-codebreakers (1/1), chunk 1/3
+[06:42:07 +13s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Extracting actors: https://www.insidequantumtechnology.com/news-archive/pentagon-trying-secure-networks-quantum-codebreakers (1/1), chunk 2/3
+[06:42:16 +22s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Extracting actors: https://www.insidequantumtechnology.com/news-archive/pentagon-trying-secure-networks-quantum-codebreakers (1/1), chunk 3/3
+[06:42:26 +32s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Saved 1_actor_results.json with 14 extracted records
+[06:42:26 +32s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] COMPLETE: all pages/URLs processed without failed LLM calls.
+[06:42:26 +32s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=7582 output_tokens=6013 cache_read_tokens=0 cache_write_tokens=0
+
+[06:42:26 +32s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] === 2 clean actors ===
+[06:42:26 +32s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Loaded 14 extracted records
+[06:42:26 +32s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Saved 2_actor_nodes.json with 9 canonical actor nodes
+
+[06:42:26 +32s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] === 3 interaction extraction ===
+[06:42:26 +32s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[06:42:26 +32s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers]   warnings.warn(
+[06:42:26 +32s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/pentagon-trying-secure-networks-quantum-codebreakers: 17200 -> 3511 chars (-80%)
+[06:42:26 +32s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/pentagon-trying-secure-networks-quantum-codebreakers (1/1), chunk 2/3
+[06:42:30 +36s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/pentagon-trying-secure-networks-quantum-codebreakers (1/1), chunk 3/3
+[06:42:36 +42s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Saved 3_interaction_results.json with 4 extracted interactions.
+[06:42:36 +42s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] COMPLETE: all pages/URLs processed without failed LLM calls.
+[06:42:36 +42s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=2 input_tokens=3015 output_tokens=1844 cache_read_tokens=0 cache_write_tokens=0
+
+[06:42:36 +42s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] === 4 clean interactions ===
+[06:42:36 +42s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Saved 4_edges.json with 1 cleaned interactions.
+
+[06:42:36 +42s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] === 5 helix enrichment ===
+[06:42:36 +42s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Wrote 5_nodes.json (9 actors)
+[06:42:36 +42s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Wrote 5_edges.json (1 interactions)
+[06:42:36 +42s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Actor helix counts: {'Civil Society': 1, 'Government': 3, 'Industry': 5}
+[06:42:36 +42s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Functional-space counts: {'Intra-helix / Not classified': 1}
+
+[06:42:36 +42s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] === 6 network visualisation ===
+[06:42:37 +43s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Wrote quantum_network.html
+[06:42:37 +43s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Nodes: 9
+[06:42:37 +43s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Edges: 1
+
+[06:42:37 +43s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers
+[06:42:37 +43s | insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_pentagon_trying_secure_networks_quantum_codebreakers/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 06:42:37  (OK)
+Started:     2026-12-10 06:41:54
+Elapsed:     43s
+========================================================================

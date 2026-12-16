@@ -1,0 +1,61 @@
+
+========================================================================
+RUN STARTED  2026-12-10 05:30:37
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/coldquanta-wins-nasa-entrepreneurs-challenge/
+========================================================================
+
+[05:30:37 +0s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] === 0 crawl site ===
+[05:30:38 +1s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] [INIT].... → Crawl4AI 0.9.6 
+[05:30:40 +4s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-archive/coldquanta-wins-nasa-entrepreneurs-challenge/   | ✓ | ⏱: 2.48s 
+[05:30:41 +4s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-archive/coldquanta-wins-nasa-entrepreneurs-challenge/   | ✓ | ⏱: 0.04s 
+[05:30:41 +4s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] [COMPLETE] ● https://www.insidequantumtechnology.com/news-archive/coldquanta-wins-nasa-entrepreneurs-challenge/   | ✓ | ⏱: 2.53s 
+[05:30:41 +4s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Saved: crawl_output/0fa97030cc_www.insidequantumtechnology.com_news-archive_coldquanta-wins-nasa-entrepreneurs-challenge.json
+
+[05:30:41 +4s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] === 1 actor extraction ===
+[05:30:41 +4s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/coldquanta-wins-nasa-entrepreneurs-challenge: 17986 -> 4246 chars (-76%)
+[05:30:41 +4s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/coldquanta-wins-nasa-entrepreneurs-challenge
+[05:30:41 +4s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Extracting actors: https://www.insidequantumtechnology.com/news-archive/coldquanta-wins-nasa-entrepreneurs-challenge (1/1), chunk 1/4
+[05:30:48 +12s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Extracting actors: https://www.insidequantumtechnology.com/news-archive/coldquanta-wins-nasa-entrepreneurs-challenge (1/1), chunk 2/4
+[05:31:01 +24s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Extracting actors: https://www.insidequantumtechnology.com/news-archive/coldquanta-wins-nasa-entrepreneurs-challenge (1/1), chunk 3/4
+[05:31:15 +38s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Extracting actors: https://www.insidequantumtechnology.com/news-archive/coldquanta-wins-nasa-entrepreneurs-challenge (1/1), chunk 4/4
+[05:31:25 +48s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Saved 1_actor_results.json with 25 extracted records
+[05:31:25 +48s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] COMPLETE: all pages/URLs processed without failed LLM calls.
+[05:31:25 +48s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=4 input_tokens=10702 output_tokens=10383 cache_read_tokens=0 cache_write_tokens=0
+
+[05:31:25 +48s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] === 2 clean actors ===
+[05:31:25 +48s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Loaded 25 extracted records
+[05:31:25 +48s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Saved 2_actor_nodes.json with 4 canonical actor nodes
+
+[05:31:25 +48s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] === 3 interaction extraction ===
+[05:31:25 +48s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[05:31:25 +48s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge]   warnings.warn(
+[05:31:25 +48s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/coldquanta-wins-nasa-entrepreneurs-challenge: 17986 -> 4246 chars (-76%)
+[05:31:25 +48s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/coldquanta-wins-nasa-entrepreneurs-challenge (1/1), chunk 2/4
+[05:31:31 +55s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/coldquanta-wins-nasa-entrepreneurs-challenge (1/1), chunk 3/4
+[05:31:37 +1m 1s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/coldquanta-wins-nasa-entrepreneurs-challenge (1/1), chunk 4/4
+[05:31:41 +1m 4s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Saved 3_interaction_results.json with 6 extracted interactions.
+[05:31:41 +1m 4s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] COMPLETE: all pages/URLs processed without failed LLM calls.
+[05:31:41 +1m 4s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=5106 output_tokens=3098 cache_read_tokens=0 cache_write_tokens=0
+
+[05:31:41 +1m 5s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] === 4 clean interactions ===
+[05:31:41 +1m 5s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Saved 4_edges.json with 2 cleaned interactions.
+
+[05:31:41 +1m 5s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] === 5 helix enrichment ===
+[05:31:41 +1m 5s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Wrote 5_nodes.json (4 actors)
+[05:31:41 +1m 5s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Wrote 5_edges.json (2 interactions)
+[05:31:41 +1m 5s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Actor helix counts: {'Civil Society': 1, 'Government': 1, 'Industry': 2}
+[05:31:41 +1m 5s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Functional-space counts: {'Consensus': 2}
+
+[05:31:41 +1m 5s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] === 6 network visualisation ===
+[05:31:42 +1m 5s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Wrote quantum_network.html
+[05:31:42 +1m 5s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Nodes: 4
+[05:31:42 +1m 5s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Edges: 1
+
+[05:31:42 +1m 5s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge
+[05:31:42 +1m 5s | insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_coldquanta_wins_nasa_entrepreneurs_challenge/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 05:31:42  (OK)
+Started:     2026-12-10 05:30:37
+Elapsed:     1m 5s
+========================================================================

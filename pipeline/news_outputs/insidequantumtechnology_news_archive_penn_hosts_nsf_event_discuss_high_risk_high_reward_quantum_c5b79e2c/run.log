@@ -1,0 +1,60 @@
+
+========================================================================
+RUN STARTED  2026-12-10 08:55:38
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/penn-hosts-nsf-event-discuss-high-risk-high-reward-quantum-tech-research/
+========================================================================
+
+[08:55:38 +0s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] === 0 crawl site ===
+[08:55:40 +2s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] [INIT].... → Crawl4AI 0.9.6 
+[08:55:42 +4s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...uss-high-risk-high-reward-quantum-tech-research/  | ✓ | ⏱: 2.26s 
+[08:55:42 +4s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...uss-high-risk-high-reward-quantum-tech-research/  | ✓ | ⏱: 0.04s 
+[08:55:42 +4s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...uss-high-risk-high-reward-quantum-tech-research/  | ✓ | ⏱: 2.31s 
+[08:55:42 +4s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Saved: crawl_output/22d18d6136_www.insidequantumtechnology.com_news-archive_penn-hosts-nsf-event-discuss-high-risk-high-reward-quantum-tech-research.json
+
+[08:55:42 +4s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] === 1 actor extraction ===
+[08:55:43 +4s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/penn-hosts-nsf-event-discuss-high-risk-high-reward-quantum-tech-research: 17361 -> 3629 chars (-79%)
+[08:55:43 +4s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/penn-hosts-nsf-event-discuss-high-risk-high-reward-quantum-tech-research
+[08:55:43 +4s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Extracting actors: https://www.insidequantumtechnology.com/news-archive/penn-hosts-nsf-event-discuss-high-risk-high-reward-quantum-tech-research (1/1), chunk 1/4
+[08:55:52 +14s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Extracting actors: https://www.insidequantumtechnology.com/news-archive/penn-hosts-nsf-event-discuss-high-risk-high-reward-quantum-tech-research (1/1), chunk 2/4
+[08:55:59 +21s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Extracting actors: https://www.insidequantumtechnology.com/news-archive/penn-hosts-nsf-event-discuss-high-risk-high-reward-quantum-tech-research (1/1), chunk 3/4
+[08:56:09 +30s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Extracting actors: https://www.insidequantumtechnology.com/news-archive/penn-hosts-nsf-event-discuss-high-risk-high-reward-quantum-tech-research (1/1), chunk 4/4
+[08:56:11 +33s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Saved 1_actor_results.json with 14 extracted records
+[08:56:11 +33s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] COMPLETE: all pages/URLs processed without failed LLM calls.
+[08:56:12 +33s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=4 input_tokens=10255 output_tokens=6036 cache_read_tokens=0 cache_write_tokens=0
+
+[08:56:12 +34s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] === 2 clean actors ===
+[08:56:12 +34s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Loaded 14 extracted records
+[08:56:12 +34s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Saved 2_actor_nodes.json with 2 canonical actor nodes
+
+[08:56:12 +34s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] === 3 interaction extraction ===
+[08:56:12 +34s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[08:56:12 +34s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c]   warnings.warn(
+[08:56:12 +34s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/penn-hosts-nsf-event-discuss-high-risk-high-reward-quantum-tech-research: 17361 -> 3629 chars (-79%)
+[08:56:12 +34s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/penn-hosts-nsf-event-discuss-high-risk-high-reward-quantum-tech-research (1/1), chunk 2/4
+[08:56:17 +38s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/penn-hosts-nsf-event-discuss-high-risk-high-reward-quantum-tech-research (1/1), chunk 3/4
+[08:56:20 +42s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Saved 3_interaction_results.json with 2 extracted interactions.
+[08:56:20 +42s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] COMPLETE: all pages/URLs processed without failed LLM calls.
+[08:56:20 +42s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=2 input_tokens=3167 output_tokens=1127 cache_read_tokens=0 cache_write_tokens=0
+
+[08:56:20 +42s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] === 4 clean interactions ===
+[08:56:20 +42s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Saved 4_edges.json with 2 cleaned interactions.
+
+[08:56:20 +42s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] === 5 helix enrichment ===
+[08:56:20 +42s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Wrote 5_nodes.json (2 actors)
+[08:56:20 +42s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Wrote 5_edges.json (2 interactions)
+[08:56:20 +42s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Actor helix counts: {'Academia': 1, 'Government': 1}
+[08:56:20 +42s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Functional-space counts: {'Knowledge': 2}
+
+[08:56:20 +42s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] === 6 network visualisation ===
+[08:56:20 +42s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Wrote quantum_network.html
+[08:56:20 +42s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Nodes: 2
+[08:56:20 +42s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Edges: 1
+
+[08:56:20 +42s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c
+[08:56:20 +42s | insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_penn_hosts_nsf_event_discuss_high_risk_high_reward_quantum_c5b79e2c/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 08:56:20  (OK)
+Started:     2026-12-10 08:55:38
+Elapsed:     42s
+========================================================================

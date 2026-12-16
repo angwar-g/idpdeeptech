@@ -1,0 +1,61 @@
+
+========================================================================
+RUN STARTED  2026-12-10 01:49:03
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/cambridge-quantum-computing-taking-the-open-source-route/
+========================================================================
+
+[01:49:03 +0s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] === 0 crawl site ===
+[01:49:04 +1s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] [INIT].... → Crawl4AI 0.9.6 
+[01:49:06 +3s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...-quantum-computing-taking-the-open-source-route/  | ✓ | ⏱: 1.94s 
+[01:49:06 +3s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...-quantum-computing-taking-the-open-source-route/  | ✓ | ⏱: 0.03s 
+[01:49:06 +3s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...-quantum-computing-taking-the-open-source-route/  | ✓ | ⏱: 1.99s 
+[01:49:06 +3s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Saved: crawl_output/75f305d013_www.insidequantumtechnology.com_news-archive_cambridge-quantum-computing-taking-the-open-source-route.json
+
+[01:49:06 +3s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] === 1 actor extraction ===
+[01:49:06 +3s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/cambridge-quantum-computing-taking-the-open-source-route: 17865 -> 4166 chars (-77%)
+[01:49:06 +3s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/cambridge-quantum-computing-taking-the-open-source-route
+[01:49:06 +3s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Extracting actors: https://www.insidequantumtechnology.com/news-archive/cambridge-quantum-computing-taking-the-open-source-route (1/1), chunk 1/4
+[01:49:15 +12s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Extracting actors: https://www.insidequantumtechnology.com/news-archive/cambridge-quantum-computing-taking-the-open-source-route (1/1), chunk 2/4
+[01:49:23 +20s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Extracting actors: https://www.insidequantumtechnology.com/news-archive/cambridge-quantum-computing-taking-the-open-source-route (1/1), chunk 3/4
+[01:49:36 +33s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Extracting actors: https://www.insidequantumtechnology.com/news-archive/cambridge-quantum-computing-taking-the-open-source-route (1/1), chunk 4/4
+[01:49:51 +48s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Saved 1_actor_results.json with 21 extracted records
+[01:49:51 +48s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] COMPLETE: all pages/URLs processed without failed LLM calls.
+[01:49:51 +48s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=4 input_tokens=10522 output_tokens=10236 cache_read_tokens=0 cache_write_tokens=0
+
+[01:49:51 +48s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] === 2 clean actors ===
+[01:49:51 +48s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Loaded 21 extracted records
+[01:49:51 +48s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Saved 2_actor_nodes.json with 10 canonical actor nodes
+
+[01:49:51 +48s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] === 3 interaction extraction ===
+[01:49:51 +48s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[01:49:51 +48s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route]   warnings.warn(
+[01:49:51 +48s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/cambridge-quantum-computing-taking-the-open-source-route: 17865 -> 4166 chars (-77%)
+[01:49:51 +48s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/cambridge-quantum-computing-taking-the-open-source-route (1/1), chunk 2/4
+[01:49:56 +53s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/cambridge-quantum-computing-taking-the-open-source-route (1/1), chunk 3/4
+[01:50:05 +1m 2s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/cambridge-quantum-computing-taking-the-open-source-route (1/1), chunk 4/4
+[01:50:12 +1m 9s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Saved 3_interaction_results.json with 6 extracted interactions.
+[01:50:12 +1m 9s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] COMPLETE: all pages/URLs processed without failed LLM calls.
+[01:50:12 +1m 9s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=5053 output_tokens=3728 cache_read_tokens=0 cache_write_tokens=0
+
+[01:50:12 +1m 9s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] === 4 clean interactions ===
+[01:50:12 +1m 9s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Saved 4_edges.json with 3 cleaned interactions.
+
+[01:50:12 +1m 9s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] === 5 helix enrichment ===
+[01:50:12 +1m 9s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Wrote 5_nodes.json (10 actors)
+[01:50:12 +1m 9s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Wrote 5_edges.json (3 interactions)
+[01:50:12 +1m 9s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Actor helix counts: {'Civil Society': 2, 'Industry': 5, 'Unknown': 3}
+[01:50:12 +1m 9s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Functional-space counts: {'Intra-helix / Not classified': 2, 'Unknown': 1}
+
+[01:50:12 +1m 9s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] === 6 network visualisation ===
+[01:50:12 +1m 9s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Wrote quantum_network.html
+[01:50:12 +1m 9s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Nodes: 10
+[01:50:12 +1m 9s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Edges: 2
+
+[01:50:12 +1m 10s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route
+[01:50:12 +1m 10s | insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_cambridge_quantum_computing_taking_the_open_source_route/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 01:50:12  (OK)
+Started:     2026-12-10 01:49:03
+Elapsed:     1m 10s
+========================================================================

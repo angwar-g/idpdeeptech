@@ -1,0 +1,76 @@
+
+========================================================================
+RUN STARTED  2026-12-10 14:08:56
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/pritzer-school-home-chicago-quantum-exchange-adds-100m-molecular-engineering-school-alongside/
+========================================================================
+
+[14:08:56 +0s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] === 0 crawl site ===
+[14:08:57 +2s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] [INIT].... → Crawl4AI 0.9.6 
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] [ANTIBOT]. ℹ https://www.insidequant...ering-school-alongside/  | Error: Proxy direct failed: Failed on navigating ACS-GOTO:
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Page.goto: net::ERR_NETWORK_CHANGED at https://www.insidequantumtechnology.com/news-archive/pritzer-school-home-chicago-quantum-exchange-adds-100m-molecular-engineering-school-alongside/
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Call log:
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01]   - navigating to "https://www.insidequantumtechnology.com/news-archive/pritzer-school-home-chicago-quantum-exchange-adds-100m-molecular-engineering-school-alongside/", waiting until 
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] "domcontentloaded"
+ 
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] [ERROR]... × https://www.insidequant...ering-school-alongside/  | Error: Unexpected error in _crawl_web at line 799 in _crawl_web 
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] (../../../.venv/lib/python3.11/site-packages/crawl4ai/async_crawler_strategy.py):
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Error: Failed on navigating ACS-GOTO:
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Page.goto: net::ERR_NETWORK_CHANGED at https://www.insidequantumtechnology.com/news-archive/pritzer-school-home-chicago-quantum-exchange-adds-100m-molecular-engineering-school-alongside/
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Call log:
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01]   - navigating to "https://www.insidequantumtechnology.com/news-archive/pritzer-school-home-chicago-quantum-exchange-adds-100m-molecular-engineering-school-alongside/", waiting until 
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] "domcontentloaded"
+
+
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Code context:
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01]  794                                   tag="GOTO",
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01]  795                                   params={"url": url},
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01]  796                               )
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01]  797                               response = None
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01]  798                           else:
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01]  799 →                             raise RuntimeError(f"Failed on navigating ACS-GOTO:\n{str(e)}")
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01]  800   
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01]  801                       # ──────────────────────────────────────────────────────────────
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01]  802                       # Walk the redirect chain.  Playwright returns only the last
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01]  803                       # hop, so we trace the `request.redirected_from` links until the
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01]  804                       # first response that differs from the final one and surface its 
+[14:09:48 +4s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Saved: crawl_output/87fa92972d_www.insidequantumtechnology.com_news-archive_pritzer-school-home-chicago-quantum-exchange-adds-100m-molecular-engineering-school-alongside.json
+
+[14:09:49 +5s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] === 1 actor extraction ===
+[14:09:49 +5s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/pritzer-school-home-chicago-quantum-exchange-adds-100m-molecular-engineering-school-alongside: 4 -> 4 chars (-0%)
+[14:09:49 +5s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/pritzer-school-home-chicago-quantum-exchange-adds-100m-molecular-engineering-school-alongside
+[14:09:49 +5s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Extracting actors: https://www.insidequantumtechnology.com/news-archive/pritzer-school-home-chicago-quantum-exchange-adds-100m-molecular-engineering-school-alongside (1/1), chunk 1/1
+[14:09:52 +7s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Saved 1_actor_results.json with 0 extracted records
+[14:09:52 +7s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] COMPLETE: all pages/URLs processed without failed LLM calls.
+[14:09:52 +7s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=1 input_tokens=2089 output_tokens=76 cache_read_tokens=0 cache_write_tokens=0
+
+[14:09:52 +7s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] === 2 clean actors ===
+[14:09:52 +7s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Loaded 0 extracted records
+[14:09:52 +7s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Saved 2_actor_nodes.json with 0 canonical actor nodes
+
+[14:09:52 +7s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] === 3 interaction extraction ===
+[14:09:52 +8s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[14:09:52 +8s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01]   warnings.warn(
+[14:09:52 +8s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] No valid actors found, skipping.
+
+[14:09:52 +8s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] === 4 clean interactions ===
+[14:09:52 +8s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] No input (3_interaction_results.json missing -- upstream produced no edges). Wrote empty 4_edges.json.
+
+[14:09:52 +8s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] === 5 helix enrichment ===
+[14:09:52 +8s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Wrote 5_nodes.json (0 actors)
+[14:09:52 +8s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Wrote 5_edges.json (0 interactions)
+[14:09:52 +8s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Actor helix counts: {}
+[14:09:52 +8s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Functional-space counts: {}
+
+[14:09:52 +8s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] === 6 network visualisation ===
+[14:09:55 +11s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Wrote quantum_network.html
+[14:09:55 +11s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Nodes: 0
+[14:09:55 +11s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Edges: 0
+
+[14:09:55 +11s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01
+[14:09:55 +11s | insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_pritzer_school_home_chicago_quantum_exchange_adds_100m_mol_c2ab1e01/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 14:09:55  (OK)
+Started:     2026-12-10 14:08:56
+Elapsed:     11s
+========================================================================

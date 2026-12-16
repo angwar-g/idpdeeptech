@@ -1,0 +1,56 @@
+
+========================================================================
+RUN STARTED  2026-12-10 10:55:41
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/nasa-demos-first-quantum-sensor-measure-earths-gravitational-field/
+========================================================================
+
+[10:55:41 +0s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] === 0 crawl site ===
+[10:55:43 +2s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] [INIT].... → Crawl4AI 0.9.6 
+[10:55:45 +4s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...antum-sensor-measure-earths-gravitational-field/  | ✓ | ⏱: 2.07s 
+[10:55:45 +4s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...antum-sensor-measure-earths-gravitational-field/  | ✓ | ⏱: 0.04s 
+[10:55:45 +4s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...antum-sensor-measure-earths-gravitational-field/  | ✓ | ⏱: 2.12s 
+[10:55:45 +4s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] Saved: crawl_output/0bd8a7fbe8_www.insidequantumtechnology.com_news-archive_nasa-demos-first-quantum-sensor-measure-earths-gravitational-field.json
+
+[10:55:45 +4s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] === 1 actor extraction ===
+[10:55:45 +4s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/nasa-demos-first-quantum-sensor-measure-earths-gravitational-field: 17117 -> 3398 chars (-80%)
+[10:55:45 +4s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/nasa-demos-first-quantum-sensor-measure-earths-gravitational-field
+[10:55:45 +4s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] Extracting actors: https://www.insidequantumtechnology.com/news-archive/nasa-demos-first-quantum-sensor-measure-earths-gravitational-field (1/1), chunk 1/3
+[10:55:54 +13s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] Extracting actors: https://www.insidequantumtechnology.com/news-archive/nasa-demos-first-quantum-sensor-measure-earths-gravitational-field (1/1), chunk 2/3
+[10:56:01 +21s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] Extracting actors: https://www.insidequantumtechnology.com/news-archive/nasa-demos-first-quantum-sensor-measure-earths-gravitational-field (1/1), chunk 3/3
+[10:56:06 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] Saved 1_actor_results.json with 8 extracted records
+[10:56:06 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] COMPLETE: all pages/URLs processed without failed LLM calls.
+[10:56:06 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=7599 output_tokens=4167 cache_read_tokens=0 cache_write_tokens=0
+
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] === 2 clean actors ===
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] Loaded 8 extracted records
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] Saved 2_actor_nodes.json with 2 canonical actor nodes
+
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] === 3 interaction extraction ===
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field]   warnings.warn(
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/nasa-demos-first-quantum-sensor-measure-earths-gravitational-field: 17117 -> 3398 chars (-80%)
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] Saved 3_interaction_results.json with 0 extracted interactions.
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] COMPLETE: all pages/URLs processed without failed LLM calls.
+
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] === 4 clean interactions ===
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] Saved 4_edges.json with 0 cleaned interactions.
+
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] === 5 helix enrichment ===
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] Wrote 5_nodes.json (2 actors)
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] Wrote 5_edges.json (0 interactions)
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] Actor helix counts: {'Government': 2}
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] Functional-space counts: {}
+
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] === 6 network visualisation ===
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] Wrote quantum_network.html
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] Nodes: 2
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] Edges: 0
+
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field
+[10:56:07 +26s | insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_nasa_demos_first_quantum_sensor_measure_earths_gravitational_field/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 10:56:07  (OK)
+Started:     2026-12-10 10:55:41
+Elapsed:     26s
+========================================================================

@@ -1,0 +1,59 @@
+
+========================================================================
+RUN STARTED  2026-12-10 09:45:00
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/first-us-quantum-network-developed-boston-washington-dc/
+========================================================================
+
+[09:45:00 +0s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] === 0 crawl site ===
+[09:45:01 +1s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] [INIT].... → Crawl4AI 0.9.6 
+[09:45:04 +4s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...-quantum-network-developed-boston-washington-dc/  | ✓ | ⏱: 2.41s 
+[09:45:04 +4s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...-quantum-network-developed-boston-washington-dc/  | ✓ | ⏱: 0.03s 
+[09:45:04 +4s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...-quantum-network-developed-boston-washington-dc/  | ✓ | ⏱: 2.46s 
+[09:45:04 +4s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Saved: crawl_output/f6f3f34bb2_www.insidequantumtechnology.com_news-archive_first-us-quantum-network-developed-boston-washington-dc.json
+
+[09:45:04 +4s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] === 1 actor extraction ===
+[09:45:04 +4s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/first-us-quantum-network-developed-boston-washington-dc: 17186 -> 3489 chars (-80%)
+[09:45:04 +4s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/first-us-quantum-network-developed-boston-washington-dc
+[09:45:04 +4s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Extracting actors: https://www.insidequantumtechnology.com/news-archive/first-us-quantum-network-developed-boston-washington-dc (1/1), chunk 1/3
+[09:45:11 +11s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Extracting actors: https://www.insidequantumtechnology.com/news-archive/first-us-quantum-network-developed-boston-washington-dc (1/1), chunk 2/3
+[09:45:19 +20s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Extracting actors: https://www.insidequantumtechnology.com/news-archive/first-us-quantum-network-developed-boston-washington-dc (1/1), chunk 3/3
+[09:45:25 +25s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Saved 1_actor_results.json with 9 extracted records
+[09:45:25 +25s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] COMPLETE: all pages/URLs processed without failed LLM calls.
+[09:45:25 +25s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=7579 output_tokens=4131 cache_read_tokens=0 cache_write_tokens=0
+
+[09:45:25 +25s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] === 2 clean actors ===
+[09:45:25 +25s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Loaded 9 extracted records
+[09:45:25 +25s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Saved 2_actor_nodes.json with 6 canonical actor nodes
+
+[09:45:25 +25s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] === 3 interaction extraction ===
+[09:45:25 +25s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[09:45:25 +25s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc]   warnings.warn(
+[09:45:25 +25s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/first-us-quantum-network-developed-boston-washington-dc: 17186 -> 3489 chars (-80%)
+[09:45:25 +25s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/first-us-quantum-network-developed-boston-washington-dc (1/1), chunk 2/3
+[09:45:30 +30s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/first-us-quantum-network-developed-boston-washington-dc (1/1), chunk 3/3
+[09:45:35 +35s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Saved 3_interaction_results.json with 3 extracted interactions.
+[09:45:35 +35s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] COMPLETE: all pages/URLs processed without failed LLM calls.
+[09:45:35 +35s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=2 input_tokens=3010 output_tokens=1535 cache_read_tokens=0 cache_write_tokens=0
+
+[09:45:35 +35s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] === 4 clean interactions ===
+[09:45:35 +35s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Saved 4_edges.json with 3 cleaned interactions.
+
+[09:45:35 +35s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] === 5 helix enrichment ===
+[09:45:35 +35s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Wrote 5_nodes.json (6 actors)
+[09:45:35 +35s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Wrote 5_edges.json (3 interactions)
+[09:45:35 +35s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Actor helix counts: {'Civil Society': 1, 'Industry': 3, 'Intermediary': 1, 'Unknown': 1}
+[09:45:35 +35s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Functional-space counts: {'Innovation': 1, 'Intra-helix / Not classified': 1, 'Unknown': 1}
+
+[09:45:35 +35s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] === 6 network visualisation ===
+[09:45:35 +35s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Wrote quantum_network.html
+[09:45:35 +35s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Nodes: 6
+[09:45:35 +35s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Edges: 3
+
+[09:45:35 +35s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc
+[09:45:35 +35s | insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_first_us_quantum_network_developed_boston_washington_dc/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 09:45:35  (OK)
+Started:     2026-12-10 09:45:00
+Elapsed:     35s
+========================================================================

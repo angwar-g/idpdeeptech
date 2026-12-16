@@ -1,0 +1,59 @@
+
+========================================================================
+RUN STARTED  2026-12-10 04:32:27
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/2019-will-quantum-leap-year-u-s/
+========================================================================
+
+[04:32:27 +0s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] === 0 crawl site ===
+[04:32:29 +2s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] [INIT].... → Crawl4AI 0.9.6 
+[04:32:31 +4s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-archive/2019-will-quantum-leap-year-u-s/                | ✓ | ⏱: 2.50s 
+[04:32:31 +4s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-archive/2019-will-quantum-leap-year-u-s/                | ✓ | ⏱: 0.04s 
+[04:32:31 +4s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] [COMPLETE] ● https://www.insidequantumtechnology.com/news-archive/2019-will-quantum-leap-year-u-s/                | ✓ | ⏱: 2.56s 
+[04:32:31 +4s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Saved: crawl_output/b2627aacd5_www.insidequantumtechnology.com_news-archive_2019-will-quantum-leap-year-u-s.json
+
+[04:32:31 +4s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] === 1 actor extraction ===
+[04:32:32 +5s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/2019-will-quantum-leap-year-u-s: 16913 -> 3264 chars (-81%)
+[04:32:32 +5s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/2019-will-quantum-leap-year-u-s
+[04:32:32 +5s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Extracting actors: https://www.insidequantumtechnology.com/news-archive/2019-will-quantum-leap-year-u-s (1/1), chunk 1/3
+[04:32:40 +13s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Extracting actors: https://www.insidequantumtechnology.com/news-archive/2019-will-quantum-leap-year-u-s (1/1), chunk 2/3
+[04:32:55 +27s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Extracting actors: https://www.insidequantumtechnology.com/news-archive/2019-will-quantum-leap-year-u-s (1/1), chunk 3/3
+[04:33:01 +34s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Saved 1_actor_results.json with 18 extracted records
+[04:33:01 +34s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] COMPLETE: all pages/URLs processed without failed LLM calls.
+[04:33:01 +34s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=7479 output_tokens=6661 cache_read_tokens=0 cache_write_tokens=0
+
+[04:33:01 +34s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] === 2 clean actors ===
+[04:33:01 +34s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Loaded 18 extracted records
+[04:33:01 +34s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Saved 2_actor_nodes.json with 11 canonical actor nodes
+
+[04:33:01 +34s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] === 3 interaction extraction ===
+[04:33:01 +34s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[04:33:01 +34s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s]   warnings.warn(
+[04:33:02 +34s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/2019-will-quantum-leap-year-u-s: 16913 -> 3264 chars (-81%)
+[04:33:02 +34s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/2019-will-quantum-leap-year-u-s (1/1), chunk 2/3
+[04:33:09 +42s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/2019-will-quantum-leap-year-u-s (1/1), chunk 3/3
+[04:33:12 +45s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Saved 3_interaction_results.json with 3 extracted interactions.
+[04:33:12 +45s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] COMPLETE: all pages/URLs processed without failed LLM calls.
+[04:33:12 +45s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=2 input_tokens=2929 output_tokens=1718 cache_read_tokens=0 cache_write_tokens=0
+
+[04:33:13 +45s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] === 4 clean interactions ===
+[04:33:13 +45s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Saved 4_edges.json with 0 cleaned interactions.
+
+[04:33:13 +45s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] === 5 helix enrichment ===
+[04:33:13 +45s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Wrote 5_nodes.json (11 actors)
+[04:33:13 +45s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Wrote 5_edges.json (0 interactions)
+[04:33:13 +45s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Actor helix counts: {'Civil Society': 1, 'Government': 8, 'Unknown': 2}
+[04:33:13 +45s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Functional-space counts: {}
+
+[04:33:13 +45s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] === 6 network visualisation ===
+[04:33:13 +46s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Wrote quantum_network.html
+[04:33:13 +46s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Nodes: 11
+[04:33:13 +46s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Edges: 0
+
+[04:33:13 +46s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s
+[04:33:13 +46s | insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_2019_will_quantum_leap_year_u_s/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 04:33:13  (OK)
+Started:     2026-12-10 04:32:27
+Elapsed:     46s
+========================================================================

@@ -1,0 +1,58 @@
+
+========================================================================
+RUN STARTED  2026-12-10 02:11:42
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/princeton-researchers-discover-quantum-state-matter-can-tuned/
+========================================================================
+
+[02:11:42 +0s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] === 0 crawl site ===
+[02:11:44 +2s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] [INIT].... → Crawl4AI 0.9.6 
+[02:11:46 +4s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...archers-discover-quantum-state-matter-can-tuned/  | ✓ | ⏱: 2.14s 
+[02:11:46 +4s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...archers-discover-quantum-state-matter-can-tuned/  | ✓ | ⏱: 0.04s 
+[02:11:46 +4s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...archers-discover-quantum-state-matter-can-tuned/  | ✓ | ⏱: 2.19s 
+[02:11:46 +4s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] Saved: crawl_output/f82cfb0089_www.insidequantumtechnology.com_news-archive_princeton-researchers-discover-quantum-state-matter-can-tuned.json
+
+[02:11:47 +4s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] === 1 actor extraction ===
+[02:11:47 +4s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/princeton-researchers-discover-quantum-state-matter-can-tuned: 16868 -> 3158 chars (-81%)
+[02:11:47 +4s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/princeton-researchers-discover-quantum-state-matter-can-tuned
+[02:11:47 +4s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] Extracting actors: https://www.insidequantumtechnology.com/news-archive/princeton-researchers-discover-quantum-state-matter-can-tuned (1/1), chunk 1/3
+[02:11:55 +13s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] Extracting actors: https://www.insidequantumtechnology.com/news-archive/princeton-researchers-discover-quantum-state-matter-can-tuned (1/1), chunk 2/3
+[02:12:07 +24s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] Extracting actors: https://www.insidequantumtechnology.com/news-archive/princeton-researchers-discover-quantum-state-matter-can-tuned (1/1), chunk 3/3
+[02:12:11 +29s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] Saved 1_actor_results.json with 10 extracted records
+[02:12:11 +29s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] COMPLETE: all pages/URLs processed without failed LLM calls.
+[02:12:11 +29s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=7498 output_tokens=5128 cache_read_tokens=0 cache_write_tokens=0
+
+[02:12:12 +29s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] === 2 clean actors ===
+[02:12:12 +29s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] Loaded 10 extracted records
+[02:12:12 +29s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] Saved 2_actor_nodes.json with 6 canonical actor nodes
+
+[02:12:12 +29s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] === 3 interaction extraction ===
+[02:12:12 +29s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[02:12:12 +29s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned]   warnings.warn(
+[02:12:12 +29s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/princeton-researchers-discover-quantum-state-matter-can-tuned: 16868 -> 3158 chars (-81%)
+[02:12:12 +29s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/princeton-researchers-discover-quantum-state-matter-can-tuned (1/1), chunk 2/3
+[02:12:19 +36s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] Saved 3_interaction_results.json with 2 extracted interactions.
+[02:12:19 +36s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] COMPLETE: all pages/URLs processed without failed LLM calls.
+[02:12:19 +36s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=1 input_tokens=1546 output_tokens=1250 cache_read_tokens=0 cache_write_tokens=0
+
+[02:12:19 +36s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] === 4 clean interactions ===
+[02:12:19 +36s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] Saved 4_edges.json with 0 cleaned interactions.
+
+[02:12:19 +36s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] === 5 helix enrichment ===
+[02:12:19 +36s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] Wrote 5_nodes.json (6 actors)
+[02:12:19 +36s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] Wrote 5_edges.json (0 interactions)
+[02:12:19 +36s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] Actor helix counts: {'Academia': 3, 'Civil Society': 1, 'Government': 1, 'Industry': 1}
+[02:12:19 +36s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] Functional-space counts: {}
+
+[02:12:19 +36s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] === 6 network visualisation ===
+[02:12:19 +37s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] Wrote quantum_network.html
+[02:12:19 +37s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] Nodes: 6
+[02:12:19 +37s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] Edges: 0
+
+[02:12:19 +37s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned
+[02:12:19 +37s | insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_princeton_researchers_discover_quantum_state_matter_can_tuned/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 02:12:19  (OK)
+Started:     2026-12-10 02:11:42
+Elapsed:     37s
+========================================================================

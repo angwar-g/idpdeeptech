@@ -1,0 +1,59 @@
+
+========================================================================
+RUN STARTED  2026-12-10 08:52:49
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/iqt-new-york-register-november-14-save-800/
+========================================================================
+
+[08:52:49 +0s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] === 0 crawl site ===
+[08:52:51 +2s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] [INIT].... → Crawl4AI 0.9.6 
+[08:52:53 +4s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-archive/iqt-new-york-register-november-14-save-800/     | ✓ | ⏱: 2.24s 
+[08:52:53 +4s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-archive/iqt-new-york-register-november-14-save-800/     | ✓ | ⏱: 0.04s 
+[08:52:53 +4s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] [COMPLETE] ● https://www.insidequantumtechnology.com/news-archive/iqt-new-york-register-november-14-save-800/     | ✓ | ⏱: 2.30s 
+[08:52:53 +4s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Saved: crawl_output/41ef8e8e5a_www.insidequantumtechnology.com_news-archive_iqt-new-york-register-november-14-save-800.json
+
+[08:52:53 +4s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] === 1 actor extraction ===
+[08:52:53 +4s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/iqt-new-york-register-november-14-save-800: 17403 -> 3768 chars (-78%)
+[08:52:53 +4s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/iqt-new-york-register-november-14-save-800
+[08:52:53 +4s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Extracting actors: https://www.insidequantumtechnology.com/news-archive/iqt-new-york-register-november-14-save-800 (1/1), chunk 1/4
+[08:53:02 +13s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Extracting actors: https://www.insidequantumtechnology.com/news-archive/iqt-new-york-register-november-14-save-800 (1/1), chunk 2/4
+[08:53:09 +20s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Extracting actors: https://www.insidequantumtechnology.com/news-archive/iqt-new-york-register-november-14-save-800 (1/1), chunk 3/4
+[08:53:16 +27s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Extracting actors: https://www.insidequantumtechnology.com/news-archive/iqt-new-york-register-november-14-save-800 (1/1), chunk 4/4
+[08:53:25 +36s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Saved 1_actor_results.json with 18 extracted records
+[08:53:25 +36s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] COMPLETE: all pages/URLs processed without failed LLM calls.
+[08:53:25 +36s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=4 input_tokens=10214 output_tokens=6948 cache_read_tokens=0 cache_write_tokens=0
+
+[08:53:25 +36s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] === 2 clean actors ===
+[08:53:25 +36s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Loaded 18 extracted records
+[08:53:25 +36s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Saved 2_actor_nodes.json with 3 canonical actor nodes
+
+[08:53:25 +36s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] === 3 interaction extraction ===
+[08:53:25 +36s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[08:53:25 +36s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800]   warnings.warn(
+[08:53:26 +36s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/iqt-new-york-register-november-14-save-800: 17403 -> 3768 chars (-78%)
+[08:53:26 +36s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/iqt-new-york-register-november-14-save-800 (1/1), chunk 4/4
+[08:53:29 +40s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Saved 3_interaction_results.json with 0 extracted interactions.
+[08:53:29 +40s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] COMPLETE: all pages/URLs processed without failed LLM calls.
+[08:53:29 +40s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=1 input_tokens=1478 output_tokens=361 cache_read_tokens=0 cache_write_tokens=0
+
+[08:53:30 +40s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] === 4 clean interactions ===
+[08:53:30 +40s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Saved 4_edges.json with 0 cleaned interactions.
+
+[08:53:30 +40s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] === 5 helix enrichment ===
+[08:53:30 +40s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Wrote 5_nodes.json (3 actors)
+[08:53:30 +40s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Wrote 5_edges.json (0 interactions)
+[08:53:30 +40s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Actor helix counts: {'Academia': 1, 'Unknown': 2}
+[08:53:30 +40s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Functional-space counts: {}
+
+[08:53:30 +40s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] === 6 network visualisation ===
+[08:53:30 +41s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Wrote quantum_network.html
+[08:53:30 +41s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Nodes: 3
+[08:53:30 +41s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Edges: 0
+
+[08:53:30 +41s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800
+[08:53:30 +41s | insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_iqt_new_york_register_november_14_save_800/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 08:53:30  (OK)
+Started:     2026-12-10 08:52:49
+Elapsed:     41s
+========================================================================

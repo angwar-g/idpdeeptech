@@ -1,0 +1,58 @@
+
+========================================================================
+RUN STARTED  2026-12-10 11:57:28
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/nsf-quantum-leap-challenge-help-define-future-science/
+========================================================================
+
+[11:57:28 +0s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] === 0 crawl site ===
+[11:57:30 +2s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] [INIT].... → Crawl4AI 0.9.6 
+[11:57:32 +4s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...antum-leap-challenge-help-define-future-science/  | ✓ | ⏱: 2.20s 
+[11:57:32 +4s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...antum-leap-challenge-help-define-future-science/  | ✓ | ⏱: 0.04s 
+[11:57:32 +4s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...antum-leap-challenge-help-define-future-science/  | ✓ | ⏱: 2.25s 
+[11:57:32 +4s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] Saved: crawl_output/f19b191f65_www.insidequantumtechnology.com_news-archive_nsf-quantum-leap-challenge-help-define-future-science.json
+
+[11:57:33 +4s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] === 1 actor extraction ===
+[11:57:33 +4s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/nsf-quantum-leap-challenge-help-define-future-science: 17188 -> 3495 chars (-80%)
+[11:57:33 +4s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/nsf-quantum-leap-challenge-help-define-future-science
+[11:57:33 +4s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] Extracting actors: https://www.insidequantumtechnology.com/news-archive/nsf-quantum-leap-challenge-help-define-future-science (1/1), chunk 1/3
+[11:57:43 +14s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] Extracting actors: https://www.insidequantumtechnology.com/news-archive/nsf-quantum-leap-challenge-help-define-future-science (1/1), chunk 2/3
+[11:57:52 +24s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] Extracting actors: https://www.insidequantumtechnology.com/news-archive/nsf-quantum-leap-challenge-help-define-future-science (1/1), chunk 3/3
+[11:57:59 +31s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] Saved 1_actor_results.json with 12 extracted records
+[11:57:59 +31s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] COMPLETE: all pages/URLs processed without failed LLM calls.
+[11:57:59 +31s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=3 input_tokens=7590 output_tokens=5731 cache_read_tokens=0 cache_write_tokens=0
+
+[11:57:59 +31s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] === 2 clean actors ===
+[11:57:59 +31s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] Loaded 12 extracted records
+[11:57:59 +31s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] Saved 2_actor_nodes.json with 5 canonical actor nodes
+
+[11:57:59 +31s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] === 3 interaction extraction ===
+[11:58:00 +31s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[11:58:00 +31s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science]   warnings.warn(
+[11:58:00 +31s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/nsf-quantum-leap-challenge-help-define-future-science: 17188 -> 3495 chars (-80%)
+[11:58:00 +31s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/nsf-quantum-leap-challenge-help-define-future-science (1/1), chunk 2/3
+[11:58:07 +39s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] Saved 3_interaction_results.json with 2 extracted interactions.
+[11:58:07 +39s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] COMPLETE: all pages/URLs processed without failed LLM calls.
+[11:58:07 +39s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=1 input_tokens=1591 output_tokens=1393 cache_read_tokens=0 cache_write_tokens=0
+
+[11:58:07 +39s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] === 4 clean interactions ===
+[11:58:07 +39s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] Saved 4_edges.json with 2 cleaned interactions.
+
+[11:58:07 +39s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] === 5 helix enrichment ===
+[11:58:07 +39s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] Wrote 5_nodes.json (5 actors)
+[11:58:07 +39s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] Wrote 5_edges.json (2 interactions)
+[11:58:07 +39s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] Actor helix counts: {'Academia': 1, 'Civil Society': 1, 'Government': 2, 'Unknown': 1}
+[11:58:07 +39s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] Functional-space counts: {'Intra-helix / Not classified': 1, 'Unknown': 1}
+
+[11:58:07 +39s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] === 6 network visualisation ===
+[11:58:07 +39s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] Wrote quantum_network.html
+[11:58:07 +39s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] Nodes: 5
+[11:58:07 +39s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] Edges: 2
+
+[11:58:07 +39s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science
+[11:58:07 +39s | insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_nsf_quantum_leap_challenge_help_define_future_science/run.log
+
+========================================================================
+RUN FINISHED 2026-12-10 11:58:07  (OK)
+Started:     2026-12-10 11:57:28
+Elapsed:     39s
+========================================================================

@@ -1,0 +1,62 @@
+
+========================================================================
+RUN STARTED  2026-12-15 02:02:31
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/us-military-in-jeopardy-of-falling-behind-russia-china-in-weapons-technology-including-quantum-computing-ai-and-hypersonics/
+========================================================================
+
+[02:02:31 +0s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] === 0 crawl site ===
+[02:02:32 +1s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] [INIT].... → Crawl4AI 0.9.6 
+[02:02:34 +3s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...-including-quantum-computing-ai-and-hypersonics/  | ✓ | ⏱: 2.39s 
+[02:02:34 +3s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...-including-quantum-computing-ai-and-hypersonics/  | ✓ | ⏱: 0.04s 
+[02:02:34 +3s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...-including-quantum-computing-ai-and-hypersonics/  | ✓ | ⏱: 2.44s 
+[02:02:34 +3s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Saved: crawl_output/a2a3e6c462_www.insidequantumtechnology.com_news-archive_us-military-in-jeopardy-of-falling-behind-russia-china-in-weapons-technology-including-quantum-computing-ai-and-hypersonics.json
+
+[02:02:34 +3s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] === 1 actor extraction ===
+[02:02:34 +4s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/us-military-in-jeopardy-of-falling-behind-russia-china-in-weapons-technology-including-quantum-computing-ai-and-hypersonics: 17963 -> 4440 chars (-75%)
+[02:02:34 +4s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/us-military-in-jeopardy-of-falling-behind-russia-china-in-weapons-technology-including-quantum-computing-ai-and-hypersonics
+[02:02:34 +4s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Extracting actors: https://www.insidequantumtechnology.com/news-archive/us-military-in-jeopardy-of-falling-behind-russia-china-in-weapons-technology-including-quantum-computing-ai-and-hypersonics (1/1), chunk 1/6
+[02:02:46 +15s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Extracting actors: https://www.insidequantumtechnology.com/news-archive/us-military-in-jeopardy-of-falling-behind-russia-china-in-weapons-technology-including-quantum-computing-ai-and-hypersonics (1/1), chunk 2/6
+[02:02:55 +24s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Extracting actors: https://www.insidequantumtechnology.com/news-archive/us-military-in-jeopardy-of-falling-behind-russia-china-in-weapons-technology-including-quantum-computing-ai-and-hypersonics (1/1), chunk 3/6
+[02:02:58 +27s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Extracting actors: https://www.insidequantumtechnology.com/news-archive/us-military-in-jeopardy-of-falling-behind-russia-china-in-weapons-technology-including-quantum-computing-ai-and-hypersonics (1/1), chunk 4/6
+[02:03:09 +38s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Extracting actors: https://www.insidequantumtechnology.com/news-archive/us-military-in-jeopardy-of-falling-behind-russia-china-in-weapons-technology-including-quantum-computing-ai-and-hypersonics (1/1), chunk 5/6
+[02:03:19 +49s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Extracting actors: https://www.insidequantumtechnology.com/news-archive/us-military-in-jeopardy-of-falling-behind-russia-china-in-weapons-technology-including-quantum-computing-ai-and-hypersonics (1/1), chunk 6/6
+[02:03:23 +53s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Saved 1_actor_results.json with 24 extracted records
+[02:03:23 +53s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] COMPLETE: all pages/URLs processed without failed LLM calls.
+[02:03:23 +53s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=6 input_tokens=15695 output_tokens=11350 cache_read_tokens=0 cache_write_tokens=0
+
+[02:03:24 +53s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] === 2 clean actors ===
+[02:03:24 +53s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Loaded 24 extracted records
+[02:03:24 +53s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Saved 2_actor_nodes.json with 10 canonical actor nodes
+
+[02:03:24 +53s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] === 3 interaction extraction ===
+[02:03:24 +53s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[02:03:24 +53s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43]   warnings.warn(
+[02:03:24 +53s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/us-military-in-jeopardy-of-falling-behind-russia-china-in-weapons-technology-including-quantum-computing-ai-and-hypersonics: 17963 -> 4440 chars (-75%)
+[02:03:24 +53s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/us-military-in-jeopardy-of-falling-behind-russia-china-in-weapons-technology-including-quantum-computing-ai-and-hypersonics (1/1), chunk 4/6
+[02:03:33 +1m 3s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/us-military-in-jeopardy-of-falling-behind-russia-china-in-weapons-technology-including-quantum-computing-ai-and-hypersonics (1/1), chunk 5/6
+[02:03:40 +1m 9s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Saved 3_interaction_results.json with 8 extracted interactions.
+[02:03:40 +1m 9s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] COMPLETE: all pages/URLs processed without failed LLM calls.
+[02:03:40 +1m 9s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=2 input_tokens=3402 output_tokens=3693 cache_read_tokens=0 cache_write_tokens=0
+
+[02:03:40 +1m 9s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] === 4 clean interactions ===
+[02:03:40 +1m 9s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Saved 4_edges.json with 0 cleaned interactions.
+
+[02:03:40 +1m 9s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] === 5 helix enrichment ===
+[02:03:40 +1m 9s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Wrote 5_nodes.json (10 actors)
+[02:03:40 +1m 9s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Wrote 5_edges.json (0 interactions)
+[02:03:40 +1m 9s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Actor helix counts: {'Civil Society': 2, 'Government': 2, 'Industry': 3, 'Unknown': 3}
+[02:03:40 +1m 9s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Functional-space counts: {}
+
+[02:03:40 +1m 9s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] === 6 network visualisation ===
+[02:03:40 +1m 9s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Wrote quantum_network.html
+[02:03:40 +1m 9s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Nodes: 10
+[02:03:40 +1m 9s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Edges: 0
+
+[02:03:40 +1m 9s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43
+[02:03:40 +1m 9s | insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_us_military_in_jeopardy_of_falling_behind_russia_china_in_3e7eaa43/run.log
+
+========================================================================
+RUN FINISHED 2026-12-15 02:03:40  (OK)
+Started:     2026-12-15 02:02:31
+Elapsed:     1m 9s
+========================================================================
