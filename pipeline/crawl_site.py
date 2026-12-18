@@ -93,7 +93,10 @@ async def crawl(seed_url: str, max_depth: int, max_pages: int) -> None:
             path.write_text(
                 json.dumps({
                     "url": url,
-                    "markdown": str(result.markdown),
+                    # crawl4ai gives None when a page has no content; write ""
+                    # rather than the string "None" (site_pipeline treats both
+                    # as an empty page).
+                    "markdown": str(result.markdown) if result.markdown is not None else "",
                     "html": result.html,
                 }, indent=2),
                 encoding="utf-8",

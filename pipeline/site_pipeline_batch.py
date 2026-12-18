@@ -34,7 +34,8 @@ import threading
 import time
 from pathlib import Path
 
-from pipeline_resume import EXIT_INCOMPLETE, EXIT_FATAL, pending_failures
+from pipeline_resume import EXIT_INCOMPLETE, EXIT_FATAL, EXIT_NO_CONTENT, pending_failures
+from boilerplate import crawl_content_problem
 
 # Reuse the URL-based slug helper from the single pipeline. Both entry points
 # (single and batch) now produce the same folder for the same URL.
@@ -81,6 +82,26 @@ def redate_manifest(manifest: dict) -> int:
             meta["date"] = new
             changed += 1
     return changed
+
+
+def run_is_done(out_dir: Path) -> tuple[bool, str | None]:
+    """(done, reason it is not done) for one output folder.
+
+    A run with failed chunks still writes network.html; it is only done when
+    no failures are recorded in its progress sidecars and its crawl has at
+    least one page with usable text (an empty page or an error page is
+    crawled again).
+    """
+    if not (out_dir / "network.html").exists():
+        return False, None
+    n_pending = pending_failures(out_dir)
+    if n_pending:
+        return False, f"{n_pending} failed chunk(s) recorded"
+    if (out_dir / "crawl_output").is_dir():
+        problem = crawl_content_problem(out_dir / "crawl_output")
+        if problem:
+            return False, f"crawl has no usable text ({problem})"
+    return True, None
 
 
 def main():
@@ -366,13 +387,14 @@ def main():
         slug = site_stem(website_url)
         out_dir = root / output_root_name / slug
 
-        # A run with failed chunks still writes network.html; it is only
-        # "done" when no failures are recorded in its progress sidecars.
-        if ((out_dir / "network.html").exists() and not pending_failures(out_dir)
-                and not args.force):
-            print(f"[{idx}/{total}] {name}: skipping (already done; pass --force to redo)")
-            skipped_existing.append(name)
-            continue
+        if not args.force:
+            done, why_not = run_is_done(out_dir)
+            if done:
+                print(f"[{idx}/{total}] {name}: skipping (already done; pass --force to redo)")
+                skipped_existing.append(name)
+                continue
+            if why_not:
+                print(f"[{idx}/{total}] {name}: {why_not}; running again")
 
         out_dir.mkdir(parents=True, exist_ok=True)
         plan.append({
@@ -462,6 +484,11 @@ def main():
                 return job["name"], (
                     f"ABORTED: fatal LLM error (quota/auth); "
                     f"{pending_failures(job['out_dir'])} chunk(s) recorded; batch stopped"
+                )
+            if e.returncode == EXIT_NO_CONTENT:
+                return job["name"], (
+                    "FAILED: the crawl has no usable text (empty page or error page); "
+                    "rerun the batch to crawl it again"
                 )
             if e.returncode == EXIT_INCOMPLETE:
                 return job["name"], (

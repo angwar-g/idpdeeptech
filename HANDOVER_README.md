@@ -423,6 +423,7 @@ clear status instead of silently skipping them:
 | `OK` | 0 | Everything was processed. |
 | `INCOMPLETE` | 3 | Some calls failed (after automatic retries) or returned unreadable output. Run the same command again: only the failed parts are sent to the AI again. |
 | `ABORTED` | 4 | A hard quota or login error (for example the Cloudflare daily free allocation, or a wrong API key). The run stops at once instead of failing every remaining page. Fix the provider, then run the same command again. |
+| `FAILED` | 5 | Website and news pipelines only: the crawl has no usable text (empty page, "None", an error page such as "Error establishing a database connection", or fewer than 20 words). Nothing after the crawl runs. Run the same command again to crawl the source again. A company site fails only when none of its pages is usable. |
 
 If actor extraction is incomplete, the pipeline stops before relationship
 extraction, so relationships are not extracted against a partial actor list.
@@ -430,8 +431,12 @@ Pass `--allow-incomplete` to continue anyway. A source that is incomplete
 still gets a `network.html`, but it is not treated as finished: the single and
 batch pipelines resume it on the next run instead of skipping it.
 
-Batch runs write `INCOMPLETE: N failed chunk(s) ...` or `ABORTED: ...` lines to
-`batch_failures.log`. After an `ABORTED` item the batch stops starting new
+A finished source whose crawl has no usable text is not treated as done
+either: the next single or batch run crawls it again (and drops the AI results
+made from the empty page).
+
+Batch runs write `INCOMPLETE: N failed chunk(s) ...`, `FAILED: the crawl has no
+usable text ...` or `ABORTED: ...` lines to `batch_failures.log`. After an `ABORTED` item the batch stops starting new
 items.
 
 Cloudflare calls are retried automatically (3 times, with increasing waits) on
@@ -496,6 +501,12 @@ hardened in December 2026, so the first `--apply` also brings in those older
 cleaning changes, not only the newest rules. Run `replay_clean.py --out ...`
 first to see the difference per document.
 
+Restored records: in 16 PDF folders, 47 relations and 13 actors that the
+earlier extraction (the version on `main`) had found and the Haiku rerun did
+not find again were appended to `3_interaction_results.json` and
+`1_actor_results.json`. They carry the field `restored_from`. A full rerun of
+such a PDF replaces these files, so the restored records are lost then.
+
 ## Cleaning rules (summary)
 
 Besides the older rules (vague endpoints such as "researchers" or "we",
@@ -517,6 +528,36 @@ self-relations, country comparisons, media coverage, composite names):
   with the same label from the same sentence (same document and page) become
   one edge. Kept direction: the actor introduced by "by" ("set up by X") is
   the source; otherwise the actor mentioned first in the sentence.
+- **Relation evidence** (`clean_interactions.should_drop`): an edge is kept
+  when the sentence has a relation word (agreements, deals, supply/delivery,
+  customers, investors and rounds, membership, "part of", "based at",
+  "operated by", subsidiaries; English and German) or states a position of a
+  person at an organisation (`affiliation_role`: "X, CEO of Y", "Y CTO X",
+  "said X, a professor at Y", former roles, board seats), or a unit of a
+  parent organisation (`unit_of_parent`: "Y's X lab", "X, a division of Y").
+  Being quoted by, speaking at or publishing in an outlet is not a position.
+  Both actors must be named in the sentence by full name, alias, a known
+  abbreviation or a distinctive short form ("Rigetti", a surname), or one by
+  a pronoun / "the company" of the right kind (person or organisation).
+- **Co-listed items** (`is_long_list_pair`): two items of one enumeration of
+  4 or more actors with no relation stated between them get no edge (on the
+  reviewed sample, 3-item lists were mostly correct pairs, 4+ items mostly
+  weak or wrong). Kept: lead-to-member pairs ("led by X, includes A, B, C"),
+  and all pairs of a list of up to 6 that is introduced as a partnership,
+  agreement or collaboration "between/among" them or followed by a joint verb
+  ("signed", "jointly", "announced", "launched", ...).
+- **Non-relations** (`non_relation_context`): rivalry, comparison and race
+  sentences, publication in a journal, a newspaper being told something, a
+  pure talk venue, and a relation a bill or proposal would only create are
+  dropped, unless the sentence also states a position of a person at the
+  organisation.
+- **Labels** (`infer_relation_label`): a stated position is
+  `collaborative_leadership` for founding, leading, chairing or directing
+  and `networking` for employment, membership and board seats; a unit of a
+  parent is `networking`; otherwise the first specific word in the relation
+  phrase decides (funding and organising: leadership; supply, delivery,
+  licensing, deployment, customers: `technology_transfer`; membership and
+  agreements: `networking`).
 - **Aliases** (`clean_actors.extract_aliases`, `should_merge`): a country in
   brackets ("Kipu Quantum (Germany)") is not an alias of the actor, and
   aliases in another script ("日本", "대한민국") are compared as written. Both

@@ -32,7 +32,8 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 from pipeline_logging import open_run_log, close_run_log, log_print, run_subprocess_logged
-from pipeline_resume import EXIT_INCOMPLETE, EXIT_FATAL, pending_failures
+from pipeline_resume import EXIT_INCOMPLETE, EXIT_FATAL, EXIT_NO_CONTENT, pending_failures
+from boilerplate import crawl_content_problem
 
 
 # Single source of truth for crawl tuning. Imported by site_pipeline_batch.py
@@ -238,10 +239,17 @@ def main():
     # without the full data file -- is proof of a completed crawl. Skip the
     # crawl in that case to avoid wiping a successful crawl on re-run.
     # --force overrides this: it always re-crawls when the crawl step runs.
+    # An existing crawl without any usable text (empty page, "None", an error
+    # page) is not a finished crawl: crawl again, and drop the LLM results
+    # made from it, unless a skip flag explicitly asks to reuse the crawl.
+    crawl_problem = None
+    if (out_dir / "crawl_output").is_dir():
+        crawl_problem = crawl_content_problem(out_dir / "crawl_output")
+    redo_empty_crawl = bool(crawl_problem) and not (args.skip_crawl or skip_actor_llm)
     crawl_already_done = (
         (out_dir / "1_actor_results.json").exists()
         or (out_dir / "1_actor_results.progress.json").exists()
-    )
+    ) and not redo_empty_crawl
     skip_crawl = (
         args.skip_crawl
         or skip_actor_llm
@@ -255,8 +263,11 @@ def main():
     if n_pending and network_html.exists() and not args.force:
         print(f"{network_html.name} exists but {n_pending} failed chunk(s) are recorded "
               "in the progress sidecars; resuming to retry them.")
+    if redo_empty_crawl:
+        print(f"The existing crawl has no usable text ({crawl_problem}); crawling again.")
     if (network_html.exists()
             and not n_pending
+            and not redo_empty_crawl
             and not args.force
             and not args.skip_crawl
             and not args.skip_actors
@@ -285,7 +296,7 @@ def main():
     # NOTE: We do NOT delete crawl_output ourselves — crawl_site.py wipes it
     # when it runs, so as long as the crawl step isn't being skipped, --force
     # naturally triggers a re-crawl.
-    if args.force:
+    if args.force or redo_empty_crawl:
         to_clear: list[Path] = []
         if not skip_actor_llm:
             to_clear += [
@@ -301,8 +312,9 @@ def main():
         for f in to_clear:
             f.unlink(missing_ok=True)
         if removed:
-            print(f"--force: cleared {', '.join(removed)}")
-        elif not (skip_actor_llm or skip_interaction_llm):
+            why = "--force" if args.force else "empty crawl"
+            print(f"{why}: cleared {', '.join(removed)}")
+        elif args.force and not (skip_actor_llm or skip_interaction_llm):
             print("--force: no raw LLM files to clear (already absent)")
 
     # Validate required artifacts exist for whatever was skipped.
@@ -369,6 +381,17 @@ def main():
                 ],
                 out_dir,
                 log,
+            )
+
+        # A crawl without any usable page must not count as done: stop here
+        # (FAILED, EXIT_NO_CONTENT) so the batch reports it and a rerun
+        # crawls the source again (see redo_empty_crawl above).
+        problem = crawl_content_problem(out_dir / "crawl_output")
+        if problem:
+            raise StopPipeline(
+                "FAILED", EXIT_NO_CONTENT,
+                f"The crawl has no usable text ({problem}). Nothing after the crawl "
+                "was run; rerun the same command to crawl the source again.",
             )
 
         # Decide which LLM step gets --start-page (if set).
