@@ -96,3 +96,68 @@ RUN FINISHED 2026-12-10 17:22:58  (OK)
 Started:     2026-12-10 17:22:54
 Elapsed:     3s
 ========================================================================
+
+2026-12-16T23:30:07 tools/replay_clean.py --apply: re-ran clean_actors, clean_interactions and helix on the existing LLM results (no LLM call); network.html not regenerated.
+
+========================================================================
+RUN STARTED  2026-12-16 23:39:34
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/caltech-prepares-for-new-amazon-web-services-center-for-quantum-computing/
+========================================================================
+
+[23:39:34 +0s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] === 0 crawl site ===
+[23:39:35 +1s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Cleared existing crawl_output/
+[23:39:36 +2s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] [INIT].... → Crawl4AI 0.9.6 
+[23:39:41 +7s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...mazon-web-services-center-for-quantum-computing/  | ✓ | ⏱: 4.16s 
+[23:39:41 +7s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...mazon-web-services-center-for-quantum-computing/  | ✓ | ⏱: 0.05s 
+[23:39:41 +7s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...mazon-web-services-center-for-quantum-computing/  | ✓ | ⏱: 4.23s 
+[23:39:41 +7s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Saved: crawl_output/cd4c3e2a28_www.insidequantumtechnology.com_news-archive_caltech-prepares-for-new-amazon-web-services-center-for-quantum-computing.json
+
+[23:39:41 +7s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] === 1 actor extraction ===
+[23:39:41 +7s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/caltech-prepares-for-new-amazon-web-services-center-for-quantum-computing: 17576 -> 4079 chars (-77%)
+[23:39:41 +7s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/caltech-prepares-for-new-amazon-web-services-center-for-quantum-computing
+[23:39:41 +7s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Extracting actors: https://www.insidequantumtechnology.com/news-archive/caltech-prepares-for-new-amazon-web-services-center-for-quantum-computing (1/1), chunk 1/6
+[23:39:54 +20s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Extracting actors: https://www.insidequantumtechnology.com/news-archive/caltech-prepares-for-new-amazon-web-services-center-for-quantum-computing (1/1), chunk 2/6
+[23:40:05 +31s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Extracting actors: https://www.insidequantumtechnology.com/news-archive/caltech-prepares-for-new-amazon-web-services-center-for-quantum-computing (1/1), chunk 3/6
+[23:40:08 +34s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Extracting actors: https://www.insidequantumtechnology.com/news-archive/caltech-prepares-for-new-amazon-web-services-center-for-quantum-computing (1/1), chunk 4/6
+[23:40:23 +49s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Extracting actors: https://www.insidequantumtechnology.com/news-archive/caltech-prepares-for-new-amazon-web-services-center-for-quantum-computing (1/1), chunk 5/6
+[23:40:36 +1m 2s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Extracting actors: https://www.insidequantumtechnology.com/news-archive/caltech-prepares-for-new-amazon-web-services-center-for-quantum-computing (1/1), chunk 6/6
+[23:40:42 +1m 8s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Saved 1_actor_results.json with 31 extracted records
+[23:40:42 +1m 8s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] COMPLETE: all pages/URLs processed without failed LLM calls.
+[23:40:42 +1m 8s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=6 input_tokens=15286 output_tokens=14528 cache_read_tokens=0 cache_write_tokens=0
+
+[23:40:42 +1m 8s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] === 2 clean actors ===
+[23:40:42 +1m 8s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Loaded 31 extracted records
+[23:40:42 +1m 8s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Saved 2_actor_nodes.json with 10 canonical actor nodes
+
+[23:40:42 +1m 8s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] === 3 interaction extraction ===
+[23:40:43 +1m 9s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[23:40:43 +1m 9s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37]   warnings.warn(
+[23:40:43 +1m 9s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/caltech-prepares-for-new-amazon-web-services-center-for-quantum-computing: 17576 -> 4079 chars (-77%)
+[23:40:43 +1m 9s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/caltech-prepares-for-new-amazon-web-services-center-for-quantum-computing (1/1), chunk 4/6
+[23:40:55 +1m 21s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/caltech-prepares-for-new-amazon-web-services-center-for-quantum-computing (1/1), chunk 5/6
+[23:41:05 +1m 31s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Saved 3_interaction_results.json with 12 extracted interactions.
+[23:41:05 +1m 31s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] COMPLETE: all pages/URLs processed without failed LLM calls.
+[23:41:05 +1m 31s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=2 input_tokens=3355 output_tokens=5195 cache_read_tokens=0 cache_write_tokens=0
+
+[23:41:05 +1m 31s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] === 4 clean interactions ===
+[23:41:05 +1m 31s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Saved 4_edges.json with 12 cleaned interactions.
+
+[23:41:05 +1m 31s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] === 5 helix enrichment ===
+[23:41:05 +1m 31s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Wrote 5_nodes.json (10 actors)
+[23:41:05 +1m 31s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Wrote 5_edges.json (12 interactions)
+[23:41:05 +1m 31s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Actor helix counts: {'Academia': 1, 'Civil Society': 1, 'Government': 2, 'Industry': 2, 'Intermediary': 4}
+[23:41:05 +1m 31s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Functional-space counts: {'Innovation': 8, 'Intra-helix / Not classified': 4}
+
+[23:41:05 +1m 31s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] === 6 network visualisation ===
+[23:41:06 +1m 32s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Wrote quantum_network.html
+[23:41:06 +1m 32s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Nodes: 10
+[23:41:06 +1m 32s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Edges: 6
+
+[23:41:06 +1m 32s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37
+[23:41:06 +1m 32s | insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_caltech_prepares_for_new_amazon_web_services_center_for_qu_4a4fec37/run.log
+
+========================================================================
+RUN FINISHED 2026-12-16 23:41:06  (OK)
+Started:     2026-12-16 23:39:34
+Elapsed:     1m 32s
+========================================================================

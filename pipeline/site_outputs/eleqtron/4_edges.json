@@ -30,6 +30,26 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Dr. Michael Johanning",
+    "target_actor": "VDI",
+    "interaction_phrase": "Unser CTO Dr. Michael Johanning spricht auf der VDI-Zukunftskonferenz",
+    "occurrence_sentence": "Meet Us @ 07. Juli 2026 VDI-Zukunftskonferenz Unser CTO Dr. Michael Johanning spricht auf der VDI-Zukunftskonferenz über praxisnahe Strategien und Anwendungen im Quantencomputing. Düsseldorf",
+    "source_document": "https://eleqtron.com/event/use-cases-workshop-2025",
+    "page": 7,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dr. Michael Johanning",
+    "target_actor": "VDI",
+    "interaction_phrase": "Unser CTO Dr. Michael Johanning spricht auf der VDI-Zukunftskonferenz",
+    "occurrence_sentence": "Juli 2026 VDI-Zukunftskonferenz Unser CTO Dr. Michael Johanning spricht auf der VDI-Zukunftskonferenz über praxisnahe Strategien und Anwendungen im Quantencomputing.",
+    "source_document": "https://eleqtron.com/event/use-cases-workshop-2025",
+    "page": 8,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "Co-Gründer und CEO von eleQtron",
     "occurrence_sentence": "\"Es ist uns eine große Ehre, dass Vizekanzler Robert Habeck uns besucht hat,\" sagte Jan Leisse, Co-Gründer und CEO von eleQtron.",
     "page": 2,
@@ -150,6 +170,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "led by Schwarz Digits",
+    "occurrence_sentence": "The round is led by Schwarz Digits, the IT and digital division of Schwarz Group, an international leader in the retail industry.",
+    "page": 3,
+    "source_actor": "Schwarz Digits",
+    "source_document": "https://eleqtron.com/en/quantum-computing-scale-up-eleqtron-secures-57-million-in-one-of-the-largest-series-a-funding-rounds-worldwide",
+    "target_actor": "eleQtron",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "CEO and Co-founder of eleQtron",
     "occurrence_sentence": "\"Quantum computing is transitioning from a research-driven technology to an industrially usable infrastructure. With this funding, we are accelerating that transition and building systems that will solve real-world industrial problems,\" said Jan Hendrik Leisse, CEO and Co-founder of eleQtron.",
     "page": 4,
@@ -176,6 +206,16 @@
     "source_actor": "eleQtron",
     "source_document": "https://eleqtron.com/en/quantum-computing-scale-up-eleqtron-secures-57-million-in-one-of-the-largest-series-a-funding-rounds-worldwide",
     "target_actor": "University of Siegen",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "lead investor",
+    "occurrence_sentence": "With the capital from the consortium around the companies of Schwarz Group as lead investor, the commercialization of the product's transition from the laboratory environment to industrial practice will now be significantly accelerated.",
+    "page": 5,
+    "source_actor": "eleQtron",
+    "source_document": "https://eleqtron.com/en/quantum-computing-scale-up-eleqtron-secures-57-million-in-one-of-the-largest-series-a-funding-rounds-worldwide",
+    "target_actor": "Schwarz Group",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -206,6 +246,16 @@
     "source_actor": "eleQtron",
     "source_document": "https://eleqtron.com/en/quantum-computing-scale-up-eleqtron-secures-57-million-in-one-of-the-largest-series-a-funding-rounds-worldwide",
     "target_actor": "University of Siegen",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "supporting the company",
+    "occurrence_sentence": "We are excited to continue supporting the company in its next phase of growth, said Dr. Hendrik Brandis, Co-Founder & Partner, Earlybird.",
+    "page": 6,
+    "source_actor": "eleQtron",
+    "source_document": "https://eleqtron.com/en/quantum-computing-scale-up-eleqtron-secures-57-million-in-one-of-the-largest-series-a-funding-rounds-worldwide",
+    "target_actor": "Earlybird",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -216,6 +266,16 @@
     "source_actor": "eleQtron",
     "source_document": "https://eleqtron.com/en/quantum-computing-scale-up-eleqtron-secures-57-million-in-one-of-the-largest-series-a-funding-rounds-worldwide",
     "target_actor": "European Innovation Council (EIC)",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "supporting the company",
+    "occurrence_sentence": "We want to ensure that we remain independent in key technologies and actively shape forward-looking, secure IT infrastructures right here in Germany, says Christian Müller, Co-CEO of Schwarz Digits.",
+    "page": 6,
+    "source_actor": "eleQtron",
+    "source_document": "https://eleqtron.com/en/quantum-computing-scale-up-eleqtron-secures-57-million-in-one-of-the-largest-series-a-funding-rounds-worldwide",
+    "target_actor": "Schwarz Digits",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -270,13 +330,33 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "eleQtron",
+    "target_actor": "Jan Leisse",
+    "interaction_phrase": "eleQtron-CEO",
+    "occurrence_sentence": "eleQtron-CEO Jan Leisse: „Großes Anwendungspotenzial in der Industrie\"",
+    "source_document": "https://eleqtron.com/forschungszentrum-juelich-und-eleqtron-entwickeln-modularen-quanten-supercomputer-made-in-nrw",
+    "page": 2,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "eng in die Höchstleistungsrechner-Infrastruktur des Jülich Supercomputing Centre (JSC) integriert wird",
     "occurrence_sentence": "Im Rahmen des nun vertraglich vereinbarten Projekts „Entwicklungspartnerschaft Ionenfallen-Quantencomputer in NRW (EPIQ)\" entwickelt eleQtron einen Ionenfallen-Quantencomputer, der eng in die Höchstleistungsrechner-Infrastruktur des Jülich Supercomputing Centre (JSC) integriert wird.",
     "page": 3,
     "source_actor": "eleQtron",
     "source_document": "https://eleqtron.com/forschungszentrum-juelich-und-eleqtron-entwickeln-modularen-quanten-supercomputer-made-in-nrw",
     "target_actor": "Jülich Supercomputing Centre",
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "eleQtron-CEO Jan Leisse",
+    "occurrence_sentence": "* **eleQtron-CEO Jan Leisse: „Großes Anwendungspotenzial in der Industrie\"**",
+    "page": 3,
+    "source_actor": "Jan Leisse",
+    "source_document": "https://eleqtron.com/forschungszentrum-juelich-und-eleqtron-entwickeln-modularen-quanten-supercomputer-made-in-nrw",
+    "target_actor": "eleQtron",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -286,7 +366,7 @@
     "source_actor": "eleQtron",
     "source_document": "https://eleqtron.com/forschungszentrum-juelich-und-eleqtron-entwickeln-modularen-quanten-supercomputer-made-in-nrw",
     "target_actor": "Jülich Supercomputing Centre",
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -306,7 +386,7 @@
     "source_actor": "Universität Siegen",
     "source_document": "https://eleqtron.com/forschungszentrum-juelich-und-eleqtron-entwickeln-modularen-quanten-supercomputer-made-in-nrw",
     "target_actor": "Forschungszentrum Jülich",
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -326,7 +406,7 @@
     "source_actor": "Universität Siegen",
     "source_document": "https://eleqtron.com/forschungszentrum-juelich-und-eleqtron-entwickeln-modularen-quanten-supercomputer-made-in-nrw",
     "target_actor": "Forschungszentrum Jülich",
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -470,6 +550,26 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "Fitnessprogramme wie UrbanSportsClub",
+    "occurrence_sentence": "Wir bieten gesundheitsfördernde Leistungen wie Fitnessprogramme wie UrbanSportsClub, um dein Wohlbefinden zu unterstützen",
+    "page": 6,
+    "source_actor": "eleQtron",
+    "source_document": "https://eleqtron.com/jobs/junior-optics-and-laser-engineer-m-w-d",
+    "target_actor": "UrbanSportsClub",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Fitnessprogramme wie UrbanSportsClub",
+    "occurrence_sentence": "Wir bieten gesundheitsfördernde Leistungen wie Fitnessprogramme wie UrbanSportsClub, um dein Wohlbefinden zu unterstützen",
+    "page": 7,
+    "source_actor": "eleQtron",
+    "source_document": "https://eleqtron.com/jobs/junior-optics-and-laser-engineer-m-w-d",
+    "target_actor": "UrbanSportsClub",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Jan Leisse",
     "target_actor": "eleQtron",
     "interaction_phrase": "Founder & CEO",
@@ -500,13 +600,43 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "LinkedIn Corporation",
+    "occurrence_sentence": "Auf unserer Internetseite ist ein Link auf unsere Unternehmensseite in dem sozialen Netzwerk LinkedIn der LinkedIn Corporation („LinkedIn\") integriert.",
+    "page": 19,
+    "source_actor": "LinkedIn Ireland Unlimited Company",
+    "source_document": "https://eleqtron.com/datenschutzerklaerung",
+    "target_actor": "LinkedIn",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "LinkedIn Corporation",
+    "occurrence_sentence": "Auf unserer Internetseite ist ein Link auf unsere Unternehmensseite in dem sozialen Netzwerk LinkedIn der LinkedIn Corporation („LinkedIn\") integriert.",
+    "page": 20,
+    "source_actor": "LinkedIn Ireland Unlimited Company",
+    "source_document": "https://eleqtron.com/datenschutzerklaerung",
+    "target_actor": "LinkedIn Corporation",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "LinkedIn",
+    "occurrence_sentence": "Auf unserer Internetseite ist ein Link auf unsere Unternehmensseite in dem sozialen Netzwerk LinkedIn der LinkedIn Corporation („LinkedIn\") integriert.",
+    "page": 20,
+    "source_actor": "LinkedIn Ireland Unlimited Company",
+    "source_document": "https://eleqtron.com/datenschutzerklaerung",
+    "target_actor": "LinkedIn",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "eleQtron",
     "target_actor": "Jülich Supercomputing Centre",
     "interaction_phrase": "eleQtron lädt gemeinsam mit dem Jülich Supercomputing Centre",
     "occurrence_sentence": "eleQtron lädt gemeinsam mit dem Jülich Supercomputing Centre (JSC) und der Jülich UNified Infrastructure for Quantum Computing (JUNIQ) zum Ion Hack 2026 nach Jülich ein.",
     "source_document": "https://eleqtron.com/event/ionhack-2026-quantum-hackathon",
     "page": 2,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -516,7 +646,7 @@
     "occurrence_sentence": "eleQtron lädt gemeinsam mit dem Jülich Supercomputing Centre (JSC) und der Jülich UNified Infrastructure for Quantum Computing (JUNIQ) zum Ion Hack 2026 nach Jülich ein.",
     "source_document": "https://eleqtron.com/event/ionhack-2026-quantum-hackathon",
     "page": 2,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -526,7 +656,7 @@
     "occurrence_sentence": "Der Hackathon findet im Rahmen des NRW-geförderten Projekts EPIQ (Entwicklungspartnerschaft Ionenfallen-Quantencomputer) statt, einer Kooperation zwischen dem Forschungszentrum Jülich und eleQtron.",
     "source_document": "https://eleqtron.com/event/ionhack-2026-quantum-hackathon",
     "page": 2,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -536,7 +666,7 @@
     "occurrence_sentence": "eleQtron lädt gemeinsam mit dem Jülich Supercomputing Centre (JSC) und der Jülich UNified Infrastructure for Quantum Computing (JUNIQ) zum Ion Hack 2026 nach Jülich ein.",
     "source_document": "https://eleqtron.com/event/ionhack-2026-quantum-hackathon",
     "page": 3,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -546,7 +676,7 @@
     "occurrence_sentence": "eleQtron lädt gemeinsam mit dem Jülich Supercomputing Centre (JSC) und der Jülich UNified Infrastructure for Quantum Computing (JUNIQ) zum Ion Hack 2026 nach Jülich ein.",
     "source_document": "https://eleqtron.com/event/ionhack-2026-quantum-hackathon",
     "page": 3,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -556,6 +686,16 @@
     "occurrence_sentence": "Der Hackathon findet im Rahmen des NRW-geförderten Projekts EPIQ (Entwicklungspartnerschaft Ionenfallen-Quantencomputer) statt, einer Kooperation zwischen dem Forschungszentrum Jülich und eleQtron.",
     "source_document": "https://eleqtron.com/event/ionhack-2026-quantum-hackathon",
     "page": 3,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dr. Michael Johanning",
+    "target_actor": "VDI",
+    "interaction_phrase": "Unser CTO Dr. Michael Johanning spricht auf der VDI-Zukunftskonferenz",
+    "occurrence_sentence": "Meet Us @ 07. Juli 2026 VDI-Zukunftskonferenz Unser CTO Dr. Michael Johanning spricht auf der VDI-Zukunftskonferenz über praxisnahe Strategien und Anwendungen im Quantencomputing.",
+    "source_document": "https://eleqtron.com/event/ionhack-2026-quantum-hackathon",
+    "page": 9,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -566,7 +706,7 @@
     "source_actor": "NXP",
     "source_document": "https://eleqtron.com/nxp-eleqtron-und-parityqc-zeigen-ersten-demonstrator-fuer-die-dlr-quantencomputing-initiative",
     "target_actor": "Deutsches Zentrum für Luft- und Raumfahrt (DLR)",
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -576,7 +716,7 @@
     "source_actor": "eleQtron",
     "source_document": "https://eleqtron.com/nxp-eleqtron-und-parityqc-zeigen-ersten-demonstrator-fuer-die-dlr-quantencomputing-initiative",
     "target_actor": "Deutsches Zentrum für Luft- und Raumfahrt (DLR)",
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -586,7 +726,7 @@
     "occurrence_sentence": "NXP Semiconductors N.V. (NASDAQ: NXPI), eleQtron und ParityQC, die im QSea-Konsortium der DLR Quantencomputing-Initiative (DLR QCI) zusammenarbeiten, stellen heute den ersten vollständig in Deutschland entwickelten Demonstrator eines Ionenfallen-Quantencomputers vor.",
     "source_document": "https://eleqtron.com/nxp-eleqtron-und-parityqc-zeigen-ersten-demonstrator-fuer-die-dlr-quantencomputing-initiative",
     "page": 4,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -600,13 +740,43 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "NXP",
+    "target_actor": "Deutsches Zentrum für Luft- und Raumfahrt (DLR)",
+    "interaction_phrase": "gemeinsam mit dem DLR",
+    "occurrence_sentence": "Hamburg ist einer unserer wichtigsten Forschungs- und Entwicklungsstandorte. Wir sind stolz, gemeinsam mit dem DLR und unseren Partnern eleQtron und ParityQC nun den ersten, vollständig in Deutschland entwickelten Ionenfallen-Quantencomputer-Demonstrator zu präsentieren.",
+    "source_document": "https://eleqtron.com/nxp-eleqtron-und-parityqc-zeigen-ersten-demonstrator-fuer-die-dlr-quantencomputing-initiative",
+    "page": 5,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "eleQtron",
     "target_actor": "Deutsches Zentrum für Luft- und Raumfahrt (DLR)",
     "interaction_phrase": "gemeinsam mit dem DLR",
     "occurrence_sentence": "Hamburg ist einer unserer wichtigsten Forschungs- und Entwicklungsstandorte. Wir sind stolz, gemeinsam mit dem DLR und unseren Partnern eleQtron und ParityQC nun den ersten, vollständig in Deutschland entwickelten Ionenfallen-Quantencomputer-Demonstrator zu präsentieren.",
     "source_document": "https://eleqtron.com/nxp-eleqtron-und-parityqc-zeigen-ersten-demonstrator-fuer-die-dlr-quantencomputing-initiative",
     "page": 5,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "NXP Semiconductors N.V.",
+    "target_actor": "Deutsches Zentrum für Luft- und Raumfahrt (DLR)",
+    "interaction_phrase": "gemeinsam mit dem DLR",
+    "occurrence_sentence": "Wir sind stolz, gemeinsam mit dem DLR und unseren Partnern eleQtron und ParityQC nun den ersten, vollständig in Deutschland entwickelten Ionenfallen-Quantencomputer-Demonstrator zu präsentieren.",
+    "source_document": "https://eleqtron.com/nxp-eleqtron-und-parityqc-zeigen-ersten-demonstrator-fuer-die-dlr-quantencomputing-initiative",
+    "page": 6,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "NXP Semiconductors N.V.",
+    "target_actor": "eleQtron",
+    "interaction_phrase": "gemeinsam mit ... unseren Partnern eleQtron",
+    "occurrence_sentence": "Wir sind stolz, gemeinsam mit dem DLR und unseren Partnern eleQtron und ParityQC nun den ersten, vollständig in Deutschland entwickelten Ionenfallen-Quantencomputer-Demonstrator zu präsentieren.",
+    "source_document": "https://eleqtron.com/nxp-eleqtron-und-parityqc-zeigen-ersten-demonstrator-fuer-die-dlr-quantencomputing-initiative",
+    "page": 6,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -616,7 +786,57 @@
     "occurrence_sentence": "Wir sind stolz, gemeinsam mit dem DLR und unseren Partnern eleQtron und ParityQC nun den ersten, vollständig in Deutschland entwickelten Ionenfallen-Quantencomputer-Demonstrator zu präsentieren.",
     "source_document": "https://eleqtron.com/nxp-eleqtron-und-parityqc-zeigen-ersten-demonstrator-fuer-die-dlr-quantencomputing-initiative",
     "page": 6,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Robert Axmann",
+    "target_actor": "Deutsches Zentrum für Luft- und Raumfahrt (DLR)",
+    "interaction_phrase": "Leiter DLR Quantencomputing-Initiative",
+    "occurrence_sentence": "Robert Axmann, Leiter DLR Quantencomputing-Initiative (DLR QCI)",
+    "source_document": "https://eleqtron.com/nxp-eleqtron-und-parityqc-zeigen-ersten-demonstrator-fuer-die-dlr-quantencomputing-initiative",
+    "page": 7,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Fitnessprogramme wie UrbanSportsClub",
+    "occurrence_sentence": "Wir bieten gesundheitsfördernde Leistungen wie Fitnessprogramme wie UrbanSportsClub, um dein Wohlbefinden zu unterstützen",
+    "page": 6,
+    "source_actor": "eleQtron",
+    "source_document": "https://eleqtron.com/jobs/software-engineer-python-control-software-m-w-d",
+    "target_actor": "UrbanSportsClub",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Fitnessprogramme wie UrbanSportsClub",
+    "occurrence_sentence": "Wir bieten gesundheitsfördernde Leistungen wie Fitnessprogramme wie UrbanSportsClub, um dein Wohlbefinden zu unterstützen",
+    "page": 7,
+    "source_actor": "eleQtron",
+    "source_document": "https://eleqtron.com/jobs/software-engineer-python-control-software-m-w-d",
+    "target_actor": "UrbanSportsClub",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Michael Johanning",
+    "target_actor": "eleQtron",
+    "interaction_phrase": "making the quantum revolution a reality",
+    "occurrence_sentence": "Together with their team, Jan Leise, Michael Johanning, and Kaoru Naganuma are making the quantum revolution a reality—will you join us?",
+    "source_document": "https://eleqtron.com/en",
+    "page": 4,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "eleQtron GmbH",
+    "target_actor": "Michael Johanning",
+    "interaction_phrase": "Together with their team, Jan Leise, Michael Johanning, and Kaoru Naganuma",
+    "occurrence_sentence": "Together with their team, Jan Leise, Michael Johanning, and Kaoru Naganuma are making the quantum revolution a reality—will you join us?",
+    "source_document": "https://eleqtron.com/en",
+    "page": 5,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -630,10 +850,30 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "eleQtron GmbH",
-    "target_actor": "University of Siegen",
-    "interaction_phrase": "spin-off",
-    "occurrence_sentence": "eleQtron GmbH was founded in 2020 as a spin-off of the Department of Quantum Optics at the University of Siegen",
+    "source_actor": "Prof. Christof Wunderlich",
+    "target_actor": "eleQtron GmbH",
+    "interaction_phrase": "founder",
+    "occurrence_sentence": "The core business of the start-up of founder Prof. Dr. Christof Wunderlich, Dr. Michael Johanning and Jan Leisse is the development and operation of future-oriented quantum computers based on stored ions.",
+    "source_document": "https://eleqtron.com/en/company",
+    "page": 5,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dr. Michael Johanning",
+    "target_actor": "eleQtron GmbH",
+    "interaction_phrase": "founder",
+    "occurrence_sentence": "The core business of the start-up of founder Prof. Dr. Christof Wunderlich, Dr. Michael Johanning and Jan Leisse is the development and operation of future-oriented quantum computers based on stored ions.",
+    "source_document": "https://eleqtron.com/en/company",
+    "page": 5,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Jan Leisse",
+    "target_actor": "eleQtron GmbH",
+    "interaction_phrase": "founder",
+    "occurrence_sentence": "The core business of the start-up of founder Prof. Dr. Christof Wunderlich, Dr. Michael Johanning and Jan Leisse is the development and operation of future-oriented quantum computers based on stored ions.",
     "source_document": "https://eleqtron.com/en/company",
     "page": 5,
     "relation_label": "collaborative_leadership",
@@ -645,8 +885,158 @@
     "interaction_phrase": "spin-off",
     "occurrence_sentence": "eleQtron GmbH was founded in 2020 as a spin-off of the Department of Quantum Optics at the University of Siegen",
     "source_document": "https://eleqtron.com/en/company",
+    "page": 5,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Prof. Christof Wunderlich",
+    "target_actor": "eleQtron GmbH",
+    "interaction_phrase": "founder",
+    "occurrence_sentence": "The core business of the start-up of founder Prof. Dr. Christof Wunderlich, Dr. Michael Johanning and Jan Leisse is the development and operation of future-oriented quantum computers based on stored ions.",
+    "source_document": "https://eleqtron.com/en/company",
     "page": 6,
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dr. Michael Johanning",
+    "target_actor": "eleQtron GmbH",
+    "interaction_phrase": "founder",
+    "occurrence_sentence": "The core business of the start-up of founder Prof. Dr. Christof Wunderlich, Dr. Michael Johanning and Jan Leisse is the development and operation of future-oriented quantum computers based on stored ions.",
+    "source_document": "https://eleqtron.com/en/company",
+    "page": 6,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Jan Leisse",
+    "target_actor": "eleQtron GmbH",
+    "interaction_phrase": "founder",
+    "occurrence_sentence": "The core business of the start-up of founder Prof. Dr. Christof Wunderlich, Dr. Michael Johanning and Jan Leisse is the development and operation of future-oriented quantum computers based on stored ions.",
+    "source_document": "https://eleqtron.com/en/company",
+    "page": 6,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "eleQtron GmbH",
+    "target_actor": "University of Siegen",
+    "interaction_phrase": "spin-off",
+    "occurrence_sentence": "eleQtron GmbH was founded in 2020 as a spin-off of the Department of Quantum Optics at the University of Siegen",
+    "source_document": "https://eleqtron.com/en/company",
+    "page": 6,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dr. habil. Michael Johanning",
+    "target_actor": "eleQtron",
+    "interaction_phrase": "is the CTO of eleQtron",
+    "occurrence_sentence": "Dr. Michael Johanning, a physicist with a postdoctoral degree, is the CTO of eleQtron and the namesake of our MAGIC app concept.",
+    "source_document": "https://eleqtron.com/en/company",
+    "page": 9,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dr. habil. Michael Johanning",
+    "target_actor": "Prof. Dr. William Phillips",
+    "interaction_phrase": "a career with Prof. Dr. William Phillips",
+    "occurrence_sentence": "Dr. Johanning looks back on a career with Prof. Dr. William Phillips (Nobel Prize 1997 for laser cooling) and was a lecturer at the University of Siegen before joining our team full-time.",
+    "source_document": "https://eleqtron.com/en/company",
+    "page": 9,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dr. habil. Michael Johanning",
+    "target_actor": "University of Siegen",
+    "interaction_phrase": "was a lecturer at the University of Siegen",
+    "occurrence_sentence": "Dr. Johanning looks back on a career with Prof. Dr. William Phillips (Nobel Prize 1997 for laser cooling) and was a lecturer at the University of Siegen before joining our team full-time.",
+    "source_document": "https://eleqtron.com/en/company",
+    "page": 9,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dr. habil. Michael Johanning",
+    "target_actor": "eleQtron",
+    "interaction_phrase": "is the CTO of eleQtron",
+    "occurrence_sentence": "Dr. Michael Johanning, a physicist with a postdoctoral degree, is the CTO of eleQtron and the namesake of our MAGIC app concept.",
+    "source_document": "https://eleqtron.com/en/company",
+    "page": 10,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dr. habil. Michael Johanning",
+    "target_actor": "Prof. Dr. William Phillips",
+    "interaction_phrase": "a career with Prof. Dr. William Phillips",
+    "occurrence_sentence": "Dr. Johanning looks back on a career with Prof. Dr. William Phillips (Nobel Prize 1997 for laser cooling) and was a lecturer at the University of Siegen before joining our team full-time.",
+    "source_document": "https://eleqtron.com/en/company",
+    "page": 10,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dr. habil. Michael Johanning",
+    "target_actor": "University of Siegen",
+    "interaction_phrase": "was a lecturer at the University of Siegen",
+    "occurrence_sentence": "Dr. Johanning looks back on a career with Prof. Dr. William Phillips (Nobel Prize 1997 for laser cooling) and was a lecturer at the University of Siegen before joining our team full-time.",
+    "source_document": "https://eleqtron.com/en/company",
+    "page": 10,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dr. habil. Michael Johanning",
+    "target_actor": "eleQtron",
+    "interaction_phrase": "joining our team full-time",
+    "occurrence_sentence": "Dr. Johanning looks back on a career with Prof. Dr. William Phillips (Nobel Prize 1997 for laser cooling) and was a lecturer at the University of Siegen before joining our team full-time.",
+    "source_document": "https://eleqtron.com/en/company",
+    "page": 10,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Fitnessprogramme wie UrbanSportsClub",
+    "occurrence_sentence": "Wir bieten gesundheitsfördernde Leistungen wie Fitnessprogramme wie UrbanSportsClub, um dein Wohlbefinden zu unterstützen",
+    "page": 7,
+    "source_actor": "eleQtron",
+    "source_document": "https://eleqtron.com/jobs/fpga-engineer-quantum-computing-m-w-d",
+    "target_actor": "UrbanSportsClub",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "eleQtron",
+    "target_actor": "UrbanSportsClub",
+    "interaction_phrase": "Fitnessprogramme wie UrbanSportsClub",
+    "occurrence_sentence": "Wir bieten gesundheitsfördernde Leistungen wie Fitnessprogramme wie UrbanSportsClub, um dein Wohlbefinden zu unterstützen",
+    "source_document": "https://eleqtron.com/jobs/fpga-engineer-quantum-computing-m-w-d",
+    "page": 8,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "gemeinsam von JUNIQ und dem EPIQ-Projekt organisiert",
+    "occurrence_sentence": "Die Veranstaltung wird gemeinsam von JUNIQ und dem EPIQ-Projekt organisiert – einer Kooperation zwischen dem Forschungszentrum Jülich und dem Quanten-Start-up eleQtron.",
+    "page": 2,
+    "source_actor": "Jülich Supercomputing Centre",
+    "source_document": "https://eleqtron.com/event/spring-school-2026",
+    "target_actor": "JUNIQ",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "einer Kooperation zwischen dem Forschungszentrum Jülich und dem Quanten-Start-up eleQtron",
+    "occurrence_sentence": "Die Veranstaltung wird gemeinsam von JUNIQ und dem EPIQ-Projekt organisiert – einer Kooperation zwischen dem Forschungszentrum Jülich und dem Quanten-Start-up eleQtron.",
+    "page": 2,
+    "source_actor": "Jülich Supercomputing Centre",
+    "source_document": "https://eleqtron.com/event/spring-school-2026",
+    "target_actor": "eleQtron",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -656,7 +1046,27 @@
     "source_actor": "JUNIQ",
     "source_document": "https://eleqtron.com/event/spring-school-2026",
     "target_actor": "eleQtron",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Jülich Supercomputing Centre",
+    "target_actor": "JUNIQ",
+    "interaction_phrase": "gemeinsam von JUNIQ und dem EPIQ-Projekt organisiert",
+    "occurrence_sentence": "Die Veranstaltung wird gemeinsam von JUNIQ und dem EPIQ-Projekt organisiert – einer Kooperation zwischen dem Forschungszentrum Jülich und dem Quanten-Start-up eleQtron.",
+    "source_document": "https://eleqtron.com/event/spring-school-2026",
+    "page": 3,
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Jülich Supercomputing Centre",
+    "target_actor": "eleQtron",
+    "interaction_phrase": "einer Kooperation zwischen dem Forschungszentrum Jülich und dem Quanten-Start-up eleQtron",
+    "occurrence_sentence": "Die Veranstaltung wird gemeinsam von JUNIQ und dem EPIQ-Projekt organisiert – einer Kooperation zwischen dem Forschungszentrum Jülich und dem Quanten-Start-up eleQtron.",
+    "source_document": "https://eleqtron.com/event/spring-school-2026",
+    "page": 3,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -666,6 +1076,26 @@
     "occurrence_sentence": "Die Veranstaltung wird gemeinsam von JUNIQ und dem EPIQ-Projekt organisiert – einer Kooperation zwischen dem Forschungszentrum Jülich und dem Quanten-Start-up eleQtron.",
     "source_document": "https://eleqtron.com/event/spring-school-2026",
     "page": 3,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dr. Michael Johanning",
+    "target_actor": "VDI",
+    "interaction_phrase": "Unser CTO Dr. Michael Johanning spricht auf der VDI-Zukunftskonferenz",
+    "occurrence_sentence": "Meet Us @ 07. Juli 2026 VDI-Zukunftskonferenz Unser CTO Dr. Michael Johanning spricht auf der VDI-Zukunftskonferenz über praxisnahe Strategien und Anwendungen im Quantencomputing.",
+    "source_document": "https://eleqtron.com/event/spring-school-2026",
+    "page": 11,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dr. Michael Johanning",
+    "target_actor": "VDI",
+    "interaction_phrase": "Unser CTO Dr. Michael Johanning spricht auf der VDI-Zukunftskonferenz",
+    "occurrence_sentence": "Meet Us @ 07. Juli 2026 VDI-Zukunftskonferenz Unser CTO Dr. Michael Johanning spricht auf der VDI-Zukunftskonferenz über praxisnahe Strategien und Anwendungen im Quantencomputing.",
+    "source_document": "https://eleqtron.com/event/spring-school-2026",
+    "page": 12,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -716,7 +1146,7 @@
     "occurrence_sentence": "eleQtron, together with the Jülich Supercomputing Centre (JSC) and the Jülich UNified Infrastructure for Quantum Computing (JUNIQ), invites participants to Ion Hack 2026 in Jülich.",
     "source_document": "https://eleqtron.com/en/events",
     "page": 4,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -756,6 +1186,16 @@
     "source_actor": "eleQtron GmbH",
     "source_document": "https://eleqtron.com/en/events",
     "target_actor": "Universität Siegen",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "geförderten",
+    "occurrence_sentence": "Wir sind ein hochqualifiziertes internationales Team und konnten mit unserem, vom Bundesministerium für Bildung und Forschung geförderten, Projekt bereits große Investoren überzeugen.",
+    "page": 6,
+    "source_actor": "eleQtron GmbH",
+    "source_document": "https://eleqtron.com/en/events",
+    "target_actor": "Bundesministerium für Bildung und Forschung",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -766,6 +1206,56 @@
     "occurrence_sentence": "Die eleQtron GmbH wurde 2020 als Spin-off des Lehrstuhls für Quantenoptik der Universität Siegen gegründet und beherbergt den ersten deutschen Quantencomputer.",
     "source_document": "https://eleqtron.com/en/events",
     "page": 7,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "eleQtron",
+    "target_actor": "Bundesministerium für Bildung und Forschung",
+    "interaction_phrase": "geförderten",
+    "occurrence_sentence": "Wir sind ein hochqualifiziertes internationales Team und konnten mit unserem, vom Bundesministerium für Bildung und Forschung geförderten, Projekt bereits große Investoren überzeugen.",
+    "source_document": "https://eleqtron.com/en/events",
+    "page": 7,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "eleQtron",
+    "target_actor": "Earlybird",
+    "interaction_phrase": "6,4 Mio. Euro Venture Capital von Earlybird",
+    "occurrence_sentence": "In der ersten Finanzierungsrunde konnten wir bereits 6,4 Mio. Euro Venture Capital von Earlybird und weiteren Investoren sammeln.",
+    "source_document": "https://eleqtron.com/en/events",
+    "page": 7,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "eleQtron",
+    "target_actor": "Bundesministerium für Bildung",
+    "interaction_phrase": "unser Projekt MAGIC App vom Bundesministerium für Bildung mit 9,1 Mio. Euro",
+    "occurrence_sentence": "Darüber hinaus wird unser Projekt MAGIC App vom Bundesministerium für Bildung mit 9,1 Mio. Euro gefördert.",
+    "source_document": "https://eleqtron.com/en/events",
+    "page": 7,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "eleQtron",
+    "target_actor": "Earlybird",
+    "interaction_phrase": "6,4 Mio. Euro Venture Capital von Earlybird",
+    "occurrence_sentence": "In der ersten Finanzierungsrunde konnten wir bereits 6,4 Mio. Euro Venture Capital von Earlybird und weiteren Investoren sammeln.",
+    "source_document": "https://eleqtron.com/en/events",
+    "page": 8,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "eleQtron",
+    "target_actor": "Bundesministerium für Bildung",
+    "interaction_phrase": "unser Projekt MAGIC App vom Bundesministerium für Bildung mit 9,1 Mio. Euro",
+    "occurrence_sentence": "Darüber hinaus wird unser Projekt MAGIC App vom Bundesministerium für Bildung mit 9,1 Mio. Euro gefördert.",
+    "source_document": "https://eleqtron.com/en/events",
+    "page": 8,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -816,7 +1306,7 @@
     "source_actor": "Universität Siegen",
     "source_document": "https://eleqtron.com/quantencomputing-scale-up-eleqtron-schliesst-eine-der-weltweit-groessten-series-a-finanzierungen-ueber-57-mio-euro-ab",
     "target_actor": "eleQtron",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -850,13 +1340,23 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Dr. Michael Johanning",
+    "target_actor": "VDI",
+    "interaction_phrase": "Unser CTO Dr. Michael Johanning spricht auf der VDI-Zukunftskonferenz",
+    "occurrence_sentence": "Meet Us @ 07. Juli 2026 VDI-Zukunftskonferenz Unser CTO Dr. Michael Johanning spricht auf der VDI-Zukunftskonferenz über praxisnahe Strategien und Anwendungen im Quantencomputing.",
+    "source_document": "https://eleqtron.com/event/vivatech-2026",
+    "page": 5,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "eleQtron",
     "target_actor": "Forschungszentrum Jülich",
     "interaction_phrase": "gemeinsam mit Partnern wie dem Forschungszentrum Jülich",
     "occurrence_sentence": "Aus der Universität Siegen heraus gegründet entwickelt und betreibt eleQtron gemeinsam mit Partnern wie dem Forschungszentrum Jülich oder dem Deutschen Zentrum für Luft- und Raumfahrt Quanten-Computer.",
     "source_document": "https://eleqtron.com/prof-dr-christof-wunderlich-scheidet-aus-operativem-geschaeft-aus",
     "page": 2,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -876,7 +1376,7 @@
     "occurrence_sentence": "Aus der Universität Siegen heraus gegründet entwickelt und betreibt eleQtron gemeinsam mit Partnern wie dem Forschungszentrum Jülich oder dem Deutschen Zentrum für Luft- und Raumfahrt Quanten-Computer.",
     "source_document": "https://eleqtron.com/prof-dr-christof-wunderlich-scheidet-aus-operativem-geschaeft-aus",
     "page": 3,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -900,6 +1400,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Jan Leisse",
+    "target_actor": "eleQtron",
+    "interaction_phrase": "beide Geschäftsführer von eleQtron",
+    "occurrence_sentence": "Dr. Michael Johanning und Jan Leisse, beide Geschäftsführer von eleQtron.",
+    "source_document": "https://eleqtron.com/prof-dr-christof-wunderlich-scheidet-aus-operativem-geschaeft-aus",
+    "page": 3,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Dr. Michael Johanning",
     "target_actor": "eleQtron",
     "interaction_phrase": "beide Geschäftsführer von eleQtron",
@@ -916,7 +1426,7 @@
     "occurrence_sentence": "\"Die Verbindung zu Prof. Wunderlich und zur Universität Siegen bleibt eng und vertrauensvoll – wir freuen uns auf weitere gemeinsame Projekte und den Austausch\", erklären Dr. Michael Johanning und Jan Leisse, beide Geschäftsführer von eleQtron.",
     "source_document": "https://eleqtron.com/prof-dr-christof-wunderlich-scheidet-aus-operativem-geschaeft-aus",
     "page": 4,
-    "relation_label": "networking",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -937,6 +1447,26 @@
     "source_document": "https://eleqtron.com/prof-dr-christof-wunderlich-scheidet-aus-operativem-geschaeft-aus",
     "page": 4,
     "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Fitnessprogramme wie UrbanSportsClub",
+    "occurrence_sentence": "Wir bieten gesundheitsfördernde Leistungen wie Fitnessprogramme wie UrbanSportsClub, um dein Wohlbefinden zu unterstützen",
+    "page": 6,
+    "source_actor": "eleQtron",
+    "source_document": "https://eleqtron.com/jobs/senior-optics-and-laser-engineer-m-w-d",
+    "target_actor": "UrbanSportsClub",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Fitnessprogramme wie UrbanSportsClub",
+    "occurrence_sentence": "Wir bieten gesundheitsfördernde Leistungen wie Fitnessprogramme wie UrbanSportsClub, um dein Wohlbefinden zu unterstützen",
+    "page": 7,
+    "source_actor": "eleQtron",
+    "source_document": "https://eleqtron.com/jobs/senior-optics-and-laser-engineer-m-w-d",
+    "target_actor": "UrbanSportsClub",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -970,13 +1500,53 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Dr. Michael Johanning",
+    "target_actor": "VDI",
+    "interaction_phrase": "Unser CTO Dr. Michael Johanning spricht auf der VDI-Zukunftskonferenz",
+    "occurrence_sentence": "Meet Us @ 07. Juli 2026 VDI-Zukunftskonferenz Unser CTO Dr. Michael Johanning spricht auf der VDI-Zukunftskonferenz über praxisnahe Strategien und Anwendungen im Quantencomputing.",
+    "source_document": "https://eleqtron.com/event/ein-past-event",
+    "page": 8,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dr. Michael Johanning",
+    "target_actor": "VDI",
+    "interaction_phrase": "spricht auf der VDI-Zukunftskonferenz",
+    "occurrence_sentence": "Juli 2026 VDI-Zukunftskonferenz Unser CTO Dr. Michael Johanning spricht auf der VDI-Zukunftskonferenz über praxisnahe Strategien und Anwendungen im Quantencomputing.",
+    "source_document": "https://eleqtron.com/event/ein-past-event",
+    "page": 9,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Fitnessprogramme wie UrbanSportsClub",
+    "occurrence_sentence": "Wir bieten gesundheitsfördernde Leistungen wie Fitnessprogramme wie UrbanSportsClub, um dein Wohlbefinden zu unterstützen",
+    "page": 6,
+    "source_actor": "eleQtron",
+    "source_document": "https://eleqtron.com/jobs/hf-high-frequency-lab-engineer-m-w-d",
+    "target_actor": "UrbanSportsClub",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Fitnessprogramme wie UrbanSportsClub",
+    "occurrence_sentence": "Wir bieten gesundheitsfördernde Leistungen wie Fitnessprogramme wie UrbanSportsClub, um dein Wohlbefinden zu unterstützen",
+    "page": 7,
+    "source_actor": "eleQtron",
+    "source_document": "https://eleqtron.com/jobs/hf-high-frequency-lab-engineer-m-w-d",
+    "target_actor": "UrbanSportsClub",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "develops and operates quantum computers together with",
     "occurrence_sentence": "Quantum computing made in Germany – that's what eleQtron stands for. Founded out of the University of Siegen, eleQtron develops and operates quantum computers together with partners such as Forschungszentrum Jülich and the German Aerospace Center (DLR).",
     "page": 2,
     "source_actor": "eleQtron",
     "source_document": "https://eleqtron.com/en/prof-dr-christof-wunderlich-transitions-out-of-executive-operations",
     "target_actor": "Forschungszentrum Jülich",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1006,6 +1576,16 @@
     "source_actor": "eleQtron",
     "source_document": "https://eleqtron.com/en/prof-dr-christof-wunderlich-transitions-out-of-executive-operations",
     "target_actor": "Forschungszentrum Jülich",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "managing directors at",
+    "occurrence_sentence": "Dr. Michael Johanning and Jan Leisse, both managing directors at eleQtron, add:",
+    "page": 3,
+    "source_actor": "Jan Leisse",
+    "source_document": "https://eleqtron.com/en/prof-dr-christof-wunderlich-transitions-out-of-executive-operations",
+    "target_actor": "eleQtron",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -1030,6 +1610,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "supported by investors such as",
+    "occurrence_sentence": "The company's foundation was supported by investors such as the Siegerlandfonds and Earlybird Venture Capital.",
+    "page": 3,
+    "source_actor": "eleQtron",
+    "source_document": "https://eleqtron.com/en/prof-dr-christof-wunderlich-transitions-out-of-executive-operations",
+    "target_actor": "Earlybird",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "worked under Prof. Wunderlich's chair",
     "occurrence_sentence": "Dr. Michael Johanning, CTO (Chief Technology Officer), worked under Prof. Wunderlich's chair and is a co-founder of eleQtron.",
     "page": 4,
@@ -1050,6 +1640,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "managing directors at eleQtron",
+    "occurrence_sentence": "Dr. Michael Johanning and Jan Leisse, both managing directors at eleQtron, add: „Prof. Christof Wunderlich is the scientific father of our technology platform – without his foundational research, the MAGIC technology would not exist in its current form.",
+    "page": 4,
+    "source_actor": "Jan Leisse",
+    "source_document": "https://eleqtron.com/en/prof-dr-christof-wunderlich-transitions-out-of-executive-operations",
+    "target_actor": "eleQtron",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "connection with Prof. Wunderlich and the University of Siegen",
     "occurrence_sentence": "Our connection with Prof. Wunderlich and the University of Siegen remains strong and based on mutual trust – we look forward to many more joint projects and continued exchange.",
     "page": 4,
@@ -1057,6 +1657,26 @@
     "source_document": "https://eleqtron.com/en/prof-dr-christof-wunderlich-transitions-out-of-executive-operations",
     "target_actor": "University of Siegen",
     "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "connection with Prof. Wunderlich and the University of Siegen",
+    "occurrence_sentence": "Our connection with Prof. Wunderlich and the University of Siegen remains strong and based on mutual trust – we look forward to many more joint projects and continued exchange.",
+    "page": 4,
+    "source_actor": "eleQtron",
+    "source_document": "https://eleqtron.com/en/prof-dr-christof-wunderlich-transitions-out-of-executive-operations",
+    "target_actor": "University of Siegen",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "supported by investors such as Earlybird Venture Capital",
+    "occurrence_sentence": "The company's foundation was supported by investors such as the Siegerlandfonds and Earlybird Venture Capital.",
+    "page": 4,
+    "source_actor": "eleQtron",
+    "source_document": "https://eleqtron.com/en/prof-dr-christof-wunderlich-transitions-out-of-executive-operations",
+    "target_actor": "Earlybird",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -1080,12 +1700,62 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "As the consortium's only hardware partner",
+    "occurrence_sentence": "As the consortium's only hardware partner, Siegen-based quantum pioneer eleQtron provides the project's physical reference system.",
+    "page": 3,
+    "source_actor": "Fraunhofer Institute for Industrial Engineering (Fraunhofer IAO)",
+    "source_document": "https://eleqtron.com/en/eleqtron-is-shaping-the-software-future-of-quantum-computing-made-ingermany-with-fullstaqd-initiative",
+    "target_actor": "eleQtron",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "CEO and co-founder of eleQtron",
     "occurrence_sentence": "\"FullStaQD unites everything that has long operated in isolation: software and hardware, research and real-world use. With our platform, we bridge the gap from theoretical performance to industrial impact,\" says Jan Leisse, CEO and co-founder of eleQtron.",
     "page": 3,
     "source_actor": "eleQtron",
     "source_document": "https://eleqtron.com/en/eleqtron-is-shaping-the-software-future-of-quantum-computing-made-ingermany-with-fullstaqd-initiative",
     "target_actor": "Jan Leisse",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Fraunhofer Institute for Industrial Engineering (Fraunhofer IAO)",
+    "target_actor": "eleQtron",
+    "interaction_phrase": "As the consortium's only hardware partner",
+    "occurrence_sentence": "As the consortium's only hardware partner, Siegen-based quantum pioneer eleQtron provides the project's physical reference system.",
+    "source_document": "https://eleqtron.com/en/eleqtron-is-shaping-the-software-future-of-quantum-computing-made-ingermany-with-fullstaqd-initiative",
+    "page": 4,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "eleQtron",
+    "target_actor": "Forschungszentrum Jülich",
+    "interaction_phrase": "Its partners and customers include the Forschungszentrum Jülich",
+    "occurrence_sentence": "Its partners and customers include the Forschungszentrum Jülich and the German Aerospace Center (DLR).",
+    "source_document": "https://eleqtron.com/en/eleqtron-is-shaping-the-software-future-of-quantum-computing-made-ingermany-with-fullstaqd-initiative",
+    "page": 4,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "eleQtron",
+    "target_actor": "Forschungszentrum Jülich",
+    "interaction_phrase": "its partners and customers include",
+    "occurrence_sentence": "Its partners and customers include the Forschungszentrum Jülich and the German Aerospace Center (DLR).",
+    "source_document": "https://eleqtron.com/en/eleqtron-is-shaping-the-software-future-of-quantum-computing-made-ingermany-with-fullstaqd-initiative",
+    "page": 5,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dr. Michael Johanning",
+    "target_actor": "VDI",
+    "interaction_phrase": "Unser CTO Dr. Michael Johanning spricht auf der VDI-Zukunftskonferenz",
+    "occurrence_sentence": "Meet Us @ 07. Juli 2026 VDI-Zukunftskonferenz Unser CTO Dr. Michael Johanning spricht auf der VDI-Zukunftskonferenz über praxisnahe Strategien und Anwendungen im Quantencomputing.",
+    "source_document": "https://eleqtron.com/events",
+    "page": 2,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -1116,7 +1786,7 @@
     "occurrence_sentence": "eleQtron lädt gemeinsam mit dem Jülich Supercomputing Centre (JSC) und der Jülich UNified Infrastructure for Quantum Computing (JUNIQ) zum Ion Hack 2026 nach Jülich ein.",
     "source_document": "https://eleqtron.com/events",
     "page": 4,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1126,7 +1796,7 @@
     "occurrence_sentence": "eleQtron lädt gemeinsam mit dem Jülich Supercomputing Centre (JSC) und der Jülich UNified Infrastructure for Quantum Computing (JUNIQ) zum Ion Hack 2026 nach Jülich ein.",
     "source_document": "https://eleqtron.com/events",
     "page": 4,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1136,7 +1806,7 @@
     "occurrence_sentence": "Die eleQtron GmbH wurde 2020 als Spin-off des Lehrstuhls für Quantenoptik der Universität Siegen gegründet und beherbergt den ersten deutschen Quantencomputer.",
     "source_document": "https://eleqtron.com/events",
     "page": 5,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -1146,7 +1816,7 @@
     "occurrence_sentence": "eleQtron lädt gemeinsam mit dem Jülich Supercomputing Centre (JSC) und der Jülich UNified Infrastructure for Quantum Computing (JUNIQ) zum Ion Hack 2026 nach Jülich ein.",
     "source_document": "https://eleqtron.com/events",
     "page": 5,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1156,7 +1826,7 @@
     "occurrence_sentence": "eleQtron lädt gemeinsam mit dem Jülich Supercomputing Centre (JSC) und der Jülich UNified Infrastructure for Quantum Computing (JUNIQ) zum Ion Hack 2026 nach Jülich ein.",
     "source_document": "https://eleqtron.com/events",
     "page": 5,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1166,7 +1836,7 @@
     "occurrence_sentence": "eleQtron lädt gemeinsam mit dem Jülich Supercomputing Centre (JSC) und der Jülich UNified Infrastructure for Quantum Computing (JUNIQ) zum Ion Hack 2026 nach Jülich ein.",
     "source_document": "https://eleqtron.com/events",
     "page": 5,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1176,6 +1846,96 @@
     "occurrence_sentence": "Die eleQtron GmbH wurde 2020 als Spin-off des Lehrstuhls für Quantenoptik der Universität Siegen gegründet",
     "source_document": "https://eleqtron.com/events",
     "page": 6,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "eleQtron",
+    "target_actor": "Bundesministerium für Bildung und Forschung",
+    "interaction_phrase": "gefördert",
+    "occurrence_sentence": "Wir sind ein hochqualifiziertes internationales Team und konnten mit unserem, vom Bundesministerium für Bildung und Forschung geförderten, Projekt bereits große Investoren überzeugen.",
+    "source_document": "https://eleqtron.com/events",
+    "page": 6,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "eleQtron",
+    "target_actor": "Earlybird",
+    "interaction_phrase": "Venture Capital",
+    "occurrence_sentence": "In der ersten Finanzierungsrunde konnten wir bereits 6,4 Mio. Euro Venture Capital von Earlybird und weiteren Investoren sammeln.",
+    "source_document": "https://eleqtron.com/events",
+    "page": 6,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "geförderten",
+    "occurrence_sentence": "Wir sind ein hochqualifiziertes internationales Team und konnten mit unserem, vom Bundesministerium für Bildung und Forschung geförderten, Projekt bereits große Investoren überzeugen.",
+    "page": 7,
+    "source_actor": "eleQtron",
+    "source_document": "https://eleqtron.com/events",
+    "target_actor": "Bundesministerium für Bildung und Forschung",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "gefördert",
+    "occurrence_sentence": "Darüber hinaus wird unser Projekt MAGIC App vom Bundesministerium für Bildung mit 9,1 Mio. Euro gefördert.",
+    "page": 7,
+    "source_actor": "eleQtron",
+    "source_document": "https://eleqtron.com/events",
+    "target_actor": "Bundesministerium für Bildung",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "6,4 Mio. Euro Venture Capital von Earlybird",
+    "occurrence_sentence": "In der ersten Finanzierungsrunde konnten wir bereits 6,4 Mio. Euro Venture Capital von Earlybird und weiteren Investoren sammeln.",
+    "page": 7,
+    "source_actor": "eleQtron",
+    "source_document": "https://eleqtron.com/events",
+    "target_actor": "Earlybird",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Fitnessprogramme wie UrbanSportsClub",
+    "occurrence_sentence": "Wir bieten gesundheitsfördernde Leistungen wie Fitnessprogramme wie UrbanSportsClub, um dein Wohlbefinden zu unterstützen.",
+    "page": 5,
+    "source_actor": "eleQtron",
+    "source_document": "https://eleqtron.com/jobs/intern-quantum-applications-m-w-d",
+    "target_actor": "UrbanSportsClub",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Fitnessprogramme wie UrbanSportsClub",
+    "occurrence_sentence": "Wir bieten gesundheitsfördernde Leistungen wie Fitnessprogramme wie UrbanSportsClub, um dein Wohlbefinden zu unterstützen.",
+    "page": 6,
+    "source_actor": "eleQtron",
+    "source_document": "https://eleqtron.com/jobs/intern-quantum-applications-m-w-d",
+    "target_actor": "UrbanSportsClub",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Mitgründer und CEO von eleQtron",
+    "occurrence_sentence": "Jan Hendrik Leisse, Mitgründer und CEO von eleQtron, kommentiert:",
+    "page": 3,
+    "source_actor": "Jan Hendrik Leisse",
+    "source_document": "https://eleqtron.com/eleqtron-als-technology-pioneer-2025-vom-weltwirtschaftsforum-ausgezeichnet",
+    "target_actor": "eleQtron",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Mitgründer und CEO von eleQtron",
+    "occurrence_sentence": "Jan Hendrik Leisse, Mitgründer und CEO von eleQtron, kommentiert:",
+    "page": 4,
+    "source_actor": "Jan Hendrik Leisse",
+    "source_document": "https://eleqtron.com/eleqtron-als-technology-pioneer-2025-vom-weltwirtschaftsforum-ausgezeichnet",
+    "target_actor": "eleQtron",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -1250,12 +2010,52 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "eleQtron",
+    "target_actor": "Lehrstuhl für Quantenoptik der Universität Siegen",
+    "interaction_phrase": "Spin-off",
+    "occurrence_sentence": "Als Spin-off aus dem Lehrstuhl für Quantenoptik der Universität Siegen arbeiten wir bei eleQtorn gemeinsam an einem großen Ziel: Der Entwicklung eines frei programmierbaren, skalierbaren Quantencomputers.",
+    "source_document": "https://eleqtron.com/unternehmen",
+    "page": 3,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "eleQtron GmbH",
+    "target_actor": "Lehrstuhl für Quantenoptik der Universität Siegen",
+    "interaction_phrase": "Spin-off",
+    "occurrence_sentence": "Als Spin-off aus dem Lehrstuhl für Quantenoptik der Universität Siegen arbeiten wir bei eleQtorn gemeinsam an einem großen Ziel: Der Entwicklung eines frei programmierbaren, skalierbaren Quantencomputers.",
+    "source_document": "https://eleqtron.com/unternehmen",
+    "page": 4,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "eleQtron GmbH",
     "target_actor": "Universität Siegen",
     "interaction_phrase": "Spin-off",
     "occurrence_sentence": "Die eleQtron GmbH wurde 2020 als Spin-off des Lehrstuhls für Quantenoptik der Universität Siegen gegründet",
     "source_document": "https://eleqtron.com/unternehmen",
     "page": 5,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "eleQtron GmbH",
+    "target_actor": "Bundesministerium für Bildung und Forschung",
+    "interaction_phrase": "geförderten",
+    "occurrence_sentence": "Wir sind ein hochqualifiziertes internationales Team und konnten mit unserem, vom Bundesministerium für Bildung und Forschung geförderten, Projekt bereits große Investoren überzeugen.",
+    "source_document": "https://eleqtron.com/unternehmen",
+    "page": 5,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "eleQtron",
+    "target_actor": "Bundesministerium für Bildung und Forschung",
+    "interaction_phrase": "vom Bundesministerium für Bildung und Forschung geförderten",
+    "occurrence_sentence": "Wir sind ein hochqualifiziertes internationales Team und konnten mit unserem, vom Bundesministerium für Bildung und Forschung geförderten, Projekt bereits große Investoren überzeugen.",
+    "source_document": "https://eleqtron.com/unternehmen",
+    "page": 6,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -1266,6 +2066,16 @@
     "occurrence_sentence": "Dr. habil. Michael Johanning – Gründer & CTO Der habilitierte Physiker Dr. Michael Johanning ist der CTO von eleQtron und Namensgeber unseres Konzepts MAGIC App.",
     "source_document": "https://eleqtron.com/unternehmen",
     "page": 8,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dr. habil. Michael Johanning",
+    "target_actor": "eleQtron",
+    "interaction_phrase": "CTO von eleQtron",
+    "occurrence_sentence": "Der habilitierte Physiker Dr. Michael Johanning ist der CTO von eleQtron und Namensgeber unseres Konzepts MAGIC App.",
+    "source_document": "https://eleqtron.com/unternehmen",
+    "page": 9,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   }

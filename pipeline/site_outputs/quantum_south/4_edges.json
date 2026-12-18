@@ -20,6 +20,26 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Universidad de Montevideo",
+    "target_actor": "Airbus",
+    "interaction_phrase": "Airbus Quantum Computing Challenge",
+    "occurrence_sentence": "During Future Compute, Thierry Botter shared some statistics of the Airbus Quantum Computing Challenge where a multidisciplinary team from Universidad de Montevideo in Uruguay submitted a proposal for one of…",
+    "source_document": "https://quantum-south.com/blog/page/13",
+    "page": 2,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Universidad de Montevideo",
+    "target_actor": "Airbus",
+    "interaction_phrase": "a multidisciplinary team from Universidad de Montevideo in Uruguay submitted a proposal",
+    "occurrence_sentence": "During Future Compute, Thierry Botter shared some statistics of the Airbus Quantum Computing Challenge where a multidisciplinary team from Universidad de Montevideo in Uruguay submitted a proposal for one of…",
+    "source_document": "https://quantum-south.com/blog/page/13",
+    "page": 3,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Kipu Quantum",
     "target_actor": "Quantum-South",
     "interaction_phrase": "announce strategic partnership",
@@ -46,7 +66,7 @@
     "source_actor": "Kipu Quantum GmbH",
     "source_document": "https://quantum-south.com/quantumcomputing/kipu-quantum-and-quantum-south-announce-strategic-partnership",
     "target_actor": "Quantum-South",
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -57,7 +77,7 @@
     "source_document": "https://quantum-south.com/quantumcomputing/kipu-quantum-and-quantum-south-announce-strategic-partnership",
     "target_actor": "Quantum-South",
     "relation_label": "networking",
-    "relation_label_confidence": "medium"
+    "relation_label_confidence": "high"
   },
   {
     "interaction_phrase": "strategic partnership",
@@ -66,7 +86,7 @@
     "source_actor": "Kipu Quantum GmbH",
     "source_document": "https://quantum-south.com/quantumcomputing/kipu-quantum-and-quantum-south-announce-strategic-partnership",
     "target_actor": "Quantum-South",
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -77,7 +97,7 @@
     "source_document": "https://quantum-south.com/quantumcomputing/kipu-quantum-and-quantum-south-announce-strategic-partnership",
     "target_actor": "Quantum-South",
     "relation_label": "networking",
-    "relation_label_confidence": "medium"
+    "relation_label_confidence": "high"
   },
   {
     "interaction_phrase": "Co-Founder",
@@ -96,7 +116,7 @@
     "source_actor": "Kipu Quantum",
     "source_document": "https://quantum-south.com/quantumcomputing/kipu-quantum-and-quantum-south-announce-strategic-partnership",
     "target_actor": "Quantum-South",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -126,6 +146,36 @@
     "occurrence_sentence": "Kipu Quantum and Quantum-South announce strategic partnership",
     "source_document": "https://quantum-south.com/team-view/rafael-sotelo",
     "page": 2,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "trialed Quantum-South's new service",
+    "occurrence_sentence": "Quantum-South reports that IAG Cargo, the cargo handling division of International Airlines Group (IAG) has trialed Quantum-South's new service which explores the use of quantum algorithms for air cargo optimization.",
+    "page": 2,
+    "source_actor": "IAG Cargo",
+    "source_document": "https://quantum-south.com/airlinescargo/improving-cargo-loading-plans-by-using-a-hybrid-approach-with-quantum-annealers-to-optimize-cargo-in-the-bellyhold-of-passenger-aircraft",
+    "target_actor": "Quantum-South",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "the cargo handling division of International Airlines Group",
+    "occurrence_sentence": "Quantum-South reports that IAG Cargo, the cargo handling division of International Airlines Group (IAG) has trialed Quantum-South's new service which explores the use of quantum algorithms for air cargo optimization.",
+    "page": 2,
+    "source_actor": "International Airlines Group",
+    "source_document": "https://quantum-south.com/airlinescargo/improving-cargo-loading-plans-by-using-a-hybrid-approach-with-quantum-annealers-to-optimize-cargo-in-the-bellyhold-of-passenger-aircraft",
+    "target_actor": "IAG Cargo",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "has trialed Quantum-South's new service",
+    "occurrence_sentence": "Quantum-South reports that IAG Cargo, the cargo handling division of International Airlines Group (IAG) has trialed Quantum-South's new service which explores the use of quantum algorithms for air cargo optimization.",
+    "page": 3,
+    "source_actor": "Quantum-South",
+    "source_document": "https://quantum-south.com/airlinescargo/improving-cargo-loading-plans-by-using-a-hybrid-approach-with-quantum-annealers-to-optimize-cargo-in-the-bellyhold-of-passenger-aircraft",
+    "target_actor": "IAG Cargo",
     "relation_label": "networking",
     "relation_label_confidence": "high"
   },
@@ -220,6 +270,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "a Deloitte challenge",
+    "occurrence_sentence": "Our approach consists of combining QUBO, quantum walks and a discretization of the air space. Secondly, we have made great progress creating an algorithm for aircraft climb optimization. Using real flight data with aeronautical and computational expertise, we have a solid, consolidated R&D project with promising applications. We will be publishing papers on both of our developments, so stay tuned for more on this! Our R&D team has two main working lines related to sustainable practices and operational efficiency. Firstly, we have approached the multi-airplane routing problem, meaning, organizing paths from several flights in order to minimize climatic impact – a problem first posed in a Deloitte challenge where we got honourable mentions.",
+    "page": 3,
+    "source_actor": "Quantum-South",
+    "source_document": "https://quantum-south.com/airlinescargo/green-air-cargo-ops-with-quantum-optimization",
+    "target_actor": "Deloitte",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "strategic partnership",
     "occurrence_sentence": "Kipu Quantum and Quantum-South announce strategic partnership",
     "page": 4,
@@ -256,6 +316,26 @@
     "occurrence_sentence": "Kipu Quantum and Quantum-South announce strategic partnership",
     "source_document": "https://quantum-south.com/airlinescargo/quantum-south-a-finalist-in-the-hello-tomorrow-global-challenge",
     "page": 6,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "the Hub enables us to showcase our solutions at the highest industry",
+    "occurrence_sentence": "To API Providers such as Quantum-South, the Hub enables us to showcase our solutions at the highest industry standards, develop partnerships and monitor user adoption.",
+    "page": 2,
+    "source_actor": "Quantum-South",
+    "source_document": "https://quantum-south.com/airlinescargo/apso-on-iatas-open-api-hub",
+    "target_actor": "IATA",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Quantum-South",
+    "target_actor": "IATA",
+    "interaction_phrase": "the Hub enables us to showcase our solutions",
+    "occurrence_sentence": "To API Providers such as Quantum-South, the Hub enables us to showcase our solutions at the highest industry standards, develop partnerships and monitor user adoption.",
+    "source_document": "https://quantum-south.com/airlinescargo/apso-on-iatas-open-api-hub",
+    "page": 3,
     "relation_label": "networking",
     "relation_label_confidence": "high"
   },
@@ -560,6 +640,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "IBM Quantum technology",
+    "occurrence_sentence": "The startup will use IBM Quantum technology to develop, test, and run proof of concepts of potentially more-effective solutions for cargo logistics, such as efficient container cargo management and fuel optimization scenarios for airplanes, among others.",
+    "page": 3,
+    "source_actor": "Quantum-South",
+    "source_document": "https://quantum-south.com/airlinescargo/quantum-south-joins-ibm-quantum-network-to-explore-quantum-computing-applications-in-logistics",
+    "target_actor": "IBM Quantum",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "IBM Quantum technology and resources",
     "occurrence_sentence": "\"Based on our research and product development strategy, we plan to use IBM Quantum technology and resources to continue building and deepening competencies in quantum computing to apply it to cargo industry use cases\", said Dr. Rafael Sotelo, Co-Founder of Quantum-South.",
     "page": 3,
@@ -592,6 +682,16 @@
   {
     "source_actor": "Quantum-South",
     "target_actor": "IBM Quantum",
+    "interaction_phrase": "use IBM Quantum technology",
+    "occurrence_sentence": "The startup will use IBM Quantum technology to develop, test, and run proof of concepts of potentially more-effective solutions for cargo logistics, such as efficient container cargo management and fuel optimization scenarios for airplanes, among others.",
+    "source_document": "https://quantum-south.com/airlinescargo/quantum-south-joins-ibm-quantum-network-to-explore-quantum-computing-applications-in-logistics",
+    "page": 4,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Quantum-South",
+    "target_actor": "IBM Quantum",
     "interaction_phrase": "use IBM Quantum technology and resources",
     "occurrence_sentence": "\"Based on our research and product development strategy, we plan to use IBM Quantum technology and resources to continue building and deepening competencies in quantum computing to apply it to cargo industry use cases\", said Dr. Rafael Sotelo, Co-Founder of Quantum-South.",
     "source_document": "https://quantum-south.com/airlinescargo/quantum-south-joins-ibm-quantum-network-to-explore-quantum-computing-applications-in-logistics",
@@ -614,6 +714,16 @@
     "target_actor": "IBM Quantum Network",
     "interaction_phrase": "member of the IBM Quantum Network",
     "occurrence_sentence": "As the first member of the IBM Quantum Network in Latin America, Quantum-South is well positioned to build on our promising work in the area of logistics and optimization.",
+    "source_document": "https://quantum-south.com/airlinescargo/quantum-south-joins-ibm-quantum-network-to-explore-quantum-computing-applications-in-logistics",
+    "page": 5,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Quantum-South",
+    "target_actor": "IBM Quantum Network",
+    "interaction_phrase": "part of the IBM Quantum Network",
+    "occurrence_sentence": "Quantum-South is the first company in Latin America to be a part of the IBM Quantum Network.",
     "source_document": "https://quantum-south.com/airlinescargo/quantum-south-joins-ibm-quantum-network-to-explore-quantum-computing-applications-in-logistics",
     "page": 5,
     "relation_label": "networking",
@@ -706,6 +816,16 @@
     "occurrence_sentence": "Furthermore, at Air Cargo Next, the company's Co-Founder, Dr. Rafael Sotelo, and Martin Machin Cladera were recognized as air cargo executives to watch.",
     "source_document": "https://quantum-south.com/airlinescargo/quantum-south-showcased-cargo-optimization-solutions-at-air-cargo-tech-summit-in-brussels",
     "page": 2,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "at Air Cargo Next",
+    "occurrence_sentence": "Furthermore, at Air Cargo Next, the company's Co-Founder, Dr. Rafael Sotelo, and Martin Machin Cladera were recognized as air cargo executives to watch.",
+    "page": 3,
+    "source_actor": "Quantum-South",
+    "source_document": "https://quantum-south.com/airlinescargo/quantum-south-showcased-cargo-optimization-solutions-at-air-cargo-tech-summit-in-brussels",
+    "target_actor": "Air Cargo Next",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -966,7 +1086,7 @@
     "occurrence_sentence": "Kipu Quantum GmbH, a German quantum software company focusing on developing application- and hardware-specific quantum solutions for or a wide range of industries, and Quantum-South announce strategic partnership.",
     "source_document": "https://quantum-south.com/blog",
     "page": 4,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {

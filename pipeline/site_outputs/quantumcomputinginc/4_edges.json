@@ -20,13 +20,33 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "QCi",
+    "target_actor": "QPhoton",
+    "interaction_phrase": "The combination of QCi and QPhoton",
+    "occurrence_sentence": "The combination of QCi and QPhoton delivers the first ready-to-run broadly accessible and affordable quantum photonic systems (QPS) that can be used by non-quantum experts, anywhere, for real-world business applications.",
+    "source_document": "https://quantumcomputinginc.com/investor-relations",
+    "page": 8,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "the combination of QCi and QPhoton",
+    "occurrence_sentence": "The combination of QCi and QPhoton delivers the first ready-to-run broadly accessible and affordable quantum photonic systems (QPS) that can be used by non-quantum experts, anywhere, for real-world business applications.",
+    "page": 9,
+    "source_actor": "QCi",
+    "source_document": "https://quantumcomputinginc.com/investor-relations",
+    "target_actor": "QPhoton",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Yuping Huang",
     "target_actor": "QCi",
     "interaction_phrase": "CEO and Chairman of Quantum Computing Inc",
     "occurrence_sentence": "In Episode 142, Yuping Huang, CEO and Chairman of Quantum Computing Inc and Physics Professor at Stevens Institute of Technology, joins Patrick and Ciprian to make the case for photonics, not just as ...",
     "source_document": "https://quantumcomputinginc.com/news",
     "page": 6,
-    "relation_label": "networking",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -36,7 +56,7 @@
     "occurrence_sentence": "In Episode 142, Yuping Huang, CEO and Chairman of Quantum Computing Inc and Physics Professor at Stevens Institute of Technology, joins Patrick and Ciprian to make the case for photonics, not just as ...",
     "source_document": "https://quantumcomputinginc.com/news",
     "page": 6,
-    "relation_label": "networking",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -46,7 +66,7 @@
     "source_actor": "Yuping Huang",
     "source_document": "https://quantumcomputinginc.com/news",
     "target_actor": "QCi",
-    "relation_label": "networking",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -56,7 +76,7 @@
     "source_actor": "Yuping Huang",
     "source_document": "https://quantumcomputinginc.com/news",
     "target_actor": "Stevens Institute of Technology",
-    "relation_label": "networking",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -66,7 +86,7 @@
     "source_actor": "QCi",
     "source_document": "https://quantumcomputinginc.com/company",
     "target_actor": "Stevens Institute of Technology",
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -76,7 +96,87 @@
     "occurrence_sentence": "QCi's intellectual property portfolio is an ever growing set of patents developed by our in house researchers either during their time at the Steven's Institute of Technology, or while at QCi.",
     "source_document": "https://quantumcomputinginc.com/company",
     "page": 3,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Yuping Huang",
+    "target_actor": "Stevens Institute of Technology",
+    "interaction_phrase": "founded and directed the Center for Quantum Science and Engineering",
+    "occurrence_sentence": "He also founded and directed the Center for Quantum Science and Engineering and Viola W. and serves as the Elbert C. Brinning Endowed Professor of Physics at Stevens Institute of Technology.",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "page": 4,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Yuping Huang",
+    "target_actor": "Northwestern University",
+    "interaction_phrase": "previously served as a research faculty member and principal investigator",
+    "occurrence_sentence": "He earned his Ph.D. in quantum AMO physics in 2009 and previously served as a research faculty member and principal investigator at Northwestern University before joining Stevens in 2014.",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "page": 4,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Yuping Huang",
+    "target_actor": "Stevens Institute of Technology",
+    "interaction_phrase": "founded and directed the Center for Quantum Science and Engineering and Viola",
+    "occurrence_sentence": "He also founded and directed the Center for Quantum Science and Engineering and Viola W. and serves as the Elbert C. Brinning Endowed Professor of Physics at Stevens Institute of Technology.",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "page": 5,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Yuping Huang",
+    "target_actor": "Northwestern University",
+    "interaction_phrase": "previously served as a research faculty member and principal investigator",
+    "occurrence_sentence": "He earned his Ph.D. in quantum AMO physics in 2009 and previously served as a research faculty member and principal investigator at Northwestern University before joining Stevens in 2014.",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "page": 5,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Yuping Huang",
+    "target_actor": "DARPA",
+    "interaction_phrase": "led an extensive portfolio of quantum research initiatives supported by approximately $40",
+    "occurrence_sentence": "Throughout his career, he has led an extensive portfolio of quantum research initiatives supported by approximately $40 million in funding from organizations including DARPA, the National Science Foundation, the U.S. Navy, Air Force, Army, NASA, and private industry partners.",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "page": 5,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Yuping Huang",
+    "target_actor": "National Science Foundation",
+    "interaction_phrase": "led an extensive portfolio of quantum research initiatives supported by approximately $40",
+    "occurrence_sentence": "Throughout his career, he has led an extensive portfolio of quantum research initiatives supported by approximately $40 million in funding from organizations including DARPA, the National Science Foundation, the U.S. Navy, Air Force, Army, NASA, and private industry partners.",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "page": 5,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Yuping Huang",
+    "target_actor": "QPhoton",
+    "interaction_phrase": "founded QPhoton",
+    "occurrence_sentence": "Prior to joining QCi, Dr. Huang founded QPhoton, where he focused on advancing the commercialization of quantum technologies and developing practical solutions for applications in big data, cybersecurity, remote sensing, and healthcare.",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "page": 5,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Yuping Huang",
+    "target_actor": "QCi",
+    "interaction_phrase": "joining QCi",
+    "occurrence_sentence": "Prior to joining QCi, Dr. Huang founded QPhoton, where he focused on advancing the commercialization of quantum technologies and developing practical solutions for applications in big data, cybersecurity, remote sensing, and healthcare.",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "page": 5,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -90,6 +190,136 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Yuping Huang",
+    "target_actor": "Northwestern University",
+    "interaction_phrase": "previously served as a research faculty member and principal investigator",
+    "occurrence_sentence": "He earned his Ph.D. in quantum AMO physics in 2009 and previously served as a research faculty member and principal investigator at Northwestern University before joining Stevens in 2014.",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "page": 9,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "founded and directed the Center for Quantum Science and Engineering and Viola",
+    "occurrence_sentence": "He also founded and directed the Center for Quantum Science and Engineering and Viola W. and serves as the Elbert C. Brinning Endowed Professor of Physics at Stevens Institute of Technology.",
+    "page": 10,
+    "source_actor": "Yuping Huang",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "target_actor": "Stevens Institute of Technology",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "previously served as a research faculty member and principal investigator",
+    "occurrence_sentence": "He earned his Ph.D. in quantum AMO physics in 2009 and previously served as a research faculty member and principal investigator at Northwestern University before joining Stevens in 2014.",
+    "page": 10,
+    "source_actor": "Yuping Huang",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "target_actor": "Northwestern University",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "supported by approximately $40 million in funding from organizations including DARPA",
+    "occurrence_sentence": "Throughout his career, he has led an extensive portfolio of quantum research initiatives supported by approximately $40 million in funding from organizations including DARPA, the National Science Foundation, the U.S. Navy, Air Force, Army, NASA, and private industry partners.",
+    "page": 10,
+    "source_actor": "Yuping Huang",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "target_actor": "DARPA",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "supported by approximately $40 million in funding from organizations including the National",
+    "occurrence_sentence": "Throughout his career, he has led an extensive portfolio of quantum research initiatives supported by approximately $40 million in funding from organizations including DARPA, the National Science Foundation, the U.S. Navy, Air Force, Army, NASA, and private industry partners.",
+    "page": 10,
+    "source_actor": "Yuping Huang",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "target_actor": "National Science Foundation",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "founded QPhoton",
+    "occurrence_sentence": "Prior to joining QCi, Dr. Huang founded QPhoton, where he focused on advancing the commercialization of quantum technologies and developing practical solutions for applications in big data, cybersecurity, remote sensing, and healthcare.",
+    "page": 10,
+    "source_actor": "Yuping Huang",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "target_actor": "QPhoton",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "joined QCi",
+    "occurrence_sentence": "Prior to joining QCi, Dr. Huang founded QPhoton, where he focused on advancing the commercialization of quantum technologies and developing practical solutions for applications in big data, cybersecurity, remote sensing, and healthcare.",
+    "page": 10,
+    "source_actor": "Yuping Huang",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "target_actor": "QCi",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Yong Meng Sua",
+    "target_actor": "QPhoton",
+    "interaction_phrase": "founded QPhoton",
+    "occurrence_sentence": "Prior to joining QCi, Dr. Huang founded QPhoton, where he focused on advancing the commercialization of quantum technologies and developing practical solutions for applications in big data, cybersecurity, remote sensing, and healthcare.",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "page": 11,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Yong Meng Sua",
+    "target_actor": "QCi",
+    "interaction_phrase": "joining QCi",
+    "occurrence_sentence": "Prior to joining QCi, Dr. Huang founded QPhoton, where he focused on advancing the commercialization of quantum technologies and developing practical solutions for applications in big data, cybersecurity, remote sensing, and healthcare.",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "page": 11,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Yong Meng Sua",
+    "target_actor": "QPhoton",
+    "interaction_phrase": "served as Chief Scientific Officer at QPhoton",
+    "occurrence_sentence": "Prior to joining QCi, he served as Chief Scientific Officer at QPhoton, where he helped shape the company's scientific vision and drive its quantum technology commercialization initiatives.",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "page": 11,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Yong Meng Sua",
+    "target_actor": "Stevens Institute of Technology",
+    "interaction_phrase": "holds an appointment as Research Assistant Professor of Physics at Stevens Institute",
+    "occurrence_sentence": "He also holds an appointment as Research Assistant Professor of Physics at Stevens Institute of Technology.",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "page": 11,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Yong Meng Sua",
+    "target_actor": "QPhoton",
+    "interaction_phrase": "served as Chief Scientific Officer",
+    "occurrence_sentence": "Prior to joining QCi, he served as Chief Scientific Officer at QPhoton, where he helped shape the company's scientific vision and drive its quantum technology commercialization initiatives.",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "page": 12,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Yong Meng Sua",
+    "target_actor": "Stevens Institute of Technology",
+    "interaction_phrase": "holds an appointment as Research Assistant Professor of Physics",
+    "occurrence_sentence": "He also holds an appointment as Research Assistant Professor of Physics at Stevens Institute of Technology.",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "page": 12,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Milan Begliarbekov",
     "target_actor": "QCi",
     "interaction_phrase": "serves as Chief Operating Officer",
@@ -100,13 +330,53 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Milan Begliarbekov",
+    "target_actor": "City University of New York",
+    "interaction_phrase": "served as a Research Assistant Professor and Director of the Nanofabrication Facility",
+    "occurrence_sentence": "Prior to joining QCi, Dr. Begliarbekov served as a Research Assistant Professor and Director of the Nanofabrication Facility at the City University of New York, where he oversaw the design, commissioning, and day-to-day operations of a leading regional nanofabrication center supporting both academic researchers and industry partners, from early-stage startups to established companies.",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "page": 12,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Milan Begliarbekov",
+    "target_actor": "City University of New York",
+    "interaction_phrase": "served as a Research Assistant Professor and Director of the Nanofabrication Facility",
+    "occurrence_sentence": "Prior to joining QCi, Dr. Begliarbekov served as a Research Assistant Professor and Director of the Nanofabrication Facility at the City University of New York, where he oversaw the design, commissioning, and day-to-day operations of a leading regional nanofabrication center supporting both academic researchers and industry partners, from early-stage startups to established companies.",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "page": 13,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Dr. Dianat",
     "target_actor": "Nanograss Solar LLC",
     "interaction_phrase": "served as Chief Technology Officer",
     "occurrence_sentence": "From 2018 to 2021, Dr. Dianat served as Chief Technology Officer at Nanograss Solar LLC., where he led the commercialization of high-speed photodetector technologies.",
     "source_document": "https://quantumcomputinginc.com/company",
     "page": 13,
-    "relation_label": "technology_transfer",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dr. Dianat",
+    "target_actor": "Drexel University",
+    "interaction_phrase": "served as Entrepreneur-in-Residence",
+    "occurrence_sentence": "He later served as Entrepreneur-in-Residence at Drexel University while also working as a scientist at Princeton Infrared Technologies, contributing to the development of advanced infrared imaging systems.",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "page": 13,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dr. Dianat",
+    "target_actor": "Optogration",
+    "interaction_phrase": "Senior Photonics Engineer",
+    "occurrence_sentence": "From 2022 to 2023, he was Senior Photonics Engineer at Optogration, a Luminar company, where he led commercial strategy, business development, and scale-up efforts for photonic detector chips used in automotive LiDAR applications.",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "page": 13,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -116,7 +386,107 @@
     "source_actor": "Dr. Dianat",
     "source_document": "https://quantumcomputinginc.com/company",
     "target_actor": "Nanograss Solar LLC",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Entrepreneur-in-Residence",
+    "occurrence_sentence": "He later served as Entrepreneur-in-Residence at Drexel University while also working as a scientist at Princeton Infrared Technologies, contributing to the development of advanced infrared imaging systems.",
+    "page": 14,
+    "source_actor": "Dr. Dianat",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "target_actor": "Drexel University",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Senior Photonics Engineer",
+    "occurrence_sentence": "From 2022 to 2023, he was Senior Photonics Engineer at Optogration, a Luminar company, where he led commercial strategy, business development, and scale-up efforts for photonic detector chips used in automotive LiDAR applications.",
+    "page": 14,
+    "source_actor": "Dr. Dianat",
+    "source_document": "https://quantumcomputinginc.com/company",
+    "target_actor": "Optogration",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "recent acquisitions",
+    "occurrence_sentence": "Our recent acquisitions represent an important strategic step for QCi.",
+    "page": 2,
+    "source_actor": "QCi",
+    "source_document": "https://quantumcomputinginc.com/company/subsidiaries",
+    "target_actor": "Freedom Photonics",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "recent acquisitions",
+    "occurrence_sentence": "Our recent acquisitions represent an important strategic step for QCi.",
+    "page": 2,
+    "source_actor": "QCi",
+    "source_document": "https://quantumcomputinginc.com/company/subsidiaries",
+    "target_actor": "EM4",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QCi",
+    "target_actor": "Freedom Photonics",
+    "interaction_phrase": "recent acquisitions",
+    "occurrence_sentence": "Our recent acquisitions represent an important strategic step for QCi.",
+    "source_document": "https://quantumcomputinginc.com/company/subsidiaries",
+    "page": 3,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QCi",
+    "target_actor": "EM4",
+    "interaction_phrase": "recent acquisitions",
+    "occurrence_sentence": "Our recent acquisitions represent an important strategic step for QCi.",
+    "source_document": "https://quantumcomputinginc.com/company/subsidiaries",
+    "page": 3,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QCi",
+    "target_actor": "Optogration",
+    "interaction_phrase": "recent acquisitions",
+    "occurrence_sentence": "Our recent acquisitions represent an important strategic step for QCi.",
+    "source_document": "https://quantumcomputinginc.com/company/subsidiaries",
+    "page": 3,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QCi",
+    "target_actor": "NuCrypt",
+    "interaction_phrase": "recent acquisitions",
+    "occurrence_sentence": "Our recent acquisitions represent an important strategic step for QCi.",
+    "source_document": "https://quantumcomputinginc.com/company/subsidiaries",
+    "page": 3,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "combining advanced lasers, detectors, and manufacturing capabilities with our photonics platform",
+    "occurrence_sentence": "QCi is bringing together complementary expertise to advance our shared mission. By combining advanced lasers, detectors, and manufacturing capabilities with our photonics platform, we now have end-to-end control of the system by enabling a faster path from innovation to scalable products.",
+    "page": 4,
+    "source_actor": "QCi",
+    "source_document": "https://quantumcomputinginc.com/company/subsidiaries",
+    "target_actor": "Optogration",
     "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "bringing together complementary expertise",
+    "occurrence_sentence": "QCi is bringing together complementary expertise to advance our shared mission.",
+    "page": 5,
+    "source_actor": "QCi",
+    "source_document": "https://quantumcomputinginc.com/company/subsidiaries",
+    "target_actor": "NuCrypt",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -126,13 +496,23 @@
     "occurrence_sentence": "QCi's intellectual property portfolio is an ever-growing set of patents developed by our in-house researchers either during their time at the Steven's Institute of Technology or while at QCi.",
     "source_document": "https://quantumcomputinginc.com/learn/research-and-publications",
     "page": 3,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
     "source_actor": "QCi",
     "target_actor": "Stevens Institute of Technology",
     "interaction_phrase": "during their time at the Steven's Institute of Technology",
+    "occurrence_sentence": "QCi's intellectual property portfolio is an ever-growing set of patents developed by our in-house researchers either during their time at the Steven's Institute of Technology or while at QCi.",
+    "source_document": "https://quantumcomputinginc.com/learn/research-and-publications",
+    "page": 4,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QCi",
+    "target_actor": "Stevens Institute of Technology",
+    "interaction_phrase": "while at QCi",
     "occurrence_sentence": "QCi's intellectual property portfolio is an ever-growing set of patents developed by our in-house researchers either during their time at the Steven's Institute of Technology or while at QCi.",
     "source_document": "https://quantumcomputinginc.com/learn/research-and-publications",
     "page": 4,

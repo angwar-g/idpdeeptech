@@ -24,7 +24,7 @@
     "source_actor": "Queensland",
     "source_document": "https://thequantuminsider.com/2023/10/06/queensland-builds-five-pillar-strategy-to-build-quantum-ecosystem-deliver-quantum-benefits",
     "target_actor": "Australian Government",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high",
     "source_actor_key": "queensland",
     "target_actor_key": "australian government",
@@ -42,7 +42,7 @@
     "occurrence_sentence": "Queensland indicates that it is committed to collaborating with the Australian Government and other states and territories to create a thriving quantum technology ecosystem.",
     "source_document": "https://thequantuminsider.com/2023/10/06/queensland-builds-five-pillar-strategy-to-build-quantum-ecosystem-deliver-quantum-benefits",
     "page": 16,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high",
     "source_actor_key": "queensland",
     "target_actor_key": "australian government",
@@ -72,6 +72,24 @@
     "functional_space_review_reason": "target_actor_classification_needs_review; functional_space:Unknown"
   },
   {
+    "interaction_phrase": "has served as a writer, editor and analyst at The Quantum Insider",
+    "occurrence_sentence": "He has served as a writer, editor and analyst at The Quantum Insider since its inception.",
+    "page": 17,
+    "source_actor": "Quantum Insider (TQI)",
+    "source_document": "https://thequantuminsider.com/2023/10/06/queensland-builds-five-pillar-strategy-to-build-quantum-ecosystem-deliver-quantum-benefits",
+    "target_actor": "Matt Swayne",
+    "relation_label": "networking",
+    "relation_label_confidence": "high",
+    "source_actor_key": "quantum insider",
+    "target_actor_key": "matt swayne",
+    "source_helix": "Civil Society",
+    "target_helix": "Academia",
+    "helix_pair": "Civil Society–Academia",
+    "functional_space": "Public",
+    "functional_space_needs_review": true,
+    "functional_space_review_reason": "target_actor_classification_needs_review"
+  },
+  {
     "interaction_phrase": "companies and license technologies from across Australia",
     "occurrence_sentence": "We can also attract companies and license technologies from across Australia and the world to develop quantum and advanced technology products in Queensland.",
     "page": 17,
@@ -88,5 +106,23 @@
     "functional_space": "Unknown",
     "functional_space_needs_review": true,
     "functional_space_review_reason": "target_actor_classification_needs_review; functional_space:Unknown"
+  },
+  {
+    "source_actor": "Matt Swayne",
+    "target_actor": "Quantum Insider (TQI)",
+    "interaction_phrase": "has served as a writer, editor and analyst",
+    "occurrence_sentence": "He has served as a writer, editor and analyst at The Quantum Insider since its inception.",
+    "source_document": "https://thequantuminsider.com/2023/10/06/queensland-builds-five-pillar-strategy-to-build-quantum-ecosystem-deliver-quantum-benefits",
+    "page": 18,
+    "relation_label": "networking",
+    "relation_label_confidence": "high",
+    "source_actor_key": "matt swayne",
+    "target_actor_key": "quantum insider",
+    "source_helix": "Academia",
+    "target_helix": "Civil Society",
+    "helix_pair": "Academia–Civil Society",
+    "functional_space": "Public",
+    "functional_space_needs_review": true,
+    "functional_space_review_reason": "source_actor_classification_needs_review"
   }
 ]

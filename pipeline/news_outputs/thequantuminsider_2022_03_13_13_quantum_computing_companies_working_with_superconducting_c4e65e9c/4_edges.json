@@ -40,6 +40,36 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Amazon Web Services (AWS)",
+    "target_actor": "IonQ",
+    "interaction_phrase": "IonQ's 30-qubit Forte system",
+    "occurrence_sentence": "In 2023, AWS introduced Braket Direct, a reservation-based program that grants exclusive access to high-performance quantum devices, including IonQ's 30-qubit Forte system.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 16,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "access their 5,000+ qubit systems",
+    "occurrence_sentence": "Their January 2025[ Leap Quantum LaunchPad program](https://thequantuminsider.com/2025/01/22/d-wave-announces-new-leap-quantum-launchpad-program-to-support-quantum-computing-applications/) offers startups and researchers a three-month free trial to access their 5,000+ qubit systems, development tools, and expert support , further broadening adoption and application of quantum technology.",
+    "page": 21,
+    "source_actor": "D-Wave",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "target_actor": "IBM",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "IBM",
+    "target_actor": "PASQAL",
+    "interaction_phrase": "including with firms like Pasqal",
+    "occurrence_sentence": "The company continues to build strategic partnerships, including with firms like Pasqal, to foster interoperability and advance quantum-centric supercomputing.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 22,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "IonQ",
     "target_actor": "Amazon",
     "interaction_phrase": "major cloud services like Amazon Braket",
@@ -117,7 +147,7 @@
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 26,
     "relation_label": "networking",
-    "relation_label_confidence": "medium"
+    "relation_label_confidence": "high"
   },
   {
     "source_actor": "NASA",
@@ -126,8 +156,8 @@
     "occurrence_sentence": "Founded in 2013 as a collaboration between Google, NASA, and the Universities Space Research Association, the Quantum Artificial Intelligence Lab quickly became a hub for innovation.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 26,
-    "relation_label": "networking",
-    "relation_label_confidence": "medium"
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
   },
   {
     "source_actor": "Google",
@@ -137,7 +167,7 @@
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 27,
     "relation_label": "networking",
-    "relation_label_confidence": "medium"
+    "relation_label_confidence": "high"
   },
   {
     "source_actor": "NASA",
@@ -147,7 +177,7 @@
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 27,
     "relation_label": "networking",
-    "relation_label_confidence": "medium"
+    "relation_label_confidence": "high"
   },
   {
     "source_actor": "Google Quantum AI",
@@ -157,6 +187,16 @@
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 28,
     "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Google Quantum AI",
+    "target_actor": "QuEra Computing",
+    "interaction_phrase": "investing in QuEra Computing",
+    "occurrence_sentence": "In 2024, the company further deepened its reach into the quantum ecosystem by investing in QuEra Computing, aiming to enhance joint capabilities in quantum error correction.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 28,
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -196,7 +236,7 @@
     "occurrence_sentence": "In 2025, Microsoft collaborated with Quantinuum to achieve high-fidelity entanglement of 12 logical qubits and is co-developing a 24-logical-qubit commercial system with Atom Computing.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 32,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -206,7 +246,7 @@
     "occurrence_sentence": "In 2025, Microsoft collaborated with Quantinuum to achieve high-fidelity entanglement of 12 logical qubits and is co-developing a 24-logical-qubit commercial system with Atom Computing.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 32,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -226,7 +266,7 @@
     "occurrence_sentence": "Under the leadership of Julie Love, Partner and Product Leader for Quantum Computing, Microsoft's quantum strategy reflects both patience and persistence, focusing on high-risk, high-reward innovation to ultimately achieve practical quantum advantage through topological fault-tolerant architectures.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 32,
-    "relation_label": "networking",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -256,7 +296,7 @@
     "occurrence_sentence": "Under the leadership of Julie Love, Partner and Product Leader for Quantum Computing, Microsoft's quantum strategy reflects both patience and persistence, focusing on high-risk, high-reward innovation to ultimately achieve practical quantum advantage through topological fault-tolerant architectures.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 33,
-    "relation_label": "networking",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -286,7 +326,27 @@
     "occurrence_sentence": "QCI maintains a small but growing network of partnerships and investors, including a collaboration with millionways to integrate AI sensing algorithms with QCI's photonic quantum computing capabilities.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 36,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Rigetti",
+    "target_actor": "Microsoft Azure",
+    "interaction_phrase": "made its hardware available on platforms like Microsoft Azure",
+    "occurrence_sentence": "It was one of the first to deliver quantum computing over the cloud in 2017 and has since made its hardware available on platforms like Microsoft Azure and Amazon Braket.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 37,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Rigetti",
+    "target_actor": "Amazon",
+    "interaction_phrase": "made its hardware available on platforms like Amazon Braket",
+    "occurrence_sentence": "It was one of the first to deliver quantum computing over the cloud in 2017 and has since made its hardware available on platforms like Microsoft Azure and Amazon Braket.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 37,
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -300,6 +360,26 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "available on platforms like Microsoft Azure",
+    "occurrence_sentence": "It was one of the first to deliver quantum computing over the cloud in 2017 and has since made its hardware available on platforms like Microsoft Azure and Amazon Braket.",
+    "page": 38,
+    "source_actor": "Rigetti",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "target_actor": "Microsoft Azure",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "available on platforms like Amazon Braket",
+    "occurrence_sentence": "It was one of the first to deliver quantum computing over the cloud in 2017 and has since made its hardware available on platforms like Microsoft Azure and Amazon Braket.",
+    "page": 38,
+    "source_actor": "Rigetti",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "target_actor": "Amazon",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "In collaboration with Riverlane",
     "occurrence_sentence": "In collaboration with Riverlane, Rigetti achieved a breakthrough in real-time, low-latency quantum error correction in October 2024.",
     "page": 38,
@@ -310,13 +390,93 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "strategic collaborations include NVIDIA",
+    "occurrence_sentence": "Its strategic collaborations include Keysight Technologies, NVIDIA, Bluefors, and Microsoft Azure.",
+    "page": 38,
+    "source_actor": "Rigetti",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "target_actor": "NVIDIA",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "strategic collaborations include Microsoft Azure",
+    "occurrence_sentence": "Its strategic collaborations include Keysight Technologies, NVIDIA, Bluefors, and Microsoft Azure.",
+    "page": 38,
+    "source_actor": "Rigetti",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "target_actor": "Microsoft Azure",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Rigetti",
+    "target_actor": "NVIDIA",
+    "interaction_phrase": "strategic collaborations include ... NVIDIA",
+    "occurrence_sentence": "Its strategic collaborations include Keysight Technologies, NVIDIA, Bluefors, and Microsoft Azure.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 39,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Rigetti",
+    "target_actor": "Microsoft Azure",
+    "interaction_phrase": "strategic collaborations include ... Microsoft Azure",
+    "occurrence_sentence": "Its strategic collaborations include Keysight Technologies, NVIDIA, Bluefors, and Microsoft Azure.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 39,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "1QBit",
+    "target_actor": "D-Wave",
+    "interaction_phrase": "approached D-Wave",
+    "occurrence_sentence": "The company was co-founded by Andrew Fursman, Landon Downs and Hamidreza Han, who initially approached D-Wave in the 2000s with the idea of building a pure software layer for quantum annealers.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 40,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "initially approached D-Wave",
+    "occurrence_sentence": "The company was co-founded by Andrew Fursman, Landon Downs and Hamidreza Han, who initially approached D-Wave in the 2000s with the idea of building a pure software layer for quantum annealers.",
+    "page": 41,
+    "source_actor": "1QBit",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "target_actor": "D-Wave",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "a member of",
+    "occurrence_sentence": "The company is a member of key consortia including Les Maisons du Quantique, QED-C, and Le Lab Quantique.",
+    "page": 45,
+    "source_actor": "Alpine Quantum Technologies (AQT)",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "target_actor": "Les Maisons du Quantique",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "a member of",
+    "occurrence_sentence": "The company is a member of key consortia including Les Maisons du Quantique, QED-C, and Le Lab Quantique.",
+    "page": 45,
+    "source_actor": "Alpine Quantum Technologies (AQT)",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "target_actor": "QED-C",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Alpine Quantum Technologies (AQT)",
     "target_actor": "European Quantum Industry Consortium (QuIC)",
     "interaction_phrase": "is a member of",
     "occurrence_sentence": "AQT is a member of the European Quantum Industry Consortium (QuIC) and maintains active partnerships with three organizations and three research centers.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 46,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -336,7 +496,7 @@
     "occurrence_sentence": "AQT is a member of the European Quantum Industry Consortium (QuIC) and maintains active partnerships with three organizations and three research centers.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 47,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -372,11 +532,41 @@
   {
     "source_actor": "Atom Computing",
     "target_actor": "Microsoft",
+    "interaction_phrase": "the two companies announced their joint development of quantum systems",
+    "occurrence_sentence": "In September 2024, the two companies announced their joint development of quantum systems based on Atom's neutral atom hardware.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 50,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Atom Computing",
+    "target_actor": "Microsoft",
     "interaction_phrase": "Atom Computing is also collaborating with Microsoft",
     "occurrence_sentence": "Atom Computing is also collaborating with Microsoft on building utility-scale, fault-tolerant quantum supercomputers.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 51,
     "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Atom Computing",
+    "target_actor": "Microsoft",
+    "interaction_phrase": "joint development of quantum systems",
+    "occurrence_sentence": "In September 2024, the two companies announced their joint development of quantum systems based on Atom's neutral atom hardware.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 51,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "BQP",
+    "target_actor": "Defense Advanced Research Projects Agency (DARPA)",
+    "interaction_phrase": "selected for DARPA's IMPAQT program",
+    "occurrence_sentence": "In 2023, [the company was selected for DARPA's IMPAQT program](https://thequantuminsider.com/2023/10/26/bluequbits-algorithm-chosen-by-darpa-leveraging-gpu-simulators-and-infrastructure-to-advance-quantum-ai/), where it is developing AI/ML algorithms optimized for NISQ-era quantum devices.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 53,
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -386,7 +576,7 @@
     "occurrence_sentence": "In November 2022, Classiq announced a collaboration with Q-CTRL to deliver an end-to-end development environment for quantum algorithms.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 55,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -396,7 +586,27 @@
     "occurrence_sentence": "In November 2022, Classiq announced a collaboration with Q-CTRL to deliver an end-to-end development environment for quantum algorithms.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 56,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Classiq",
+    "target_actor": "QInnovision",
+    "interaction_phrase": "member of leading quantum consortia including QInnovision",
+    "occurrence_sentence": "It is also a member of leading quantum consortia including QInnovision, Le Lab Quantique, and Les Maisons du Quantique, reflecting its deep integration in both commercial and academic quantum communities.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 56,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Classiq",
+    "target_actor": "Les Maisons du Quantique",
+    "interaction_phrase": "member of leading quantum consortia including Les Maisons du Quantique",
+    "occurrence_sentence": "It is also a member of leading quantum consortia including QInnovision, Le Lab Quantique, and Les Maisons du Quantique, reflecting its deep integration in both commercial and academic quantum communities.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 56,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -410,13 +620,53 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Delft Circuits",
+    "target_actor": "Quantum Business Network (QBN)",
+    "interaction_phrase": "leading industry consortia, including Quantum Business Network (QBN)",
+    "occurrence_sentence": "The company is also actively involved in leading industry consortia, including Quantum Business Network (QBN), Quantum Delta NL, and QuIC, reflecting its integral role in the European quantum ecosystem.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 59,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Delft Circuits",
+    "target_actor": "European Quantum Industry Consortium (QuIC)",
+    "interaction_phrase": "leading industry consortia, including QuIC",
+    "occurrence_sentence": "The company is also actively involved in leading industry consortia, including Quantum Business Network (QBN), Quantum Delta NL, and QuIC, reflecting its integral role in the European quantum ecosystem.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 59,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Delft Circuits",
+    "target_actor": "Quantum Business Network (QBN)",
+    "interaction_phrase": "leading industry consortia, including Quantum Business Network (QBN)",
+    "occurrence_sentence": "The company is also actively involved in leading industry consortia, including Quantum Business Network (QBN), Quantum Delta NL, and QuIC, reflecting its integral role in the [European quantum ecosystem](https://thequantuminsider.com/2025/07/03/whats-europes-quantum-strategy-breaking-down-europes-coordinated-plan-for-global-quantum-leadership/).",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 60,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Delft Circuits",
+    "target_actor": "European Quantum Industry Consortium (QuIC)",
+    "interaction_phrase": "leading industry consortia, including QuIC",
+    "occurrence_sentence": "The company is also actively involved in leading industry consortia, including Quantum Business Network (QBN), Quantum Delta NL, and QuIC, reflecting its integral role in the [European quantum ecosystem](https://thequantuminsider.com/2025/07/03/whats-europes-quantum-strategy-breaking-down-europes-coordinated-plan-for-global-quantum-leadership/).",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 60,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Diraq",
     "target_actor": "United States",
     "interaction_phrase": "collaborations with partners in Australia, the United States, and beyond",
     "occurrence_sentence": "To support its growth, Diraq has opened a new commercial laboratory in Sydney, aimed at accelerating its development roadmap and strengthening collaborations with partners in Australia, the United States, and beyond.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 63,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -436,7 +686,7 @@
     "occurrence_sentence": "Founded in 2020 as a spin-off from the Chair of Quantum Optics at the University of Siegen, eleQtron is a private German company developing ion-trap quantum computers with a focus on commercial deployment.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 66,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -456,7 +706,7 @@
     "occurrence_sentence": "With a talented team and active collaborations with five organizations, one university, two research centers, and three investors, eleQtron is a member of both the Quantum Business Network (QBN) and QuIC.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 66,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -466,7 +716,7 @@
     "occurrence_sentence": "With a talented team and active collaborations with five organizations, one university, two research centers, and three investors, eleQtron is a member of both the Quantum Business Network (QBN) and QuIC.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 66,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -487,6 +737,46 @@
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 67,
     "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Horizon Quantum Computing",
+    "target_actor": "Southeast Asia Quantum Industry Association",
+    "interaction_phrase": "is a member of the Southeast Asia Quantum Industry Association",
+    "occurrence_sentence": "It is also a member of the Southeast Asia Quantum Industry Association, underscoring its influential position within the regional quantum ecosystem.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 70,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Horizon Quantum Computing",
+    "target_actor": "Southeast Asia Quantum Industry Association",
+    "interaction_phrase": "is also a member of",
+    "occurrence_sentence": "It is also a member of the Southeast Asia Quantum Industry Association, underscoring its influential position within the regional quantum ecosystem.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 71,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "HQS Quantum Simulations",
+    "target_actor": "BASF",
+    "interaction_phrase": "Their client portfolio includes",
+    "occurrence_sentence": "Their client portfolio includes global leaders such as BASF and Bosch, highlighting the commercial value of HQS's domain-specific quantum solutions.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 71,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Their client portfolio includes global leaders such as BASF",
+    "occurrence_sentence": "Their client portfolio includes global leaders such as BASF and Bosch, highlighting the commercial value of HQS's domain-specific quantum solutions.",
+    "page": 72,
+    "source_actor": "HQS Quantum Simulations",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "target_actor": "BASF",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -507,6 +797,16 @@
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "target_actor": "QInnovision",
     "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "fiber collimation optics",
+    "occurrence_sentence": "Their miniMOT V2 system and fiber collimation optics (with Thorlabs) further support quantum sensing and lab-based development.",
+    "page": 76,
+    "source_actor": "Infleqtion",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "target_actor": "Thorlabs",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -570,13 +870,53 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Multiverse Computing",
+    "target_actor": "Les Maisons du Quantique",
+    "interaction_phrase": "is an active member of consortia such as ... Les Maisons du",
+    "occurrence_sentence": "The company maintains partnerships with 16 enterprise users, 52 organizations, and 7 research centers, and is an active member of consortia such as Le Lab Quantique, UKQuantum, and Les Maisons du Quantique.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 81,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Multiverse Computing",
+    "target_actor": "Les Maisons du Quantique",
+    "interaction_phrase": "is an active member of consortia such as ... Les Maisons du",
+    "occurrence_sentence": "The company maintains partnerships with 16 enterprise users, 52 organizations, and 7 research centers, and is an active member of consortia such as Le Lab Quantique, UKQuantum, and Les Maisons du Quantique.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 82,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Nord Quantique",
+    "target_actor": "C2MI",
+    "interaction_phrase": "partnered in October 2024 with C2MI in Quebec",
+    "occurrence_sentence": "To support chip production and growth, the company partnered in October 2024 with C2MI in Quebec and NY CREATES in New York, securing a robust supply chain for its superconducting and CMOS-based qubit fabrication.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 82,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Nord Quantique",
     "target_actor": "C2MI",
     "interaction_phrase": "partnered in October 2024 with C2MI",
     "occurrence_sentence": "To support chip production and growth, [the company partnered in October 2024 with C2MI in Quebec and NY CREATES in New York](https://thequantuminsider.com/2024/10/23/nord-quantique-secures-semiconductor-supply-chain-through-two-new-partnerships/), securing a robust supply chain for its superconducting and CMOS-based qubit fabrication.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 83,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "ORCA Computing",
+    "target_actor": "UK Ministry of Defence",
+    "interaction_phrase": "partnered with",
+    "occurrence_sentence": "In 2022, it partnered with the UK Ministry of Defence to explore photonic quantum computing for defense applications.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 84,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -586,6 +926,26 @@
     "occurrence_sentence": "ORCA is further developing a hybrid quantum testbed at the UK National Quantum Computing Centre (NQCC), which includes GPU integration to explore quantum-enhanced machine learning and neural networks.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 84,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "ORCA Computing",
+    "target_actor": "UK Ministry of Defence",
+    "interaction_phrase": "partnered with",
+    "occurrence_sentence": "In 2022, it partnered with the UK Ministry of Defence to explore photonic quantum computing for defense applications.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 85,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "ORCA Computing",
+    "target_actor": "UK National Quantum Computing Centre (NQCC)",
+    "interaction_phrase": "developing a hybrid quantum testbed at",
+    "occurrence_sentence": "The company is further developing a hybrid quantum testbed at the UK National Quantum Computing Centre (NQCC), which includes GPU integration to explore quantum-enhanced machine learning and neural networks.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 85,
     "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
@@ -606,7 +966,7 @@
     "occurrence_sentence": "In September 2024, ParityQC joined forces with Quantum Brilliance under a €35 million contract from Germany's Cyber Agency to co-develop mobile quantum computers for defense and civilian use.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 86,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -621,12 +981,62 @@
   },
   {
     "source_actor": "ParityQC",
+    "target_actor": "German Aerospace Center (DLR)",
+    "interaction_phrase": "awarded a €29 million DLR contract",
+    "occurrence_sentence": "It was also awarded a €29 million DLR contract to advance molecular simulation methods on quantum devices.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 87,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "ParityQC",
     "target_actor": "Quantum Brilliance",
     "interaction_phrase": "ParityQC joined forces with Quantum Brilliance",
     "occurrence_sentence": "In September 2024, ParityQC joined forces with Quantum Brilliance under a €35 million contract from Germany's Cyber Agency to co-develop mobile quantum computers for defense and civilian use.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 87,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "PASQAL",
+    "target_actor": "Google",
+    "interaction_phrase": "partnered with GENCI, Google Cloud, and IBM",
+    "occurrence_sentence": "In addition to its quantum hardware, the company offers Quantum Discovery, a platform for enterprise engagement and education, and has partnered with GENCI, Google Cloud, and IBM to expand access to hybrid quantum-classical workflows.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 87,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "PASQAL",
+    "target_actor": "IBM",
+    "interaction_phrase": "partnered with GENCI, Google Cloud, and IBM",
+    "occurrence_sentence": "In addition to its quantum hardware, the company offers Quantum Discovery, a platform for enterprise engagement and education, and has partnered with GENCI, Google Cloud, and IBM to expand access to hybrid quantum-classical workflows.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 87,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "PASQAL",
+    "target_actor": "Google",
+    "interaction_phrase": "partnered with GENCI, Google Cloud, and IBM",
+    "occurrence_sentence": "In addition to its quantum hardware, the company offers Quantum Discovery, a platform for enterprise engagement and education, and has partnered with GENCI, Google Cloud, and IBM to expand access to hybrid quantum-classical workflows.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 88,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "PASQAL",
+    "target_actor": "IBM",
+    "interaction_phrase": "partnered with GENCI, Google Cloud, and IBM",
+    "occurrence_sentence": "In addition to its quantum hardware, the company offers Quantum Discovery, a platform for enterprise engagement and education, and has partnered with GENCI, Google Cloud, and IBM to expand access to hybrid quantum-classical workflows.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 88,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -670,13 +1080,123 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "PsiQuantum",
+    "target_actor": "Microsoft",
+    "interaction_phrase": "partnered with Microsoft",
+    "occurrence_sentence": "The company has also partnered with Microsoft, the US DOE, and Griffith University to scale its cryogenic infrastructure, software stack, and testing labs.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 93,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "PsiQuantum",
+    "target_actor": "Microsoft",
+    "interaction_phrase": "partnered with Microsoft",
+    "occurrence_sentence": "The company has also partnered with Microsoft, the US DOE, and Griffith University to scale its cryogenic infrastructure, software stack, and testing labs.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 94,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "PsiQuantum",
+    "target_actor": "IBM",
+    "interaction_phrase": "partnered with IBM Quantum",
+    "occurrence_sentence": "The company's flagship products include BOULDER OPAL, a Python-based control suite that delivers robust quantum operations, and Fire Opal, a performance-management platform now integrated with quantum hardware from IBM, Rigetti, Oxford Quantum Circuits, and Diraq.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 94,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Q-CTRL",
+    "target_actor": "IBM",
+    "interaction_phrase": "integrated with quantum hardware from IBM",
+    "occurrence_sentence": "The company's flagship products include BOULDER OPAL, a Python-based control suite that delivers robust quantum operations, and Fire Opal, a performance-management platform now integrated with quantum hardware from IBM, Rigetti, Oxford Quantum Circuits, and Diraq.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 94,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Q-CTRL",
+    "target_actor": "Rigetti",
+    "interaction_phrase": "integrated with quantum hardware from Rigetti",
+    "occurrence_sentence": "The company's flagship products include BOULDER OPAL, a Python-based control suite that delivers robust quantum operations, and Fire Opal, a performance-management platform now integrated with quantum hardware from IBM, Rigetti, Oxford Quantum Circuits, and Diraq.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 94,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Q-CTRL",
+    "target_actor": "Oxford Quantum Circuits",
+    "interaction_phrase": "integrated with quantum hardware from Oxford Quantum Circuits",
+    "occurrence_sentence": "The company's flagship products include BOULDER OPAL, a Python-based control suite that delivers robust quantum operations, and Fire Opal, a performance-management platform now integrated with quantum hardware from IBM, Rigetti, Oxford Quantum Circuits, and Diraq.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 94,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Q-CTRL",
+    "target_actor": "Diraq",
+    "interaction_phrase": "integrated with quantum hardware from Diraq",
+    "occurrence_sentence": "The company's flagship products include BOULDER OPAL, a Python-based control suite that delivers robust quantum operations, and Fire Opal, a performance-management platform now integrated with quantum hardware from IBM, Rigetti, Oxford Quantum Circuits, and Diraq.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 94,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Q-CTRL",
+    "target_actor": "IBM Quantum",
+    "interaction_phrase": "integrated with quantum hardware from IBM",
+    "occurrence_sentence": "The company's flagship products include BOULDER OPAL, a Python-based control suite that delivers robust quantum operations, and Fire Opal, a performance-management platform now integrated with quantum hardware from IBM, Rigetti, Oxford Quantum Circuits, and Diraq.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 95,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Q-CTRL",
+    "target_actor": "Rigetti",
+    "interaction_phrase": "integrated with quantum hardware from Rigetti",
+    "occurrence_sentence": "The company's flagship products include BOULDER OPAL, a Python-based control suite that delivers robust quantum operations, and Fire Opal, a performance-management platform now integrated with quantum hardware from IBM, Rigetti, Oxford Quantum Circuits, and Diraq.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 95,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Q-CTRL",
+    "target_actor": "Oxford Quantum Circuits (OQC)",
+    "interaction_phrase": "integrated with quantum hardware from Oxford Quantum Circuits",
+    "occurrence_sentence": "The company's flagship products include BOULDER OPAL, a Python-based control suite that delivers robust quantum operations, and Fire Opal, a performance-management platform now integrated with quantum hardware from IBM, Rigetti, Oxford Quantum Circuits, and Diraq.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 95,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Q-CTRL",
+    "target_actor": "Diraq",
+    "interaction_phrase": "integrated with quantum hardware from Diraq",
+    "occurrence_sentence": "The company's flagship products include BOULDER OPAL, a Python-based control suite that delivers robust quantum operations, and Fire Opal, a performance-management platform now integrated with quantum hardware from IBM, Rigetti, Oxford Quantum Circuits, and Diraq.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 95,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "QC Ware",
     "target_actor": "QED-C",
     "interaction_phrase": "active member of QED-C",
     "occurrence_sentence": "QC Ware operates in close collaboration with industry partners and investors and is an active member of QED-C, Le Lab Quantique, and Les Maisons du Quantique, positioning itself at the forefront of applied quantum development for real-world use cases.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 95,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -686,7 +1206,7 @@
     "occurrence_sentence": "QC Ware operates in close collaboration with industry partners and investors and is an active member of QED-C, Le Lab Quantique, and Les Maisons du Quantique, positioning itself at the forefront of applied quantum development for real-world use cases.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 95,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -696,7 +1216,7 @@
     "occurrence_sentence": "QC Ware operates in close collaboration with industry partners and investors and is an active member of QED-C, Le Lab Quantique, and Les Maisons du Quantique, positioning itself at the forefront of applied quantum development for real-world use cases.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 96,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -706,7 +1226,7 @@
     "occurrence_sentence": "QC Ware operates in close collaboration with industry partners and investors and is an active member of QED-C, Le Lab Quantique, and Les Maisons du Quantique, positioning itself at the forefront of applied quantum development for real-world use cases.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 96,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -716,7 +1236,7 @@
     "occurrence_sentence": "Founded in 2021, Qruise is a spinoff from Forschungszentrum Jülich and develops machine learning software to support scientists and researchers in the calibration, optimization, and characterization of quantum devices , particularly noisy intermediate-scale quantum (NISQ) systems.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 96,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -736,7 +1256,7 @@
     "occurrence_sentence": "Founded in 2021, Qruise is a spinoff from Forschungszentrum Jülich and develops machine learning software to support scientists and researchers in the calibration, optimization, and characterization of quantum devices , particularly noisy intermediate-scale quantum (NISQ) systems.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 97,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -810,6 +1330,36 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Quandela",
+    "target_actor": "OVHcloud",
+    "interaction_phrase": "its first quantum computer installed at an OVHcloud datacenter",
+    "occurrence_sentence": "The company's milestones include the 2023 launch of MosaiQ, its first quantum computer installed at an OVHcloud datacenter, and Belenos, a 12-qubit system released in 2025 that delivers 4,000× the power of its predecessor.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 98,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QuantFi",
+    "target_actor": "IBM Quantum",
+    "interaction_phrase": "joined the IBM Quantum network",
+    "occurrence_sentence": "It joined the IBM Quantum network in 2020 and is an active member of Le Lab Quantique and QuIC.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 99,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QuantFi",
+    "target_actor": "European Quantum Industry Consortium (QuIC)",
+    "interaction_phrase": "is an active member of QuIC",
+    "occurrence_sentence": "It joined the IBM Quantum network in 2020 and is an active member of Le Lab Quantique and QuIC.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 99,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "QuantFi",
     "target_actor": "IBM Quantum",
     "interaction_phrase": "joined the IBM Quantum network",
@@ -830,13 +1380,73 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Quantum Brilliance",
+    "target_actor": "ParityQC",
+    "interaction_phrase": "partnered with",
+    "occurrence_sentence": "In 2024, the company partnered with ParityQC and Germany's Cyber Agency on the €35 million Diamonds-MQC project to build mobile, energy-efficient quantum computers for defense and civilian applications.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 102,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Quantum Brilliance",
+    "target_actor": "ParityQC",
+    "interaction_phrase": "partnered with",
+    "occurrence_sentence": "In 2024, the company partnered with ParityQC and Germany's Cyber Agency on the €35 million Diamonds-MQC project to build mobile, energy-efficient quantum computers for defense and civilian applications.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 103,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Quantum-South",
+    "target_actor": "Quantum Brilliance",
+    "interaction_phrase": "partnered with Quantum Brilliance",
+    "occurrence_sentence": "The company has partnered with Quantum Brilliance to integrate NV-center-based quantum systems and is also collaborating with Kipu Quantum to combine application-specific quantum algorithms with its own logistics tools , targeting improved performance, security, and profitability for Latin American and global markets.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 106,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Quantum-South",
+    "target_actor": "Kipu Quantum",
+    "interaction_phrase": "collaborating with Kipu Quantum",
+    "occurrence_sentence": "The company has partnered with Quantum Brilliance to integrate NV-center-based quantum systems and is also collaborating with Kipu Quantum to combine application-specific quantum algorithms with its own logistics tools , targeting improved performance, security, and profitability for Latin American and global markets.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 106,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Quantum-South",
+    "target_actor": "Quantum Brilliance",
+    "interaction_phrase": "partnered with Quantum Brilliance",
+    "occurrence_sentence": "The company has partnered with Quantum Brilliance to integrate NV-center-based quantum systems and is also collaborating with Kipu Quantum to combine application-specific quantum algorithms with its own logistics tools , targeting improved performance, security, and profitability for Latin American and global markets.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 107,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Quantum-South",
+    "target_actor": "Kipu Quantum",
+    "interaction_phrase": "collaborating with Kipu Quantum",
+    "occurrence_sentence": "The company has partnered with Quantum Brilliance to integrate NV-center-based quantum systems and is also collaborating with Kipu Quantum to combine application-specific quantum algorithms with its own logistics tools , targeting improved performance, security, and profitability for Latin American and global markets.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 107,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "QuantWare",
     "target_actor": "QuantrolOx",
     "interaction_phrase": "partnerships with QuantrolOx",
     "occurrence_sentence": "In 2024 and 2025, QuantWare expanded its enterprise offerings with Crescendo-E for high-volume TWPA deployment and enabled automated QPU characterization in under 25 minutes via partnerships with QuantrolOx and Qblox , a breakthrough in simplifying quantum integration and accelerating development cycles.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 108,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -846,7 +1456,7 @@
     "occurrence_sentence": "In 2024 and 2025, QuantWare expanded its enterprise offerings with Crescendo-E for high-volume TWPA deployment and enabled automated QPU characterization in under 25 minutes via partnerships with QuantrolOx and Qblox, a breakthrough in simplifying quantum integration and accelerating development cycles.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 109,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -856,7 +1466,7 @@
     "occurrence_sentence": "In July 2024, Qubit Pharmaceuticals announced that its Hyperion-1 emulator, co-developed with Sorbonne Université, reduced the quantum hardware requirements for small molecule simulations.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 109,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -866,6 +1476,26 @@
     "occurrence_sentence": "In July 2024, Qubit Pharmaceuticals announced that its Hyperion-1 emulator, co-developed with Sorbonne Université, reduced the quantum hardware requirements for small molecule simulations.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 110,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "formed major partnerships, including with Kipu Quantum",
+    "occurrence_sentence": "QuEra has also formed major partnerships, including with Kipu Quantum and PlanQK to provide easier access to quantum technology, and received investment from Google Quantum AI to advance fault-tolerance.",
+    "page": 111,
+    "source_actor": "QuEra Computing",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "target_actor": "Kipu Quantum",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "received investment from Google Quantum AI",
+    "occurrence_sentence": "QuEra has also formed major partnerships, including with Kipu Quantum and PlanQK to provide easier access to quantum technology, and received investment from Google Quantum AI to advance fault-tolerance.",
+    "page": 111,
+    "source_actor": "QuEra Computing",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "target_actor": "Google Quantum AI",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -896,7 +1526,7 @@
     "occurrence_sentence": "QuiX's photonic processors have achieved significant technical milestones, including the launch of the world's largest photonic quantum processor in 2022 and the delivery of 8-qubit and 64-qubit photonic quantum computers to the German Aerospace Center (DLR QCI).",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 113,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -906,7 +1536,7 @@
     "occurrence_sentence": "QunaSys also leads QPARC, a Japanese quantum computing consortium involving over 50 global enterprises focused on industrial applications. The company launched Qamuy, a quantum cloud platform, and is a member of global initiatives like Q-STAR, Les Maisons du Quantique, and the Pistoia Alliance.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 114,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -917,6 +1547,16 @@
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 114,
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QunaSys",
+    "target_actor": "Les Maisons du Quantique",
+    "interaction_phrase": "a member of",
+    "occurrence_sentence": "The company launched Qamuy, a quantum cloud platform, and is a member of global initiatives like Q-STAR, Les Maisons du Quantique, and the Pistoia Alliance.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 115,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -936,7 +1576,7 @@
     "occurrence_sentence": "In collaboration with NYU, Qunnect established a 16km quantum link across New York City, demonstrating real-world quantum networking capabilities over standard fiber.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 115,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -946,7 +1586,7 @@
     "occurrence_sentence": "In collaboration with NYU, Qunnect established a 16km quantum link across New York City, demonstrating real-world quantum networking capabilities over standard fiber.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 116,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -966,7 +1606,7 @@
     "occurrence_sentence": "Backed by the University of Cambridge, leading technology VC firms, Horizon Europe and DSIT, Riverlane collaborates with companies like Rigetti and research institutions including Oak Ridge National Lab, achieving microsecond-scale error correction on real hardware.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 116,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -986,6 +1626,26 @@
     "occurrence_sentence": "Backed by the University of Cambridge, leading technology VC firms, Horizon Europe and DSIT, Riverlane collaborates with companies like Rigetti and research institutions including Oak Ridge National Lab, achieving microsecond-scale error correction on real hardware.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 117,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "ScalinQ",
+    "target_actor": "IQM",
+    "interaction_phrase": "developed with",
+    "occurrence_sentence": "Its flagship product, LINQER600, developed with IQM, is the largest commercial qubit packaging solution, capable of supporting chips with hundreds of qubits.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 117,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "ScalinQ",
+    "target_actor": "IQM",
+    "interaction_phrase": "developed with IQM",
+    "occurrence_sentence": "Its flagship product, LINQER600, developed with IQM, is the largest commercial qubit packaging solution, capable of supporting chips with hundreds of qubits.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 118,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -1007,6 +1667,16 @@
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 121,
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Telstra",
+    "target_actor": "Silicon Quantum Computing (SQC)",
+    "interaction_phrase": "its customer Telstra reporting",
+    "occurrence_sentence": "These products have already delivered commercial outcomes across a variety of sectors including energy, finance, defense and telecommunications, with its customer Telstra reporting dramatic reductions in model training times using the Watermelon processor.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 121,
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -1032,11 +1702,21 @@
   {
     "source_actor": "Terra Quantum",
     "target_actor": "Unilever",
+    "interaction_phrase": "collaboration with Unilever",
+    "occurrence_sentence": "In 2024, the company launched the TQ42 Studio, a hybrid AI/quantum development platform, and began a collaboration with Unilever using quantum machine learning for skin microbiome research.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 123,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Terra Quantum",
+    "target_actor": "Unilever",
     "interaction_phrase": "began a collaboration with Unilever",
     "occurrence_sentence": "In 2024, [the company launched the TQ42 Studio ](https://thequantuminsider.com/2023/12/16/terra-quantum-launches-tq42-quantum-as-a-service-platform/), a hybrid AI/quantum development platform , and began a collaboration with Unilever using quantum machine learning for skin microbiome research.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 124,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1080,53 +1760,13 @@
     "relation_label_confidence": "high"
   },
   {
-    "interaction_phrase": "IBM, Google, Microsoft, and AWS",
-    "occurrence_sentence": "IBM, Google, Microsoft, and AWS are among the leading big tech players, each investing significantly in quantum R&D.",
-    "page": 127,
-    "source_actor": "IBM",
+    "source_actor": "Anyon Systems",
+    "target_actor": "IQM",
+    "interaction_phrase": "Some companies like Anyon Systems and IQM also offer on-premise systems",
+    "occurrence_sentence": "Some companies like Anyon Systems and IQM also offer on-premise systems tailored for HPC centers and government clients.",
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
-    "target_actor": "Microsoft",
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "interaction_phrase": "IBM, Google, Microsoft, and AWS",
-    "occurrence_sentence": "IBM, Google, Microsoft, and AWS are among the leading big tech players, each investing significantly in quantum R&D.",
-    "page": 127,
-    "source_actor": "Google",
-    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
-    "target_actor": "Microsoft",
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "IBM",
-    "target_actor": "Google",
-    "interaction_phrase": "each investing significantly in quantum R&D",
-    "occurrence_sentence": "IBM, Google, Microsoft, and AWS are among the leading big tech players, each investing significantly in quantum R&D.",
-    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
-    "page": 128,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "IBM",
-    "target_actor": "Microsoft",
-    "interaction_phrase": "each investing significantly in quantum R&D",
-    "occurrence_sentence": "IBM, Google, Microsoft, and AWS are among the leading big tech players, each investing significantly in quantum R&D.",
-    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
-    "page": 128,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Google",
-    "target_actor": "Microsoft",
-    "interaction_phrase": "each investing significantly in quantum R&D",
-    "occurrence_sentence": "IBM, Google, Microsoft, and AWS are among the leading big tech players, each investing significantly in quantum R&D.",
-    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
-    "page": 128,
-    "relation_label": "collaborative_leadership",
+    "page": 129,
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -1137,6 +1777,16 @@
     "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
     "page": 129,
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "James Dargan",
+    "target_actor": "Quantum Insider (TQI)",
+    "interaction_phrase": "writer and researcher at The Quantum Insider",
+    "occurrence_sentence": "James Dargan is a writer and researcher at The Quantum Insider.",
+    "source_document": "https://thequantuminsider.com/2022/03/13/13-quantum-computing-companies-working-with-superconducting-technology",
+    "page": 131,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   }
 ]

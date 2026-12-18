@@ -3844,10 +3844,10 @@
     "news/thequantuminsider_2026_06_18_hexaware_plans_uk_quantum_and_ai_research_expansion_with_25_871b05c1",
     "news/thequantuminsider_2026_06_18_u_s_lawmakers_introduce_bill_to_create_national_quantum_secu_eab123a4"
   ],
-  "input_node_records": 66423,
-  "input_edge_records": 38969,
-  "output_unique_actors": 19603,
-  "output_unique_edges": 16905,
+  "input_node_records": 66564,
+  "input_edge_records": 53538,
+  "output_unique_actors": 19626,
+  "output_unique_edges": 21053,
   "fixtures": {
     "nodes_injected": 1,
     "nodes_skipped_already_exists": [],
@@ -3859,7 +3859,7 @@
     "*: ^(.{2,}?),? (ltd\\.?|limited|gmbh|llc|inc\\.?|incorporated|corp\\.?|corporation|s\\.a\\.|sas|s\\.r\\.l\\.|ag|kg|kgaa|pty ltd|pte ltd|bv|nv|oy|ab|spa|plc|kk|kft|sa|sl|srl|sro|asa|holdings|holding)$ -> $1": 2835,
     "*: ^aws$ -> AWS": 1,
     "*: ^(the )?eu$ -> European Union": 92,
-    "*: ^usa$ -> United States": 34,
+    "*: ^usa$ -> United States": 35,
     "*: ^fraunhofer$ -> Fraunhofer-Gesellschaft": 21,
     "*: ^fraunhofer research fab microelectronics germany \\(fmd\\)$ -> FMD": 1,
     "per-source rewrite chain": 11,
@@ -3876,18 +3876,18 @@
     "*: ^nato$ -> North Atlantic Treaty Organization (NATO)": 40,
     "*: ^vtt$ -> VTT Technical Research Centre of Finland (VTT)": 20,
     "*: ^etsi$ -> European Telecommunications Standards Institute (ETSI)": 12,
-    "*: ^u\\.s\\.$ -> United States": 180,
+    "*: ^u\\.s\\.$ -> United States": 183,
     "*: ^cnrs$ -> Centre National de la Recherche Scientifique (CNRS)": 50,
     "*: ^genci$ -> Grand Equipement National de Calcul Intensif (GENCI)": 27,
     "*: ^google (inc\\.?|llc|cloud|developers|doubleclick|analytics|search|workspace|maps|chrome|drive|gmail|advertising|ads|domains|workspace marketplace|store|recaptcha)$ -> Google": 23,
-    "*: ^amazon (web services|web services, inc\\.?|web services \\(aws\\)|web services emea sarl|web services \\(aws\\) marketplace solutions)$ -> AWS": 80,
+    "*: ^amazon (web services|web services, inc\\.?|web services \\(aws\\)|web services emea sarl|web services \\(aws\\) marketplace solutions)$ -> AWS": 82,
     "*: ^ucl$ -> University College London (UCL)": 14,
     "*: ^asean$ -> Association of Southeast Asian Nations (ASEAN)": 2,
     "*: ^mit$ -> Massachusetts Institute of Technology (MIT)": 102,
     "*: ^fraunhofer society$ -> Fraunhofer-Gesellschaft": 14,
     "*: ^ptb$ -> Physikalisch-Technische Bundesanstalt (PTB)": 1,
-    "*: ^darpa$ -> Defense Advanced Research Projects Agency (DARPA)": 93,
-    "*: ^nist$ -> National Institute of Standards and Technology (NIST)": 170,
+    "*: ^darpa$ -> Defense Advanced Research Projects Agency (DARPA)": 94,
+    "*: ^nist$ -> National Institute of Standards and Technology (NIST)": 171,
     "*: ^technische universität münchen \\(tum\\)$ -> Technical University of Munich (TUM)": 2,
     "*: ^microsoft (365|advertising|azure|bing|build|clarity|copilot|designer|developer|developer network|developer network \\(msdn\\)|edge|entra id|fabric|family safety|foundry|graph|ireland|ireland operations|learn|loop|m12|marketplace|office|office 365|office mobile|onedrive|onenote|outlook|places|power apps|power automate|power bi|power platform|powerpoint|sharepoint|start|store|teams|to do|viva|word|windows|excel|affiliates|quantum network)$ -> Microsoft": 35,
     "*: ^iso$ -> International Organization for Standardization (ISO)": 6,
@@ -3898,7 +3898,7 @@
     "*: ^(the )?canadian government$ -> Government of Canada": 6,
     "*: ^q-star$ -> Quantum Technology-Based New Industry Creation Council (Q-STAR)": 6,
     "*: ^united states of america$ -> United States": 7,
-    "*: ^tno$ -> Netherlands Organisation for Applied Scientific Research (TNO)": 57,
+    "*: ^tno$ -> Netherlands Organisation for Applied Scientific Research (TNO)": 59,
     "*: ^(the )?spanish government$ -> Government of Spain": 2,
     "*: ^ncsc$ -> National Cyber Security Centre (NCSC)": 4,
     "*: ^nqcc$ -> National Quantum Computing Centre (NQCC)": 12,
@@ -5071,6 +5071,19 @@
       ]
     },
     {
+      "entity": "Andy Kim",
+      "canonical_actor_key": "andy kim",
+      "helixes": [
+        "Industry",
+        "Unknown"
+      ],
+      "chosen_helix": "Industry",
+      "source_documents": [
+        "https://thequantuminsider.com/2025/07/12/daines-kim-resolution-celebrating-100-years-of-quantum-mechanics-passes-u-s-senate",
+        "https://thequantuminsider.com/2026/03/25/washington-begins-to-treat-quantum-technology-as-a-strategic-priority-2"
+      ]
+    },
+    {
       "entity": "Andy Vick",
       "canonical_actor_key": "andy vick",
       "helixes": [
@@ -5863,6 +5876,7 @@
         "https://www.insidequantumtechnology.com/news-archive/can-sydney-build-silicon-valley-quantum-computing",
         "https://www.insidequantumtechnology.com/news-archive/china-moving-toward-new-intelligentized-approach-to-warfare-says-pentagon",
         "https://www.insidequantumtechnology.com/news-archive/doe-announces-61-million-to-advance-breakthroughs-in-quantum-information-science",
+        "https://www.insidequantumtechnology.com/news-archive/pioneering-experiment-at-u-of-chicago-turns-ibms-largest-quantum-computer-into-a-quantum-material",
         "https://www.insidequantumtechnology.com/news-archive/princeton-plasma-physics-laboratory-to-lead-development-of-new-quantum-sensor",
         "https://www.insidequantumtechnology.com/news-archive/quantum-brilliance-welcomes-baden-wurttemberg-president-winfried-kretschmann-to-its-stuttgart-hq",
         "https://www.insidequantumtechnology.com/news-archive/quantum-new-briefs-november-18-oak-ridge-national-laboratory-adds-iqm-resonance-quantum-cloud-service-to-its-quantum-computing-user-program-quantinuum-together-with-mitsui-advance-unforgeab",
@@ -5990,6 +6004,7 @@
         "https://thequantuminsider.com/2022/09/12/amazon-and-harvard-launch-alliance-to-advance-research-in-quantum-science",
         "https://thequantuminsider.com/2023/01/30/french-national-quantum-update-january-2022",
         "https://thequantuminsider.com/2023/02/06/quantum-exponential-invests-in-oxford-quantum-circuits",
+        "https://thequantuminsider.com/2023/02/10/uptime-maximised-by-oxford-instruments-oqcs-lucy-cold-for-a-year",
         "https://thequantuminsider.com/2023/03/01/french-national-quantum-update-february-2023",
         "https://thequantuminsider.com/2023/10/24/deloittes-quantum-climate-challenge-bridging-quantum-computing-and-climate-solutions",
         "https://thequantuminsider.com/2023/11/29/aws-reveals-quantum-chip-that-suppresses-bit-flip-errors-by-100x",
@@ -6041,6 +6056,7 @@
         "https://www.insidequantumtechnology.com/news-archive/aws-adding-oxford-quantum-circuits-quera-qpus-to-amazon-braket",
         "https://www.insidequantumtechnology.com/news-archive/aws-adding-oxford-quantum-circuits-quera-qpus-to-amazon-braket-2",
         "https://www.insidequantumtechnology.com/news-archive/aws-aligns-with-harvard-to-boost-research-workforce-growth",
+        "https://www.insidequantumtechnology.com/news-archive/caltech-prepares-for-new-amazon-web-services-center-for-quantum-computing",
         "https://www.insidequantumtechnology.com/news-archive/cambridge-quantum-computing-announces-update-to-tket⟩-quantum-software-development-kit",
         "https://www.insidequantumtechnology.com/news-archive/cambridge-quantum-computing-taking-the-open-source-route",
         "https://www.insidequantumtechnology.com/news-archive/congress-feds-must-get-more-involved-with-post-quantum-computing-migration-because-general-public-isnt-going-to-self-organize-for-information-security",
@@ -6098,7 +6114,8 @@
       "canonical_actor_key": "aws center for quantum computing",
       "helixes": [
         "Academia",
-        "Industry"
+        "Industry",
+        "Intermediary"
       ],
       "chosen_helix": "Industry",
       "source_documents": [
@@ -6107,6 +6124,7 @@
         "https://thequantuminsider.com/2025/05/01/mit-team-demonstrates-fastest-ever-light-matter-coupling-in-quantum-system",
         "https://www.insidequantumtechnology.com/news-archive/aws-adding-oxford-quantum-circuits-quera-qpus-to-amazon-braket",
         "https://www.insidequantumtechnology.com/news-archive/aws-adding-oxford-quantum-circuits-quera-qpus-to-amazon-braket-2",
+        "https://www.insidequantumtechnology.com/news-archive/caltech-prepares-for-new-amazon-web-services-center-for-quantum-computing",
         "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-june-24-google-claims-quantum-advantage-for-machine-learning-darpa-funds-second-phase-of-penning-trap-qc-research-mits-quantum-sensor-amazon-braket-more"
       ]
     },
@@ -8347,6 +8365,8 @@
         "https://www.insidequantumtechnology.com/news-archive/ohio-state-establishes-center-for-quantum-information-science-and-engineering",
         "https://www.insidequantumtechnology.com/news-archive/ohio-state-joins-national-initiative-to-accelerate-innovation-in-quantum-technology",
         "https://www.insidequantumtechnology.com/news-archive/pentagon-says-quantum-tech-one-5-advanced-technologies-china-developing-military",
+        "https://www.insidequantumtechnology.com/news-archive/pioneering-experiment-at-u-of-chicago-turns-ibms-largest-quantum-computer-into-a-quantum-material",
+        "https://www.insidequantumtechnology.com/news-archive/pritzer-school-home-chicago-quantum-exchange-adds-100m-molecular-engineering-school-alongside",
         "https://www.insidequantumtechnology.com/news-archive/quantum-computing-takes-on-flood-predictions-in-the-uk",
         "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-april-20-2024-news-from-the-chicago-quantum-exchange-aarhus-university-and-more",
         "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-april-22-2024-news-from-lawrence-berkeley-national-laboratory-usc-and-more",
@@ -8576,6 +8596,7 @@
         "https://www.insidequantumtechnology.com/news-archive/germany-to-screen-non-european-investors-wanting-to-buy-into-high-tech-sectors-including-quantum-technology-ai-robotics-biotech",
         "https://www.insidequantumtechnology.com/news-archive/glasgow-university-launches-centre-for-quantum-technology-with-optics-org-daily-coverage-of-the-optics-photonics-industry-and-the-markets-that-it-serves-featured-showcases-photonexvacuum-tech",
         "https://www.insidequantumtechnology.com/news-archive/how-china-could-use-ships-satellites-and-quantum-computing-to-fight-america-at-sea",
+        "https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china",
         "https://www.insidequantumtechnology.com/news-archive/ibm-fraunhofer-partner-747-million-german-backed-quantum-computing-research-push",
         "https://www.insidequantumtechnology.com/news-archive/ieee-spectrums-top-10-engineering-milestones-for-2021-include-upcoming-demonstration-of-quantum-communication-between-stony-brook-u-brookhaven",
         "https://www.insidequantumtechnology.com/news-archive/increased-security-in-quantum-communication-achieved-by-chinese-oxford-scientists-using-the-micius-satellite",
@@ -10133,7 +10154,8 @@
       "chosen_helix": "Government",
       "source_documents": [
         "https://thequantuminsider.com/2024/11/27/senate-advances-bill-to-boost-quantum-computing-research",
-        "https://thequantuminsider.com/2025/02/14/senators-introduce-2-5-billion-bill-to-expand-u-s-quantum-research"
+        "https://thequantuminsider.com/2025/02/14/senators-introduce-2-5-billion-bill-to-expand-u-s-quantum-research",
+        "https://thequantuminsider.com/2025/07/12/daines-kim-resolution-celebrating-100-years-of-quantum-mechanics-passes-u-s-senate"
       ]
     },
     {
@@ -10968,6 +10990,7 @@
       "source_documents": [
         "https://thequantuminsider.com/2024/11/27/senate-advances-bill-to-boost-quantum-computing-research",
         "https://thequantuminsider.com/2025/02/14/senators-introduce-2-5-billion-bill-to-expand-u-s-quantum-research",
+        "https://thequantuminsider.com/2025/07/12/daines-kim-resolution-celebrating-100-years-of-quantum-mechanics-passes-u-s-senate",
         "https://thequantuminsider.com/2025/10/01/chicago-breaks-ground-on-quantum-campus-at-former-south-works-site"
       ]
     },
@@ -15062,6 +15085,19 @@
       ]
     },
     {
+      "entity": "Global Quantum Initiative (GQI)",
+      "canonical_actor_key": "global quantum initiative",
+      "helixes": [
+        "Academia",
+        "Unknown"
+      ],
+      "chosen_helix": "Academia",
+      "source_documents": [
+        "UNESCO26.pdf",
+        "https://q2b.qcware.com/conference/2025-tokyo"
+      ]
+    },
+    {
       "entity": "Global Quantum Intelligence",
       "canonical_actor_key": "global quantum intelligence",
       "helixes": [
@@ -16327,6 +16363,7 @@
         "https://thequantuminsider.com/2026/05/21/ibm-and-u-s-department-of-commerce-announce-proposed-1-billion-chips-award-to-fund-purpose-built-quantum-foundry",
         "https://thequantuminsider.com/2026/05/21/psiquantum-signs-100-million-letter-of-intent-with-the-u-s-department-of-commerce",
         "https://thequantuminsider.com/2026/05/21/quantinuum-enters-into-letter-of-intent-with-the-u-s-department-of-commerce-for-funding-opportunity-to-accelerate-u-s-leadership-in-quantum-computing",
+        "https://thequantuminsider.com/2026/05/21/u-s-department-of-commerce-announces-letters-of-intent-with-9-companies-for-2-billion",
         "https://www.psiquantum.com/news-import/us-department-of-commerce"
       ]
     },
@@ -17390,6 +17427,7 @@
         "https://thequantuminsider.com/2026/04/30/french-national-quantum-update-april-2026",
         "https://thequantuminsider.com/2026/05/01/u-s-quantum-policy-bill-advances-to-full-house-consideration",
         "https://thequantuminsider.com/2026/05/21/ibm-and-u-s-department-of-commerce-announce-proposed-1-billion-chips-award-to-fund-purpose-built-quantum-foundry",
+        "https://thequantuminsider.com/2026/05/21/u-s-department-of-commerce-announces-letters-of-intent-with-9-companies-for-2-billion",
         "https://thequantuminsider.com/2026/05/26/uk-quantum-startup-draws-interest-from-u-s-spacs-the-telegraph-reports",
         "https://thequantuminsider.com/2026/06/01/university-of-illinois-advances-monolithic-3d-chip-design",
         "https://thequantuminsider.com/2026/06/12/google-declined-u-s-quantum-funding-initiative-over-program-restrictions",
@@ -17564,6 +17602,7 @@
         "https://www.insidequantumtechnology.com/news-archive/oxford-quantum-circuits-oqc-with-3d-architecture-now-offering-cloud-access",
         "https://www.insidequantumtechnology.com/news-archive/pentagon-planning-for-quantum-sensors-to-track-monitor-distant-spacecraft",
         "https://www.insidequantumtechnology.com/news-archive/phasecraft-announces-largest-seed-funding-round-for-a-uk-quantum-computing-company",
+        "https://www.insidequantumtechnology.com/news-archive/pioneering-experiment-at-u-of-chicago-turns-ibms-largest-quantum-computer-into-a-quantum-material",
         "https://www.insidequantumtechnology.com/news-archive/princeton-and-ibm-invite-undergrad-students-to-apply-for-summer-2022-qurip-program",
         "https://www.insidequantumtechnology.com/news-archive/pritzer-school-of-molecular-engineerings-zhong-receives-nsf-grant-for-research-on-quantum-internet",
         "https://www.insidequantumtechnology.com/news-archive/quantinuum-teams-up-with-u-k-s-hartree-supercomputing-center",
@@ -17681,6 +17720,7 @@
         "https://www.insidequantumtechnology.com/news-archive/sergio-gago-managing-director-of-quantum-computing-moodys-analytics-will-speak-at-iqt-quantum-ai-new-york-2024",
         "https://www.insidequantumtechnology.com/news-archive/spie-university-of-glasgow-announce-early-career-researcher-accelerator-fund-in-quantum-photonics",
         "https://www.insidequantumtechnology.com/news-archive/stanford-students-work-to-demystify-quantum-computing-for-high-schoolers",
+        "https://www.insidequantumtechnology.com/news-archive/startups-like-speqtral-join-google-nasa-spacex-to-bring-new-technologies-to-space",
         "https://www.insidequantumtechnology.com/news-archive/sunny-dos-dosanjh-ceo-dusa-space-will-present-quantum-safe-in-the-military-at-iqt-quantum-cybersecurity-in-new-york-city-october-25-27",
         "https://www.insidequantumtechnology.com/news-archive/the-high-stakes-race-between-china-and-the-us-to-crack-quantum-computers",
         "https://www.insidequantumtechnology.com/news-archive/the-university-of-new-mexico-becomes-ibm-q-hubs-first-university-member",
@@ -17924,6 +17964,7 @@
         "https://thequantuminsider.com/2021/11/30/amazons-braket-available-in-europe-oxford-quantum-circuit-will-be-first-non-north-american-qc-on-service",
         "https://thequantuminsider.com/2022/06/16/tqi-exclusive-sparq-to-fire-up-quantum-readiness-in-the-uk",
         "https://thequantuminsider.com/2022/09/28/oxford-quantum-circuits-partners-with-cyxtera-to-improve-accessibility-to-quantum-computers",
+        "https://thequantuminsider.com/2023/02/10/uptime-maximised-by-oxford-instruments-oqcs-lucy-cold-for-a-year",
         "https://thequantuminsider.com/2023/03/14/oxford-quantum-circuits-installing-quantum-computer-in-equinix-ibx-data-center",
         "https://thequantuminsider.com/2024/05/29/ilana-wisby-steps-down-as-oxford-quantum-circuit-ceo",
         "https://www.classiq.io",
@@ -18404,6 +18445,7 @@
         "https://www.insidequantumtechnology.com/news-archive/hari-krovi-senior-scientist-for-raytheon-bbn-presents-when-will-quantum-supremacy-arrive-what-will-it-mean-at-12-pm-on-june-1-for-online-inside-quantum-technology-new-york-e",
         "https://www.insidequantumtechnology.com/news-archive/house-bill-proposes-millions-to-build-u-s-quantum-network-infrastructure",
         "https://www.insidequantumtechnology.com/news-archive/house-of-quantum-tour-in-delft-added-to-inside-quantum-technology-the-hague-for-16-march",
+        "https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china",
         "https://www.insidequantumtechnology.com/news-archive/how-qan-platform-is-solving-the-white-houses-problem-of-quantum-attacks",
         "https://www.insidequantumtechnology.com/news-archive/ibms-quantum-computer-in-germany-helps-eu-contend-with-increasingly-strict-data-sovereignty-laws",
         "https://www.insidequantumtechnology.com/news-archive/id-quantique-the-platinum-topic-sponsor-for-cloud-and-other-access-services-nov-4-at-inside-quantum-technology-new-york",
@@ -19149,6 +19191,7 @@
         "https://www.insidequantumtechnology.com/news-archive/quantum-community-weighs-in-on-new-us-uk-collaboration-agreement",
         "https://www.insidequantumtechnology.com/news-archive/quantum-delta-has-become-a-gold-sponsor-for-iqt-the-hague-conference-exhibition",
         "https://www.insidequantumtechnology.com/news-archive/quantum-deltas-e615-million-award-a-tremendous-boost-for-quantum-research-in-the-amsterdam-ecosystem",
+        "https://www.insidequantumtechnology.com/news-archive/quantum-internet-alliance-the-quantum-flagship-europe-and-the-eu-are-now-additional-producers-of-iqt-the-hague-february-21-23-2033-along-with-3dr-holdings-and-qutech",
         "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-april-17-2024-rigetti-and-oxford-instruments-announce-the-successful-completion-of-the-innovate-uk-project-to-launch-one-of-the-first-uk-based-quantum-computers-quantinuum-achi",
         "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-april-24-2024-news-from-xanadu-and-chicago-quantum-exchange-wolfram-and-classiq-colorado-governor-jared-polis-icfo-lithium-lasers",
         "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-april-8-2024-magnetic-shields-limited-invents-compact-cryogenic-magnetic-shield-for-quantum-computing-new-advanced-quantum-science-institute-at-the-university-of-texas-at-austi",
@@ -19357,6 +19400,7 @@
         "https://www.insidequantumtechnology.com/news-archive/fraunhofer-and-qutech-unite-to-champion-quantum-internet",
         "https://www.insidequantumtechnology.com/news-archive/honeywell-quantum-solutions-and-cambridge-quantum-computing-will-combine",
         "https://www.insidequantumtechnology.com/news-archive/honourable-brenda-bailey-minister-of-jobs-economic-development-and-innovation-for-the-government-of-british-columbia-is-a-2024-iqt-vancouver-pacific-rim-speaker",
+        "https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china",
         "https://www.insidequantumtechnology.com/news-archive/iqt-europe-welcomes-cambridge-quantum-computing-to-exhibit-hall-october-26-30-2020",
         "https://www.insidequantumtechnology.com/news-archive/iqt-fall-in-new-york-november-1-5-early-bird-pricing-ends-14-october",
         "https://www.insidequantumtechnology.com/news-archive/iqt-new-york-november-1-5-early-bird-pricing-ends-14-october",
@@ -19388,6 +19432,7 @@
         "https://www.insidequantumtechnology.com/news-archive/pero-subasic-director-of-systems-engineering-honda-research-institute-usa-inc-will-present-supercharge-image-processing-with-quantum-at-quantum-ai-in-nyc-october-29-30",
         "https://www.insidequantumtechnology.com/news-archive/pero-subasic-director-of-systems-engineering-honda-research-institute-usa-inc-will-speak-on-supercharge-image-processing-with-quantum-at-quantum-ai-in-nyc-october-29-30",
         "https://www.insidequantumtechnology.com/news-archive/pranav-gokhalel-vp-of-quantum-software-infleqtion-will-speak-at-iqt-quantum-ai-in-new-york-city-october-29-30",
+        "https://www.insidequantumtechnology.com/news-archive/pritzer-school-home-chicago-quantum-exchange-adds-100m-molecular-engineering-school-alongside",
         "https://www.insidequantumtechnology.com/news-archive/purdue-launches-quantum-science-engineering-institute",
         "https://www.insidequantumtechnology.com/news-archive/qaicoffee",
         "https://www.insidequantumtechnology.com/news-archive/quantum-ai-next-week-in-new-york-register-by-25-october-to-save-2",
@@ -19469,6 +19514,7 @@
         "https://www.insidequantumtechnology.com/news-archive/iqt-the-hague-update-sorbonne-university-associate-professor-and-co-founder-of-cryptonext-security-ludovic-perret-is-a-2024-speaker",
         "https://www.insidequantumtechnology.com/news-archive/iqt-the-hague-update-tno-quantum-scientist-gustavo-castro-do-amaral-is-a-2024-speaker",
         "https://www.insidequantumtechnology.com/news-archive/kees-eijkel-business-development-director-qutech-delft-university-of-technology-will-serve-as-chairperson-of-iqt-new-york-quantum-cybersecurity-oct-25-27",
+        "https://www.insidequantumtechnology.com/news-archive/kees-eijkel-business-development-director-qutech-delft-university-of-technology-will-serve-as-chairperson-of-iqt-san-diego-quantum-enterprise-may-10-12",
         "https://www.insidequantumtechnology.com/news-archive/kees-eijkel-conference-chairperson-business-development-director-qutech-delft-university-of-technology-is-the-conference-chairperson-at-iqt-canada-june-20-22-2023",
         "https://www.insidequantumtechnology.com/news-archive/maran-van-heesch-senior-consultant-at-tno-will-speak-at-iqt-the-hague-in-2024",
         "https://www.insidequantumtechnology.com/news-archive/marten-teitsma-distinguished-professor-of-applied-quantum-computing-at-amsterdam-university-of-applied-sciences-will-speak-at-iqt-the-hague-in-2024",
@@ -21730,8 +21776,10 @@
         "https://www.insidequantumtechnology.com/news-archive/kees-eijkel-business-development-director-qutech-delft-university-of-technology-has-agreed-to-speak-on-national-quantum-development-groups-may-20-at-iqt-nyc-online",
         "https://www.insidequantumtechnology.com/news-archive/kees-eijkel-business-development-director-qutech-delft-university-of-technology-to-moderate-iqt-europes-opening-keynote-by-ronald-hanson-chair-of-the-dutch-national-agenda-quantum-technology",
         "https://www.insidequantumtechnology.com/news-archive/kees-eijkel-business-development-director-qutech-delft-university-of-technology-will-serve-as-chairperson-of-iqt-new-york-quantum-cybersecurity-oct-25-27",
+        "https://www.insidequantumtechnology.com/news-archive/kees-eijkel-business-development-director-qutech-delft-university-of-technology-will-serve-as-chairperson-of-iqt-san-diego-quantum-enterprise-may-10-12",
         "https://www.insidequantumtechnology.com/news-archive/kees-eijkel-conference-chairperson-business-development-director-qutech-delft-university-of-technology-is-the-conference-chairperson-at-iqt-canada-june-20-22-2023",
         "https://www.insidequantumtechnology.com/news-archive/kees-eijkel-of-qutech-to-serve-as-moderator-and-master-of-ceremonies-at-iqt-may-10-12-in-san-diego-covering-quantum-enterprise",
+        "https://www.insidequantumtechnology.com/news-archive/quantum-internet-alliance-the-quantum-flagship-europe-and-the-eu-are-now-additional-producers-of-iqt-the-hague-february-21-23-2033-along-with-3dr-holdings-and-qutech",
         "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-june-29-eu-experts-call-for-focus-on-quantum-computing-in-chips-act-uchicago-hosts-quantum-data-science-workshop-in-london-how-to-bridge-quantums-valley-of-death-and-mor",
         "https://www.insidequantumtechnology.com/news-archive/qutech-topic-sponsor-for-iqt-nyc-vertical-quantum-clouds-and-service-providers-delivers-keynote-creating-the-quantum-future",
         "https://www.insidequantumtechnology.com/news-archive/ronald-hanson-chair-of-the-dutch-national-agenda-quantum-technology-to-present-opening-keynote-for-iqt-europe-oct-27-1245-cet-745-a-m",
@@ -21923,12 +21971,13 @@
         "Industry",
         "Unknown"
       ],
-      "chosen_helix": "Industry",
+      "chosen_helix": "Academia",
       "source_documents": [
         "https://thequantuminsider.com/2020/08/27/researchers-say-theyre-on-a-path-to-build-powerful-and-practical-quantum-computer",
         "https://thequantuminsider.com/2024/02/28/quantum-computing-pioneers-unveil-future-of-supercomputing-at-nvidia",
         "https://thequantuminsider.com/2024/11/01/u-s-south-korea-expand-quantum-tech-cooperation-in-enhanced-defense-partnership",
         "https://thequantuminsider.com/2025/05/06/magnets-used-in-quantum-computing-report-korean-and-u-s-researchers",
+        "https://thequantuminsider.com/2025/07/12/daines-kim-resolution-celebrating-100-years-of-quantum-mechanics-passes-u-s-senate",
         "https://thequantuminsider.com/2025/11/28/diamond-quantum-sensor-princeton"
       ]
     },
@@ -22379,8 +22428,10 @@
         "https://www.insidequantumtechnology.com/news-archive/iqteurope-announces-summing-conference-kees-eijkel-qutech-delft-university-technology-iqts-lawrence-gasberg-oct-30",
         "https://www.insidequantumtechnology.com/news-archive/jerusalem-post-interviews-iqts-lawrence-gasman-in-feature-discussing-quantum-computer-race-between-usa-china",
         "https://www.insidequantumtechnology.com/news-archive/kees-eijkel-business-development-director-qutech-delft-university-of-technology-will-serve-as-chairperson-of-iqt-new-york-quantum-cybersecurity-oct-25-27",
+        "https://www.insidequantumtechnology.com/news-archive/kees-eijkel-business-development-director-qutech-delft-university-of-technology-will-serve-as-chairperson-of-iqt-san-diego-quantum-enterprise-may-10-12",
         "https://www.insidequantumtechnology.com/news-archive/michael-cubeddu-co-founder-aliro-quantum-to-speak-on-quantum-safe-in-the-military-at-iqt-quantum-cybersecurity-in-new-york-city-october-25-27",
         "https://www.insidequantumtechnology.com/news-archive/paul-kassebaum-technical-director-public-sector-sandboxaq-will-speak-on-building-quantum-safe-strategies-for-the-enterprise-at-iqt-quantum-cybersecurity-in-new-york-city-october-25-27",
+        "https://www.insidequantumtechnology.com/news-archive/quantum-internet-alliance-the-quantum-flagship-europe-and-the-eu-are-now-additional-producers-of-iqt-the-hague-february-21-23-2033-along-with-3dr-holdings-and-qutech",
         "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-august-2-qutech-opens-quantum-networking-testbed-in-netherlands-with-eurofiber-juniper-networks-chinas-second-quantum-satellite-jinan-1-report-that-quantum-encryption-conten",
         "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-november-7-university-of-illinois-launches-first-public-quantum-network-australia-and-the-uk-collaborate-on-quantum-tech-fermilab-inaugurates-the-quantum-garage-and-more",
         "https://www.insidequantumtechnology.com/news-archive/quantum-tech-experts-first-day-iqts-boston-summit-agree-prepared-quantum-safe-encryption",
@@ -23499,6 +23550,7 @@
         "https://thequantuminsider.com/2024/04/13/tennessee-senator-marsha-blackburn-engages-in-discussions-with-quantum-computing-industry-leaders",
         "https://thequantuminsider.com/2024/10/04/chinas-quantum-tech-advances-push-u-s-senators-to-seek-answers-about-defense-departments-quantum-sensing-efforts",
         "https://thequantuminsider.com/2025/04/11/senator-pushes-trio-of-bipartisan-bills-to-boost-u-s-quantum-edge",
+        "https://thequantuminsider.com/2025/07/12/daines-kim-resolution-celebrating-100-years-of-quantum-mechanics-passes-u-s-senate",
         "https://thequantuminsider.com/2025/08/06/bipartisan-senate-bill-would-create-a-national-quantum-computing-cybersecurity-strategy",
         "https://thequantuminsider.com/2025/11/19/ionq-ceo-tells-congress-quantums-commercial-era-has-started",
         "https://thequantuminsider.com/2026/03/06/tennessee-quantum-ecosystem-advances",
@@ -27798,6 +27850,7 @@
         "https://thequantuminsider.com/2026/05/01/u-s-quantum-policy-bill-advances-to-full-house-consideration",
         "https://thequantuminsider.com/2026/05/21/ibm-and-u-s-department-of-commerce-announce-proposed-1-billion-chips-award-to-fund-purpose-built-quantum-foundry",
         "https://thequantuminsider.com/2026/05/21/nist-advances-nine-post-quantum-signature-algorithms-to-third-round",
+        "https://thequantuminsider.com/2026/05/21/u-s-department-of-commerce-announces-letters-of-intent-with-9-companies-for-2-billion",
         "https://thequantuminsider.com/2026/06/15/capital-of-quantum-welcomes-quantum-motion-to-discovery-district-maryland",
         "https://thequantuminsider.com/2026/06/17/eigenq-and-silicon-valley-acquisition-corp-announce-definitive-business-combination-agreement-to-create-a-publicly-traded-quantum-technology-company",
         "https://thequantuminsider.com/2026/06/18/u-s-lawmakers-introduce-bill-to-create-national-quantum-security-commission",
@@ -28207,6 +28260,19 @@
       ]
     },
     {
+      "entity": "National Quantum Nanofab (NQN)",
+      "canonical_actor_key": "national quantum nanofab",
+      "helixes": [
+        "Academia",
+        "Government"
+      ],
+      "chosen_helix": "Academia",
+      "source_documents": [
+        "USA24.pdf",
+        "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-august-22-ionq-qpus-classiq-software-power-winning-projects-at-the-uks-national-quantum-computing-centres-2024-hackathon-nsf-investing-20m-to-create"
+      ]
+    },
+    {
       "entity": "National Reconstruction Fund",
       "canonical_actor_key": "national reconstruction fund",
       "helixes": [
@@ -28412,6 +28478,7 @@
         "https://thequantuminsider.com/2024/10/29/vc-firm-qdnl-participations-expands-team-to-back-quantum-tech-startups",
         "https://thequantuminsider.com/2025/01/23/qdnl-participations-announces-e60-million-global-fund-for-early-stage-quantum-startups-with-e25-million-first-close",
         "https://thequantuminsider.com/2025/02/07/netherlands-tno-invests-in-equal1",
+        "https://thequantuminsider.com/2025/05/15/netherlands-hq-2-collaboration-releases-tuna-5-a-publicly-accessible-open-architecture-quantum-system",
         "https://thequantuminsider.com/2025/05/19/france-germany-and-the-netherlands-launch-33m-trilateral-quantum-initiative",
         "https://thequantuminsider.com/2025/05/27/aist-and-quantum-delta-nl-sign-mou-to-advance-social-implementation-of-quantum-technology",
         "https://thequantuminsider.com/2025/06/05/qblox-opens-north-american-headquarters-in-boston",
@@ -29260,7 +29327,8 @@
       "chosen_helix": "Intermediary",
       "source_documents": [
         "https://thequantuminsider.com/2021/10/26/aws-opens-its-center-for-quantum-computing-on-caltech-campus",
-        "https://www.insidequantumtechnology.com/news-archive/amazon-joins-race-for-quantum-computer-with-new-caltech-center"
+        "https://www.insidequantumtechnology.com/news-archive/amazon-joins-race-for-quantum-computer-with-new-caltech-center",
+        "https://www.insidequantumtechnology.com/news-archive/caltech-prepares-for-new-amazon-web-services-center-for-quantum-computing"
       ]
     },
     {
@@ -29283,6 +29351,7 @@
         "https://thequantuminsider.com/2022/09/23/oxford-instruments-nanoscience-announces-2022-nicolas-kurti-science-prize-winner",
         "https://thequantuminsider.com/2022/10/06/ukquantum-launches-consortium-to-accelerate-uk-innovation",
         "https://thequantuminsider.com/2022/11/10/iop-launches-business-innovation-award-in-partnership-with-quantum-exponential-to-drive-uk-quantum-commercialization",
+        "https://thequantuminsider.com/2023/02/10/uptime-maximised-by-oxford-instruments-oqcs-lucy-cold-for-a-year",
         "https://thequantuminsider.com/2023/06/08/oxford-instruments-nanoscience-announces-2023-nicholas-kurti-science-prize-winner",
         "https://thequantuminsider.com/2024/02/13/quantum-machines-products-now-available-through-oxford-instruments-nanoscience-for-streamlined-purchasing",
         "https://thequantuminsider.com/2024/02/20/earlier-education-easy-access-and-more-collaboration-new-working-in-quantum-video-series-explores-routes-to-growth",
@@ -30091,6 +30160,7 @@
         "https://thequantuminsider.com/2024/03/13/quantum-cybersecurity-explained-comprehensive-guide",
         "https://thequantuminsider.com/2024/04/11/superposition-guys-podcast-winners-of-the-quera-challange-at-the-mit-iquhack-hackathon",
         "https://thequantuminsider.com/2024/05/24/white-house-advisor-says-nist-to-release-post-quantum-cryptographic-algorithms-in-coming-weeks",
+        "https://thequantuminsider.com/2025/07/12/daines-kim-resolution-celebrating-100-years-of-quantum-mechanics-passes-u-s-senate",
         "https://www.insidequantumtechnology.com/news-archive/cea-leti-to-build-quantum-photonics-platform-to-ensure-ultra-secure-data-for-key-industries",
         "https://www.insidequantumtechnology.com/news-archive/iordanis-kerenidis-research-director-cnrs-will-speak-on-how-quantum-can-be-the-frontier-for-ai-at-iqt-quantum-ai-in-nyc-october-29-30",
         "https://www.insidequantumtechnology.com/news-archive/iordanis-kerenidis-research-director-cnrs-will-speak-on-how-quantum-can-be-the-frontier-for-ai-at-iqt-quantum-ai-in-nyc-october-29-30-2",
@@ -31115,6 +31185,7 @@
         "https://thequantuminsider.com/2024/10/29/vc-firm-qdnl-participations-expands-team-to-back-quantum-tech-startups",
         "https://thequantuminsider.com/2025/01/23/qdnl-participations-announces-e60-million-global-fund-for-early-stage-quantum-startups-with-e25-million-first-close",
         "https://thequantuminsider.com/2025/04/22/innovate-uk-awards-treq-led-consortium-1-65-millionto-create-open-architecture-quantum-testbed",
+        "https://thequantuminsider.com/2025/05/15/netherlands-hq-2-collaboration-releases-tuna-5-a-publicly-accessible-open-architecture-quantum-system",
         "https://thequantuminsider.com/2025/05/19/france-germany-and-the-netherlands-launch-33m-trilateral-quantum-initiative",
         "https://thequantuminsider.com/2025/06/05/qblox-opens-north-american-headquarters-in-boston",
         "https://thequantuminsider.com/2025/08/12/quantum-focused-vc-firm-qdnl-participations-expands-team",
@@ -31735,7 +31806,8 @@
         "https://www.insidequantumtechnology.com/news-archive/first-commercial-grade-quantum-network-testing-important-protecting-uk-cyberthreats",
         "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-december-16-q-next-quantum-center-releases-roadmap-for-quantum-information-tech-fermilab-constructing-colossus-the-worlds-largest-dilution-refrigerator-arqit-drops-plan-to-op",
         "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-october-4-researchers-demonstrate-over-eunetworks-that-quantum-communication-possible-between-united-kingdom-adtran-and-orange-demo-400g-transmission-of-qkd-se",
-        "https://www.insidequantumtechnology.com/news-archive/uk-national-technologies-programme-focused-prototypes-marketable-quantum-devices"
+        "https://www.insidequantumtechnology.com/news-archive/uk-national-technologies-programme-focused-prototypes-marketable-quantum-devices",
+        "https://www.insidequantumtechnology.com/news-archive/worlds-first-commercial-grade-quantum-communications-test-link-launched-uk"
       ]
     },
     {
@@ -31904,6 +31976,7 @@
         "https://thequantuminsider.com/2024/10/29/vc-firm-qdnl-participations-expands-team-to-back-quantum-tech-startups",
         "https://thequantuminsider.com/2024/12/04/cqs-and-quantum-delta-nl-launch-quantum-for-good-to-address-societal-challenges",
         "https://thequantuminsider.com/2025/04/14/tno-expands-quantum-hardware-testing-capacity-with-new-hub-at-house-of-quantum-in-delft",
+        "https://thequantuminsider.com/2025/05/15/netherlands-hq-2-collaboration-releases-tuna-5-a-publicly-accessible-open-architecture-quantum-system",
         "https://thequantuminsider.com/2025/05/27/aist-and-quantum-delta-nl-sign-mou-to-advance-social-implementation-of-quantum-technology",
         "https://thequantuminsider.com/2025/10/31/french-national-quantum-update-october-2025",
         "https://thequantuminsider.com/2026/01/31/dutch-quantum-sector-faces-e9-billion-scaling-gap-report-finds",
@@ -33314,6 +33387,7 @@
         "https://thequantuminsider.com/2024/11/15/quantum-technologies-could-have-8-billion-of-impact-on-uk-transport-by-2035",
         "https://thequantuminsider.com/2025/02/23/guest-post-latin-america-is-delivering-quantum-technology-its-time-to-recognize-it",
         "https://thequantuminsider.com/2025/05/27/aist-and-quantum-delta-nl-sign-mou-to-advance-social-implementation-of-quantum-technology",
+        "https://thequantuminsider.com/2025/07/12/daines-kim-resolution-celebrating-100-years-of-quantum-mechanics-passes-u-s-senate",
         "https://thequantuminsider.com/2025/07/14/u-s-israel-plan-200-million-quantum-fund-with-potential-gulf-states-backing",
         "https://thequantuminsider.com/2025/08/25/resonance-to-support-25-million-new-mexico-quantum-initiative",
         "https://thequantuminsider.com/2025/09/27/white-house-place-quantum-and-ai-at-the-summit-of-rd-priorities",
@@ -33335,6 +33409,7 @@
       "canonical_actor_key": "quantum internet alliance",
       "helixes": [
         "Academia",
+        "Civil Society",
         "Industry",
         "Intermediary",
         "Unknown"
@@ -33365,6 +33440,7 @@
         "https://www.insidequantumtechnology.com/news-archive/marten-teitsma-distinguished-professor-of-applied-quantum-computing-at-amsterdam-university-of-applied-sciences-will-speak-at-iqt-the-hague-in-2024",
         "https://www.insidequantumtechnology.com/news-archive/nist-fellow-dr-lily-lidong-chen-will-speak-at-iqt-the-hague-in-2024",
         "https://www.insidequantumtechnology.com/news-archive/quantum-delta-a-gold-sponsor-and-exhibitor-at-iqt-the-hague-february-21-23",
+        "https://www.insidequantumtechnology.com/news-archive/quantum-internet-alliance-the-quantum-flagship-europe-and-the-eu-are-now-additional-producers-of-iqt-the-hague-february-21-23-2033-along-with-3dr-holdings-and-qutech",
         "https://www.insidequantumtechnology.com/news-archive/quantum-memory-milestone-from-kastler-borssel-lab-at-sorbonne-boosts-quantum-internet-future",
         "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-november-11-germany-to-create-its-first-quantum-computing-business-cloud-delft-circuits-chosen-by-nasa-jpl-for-bicep-project-in-antarctica-ibm-met-with-biden-admin-abt-export-co",
         "https://www.insidequantumtechnology.com/news-archive/qutech-a-gold-sponsor-exhibitor-topic-sponsor-at-iqt-the-hague-february-21-23",
@@ -34204,6 +34280,7 @@
         "https://thequantuminsider.com/2024/11/05/fujitsu-and-qutech-collaborate-to-build-scalable-quantum-computing-blueprint-for-the-future",
         "https://thequantuminsider.com/2025/02/19/qutech-demonstrates-first-of-its-kind-quantum-circuit-with-germanium-qubits",
         "https://thequantuminsider.com/2025/03/28/fujitsu-and-qutech-realize-high-precision-quantum-gates",
+        "https://thequantuminsider.com/2025/05/15/netherlands-hq-2-collaboration-releases-tuna-5-a-publicly-accessible-open-architecture-quantum-system",
         "https://thequantuminsider.com/2025/05/27/aist-and-quantum-delta-nl-sign-mou-to-advance-social-implementation-of-quantum-technology",
         "https://thequantuminsider.com/2026/05/08/graduate-ventures-backs-delft-quantum-startup-frostbyte",
         "https://www.bluequbit.io/blog/quantum-computing-software-platforms",
@@ -34271,6 +34348,7 @@
         "https://www.insidequantumtechnology.com/news-archive/kees-eijkel-business-development-director-qutech-delft-university-of-technology-has-agreed-to-speak-on-national-quantum-development-groups-may-20-at-iqt-nyc-online",
         "https://www.insidequantumtechnology.com/news-archive/kees-eijkel-business-development-director-qutech-delft-university-of-technology-to-moderate-iqt-europes-opening-keynote-by-ronald-hanson-chair-of-the-dutch-national-agenda-quantum-technology",
         "https://www.insidequantumtechnology.com/news-archive/kees-eijkel-business-development-director-qutech-delft-university-of-technology-will-serve-as-chairperson-of-iqt-new-york-quantum-cybersecurity-oct-25-27",
+        "https://www.insidequantumtechnology.com/news-archive/kees-eijkel-business-development-director-qutech-delft-university-of-technology-will-serve-as-chairperson-of-iqt-san-diego-quantum-enterprise-may-10-12",
         "https://www.insidequantumtechnology.com/news-archive/kees-eijkel-conference-chairperson-business-development-director-qutech-delft-university-of-technology-is-the-conference-chairperson-at-iqt-canada-june-20-22-2023",
         "https://www.insidequantumtechnology.com/news-archive/kees-eijkel-of-qutech-to-serve-as-moderator-and-master-of-ceremonies-at-iqt-may-10-12-in-san-diego-covering-quantum-enterprise",
         "https://www.insidequantumtechnology.com/news-archive/kpn-aims-for-quantum-secure-network-across-netherlands-on-existing-fibre",
@@ -34301,6 +34379,7 @@
         "https://www.insidequantumtechnology.com/news-archive/quantum-delft-website-launched",
         "https://www.insidequantumtechnology.com/news-archive/quantum-delta-a-gold-sponsor-and-exhibitor-at-iqt-the-hague-february-21-23",
         "https://www.insidequantumtechnology.com/news-archive/quantum-inspire-the-dutch-quantum-computer-in-the-cloud",
+        "https://www.insidequantumtechnology.com/news-archive/quantum-internet-alliance-the-quantum-flagship-europe-and-the-eu-are-now-additional-producers-of-iqt-the-hague-february-21-23-2033-along-with-3dr-holdings-and-qutech",
         "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-april-17-2024-rigetti-and-oxford-instruments-announce-the-successful-completion-of-the-innovate-uk-project-to-launch-one-of-the-first-uk-based-quantum-computers-quantinuum-achi",
         "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-august-2-qutech-opens-quantum-networking-testbed-in-netherlands-with-eurofiber-juniper-networks-chinas-second-quantum-satellite-jinan-1-report-that-quantum-encryption-conten",
         "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-august-24-tu-delft-receives-joint-funding-in-quest-for-missing-link-in-quantum-communication-pqsecures-unified-hardware-ip-for-post-quantum-cryptography-based",
@@ -36851,6 +36930,7 @@
         "https://thequantuminsider.com/2023/09/26/quantum-computers-power-exploration-of-exotic-physics",
         "https://thequantuminsider.com/2023/11/20/what-is-quantum-advantage-a-quantum-computing-scientist-explains-an-approaching-milestone",
         "https://thequantuminsider.com/2024/10/29/superposition-guys-podcast-prof-tim-spiller-director-of-the-uk-quantum-communications-hub",
+        "https://thequantuminsider.com/2025/07/12/daines-kim-resolution-celebrating-100-years-of-quantum-mechanics-passes-u-s-senate",
         "https://thequantuminsider.com/2025/08/23/preeti-chalsani-and-harley-johnson-illinois-quantum-and-microelectronics-park",
         "https://thequantuminsider.com/2025/11/25/guest-post-building-a-uk-quantum-strategy-the-uk-must-win-the-race-for-the-next-critical-technology",
         "https://thequantuminsider.com/2026/02/12/ucla-launches-socal-quantum-alliance-to-accelerate-quantum-innovation-and-workforce-development",
@@ -38109,6 +38189,7 @@
         "https://www.insidequantumtechnology.com/news-archive/joint-statement-of-the-united-states-of-america-and-denmark-on-cooperation-in-quantum-information-science-technology",
         "https://www.insidequantumtechnology.com/news-archive/julien-laurat-professor-of-quantum-optics-and-quantum-information-sorbonne-universite-will-speak-on-the-prospects-for-a-quantum-repeater-at-iqt-the-hague-march-13-15",
         "https://www.insidequantumtechnology.com/news-archive/kees-eijkel-business-development-director-qutech-delft-university-of-technology-will-serve-as-chairperson-of-iqt-new-york-quantum-cybersecurity-oct-25-27",
+        "https://www.insidequantumtechnology.com/news-archive/kees-eijkel-business-development-director-qutech-delft-university-of-technology-will-serve-as-chairperson-of-iqt-san-diego-quantum-enterprise-may-10-12",
         "https://www.insidequantumtechnology.com/news-archive/kees-eijkel-conference-chairperson-business-development-director-qutech-delft-university-of-technology-is-the-conference-chairperson-at-iqt-canada-june-20-22-2023",
         "https://www.insidequantumtechnology.com/news-archive/mehdi-namazi-co-founder-and-chief-science-officer-qunnect-inc-will-speak-at-iqt-canada-2023",
         "https://www.insidequantumtechnology.com/news-archive/michael-cubeddu-co-founder-aliro-quantum-to-speak-on-quantum-safe-in-the-military-at-iqt-quantum-cybersecurity-in-new-york-city-october-25-27",
@@ -39659,14 +39740,16 @@
       "canonical_actor_key": "steve daines",
       "helixes": [
         "Government",
+        "Industry",
         "Unknown"
       ],
-      "chosen_helix": "Government",
+      "chosen_helix": "Industry",
       "source_documents": [
         "https://thequantuminsider.com/2021/03/15/doe-announces-30-million-for-quantum-information-science-to-tackle-emerging-21st-century-challenges",
         "https://thequantuminsider.com/2024/11/27/senate-advances-bill-to-boost-quantum-computing-research",
         "https://thequantuminsider.com/2025/02/14/senators-introduce-2-5-billion-bill-to-expand-u-s-quantum-research",
         "https://thequantuminsider.com/2025/05/01/house-science-committee-set-to-hear-from-quantum-experts-as-it-examines-u-s-quantum-strategy",
+        "https://thequantuminsider.com/2025/07/12/daines-kim-resolution-celebrating-100-years-of-quantum-mechanics-passes-u-s-senate",
         "https://thequantuminsider.com/2025/08/05/a-high-stakes-retreat-in-montana-defining-u-s-quantum-leadership",
         "https://thequantuminsider.com/2026/03/25/washington-begins-to-treat-quantum-technology-as-a-strategic-priority-2"
       ]
@@ -39807,6 +39890,7 @@
         "https://thequantuminsider.com/2022/06/21/rigetti-computing-expands-global-presence-with-uk-quantum-computer-launch",
         "https://thequantuminsider.com/2022/09/23/oxford-instruments-nanoscience-announces-2022-nicolas-kurti-science-prize-winner",
         "https://thequantuminsider.com/2022/10/06/ukquantum-launches-consortium-to-accelerate-uk-innovation",
+        "https://thequantuminsider.com/2023/02/10/uptime-maximised-by-oxford-instruments-oqcs-lucy-cold-for-a-year",
         "https://thequantuminsider.com/2023/10/02/quantum-exponential-group-opens-new-european-headquarters-in-copenhagen",
         "https://thequantuminsider.com/2024/02/01/guest-post-quantum-exponentials-stuart-woods-in-conversation-with-mandy-birch",
         "https://www.insidequantumtechnology.com/news-archive/idelfonso-tafur-monroy-full-professor-in-the-electro-optical-communication-group-and-the-institute-for-integrated-photonics-tu-eindhoven-university-of-technology-will-speak-on-quantum-technologie",
@@ -40718,6 +40802,7 @@
       "source_documents": [
         "https://thequantuminsider.com/2025/02/14/senators-introduce-2-5-billion-bill-to-expand-u-s-quantum-research",
         "https://thequantuminsider.com/2025/04/02/epic-act-reintroduced-to-establish-nist-foundation-for-standards-and-metrology",
+        "https://thequantuminsider.com/2025/07/12/daines-kim-resolution-celebrating-100-years-of-quantum-mechanics-passes-u-s-senate",
         "https://thequantuminsider.com/2026/02/04/white-house-drafting-executive-order-to-reshape-u-s-quantum-policy",
         "https://thequantuminsider.com/2026/03/05/scsp-announces-launch-of-the-commission-on-u-s-quantum-primacy",
         "https://thequantuminsider.com/2026/03/06/tennessee-quantum-ecosystem-advances",
@@ -43749,6 +43834,7 @@
         "https://thequantuminsider.com/2025/06/16/guest-post-are-uk-quantum-startups-destined-for-acquisition-before-they-scale-and-deliver-for-the-uk",
         "https://thequantuminsider.com/2025/06/23/uk-commits-500-million-to-quantum-computing-amid-sovereignty-and-security-concerns",
         "https://thequantuminsider.com/2025/06/26/u-s-lawmakers-urge-urgent-action-on-cybersecurity-in-face-of-quantum-threat",
+        "https://thequantuminsider.com/2025/07/12/daines-kim-resolution-celebrating-100-years-of-quantum-mechanics-passes-u-s-senate",
         "https://thequantuminsider.com/2025/07/14/u-s-israel-plan-200-million-quantum-fund-with-potential-gulf-states-backing",
         "https://thequantuminsider.com/2025/07/15/colorado-startup-raises-2-5-million-to-advance-quantum-hardware-for-u-s-industry",
         "https://thequantuminsider.com/2025/07/28/trade-deals-may-be-a-hopeful-sign-but-tariffs-still-threaten-u-s-quantum-leadership",
@@ -43795,6 +43881,7 @@
         "https://thequantuminsider.com/2026/05/12/high-level-french-and-german-officials-meet-to-strengthen-quantum-ties",
         "https://thequantuminsider.com/2026/05/18/illinois-wesleyan-to-launch-interdisciplinary-undergraduate-quantum-science-and-engineering-program",
         "https://thequantuminsider.com/2026/05/21/ibm-and-u-s-department-of-commerce-announce-proposed-1-billion-chips-award-to-fund-purpose-built-quantum-foundry",
+        "https://thequantuminsider.com/2026/05/21/u-s-department-of-commerce-announces-letters-of-intent-with-9-companies-for-2-billion",
         "https://thequantuminsider.com/2026/05/25/emmanuel-macron-announces-1-55-billion-euros-more-for-quantum-and-semiconductors",
         "https://thequantuminsider.com/2026/05/26/uk-quantum-startup-draws-interest-from-u-s-spacs-the-telegraph-reports",
         "https://thequantuminsider.com/2026/05/31/french-national-quantum-update-may-2026",
@@ -43838,6 +43925,7 @@
         "https://www.insidequantumtechnology.com/news-archive/fraunhofer-and-qutech-entangle-to-build-european-quantum-internet",
         "https://www.insidequantumtechnology.com/news-archive/fraunhofer-and-qutech-unite-to-champion-quantum-internet",
         "https://www.insidequantumtechnology.com/news-archive/germany-expands-foreign-investment-control-quantum-technology-one-to-trigger-a-review",
+        "https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china",
         "https://www.insidequantumtechnology.com/news-archive/ibm-fraunhofer-partner-747-million-german-backed-quantum-computing-research-push",
         "https://www.insidequantumtechnology.com/news-archive/intel-collaborates-with-argonne-national-laboratory-doe-in-q-next-quantum-computing-research",
         "https://www.insidequantumtechnology.com/news-archive/intelligentization-driving-chinas-military-civil-fusion-of-quantum-technologies-ai-to-challenge-american-military-dominance-globally",
@@ -44718,6 +44806,7 @@
         "china25.pdf",
         "https://thequantuminsider.com/2019/07/30/the-jedi-master-of-quantum-computing",
         "https://thequantuminsider.com/2024/09/09/report-china-is-challenging-u-s-leadership-in-quantum",
+        "https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china",
         "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-june-1-us-seeks-to-curb-investment-in-chinese-chips-ai-and-quantum-computing-china-telecom-invests-434m-to-establish-china-telecom-quantum-technology-group-co-nsf-sponsored-s",
         "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-june-8-rigetti-computing-founder-joins-quantum-computing-focused-venture-fund-qdnl-participations-quantum-sensing-breakthrough-infleqtion-unveils-the-future-of-resilient-navigat",
         "https://www.insidequantumtechnology.com/news-archive/quantum-news-briefs-march-12-2024-rolls-royce-riverlane-and-xanadu-partner-to-win-400000-grant-from-innovate-uk"

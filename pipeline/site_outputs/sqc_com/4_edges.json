@@ -6,7 +6,7 @@
     "occurrence_sentence": "Founded by Professor Michelle Simmons, one of the world's leading materials scientists, SQC has achieved major breakthroughs including the first single-atom transistor and the first integrated circuit built with atomic precision.",
     "source_document": "https://www.sqc.com.au/career/7709888",
     "page": 2,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -16,6 +16,16 @@
     "source_actor": "Professor Michelle Simmons",
     "source_document": "https://www.sqc.com.au/career/7709888",
     "target_actor": "SQC",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "former CEO of",
+    "occurrence_sentence": "Our Chair, Simon Segars, former CEO of ARM, brings deep global experience as we scale our technology and commercial impact.",
+    "page": 3,
+    "source_actor": "Simon Segars",
+    "source_document": "https://www.sqc.com.au/career/7709888",
+    "target_actor": "ARM",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -36,7 +46,7 @@
     "occurrence_sentence": "Founded by Professor Michelle Simmons, one of the world's leading materials scientists, SQC has achieved major breakthroughs including the first single-atom transistor and the first integrated circuit built with atomic precision.",
     "source_document": "https://www.sqc.com.au/career/6437242",
     "page": 2,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -46,7 +56,27 @@
     "source_actor": "Professor Michelle Simmons",
     "source_document": "https://www.sqc.com.au/career/6437242",
     "target_actor": "SQC",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "former CEO of",
+    "occurrence_sentence": "Our Chair, Simon Segars, former CEO of ARM, brings deep global experience as we scale our technology and commercial impact.",
+    "page": 3,
+    "source_actor": "Simon Segars",
+    "source_document": "https://www.sqc.com.au/career/6437242",
+    "target_actor": "ARM",
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Silicon Quantum Computing",
+    "target_actor": "LinkedIn",
+    "interaction_phrase": "LinkedIn",
+    "occurrence_sentence": "Silicon Quantum Computing is pioneering the future of quantum technology. As the world's first company to manufacture qubits with atomic precision, we're delivering quantum advantage today, not decades from now.",
+    "source_document": "https://www.sqc.com.au/career/7325927",
+    "page": 1,
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -56,7 +86,7 @@
     "source_actor": "Professor Michelle Simmons",
     "source_document": "https://www.sqc.com.au/career/7325927",
     "target_actor": "Silicon Quantum Computing (SQC)",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -66,6 +96,16 @@
     "source_actor": "Professor Michelle Simmons",
     "source_document": "https://www.sqc.com.au/career/7325927",
     "target_actor": "SQC",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "former CEO of",
+    "occurrence_sentence": "Our Chair, Simon Segars, former CEO of ARM, brings deep global experience as we scale our technology and commercial impact.",
+    "page": 3,
+    "source_actor": "Simon Segars",
+    "source_document": "https://www.sqc.com.au/career/7325927",
+    "target_actor": "ARM",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -171,6 +211,16 @@
   },
   {
     "source_actor": "SQC",
+    "target_actor": "Telstra",
+    "interaction_phrase": "its customer Telstra reporting",
+    "occurrence_sentence": "SQC's products have already delivered commercial outcomes across a variety of sectors including energy, logistics, defence and telecommunications, with its customer Telstra reporting a dramatic reduction in model training time using the Watermelon processor.",
+    "source_document": "https://www.sqc.com.au/news/nrfc-investment",
+    "page": 5,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "SQC",
     "target_actor": "UNSW Sydney",
     "interaction_phrase": "founded in 2017 at UNSW Sydney",
     "occurrence_sentence": "SQC was founded in 2017 at UNSW Sydney by former Australian of the Year, Professor Michelle Simmons AC.",
@@ -201,12 +251,32 @@
   },
   {
     "source_actor": "SQC",
+    "target_actor": "UNSW Sydney",
+    "interaction_phrase": "The company's existing investors include UNSW",
+    "occurrence_sentence": "The NRFC's funding is part of a larger SQC funding round. The company's existing investors include CBA, Telstra, UNSW, the NSW Government and the Commonwealth Government of Australia.",
+    "source_document": "https://www.sqc.com.au/news/nrfc-investment",
+    "page": 5,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "SQC",
     "target_actor": "University of New South Wales (UNSW)",
     "interaction_phrase": "The company's existing investors include UNSW",
     "occurrence_sentence": "The NRFC's funding is part of a larger SQC funding round. The company's existing investors include CBA, Telstra, UNSW, the NSW Government and the Commonwealth Government of Australia.",
     "source_document": "https://www.sqc.com.au/news/nrfc-investment",
     "page": 5,
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "its customer Telstra",
+    "occurrence_sentence": "SQC's products have already delivered commercial outcomes across a variety of sectors including energy, logistics, defence and telecommunications, with its customer Telstra reporting a dramatic reduction in model training time using the Watermelon processor.",
+    "page": 6,
+    "source_actor": "SQC",
+    "source_document": "https://www.sqc.com.au/news/nrfc-investment",
+    "target_actor": "Telstra",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -226,6 +296,16 @@
     "source_actor": "SQC",
     "source_document": "https://www.sqc.com.au/news/nrfc-investment",
     "target_actor": "University of New South Wales (UNSW)",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "invest in Australian businesses and projects",
+    "occurrence_sentence": "The NRFC's role is to invest in Australian businesses and projects that design, refine and make to transform capability, grow jobs and a skilled workforce, and diversify our economy.",
+    "page": 7,
+    "source_actor": "National Reconstruction Fund Corporation (NRFC)",
+    "source_document": "https://www.sqc.com.au/news/nrfc-investment",
+    "target_actor": "Silicon Quantum Computing (SQC)",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -260,6 +340,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "working with the expert team at DARPA",
+    "occurrence_sentence": "We are extremely excited to be selected for this award and to be working with the expert team at DARPA.",
+    "page": 3,
+    "source_actor": "Silicon Quantum Computing (SQC)",
+    "source_document": "https://www.sqc.com.au/news/silicon-quantum-computing-awarded-darpa-qbi-contract",
+    "target_actor": "DARPA",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "SQC's Founder and CEO",
     "occurrence_sentence": "SQC's Founder and CEO, Michelle Simmons, said, \" _We are extremely excited to be selected for this award and to be working with the expert team at DARPA.",
     "page": 3,
@@ -286,7 +376,7 @@
     "occurrence_sentence": "_This is why we have built a fully integrated in-house manufacturing facility at SQC, allowing us to iterate new chip designs within 1-2 weeks - far faster than other quantum computing companies,_ \" added **SQC Chair and former ARM CEO, Simon Segars**.",
     "source_document": "https://www.sqc.com.au/news/silicon-quantum-computing-awarded-darpa-qbi-contract",
     "page": 4,
-    "relation_label": "technology_transfer",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -356,7 +446,7 @@
     "occurrence_sentence": "Michelle Simmons, SQC's Founder and CEO, spoke with David Ingles",
     "source_document": "https://www.sqc.com.au/news/sqcbloomberg",
     "page": 1,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -366,7 +456,7 @@
     "source_actor": "Michelle Simmons",
     "source_document": "https://www.sqc.com.au/news/sqcbloomberg",
     "target_actor": "SQC",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -450,6 +540,26 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "Firgun is proud to support SQC",
+    "occurrence_sentence": "\"Scaling quantum systems is key to unlocking technologies that will solve some of the world's most complex challenges. Firgun is proud to support SQC, a company at the forefront of silicon-based quantum computing with world-class semiconductor manufacturing capability, which we believe provides a clear pathway to fault-tolerant, commercial-scale systems.\"",
+    "page": 4,
+    "source_actor": "Firgun Ventures",
+    "source_document": "https://www.sqc.com.au/news/firgun-ventures-sqc-investment",
+    "target_actor": "Silicon Quantum Computing (SQC)",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "SQC was founded in 2017 by Simmons",
+    "occurrence_sentence": "SQC was founded in 2017 by Simmons, the globally recognised pioneer of atomic electronics, and is chaired by Simon Segars, the former CEO of Arm Holdings.",
+    "page": 4,
+    "source_actor": "Michelle Simmons",
+    "source_document": "https://www.sqc.com.au/news/firgun-ventures-sqc-investment",
+    "target_actor": "Silicon Quantum Computing (SQC)",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "is chaired by Simon Segars",
     "occurrence_sentence": "SQC was founded in 2017 by Simmons, the globally recognised pioneer of atomic electronics, and is chaired by Simon Segars, the former CEO of Arm Holdings.",
     "page": 4,
@@ -480,6 +590,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "hailing from institutions including Cambridge and Oxford University, MIT, Google",
+    "occurrence_sentence": "With an expert team and world-class advisory council hailing from institutions including Cambridge and Oxford University, MIT, Google, the European Investment Bank and the Wellcome Trust, Firgun provides top tier, quantum-specific due diligence, in addition to the entrepreneurial and investment credentials of its two co-founders.",
+    "page": 5,
+    "source_actor": "Firgun Ventures",
+    "source_document": "https://www.sqc.com.au/news/firgun-ventures-sqc-investment",
+    "target_actor": "Google",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Cambridge Quantum Computing",
     "target_actor": "Google",
     "interaction_phrase": "institutions including Cambridge and Oxford University, MIT, Google",
@@ -506,7 +626,7 @@
     "occurrence_sentence": "SQC and Australian Defence Partner to Deliver Quantum Machine Learning",
     "source_document": "https://www.sqc.com.au/news/silicon-quantum-computing-and-australian-defence-partner-up-to-deliver-quantum-enhanced-machine-learning",
     "page": 2,
-    "relation_label": "networking",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -560,6 +680,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "deliver one of our [Watermelon QML systems]",
+    "occurrence_sentence": "SQC will deliver one of our [Watermelon QML systems] to Defence.",
+    "page": 4,
+    "source_actor": "Silicon Quantum Computing (SQC)",
+    "source_document": "https://www.sqc.com.au/news/silicon-quantum-computing-and-australian-defence-partner-up-to-deliver-quantum-enhanced-machine-learning",
+    "target_actor": "Australian Defence",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "CEO",
     "occurrence_sentence": "SQC's Founder and CEO, Michelle Simmons, said:",
     "page": 4,
@@ -586,7 +716,7 @@
     "occurrence_sentence": "Founded by Professor Michelle Simmons, one of the world's leading materials scientists, SQC has achieved major breakthroughs including the first single-atom transistor and the first integrated circuit built with atomic precision.",
     "source_document": "https://www.sqc.com.au/career/6499053",
     "page": 2,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -596,7 +726,27 @@
     "source_actor": "Professor Michelle Simmons",
     "source_document": "https://www.sqc.com.au/career/6499053",
     "target_actor": "SQC",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "former CEO of",
+    "occurrence_sentence": "Our Chair, Simon Segars, former CEO of ARM, brings deep global experience as we scale our technology and commercial impact.",
+    "page": 3,
+    "source_actor": "Simon Segars",
+    "source_document": "https://www.sqc.com.au/career/6499053",
+    "target_actor": "ARM",
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "progressed to Stage B of DARPA's Quantum Benchmarking Initiative",
+    "occurrence_sentence": "This achievement follows a series of advancements in SQC's commercial momentum. The company recently progressed to [Stage B of DARPA's Quantum Benchmarking Initiative](https://www.sqc.com.au/news/darpa-qbi-stage-b) and its quantum technologies are already delivering impact:",
+    "page": 4,
+    "source_actor": "DARPA",
+    "source_document": "https://www.sqc.com.au/news/sqc-establishes-leadership-in-silicon-modality",
+    "target_actor": "SQC",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -620,6 +770,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "progressed to Stage B of DARPA's Quantum Benchmarking Initiative",
+    "occurrence_sentence": "The company recently progressed to Stage B of DARPA's Quantum Benchmarking Initiative and its quantum technologies are already delivering impact:",
+    "page": 5,
+    "source_actor": "SQC",
+    "source_document": "https://www.sqc.com.au/news/sqc-establishes-leadership-in-silicon-modality",
+    "target_actor": "DARPA",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "SQC's Founder and CEO",
     "occurrence_sentence": "SQC's Founder and CEO, Michelle Simmons, said:",
     "page": 5,
@@ -627,6 +787,46 @@
     "source_document": "https://www.sqc.com.au/news/sqc-establishes-leadership-in-silicon-modality",
     "target_actor": "Michelle Simmons",
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "SQC Chair and former ARM CEO Simon Segars, added",
+    "occurrence_sentence": "SQC Chair and former ARM CEO Simon Segars, added:",
+    "page": 6,
+    "source_actor": "Simon Segars",
+    "source_document": "https://www.sqc.com.au/news/sqc-establishes-leadership-in-silicon-modality",
+    "target_actor": "ARM",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "reporting to the CEO and forming part of the executive leadership team",
+    "occurrence_sentence": "As Chief Commercial Officer, you will drive SQC's global commercial success by translating world‑leading quantum technologies into scalable, enterprise‑ready products with repeatable revenue. Reporting to the CEO and forming part of the executive leadership team, you will lead end‑to‑end commercial strategy and execution, owning the translation of SQC's technology into scalable products, revenue, and enduring enterprise relationships.",
+    "page": 2,
+    "source_actor": "Chief Commercial Officer",
+    "source_document": "https://www.sqc.com.au/career/7769662",
+    "target_actor": "SQC",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "founded",
+    "occurrence_sentence": "SQC was founded by renowned physicist and materials scientist Michelle Simmons, who pioneered the field of atomic electronics, including the development of the world's first single-atom transistor and the first integrated circuit built with atomic precision.",
+    "page": 6,
+    "source_actor": "Michelle Simmons",
+    "source_document": "https://www.sqc.com.au/career/7769662",
+    "target_actor": "SQC",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Chair",
+    "occurrence_sentence": "Our Chair, Simon Segars, former CEO of Arm, is a leader in the semiconductor industry and was instrumental in developing the processors that powered the mobile computing revolution.",
+    "page": 6,
+    "source_actor": "Simon Segars",
+    "source_document": "https://www.sqc.com.au/career/7769662",
+    "target_actor": "SQC",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -640,10 +840,40 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Michelle Simmons",
+    "target_actor": "SQC",
+    "interaction_phrase": "founded",
+    "occurrence_sentence": "SQC was founded by renowned physicist and materials scientist Michelle Simmons, who pioneered the field of atomic electronics, including the development of the world's first single-atom transistor and the first integrated circuit built with atomic precision.",
+    "source_document": "https://www.sqc.com.au/career/7769662",
+    "page": 7,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Simon Segars",
+    "target_actor": "SQC",
+    "interaction_phrase": "Chair",
+    "occurrence_sentence": "Our Chair, Simon Segars, former CEO of Arm, is a leader in the semiconductor industry and was instrumental in developing the processors that powered the mobile computing revolution.",
+    "source_document": "https://www.sqc.com.au/career/7769662",
+    "page": 7,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "LinkedIn",
     "occurrence_sentence": "Interested in learning more about SQC or ready to explore what our world-class systems can unlock for your organisation? Get in touch. General: info@sqc.com.au Sales: sales@sqc.com.au Press: press@sqc.com.au Investors: investors@sqc.com.au Keep in touch We continually publish achievements and results with transparency. Hear from SQC on our journey to a million qubits and beyond. Thank you! [LinkedIn](https://www.linkedin.com/company/silicon-quantum-computing-pty-ltd/?originalSubdomain=au)",
     "page": 1,
     "source_actor": "SQC",
+    "source_document": "https://www.sqc.com.au/contact",
+    "target_actor": "LinkedIn",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "LinkedIn",
+    "occurrence_sentence": "Interested in learning more about SQC or ready to explore what our world-class systems can unlock for your organisation? Get in touch. General: info@sqc.com.au Sales: sales@sqc.com.au Press: press@sqc.com.au Investors: investors@sqc.com.au",
+    "page": 2,
+    "source_actor": "Silicon Quantum Computing (SQC)",
     "source_document": "https://www.sqc.com.au/contact",
     "target_actor": "LinkedIn",
     "relation_label": "collaborative_leadership",
@@ -660,13 +890,73 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "partnership with Bluefors",
+    "occurrence_sentence": "Scalable cooling is a non-negotiable requirement for qubit builders, our partnership with Bluefors helps to deliver exactly that.",
+    "page": 4,
+    "source_actor": "Silicon Quantum Computing (SQC)",
+    "source_document": "https://www.sqc.com.au/news/scalable-cooling-bluefors-x-sqc",
+    "target_actor": "Bluefors",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Working alongside Bluefors",
+    "occurrence_sentence": "Commercial scale quantum computing does not exist without scalable cooling. Working alongside Bluefors helps to deliver exactly that.",
+    "page": 4,
+    "source_actor": "Silicon Quantum Computing (SQC)",
+    "source_document": "https://www.sqc.com.au/news/scalable-cooling-bluefors-x-sqc",
+    "target_actor": "Bluefors",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "we're proud to be a Bluefors partner",
+    "occurrence_sentence": "We're a leader in that regard. Commercialization is incredibly important for the industry as a whole, but we can't make that work unless we have amazing suppliers to make it all happen alongside us. That's why we're proud to be a Bluefors partner.",
+    "page": 4,
+    "source_actor": "Silicon Quantum Computing (SQC)",
+    "source_document": "https://www.sqc.com.au/news/scalable-cooling-bluefors-x-sqc",
+    "target_actor": "Bluefors",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Bluefors partner",
+    "occurrence_sentence": "We're a leader in that regard. Commercializationis incredibly important for the industry as a whole, but we can't make thatwork unless we have amazing suppliers to make it all happen alongside us. That's why we're proud to be a Bluefors partner.",
+    "page": 5,
+    "source_actor": "SQC",
+    "source_document": "https://www.sqc.com.au/news/scalable-cooling-bluefors-x-sqc",
+    "target_actor": "Bluefors",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "SQC Head of Quantum Systems Engineering",
+    "occurrence_sentence": "**Samuel Gorman, SQC Head of Quantum Systems Engineering and lead author on the paper, said:**",
+    "page": 4,
+    "source_actor": "Samuel Gorman",
+    "source_document": "https://www.sqc.com.au/news/sqc-announces-record-qubit-read-out-fidelities-at-high-temperatures",
+    "target_actor": "SQC",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "SQC Founder and CEO",
     "occurrence_sentence": "**Michelle Simmons, SQC Founder and CEO, said:**",
     "page": 4,
     "source_actor": "Michelle Simmons",
     "source_document": "https://www.sqc.com.au/news/sqc-announces-record-qubit-read-out-fidelities-at-high-temperatures",
     "target_actor": "SQC",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "SQC Head of Quantum Systems Engineering",
+    "occurrence_sentence": "**Samuel Gorman, SQC Head of Quantum Systems Engineering and lead author on the paper, said:**",
+    "page": 5,
+    "source_actor": "Samuel Gorman",
+    "source_document": "https://www.sqc.com.au/news/sqc-announces-record-qubit-read-out-fidelities-at-high-temperatures",
+    "target_actor": "SQC",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -676,7 +966,7 @@
     "source_actor": "Michelle Simmons",
     "source_document": "https://www.sqc.com.au/news/sqc-announces-record-qubit-read-out-fidelities-at-high-temperatures",
     "target_actor": "SQC",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -746,7 +1036,7 @@
     "occurrence_sentence": "SQC and Australian Defence Partner to Deliver Qua",
     "source_document": "https://www.sqc.com.au/news",
     "page": 3,
-    "relation_label": "networking",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -776,7 +1066,7 @@
     "occurrence_sentence": "SQC and Australian Defence Partner to Deliver Quantum Machine Learning",
     "source_document": "https://www.sqc.com.au/news",
     "page": 4,
-    "relation_label": "networking",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -786,7 +1076,7 @@
     "occurrence_sentence": "Michelle Simmons Appointed to the Board of Tech Council of Australia",
     "source_document": "https://www.sqc.com.au/news",
     "page": 4,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -796,7 +1086,7 @@
     "occurrence_sentence": "Michelle Simmons Appointed to the Board of Tech Council of Australia",
     "source_document": "https://www.sqc.com.au/news",
     "page": 5,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -826,7 +1116,7 @@
     "occurrence_sentence": "The 2023 Boyer Lectures: Michelle Simmons, SQC Founder & CEO",
     "source_document": "https://www.sqc.com.au/news",
     "page": 7,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -846,7 +1136,7 @@
     "occurrence_sentence": "The 2023 Boyer Lectures: Michelle Simmons, SQC Founder & CEO",
     "source_document": "https://www.sqc.com.au/news",
     "page": 8,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -866,6 +1156,76 @@
     "occurrence_sentence": "Google's Former Top Quantum Scientist, Professor John Martinis, Joins SQC",
     "source_document": "https://www.sqc.com.au/news",
     "page": 11,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Michelle Simmons",
+    "target_actor": "SQC",
+    "interaction_phrase": "Named Australian of the Year",
+    "occurrence_sentence": "SQC's Michelle Simmons Named Australian of the Year",
+    "source_document": "https://www.sqc.com.au/news",
+    "page": 11,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "SQC",
+    "target_actor": "Michelle Simmons",
+    "interaction_phrase": "SQC's Michelle Simmons",
+    "occurrence_sentence": "SQC's Michelle Simmons Named Australian of the Year",
+    "source_document": "https://www.sqc.com.au/news",
+    "page": 12,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "our relationship with AMD",
+    "occurrence_sentence": "Our relationship with AMD reflects just that, and AMD's new case study explores how our collaboration is accelerating both quantum innovation and commercial deployment.",
+    "page": 3,
+    "source_actor": "SQC",
+    "source_document": "https://www.sqc.com.au/news/sqc-x-amd",
+    "target_actor": "AMD",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "our collaboration",
+    "occurrence_sentence": "Our relationship with AMD reflects just that, and AMD's new case study explores how our collaboration is accelerating both quantum innovation and commercial deployment.",
+    "page": 4,
+    "source_actor": "SQC",
+    "source_document": "https://www.sqc.com.au/news/sqc-x-amd",
+    "target_actor": "AMD",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "SQC",
+    "target_actor": "AMD",
+    "interaction_phrase": "using AMD products",
+    "occurrence_sentence": "We are proud to be using AMD products, and we are on this journey together.",
+    "source_document": "https://www.sqc.com.au/news/sqc-x-amd",
+    "page": 6,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "using AMD products",
+    "occurrence_sentence": "Delivering commercial-scale quantum systems requires the world's most cutting-edge hardware and relationships with hardware providers. We are proud to be using AMD products, and we are on this journey together.",
+    "page": 7,
+    "source_actor": "SQC",
+    "source_document": "https://www.sqc.com.au/news/sqc-x-amd",
+    "target_actor": "AMD",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "on this journey together",
+    "occurrence_sentence": "Delivering commercial-scale quantum systems requires the world's most cutting-edge hardware and relationships with hardware providers. We are proud to be using AMD products, and we are on this journey together.",
+    "page": 7,
+    "source_actor": "SQC",
+    "source_document": "https://www.sqc.com.au/news/sqc-x-amd",
+    "target_actor": "AMD",
     "relation_label": "networking",
     "relation_label_confidence": "high"
   },
@@ -996,6 +1356,16 @@
     "source_actor": "Professor Michelle Simmons",
     "source_document": "https://www.sqc.com.au/career/7282360",
     "target_actor": "Silicon Quantum Computing (SQC)",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "former CEO of",
+    "occurrence_sentence": "Our Chair, Simon Segars, former CEO of ARM, brings deep global experience as we scale our technology and commercial impact.",
+    "page": 2,
+    "source_actor": "Simon Segars",
+    "source_document": "https://www.sqc.com.au/career/7282360",
+    "target_actor": "ARM",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -1006,7 +1376,27 @@
     "source_actor": "Professor Michelle Simmons",
     "source_document": "https://www.sqc.com.au/career/7282360",
     "target_actor": "SQC",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "former CEO of",
+    "occurrence_sentence": "Our Chair, Simon Segars, former CEO of ARM, brings deep global experience as we scale our technology and commercial impact.",
+    "page": 3,
+    "source_actor": "Simon Segars",
+    "source_document": "https://www.sqc.com.au/career/7282360",
+    "target_actor": "ARM",
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Silicon Quantum Computing",
+    "target_actor": "LinkedIn",
+    "interaction_phrase": "LinkedIn",
+    "occurrence_sentence": "Silicon Quantum Computing is pioneering the future of quantum technology. As the world's first company to manufacture qubits with atomic precision, we're delivering quantum advantage today, not decades from now.",
+    "source_document": "https://www.sqc.com.au/career/7282362",
+    "page": 1,
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -1016,7 +1406,7 @@
     "source_actor": "Professor Michelle Simmons",
     "source_document": "https://www.sqc.com.au/career/7282362",
     "target_actor": "SQC",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1025,6 +1415,26 @@
     "page": 3,
     "source_actor": "Professor Michelle Simmons",
     "source_document": "https://www.sqc.com.au/career/7282362",
+    "target_actor": "SQC",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "former CEO of",
+    "occurrence_sentence": "Our Chair, Simon Segars, former CEO of ARM, brings deep global experience as we scale our technology and commercial impact.",
+    "page": 3,
+    "source_actor": "Simon Segars",
+    "source_document": "https://www.sqc.com.au/career/7282362",
+    "target_actor": "ARM",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "founded",
+    "occurrence_sentence": "SQC was founded by renowned physicist and materials scientist Michelle Simmons, who pioneered the field of atomic electronics, including the development of the world's first single-atom transistor and the first integrated circuit built with atomic precision.",
+    "page": 5,
+    "source_actor": "Michelle Simmons",
+    "source_document": "https://www.sqc.com.au/career/7811203",
     "target_actor": "SQC",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
@@ -1040,13 +1450,43 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "Our Chair",
+    "occurrence_sentence": "Our Chair, Simon Segars, former CEO of Arm, is a leader in the semiconductor industry and was instrumental in developing the processors that powered the mobile computing revolution.",
+    "page": 5,
+    "source_actor": "Simon Segars",
+    "source_document": "https://www.sqc.com.au/career/7811203",
+    "target_actor": "SQC",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Michelle Simmons",
+    "target_actor": "SQC",
+    "interaction_phrase": "founded",
+    "occurrence_sentence": "SQC was founded by renowned physicist and materials scientist Michelle Simmons, who pioneered the field of atomic electronics, including the development of the world's first single-atom transistor and the first integrated circuit built with atomic precision.",
+    "source_document": "https://www.sqc.com.au/career/7811203",
+    "page": 6,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Simon Segars",
+    "target_actor": "SQC",
+    "interaction_phrase": "Chair",
+    "occurrence_sentence": "Our Chair, Simon Segars, former CEO of Arm, is a leader in the semiconductor industry and was instrumental in developing the processors that powered the mobile computing revolution.",
+    "source_document": "https://www.sqc.com.au/career/7811203",
+    "page": 6,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Professor Michelle Simmons",
     "target_actor": "Silicon Quantum Computing (SQC)",
     "interaction_phrase": "Founded by",
     "occurrence_sentence": "Founded by Professor Michelle Simmons, one of the world's leading materials scientists, SQC has achieved major breakthroughs including the first single-atom transistor and the first integrated circuit built with atomic precision.",
     "source_document": "https://www.sqc.com.au/career/7568506",
     "page": 2,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1056,6 +1496,16 @@
     "source_actor": "Professor Michelle Simmons",
     "source_document": "https://www.sqc.com.au/career/7568506",
     "target_actor": "SQC",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "former CEO of",
+    "occurrence_sentence": "Our Chair, Simon Segars, former CEO of ARM, brings deep global experience as we scale our technology and commercial impact.",
+    "page": 3,
+    "source_actor": "Simon Segars",
+    "source_document": "https://www.sqc.com.au/career/7568506",
+    "target_actor": "ARM",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -1100,12 +1550,52 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "DARPA's scientific recognition",
+    "occurrence_sentence": "With DARPA's scientific recognition and wider customer results SQC will continue to bring the quantum future closer.",
+    "page": 4,
+    "source_actor": "SQC",
+    "source_document": "https://www.sqc.com.au/news/darpa-qbi-stage-b",
+    "target_actor": "DARPA",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "SQC's Founder and CEO",
     "occurrence_sentence": "SQC's Founder and CEO, Michelle Simmons, said:",
     "page": 4,
     "source_actor": "Michelle Simmons",
     "source_document": "https://www.sqc.com.au/news/darpa-qbi-stage-b",
     "target_actor": "SQC",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "former ARM CEO",
+    "occurrence_sentence": "SQC's Chair and former ARM CEO, Simon Segars, added:",
+    "page": 4,
+    "source_actor": "Simon Segars",
+    "source_document": "https://www.sqc.com.au/news/darpa-qbi-stage-b",
+    "target_actor": "ARM",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "SQC",
+    "target_actor": "DARPA",
+    "interaction_phrase": "DARPA's scientific recognition",
+    "occurrence_sentence": "With DARPA's scientific recognition and wider customer results SQC will continue to bring the quantum future closer.",
+    "source_document": "https://www.sqc.com.au/news/darpa-qbi-stage-b",
+    "page": 5,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Simon Segars",
+    "target_actor": "ARM",
+    "interaction_phrase": "former ARM CEO",
+    "occurrence_sentence": "SQC's Chair and former ARM CEO, Simon Segars, added:",
+    "source_document": "https://www.sqc.com.au/news/darpa-qbi-stage-b",
+    "page": 5,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -1156,7 +1646,7 @@
     "source_actor": "SkyWater",
     "source_document": "https://www.sqc.com.au/news/skywater-and-sqc-advancing-hybrid-quantum-classical-computing",
     "target_actor": "SQC",
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1166,7 +1656,7 @@
     "occurrence_sentence": "SQC and SkyWater Technology announce partnership to accelerate commercialization of hybrid quantum-classical computing",
     "source_document": "https://www.sqc.com.au/news/skywater-and-sqc-advancing-hybrid-quantum-classical-computing",
     "page": 3,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1176,7 +1666,7 @@
     "source_actor": "SkyWater",
     "source_document": "https://www.sqc.com.au/news/skywater-and-sqc-advancing-hybrid-quantum-classical-computing",
     "target_actor": "Silicon Quantum Computing (SQC)",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1196,7 +1686,7 @@
     "source_actor": "Telstra",
     "source_document": "https://www.sqc.com.au/news/skywater-and-sqc-advancing-hybrid-quantum-classical-computing",
     "target_actor": "Silicon Quantum Computing (SQC)",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -1216,7 +1706,7 @@
     "source_actor": "SQC",
     "source_document": "https://www.sqc.com.au/news/skywater-and-sqc-advancing-hybrid-quantum-classical-computing",
     "target_actor": "SkyWater",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1260,6 +1750,36 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "combining Telstra's experience in managing complex connectivity with SQC's world-class quantum systems",
+    "occurrence_sentence": "Shailin Sehgal, Telstra's Group Executive of Global Networks and Technology, said that combining Telstra's experience in managing complex connectivity with SQC's world-class quantum systems - proved that pairing deep domain knowledge with cutting-edge engineering can lead to innovation with potential real-world customer impact.",
+    "page": 4,
+    "source_actor": "Telstra",
+    "source_document": "https://www.sqc.com.au/news/telstra-and-sqc-explore-smarter-network-prediction",
+    "target_actor": "SQC",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "combining Telstra's experience in managing complex connectivity with SQC's world-class quantum systems",
+    "occurrence_sentence": "Shailin Sehgal, Telstra's Group Executive of Global Networks and Technology, said that combining Telstra's experience in managing complex connectivity with SQC's world-class quantum systems - proved that pairing deep domain knowledge with cutting-edge engineering can lead to innovation with potential real-world customer impact.",
+    "page": 5,
+    "source_actor": "Telstra",
+    "source_document": "https://www.sqc.com.au/news/telstra-and-sqc-explore-smarter-network-prediction",
+    "target_actor": "SQC",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Working with SQC allows us to research the real-world potential of quantum",
+    "occurrence_sentence": "\"We're constantly looking ahead to technologies that can help us create smarter connectivity experiences for our customers – from increased personalisation to issue prevention. Quantum computing is a promising frontier we're exploring. Working with SQC allows us to research the real-world potential of quantum systems in a uniquely Australian context,\"",
+    "page": 5,
+    "source_actor": "Telstra",
+    "source_document": "https://www.sqc.com.au/news/telstra-and-sqc-explore-smarter-network-prediction",
+    "target_actor": "SQC",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "The collaboration, and Telstra's relationship with SQC",
     "occurrence_sentence": "The collaboration, and Telstra's relationship with SQC, shows how Australian industries and homegrown innovation can work together to shape the nation's digital future.",
     "page": 5,
@@ -1270,6 +1790,26 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "the collaboration with Telstra allowed us to test our quantum reservoir system",
+    "occurrence_sentence": "\"This is an exciting and important step forward in commercial adoption of quantum technologies. The collaboration with Telstra allowed us to test our quantum reservoir system, Watermelon, in a real-world telecommunications context - something few quantum companies have achieved.\"",
+    "page": 5,
+    "source_actor": "SQC",
+    "source_document": "https://www.sqc.com.au/news/telstra-and-sqc-explore-smarter-network-prediction",
+    "target_actor": "Telstra",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Michelle Simmons, CEO of Silicon Quantum Computing",
+    "occurrence_sentence": "Michelle Simmons, CEO of Silicon Quantum Computing, said the results were a glimpse into the future, from quicker insights leading to real-world customer outcomes and reduced computational overhead.",
+    "page": 5,
+    "source_actor": "Michelle Simmons",
+    "source_document": "https://www.sqc.com.au/news/telstra-and-sqc-explore-smarter-network-prediction",
+    "target_actor": "SQC",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "relationship with SQC",
     "occurrence_sentence": "The collaboration, and Telstra's relationship with SQC, shows how Australian industries and homegrown innovation can work together to shape the nation's digital future.",
     "page": 6,
@@ -1277,6 +1817,26 @@
     "source_document": "https://www.sqc.com.au/news/telstra-and-sqc-explore-smarter-network-prediction",
     "target_actor": "SQC",
     "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "collaboration with Telstra",
+    "occurrence_sentence": "\"This is an exciting and important step forward in commercial adoption of quantum technologies. The collaboration with Telstra allowed us to test our quantum reservoir system, Watermelon, in a real-world telecommunications context - something few quantum companies have achieved.",
+    "page": 6,
+    "source_actor": "Telstra",
+    "source_document": "https://www.sqc.com.au/news/telstra-and-sqc-explore-smarter-network-prediction",
+    "target_actor": "SQC",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "CEO of Silicon Quantum Computing",
+    "occurrence_sentence": "Michelle Simmons, CEO of Silicon Quantum Computing, said the results were a glimpse into the future, from quicker insights leading to real-world customer outcomes and reduced computational overhead.",
+    "page": 6,
+    "source_actor": "Michelle Simmons",
+    "source_document": "https://www.sqc.com.au/news/telstra-and-sqc-explore-smarter-network-prediction",
+    "target_actor": "SQC",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -1297,6 +1857,16 @@
     "source_document": "https://www.sqc.com.au/news/telstra-and-sqc-explore-smarter-network-prediction",
     "page": 8,
     "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "progressed to Stage B of DARPA's Quantum Benchmarking Initiative",
+    "occurrence_sentence": "The company recently progressed to Stage B of DARPA's Quantum Benchmarking Initiative and its quantum machine learning system, Watermelon, is already delivering impact across a variety of sectors including telecommunications and defence.",
+    "page": 5,
+    "source_actor": "SQC",
+    "source_document": "https://www.sqc.com.au/news/sqc-launches-quantum-twins",
+    "target_actor": "DARPA",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -1360,13 +1930,23 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "working closely together",
+    "occurrence_sentence": "SQC is pleased to be a launch partner for NVQlink and look forward to the future of our two companies working closely together.",
+    "page": 4,
+    "source_actor": "Silicon Quantum Computing (SQC)",
+    "source_document": "https://www.sqc.com.au/news/sqc-x-nvidia",
+    "target_actor": "NVIDIA",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "SQC",
     "target_actor": "NVIDIA",
     "interaction_phrase": "working closely together",
     "occurrence_sentence": "\"NVIDIA's commitment to opening up their resources to qubit builders is a crucial part of delivering commercial scale quantum computing. Quantum has progressed to an era of algorithms, logical qubits and classical-quantum integration. SQC is pleased to be a launch partner for NVQlink and look forward to the future of our two companies working closely together.\"",
     "source_document": "https://www.sqc.com.au/news/sqc-x-nvidia",
     "page": 5,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1380,13 +1960,23 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "SQC",
+    "target_actor": "NVIDIA",
+    "interaction_phrase": "low latency connectivity between SQC's QPUs and NVIDIA's hardware",
+    "occurrence_sentence": "The low latency connectivity between SQC's QPUs and NVIDIA's hardware is key to delivering commercially useful quantum computers.",
+    "source_document": "https://www.sqc.com.au/news/sqc-x-nvidia",
+    "page": 5,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Michelle Simmons",
     "target_actor": "Tech Council of Australia",
     "interaction_phrase": "Appointed to the Board",
     "occurrence_sentence": "Michelle Simmons Appointed to the Board of Tech Council of Australia",
     "source_document": "https://www.sqc.com.au/news/michelletca",
     "page": 1,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1420,10 +2010,30 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "Michelle's experience will be an important addition to the Board",
+    "occurrence_sentence": "TCA Chair, Atlassian Founder, Scott Farquhar said Simmons' experience will be an important addition to the Board, especially for the nation's burgeoning quantum industry:",
+    "page": 3,
+    "source_actor": "Scott Farquhar",
+    "source_document": "https://www.sqc.com.au/news/michelletca",
+    "target_actor": "Michelle Simmons",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "TCA Chair",
     "occurrence_sentence": "TCA Chair, Atlassian Founder, Scott Farquhar said Simmons' experience will be an important addition to the Board, especially for the nation's burgeoning quantum industry:",
     "page": 3,
     "source_actor": "Scott Farquhar",
+    "source_document": "https://www.sqc.com.au/news/michelletca",
+    "target_actor": "Tech Council of Australia (TCA)",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "CEO of the TCA",
+    "occurrence_sentence": "CEO of the TCA, Damian Kassabgi said Simmons' expertise will be invaluable to the Board, which also includes leaders from software, fintech, AI and digital platforms:",
+    "page": 3,
+    "source_actor": "Damian Kassabgi",
     "source_document": "https://www.sqc.com.au/news/michelletca",
     "target_actor": "Tech Council of Australia (TCA)",
     "relation_label": "collaborative_leadership",
@@ -1444,6 +2054,16 @@
     "target_actor": "Tech Council of Australia (TCA)",
     "interaction_phrase": "TCA Chair",
     "occurrence_sentence": "\"TCA Chair, Atlassian Founder, Scott Farquhar said Simmons' experience will be an important addition to the Board",
+    "source_document": "https://www.sqc.com.au/news/michelletca",
+    "page": 4,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Damian Kassabgi",
+    "target_actor": "Tech Council of Australia (TCA)",
+    "interaction_phrase": "CEO of the TCA",
+    "occurrence_sentence": "\"CEO of the TCA, Damian Kassabgi said Simmons' expertise will be invaluable to the Board",
     "source_document": "https://www.sqc.com.au/news/michelletca",
     "page": 4,
     "relation_label": "collaborative_leadership",

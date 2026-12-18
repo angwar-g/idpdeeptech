@@ -10,36 +10,6 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "University of Tokyo",
-    "target_actor": "University of Chicago",
-    "interaction_phrase": "an agreement in the quantum field was signed between",
-    "occurrence_sentence": "In May 2023, an agreement in the quantum field was signed between the University of Tokyo, the University of Chicago, IBM, and Google.",
-    "source_document": "Luis_Japan24.pdf",
-    "page": 4,
-    "relation_label": "networking",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "University of Tokyo",
-    "target_actor": "IBM",
-    "interaction_phrase": "an agreement in the quantum field was signed between",
-    "occurrence_sentence": "In May 2023, an agreement in the quantum field was signed between the University of Tokyo, the University of Chicago, IBM, and Google.",
-    "source_document": "Luis_Japan24.pdf",
-    "page": 4,
-    "relation_label": "networking",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "University of Tokyo",
-    "target_actor": "Google",
-    "interaction_phrase": "an agreement in the quantum field was signed between",
-    "occurrence_sentence": "In May 2023, an agreement in the quantum field was signed between the University of Tokyo, the University of Chicago, IBM, and Google.",
-    "source_document": "Luis_Japan24.pdf",
-    "page": 4,
-    "relation_label": "networking",
-    "relation_label_confidence": "high"
-  },
-  {
     "source_actor": "University of Chicago",
     "target_actor": "IBM",
     "interaction_phrase": "an agreement in the quantum field was signed between",
@@ -150,13 +120,23 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "government",
+    "target_actor": "quantum startups/ventures",
+    "interaction_phrase": "providing information on overseas markets to quantum startups/venture companies",
+    "occurrence_sentence": "We will promote the construction of a quantum ecosystem by providing information on overseas markets to quantum startups/venture companies, further facilitating opportunities for them to connect with VCs and domestic companies possessing overseas networks, supporting business development utilizing national research institute facilities and equipment, and promoting the use of quantum technology, primarily by national and public institutions as early adopters.",
+    "source_document": "Luis_Japan24.pdf",
+    "page": 10,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Japan",
     "target_actor": "ASEAN",
     "interaction_phrase": "advancing cooperation with ASEAN",
     "occurrence_sentence": "Furthermore, Japan will actively utilize frameworks established in recent years with like-minded nations, such as multilateral dialogues on quantum technology, MOCs, MOUs, the Japan-US-Korea Science and Technology Innovation Cooperation Framework, and the Japan-EU Digital Partnership, while also advancing cooperation with ASEAN.",
     "source_document": "Luis_Japan24.pdf",
     "page": 13,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -166,7 +146,7 @@
     "occurrence_sentence": "Furthermore, Japan will actively utilize frameworks established in recent years with like-minded nations, such as multilateral dialogues on quantum technology, MOCs, MOUs, the Japan-US-Korea Science and Technology Innovation Cooperation Framework, and the Japan-EU Digital Partnership, while also advancing cooperation with ASEAN.",
     "source_document": "Luis_Japan24.pdf",
     "page": 13,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -184,6 +164,26 @@
     "target_actor": "Joint Technical Committee 3 (JTC3)",
     "interaction_phrase": "The establishment of the Joint Technical Committee 3 (JTC3) on quantum technologies",
     "occurrence_sentence": "14 . ＜Participation in International Standardization Activities＞ ✓ The establishment of the Joint Technical Committee 3 (JTC3) on quantum technologies by the International Organization for Standardization (ISO) and the International Electrotechnical Commission (IEC) reflects the accelerating global momentum toward international standardization of quantum technologies.",
+    "source_document": "Luis_Japan24.pdf",
+    "page": 16,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Japan",
+    "target_actor": "Q-STAR",
+    "interaction_phrase": "in collaboration with relevant organizations and institutions such as Q-STAR and AIST",
+    "occurrence_sentence": "✓ Therefore, in collaboration with relevant organizations and institutions such as Q-STAR and AIST, we will establish a domestic deliberative body centered on industry, pursue efforts to secure positions within JTC3 and other bodies, and dispatch experts to participate in standardization activities.",
+    "source_document": "Luis_Japan24.pdf",
+    "page": 16,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Japan",
+    "target_actor": "National Research and Development Agency National Institute of Advanced Industrial Science and Technology (AIST)",
+    "interaction_phrase": "in collaboration with relevant organizations and institutions such as Q-STAR and AIST",
+    "occurrence_sentence": "✓ Therefore, in collaboration with relevant organizations and institutions such as Q-STAR and AIST, we will establish a domestic deliberative body centered on industry, pursue efforts to secure positions within JTC3 and other bodies, and dispatch experts to participate in standardization activities.",
     "source_document": "Luis_Japan24.pdf",
     "page": 16,
     "relation_label": "collaborative_leadership",
@@ -216,7 +216,7 @@
     "occurrence_sentence": "With an eye toward creating a quantum industry and cultivating researchers and engineers, the Quantum Technology Innovation Hubs, in cooperation with Q-STAR and others, will explore standard curricula targeting technical college and university students, as well as opportunities for exchange between students and companies participating in different national projects.",
     "source_document": "Luis_Japan24.pdf",
     "page": 20,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -240,12 +240,53 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Quantum Security Center",
+    "target_actor": "government",
+    "interaction_phrase": "promote industry-academia-government collaborative R&D",
+    "occurrence_sentence": "As the core institution for research and development on quantum cryptography communication technology, it will promote industry-academia-government collaborative R&D to accelerate the societal implementation of quantum cryptography communication and the early realization of quantum internet.",
+    "source_document": "Luis_Japan24.pdf",
+    "page": 25,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Quantum Security Center",
+    "target_actor": "government",
+    "interaction_phrase": "in collaboration with government and financial users",
+    "occurrence_sentence": "Specifically, for the quantum cryptography test bed, whose expanded development will be completed in March 2024, it will thoroughly utilize the facility in collaboration with government and financial users, clarify challenges for societal implementation, and promote its use among early adopters.",
+    "source_document": "Luis_Japan24.pdf",
+    "page": 25,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Quantum Security Center",
+    "target_actor": "International Telecommunication Union (ITU)",
+    "interaction_phrase": "advance international standardization activities at bodies such as the ITU",
+    "occurrence_sentence": "It will continue to advance international standardization activities at bodies such as the ITU and actively contribute to discussions on establishing an international certification system for QKD devices.",
+    "source_document": "Luis_Japan24.pdf",
+    "page": 25,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Japan",
     "target_actor": "government",
     "interaction_phrase": "under the collaboration of industry, academia, and government",
     "occurrence_sentence": "To achieve the goals set forth in the Quantum Future Society Vision (targeted situation by 2030: 10 million users of quantum technology in Japan, production value generated by quantum technology reaching 50 trillion yen, and creation of quantum unicorn venture companies pioneering future markets), this strategy outlines policies and action plans for the practical application and industrialization of quantum technology under the collaboration of industry, academia, and government.",
     "source_document": "Luis_Japan24.pdf",
     "page": 28,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "revision of the MOU covering quantum fields",
+    "occurrence_sentence": "In January 2 0 2 4 , efforts to establish new international cooperation are progressing, including the revision of the MOU covering quantum fields between AIST and KRISS (Korea) 5in January 2024, and the signing of cooperation documents on quantum fields among universities in Japan, the US, and Korea.",
+    "page": 5,
+    "source_actor": "AIST",
+    "source_document": "Luis_Japan24.pdf",
+    "target_actor": "KRISS",
+    "restored_from": "earlier extraction (main branch)",
     "relation_label": "networking",
     "relation_label_confidence": "high"
   }

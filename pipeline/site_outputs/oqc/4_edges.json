@@ -6,7 +6,7 @@
     "occurrence_sentence": "OQC, JPMorganChase and AMD commence research collaboration to develop new quantum-AI platform in London.",
     "source_document": "https://oqc.tech/company/newsroom",
     "page": 2,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -26,7 +26,7 @@
     "occurrence_sentence": "OQC, JPMorganChase and AMD commence research collaboration to develop new quantum-AI platform in London",
     "source_document": "https://oqc.tech/company/newsroom",
     "page": 3,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -106,7 +106,7 @@
     "occurrence_sentence": "Former HSBC CEO Coli n Bell Joins OQC Board, Strengthening Quantum Leadership Across Finance, Defence, and Critical National Infrastructure",
     "source_document": "https://oqc.tech/company/newsroom",
     "page": 4,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -116,7 +116,7 @@
     "occurrence_sentence": "OQC Strengthens Executive Team with Appointment of Robert Coutts as CFO",
     "source_document": "https://oqc.tech/company/newsroom",
     "page": 4,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -126,7 +126,7 @@
     "occurrence_sentence": "n Bell Joins OQC Board, Strengthening Quantum Leadership Across Finance, Defence, and Critical National Infrastructure",
     "source_document": "https://oqc.tech/company/newsroom",
     "page": 5,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -136,7 +136,7 @@
     "occurrence_sentence": "OQC Strengthens Executive Team with Appointment of Robert Coutts as CFO",
     "source_document": "https://oqc.tech/company/newsroom",
     "page": 5,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -166,7 +166,7 @@
     "occurrence_sentence": "Founded in 2017 by our CSO Dr. Peter Leek, OQC is a global leader in quantum technology.",
     "source_document": "https://oqc.tech/company",
     "page": 2,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -176,7 +176,27 @@
     "source_actor": "Dr Peter Leek",
     "source_document": "https://oqc.tech/company",
     "target_actor": "OQC",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Our collaborations extend across the UK",
+    "occurrence_sentence": "Our collaborations extend across the UK, Japan, Europe, and beyond – unlocking access and accelerating impact.",
+    "page": 3,
+    "source_actor": "OQC",
+    "source_document": "https://oqc.tech/company",
+    "target_actor": "UK",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "OQC",
+    "target_actor": "UK",
+    "interaction_phrase": "extend across the UK",
+    "occurrence_sentence": "Our collaborations extend across the UK, Japan, Europe, and beyond – unlocking access and accelerating impact.",
+    "source_document": "https://oqc.tech/company",
+    "page": 4,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -250,6 +270,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Peter Leek",
+    "target_actor": "OQC",
+    "interaction_phrase": "our founder and CSO Peter Leek's lab",
+    "occurrence_sentence": "Research from our founder and CSO Peter Leek's lab demonstrated an industry-leading combination of 25ns two-qubit gate-speed and 99.8% fidelity, by using a smart qubit design developed on our coaxmon technology.",
+    "source_document": "https://oqc.tech/tech/research-development",
+    "page": 3,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "OQC",
     "target_actor": "OQC Toshiko",
     "interaction_phrase": "our own 32-qubit OQC Toshiko® QPU",
@@ -257,6 +287,36 @@
     "source_document": "https://oqc.tech/tech/research-development",
     "page": 3,
     "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "OQC",
+    "target_actor": "Peter Leek",
+    "interaction_phrase": "founder and CSO",
+    "occurrence_sentence": "Research from our founder and CSO Peter Leek's lab demonstrated an industry-leading combination of 25ns two-qubit gate-speed and 99.8% fidelity, by using a smart qubit design developed on our coaxmon technology.",
+    "source_document": "https://oqc.tech/tech/research-development",
+    "page": 4,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "earning Datacentre Dynamics 'European Data Centre Project of the Year' award",
+    "occurrence_sentence": "In 2022, we integrated the world's first quantum computer into a colocation data centre, earning Datacentre Dynamics 'European Data Centre Project of the Year' award for our innovative engineering and design.",
+    "page": 3,
+    "source_actor": "OQC",
+    "source_document": "https://oqc.tech/access/direct-access",
+    "target_actor": "Datacentre Dynamics",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Datacentre Dynamics 'European Data Centre Project of the Year' award",
+    "occurrence_sentence": "In 2022, we integrated the world's first quantum computer into a colocation data centre, earning Datacentre Dynamics 'European Data Centre Project of the Year' award for our innovative engineering and design.",
+    "page": 4,
+    "source_actor": "OQC",
+    "source_document": "https://oqc.tech/access/direct-access",
+    "target_actor": "Datacentre Dynamics",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -280,6 +340,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "deployed and securely accessible in datacentres in the UK",
+    "occurrence_sentence": "Our 32-qubit Toshiko device is deployed and securely accessible in datacentres in the UK, Japan and soon New York, as well as in a supercomputing centre in Spain.",
+    "page": 2,
+    "source_actor": "OQC",
+    "source_document": "https://oqc.tech/tech",
+    "target_actor": "UK",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "lab at the University of Oxford",
     "occurrence_sentence": "By redesigning the structure of our flagship qubit, the Coaxmon, recent research in our founder and CSO Peter Leek's lab at the University of Oxford demonstrated a world-leading combination of speed and accuracy – with quantum gates running in 25 billionths of a second, with only 0.2% error.",
     "page": 3,
@@ -287,6 +357,16 @@
     "source_document": "https://oqc.tech/tech",
     "target_actor": "University of Oxford",
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "deployed and securely accessible in datacentres in the UK",
+    "occurrence_sentence": "Our 32-qubit Toshiko device is deployed and securely accessible in datacentres in the UK, Japan and soon New York, as well as in a supercomputing centre in Spain.",
+    "page": 3,
+    "source_actor": "OQC",
+    "source_document": "https://oqc.tech/tech",
+    "target_actor": "UK",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -310,12 +390,102 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "Chief Executive Officer of OQC",
+    "occurrence_sentence": "Gerald Mullally is the Chief Executive Officer of OQC (Oxford Quantum Circuits), a global leader in quantum computing.",
+    "page": 2,
+    "source_actor": "Gerald Mullally",
+    "source_document": "https://oqc.tech/company/senior-leadership",
+    "target_actor": "OQC",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "in collaboration with NVIDIA",
     "occurrence_sentence": "Under his leadership, OQC launched the industry's first Quantum-AI Data Centre in collaboration with NVIDIA, with systems now deployed in London, Tokyo, New York, and Spain.",
     "page": 2,
     "source_actor": "OQC",
     "source_document": "https://oqc.tech/company/senior-leadership",
     "target_actor": "Nvidia",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "in the UK Prime Minister's Office and Cabinet Office",
+    "occurrence_sentence": "Before joining OQC, he served for eight years as a Director in the UK Prime Minister's Office and Cabinet Office, where he led national security and resilience initiatives.",
+    "page": 2,
+    "source_actor": "Gerald Mullally",
+    "source_document": "https://oqc.tech/company/senior-leadership",
+    "target_actor": "UK",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Gerald Mullally",
+    "target_actor": "OQC",
+    "interaction_phrase": "Chief Executive Officer of OQC",
+    "occurrence_sentence": "Gerald Mullally is the Chief Executive Officer of OQC (Oxford Quantum Circuits), a global leader in quantum computing.",
+    "source_document": "https://oqc.tech/company/senior-leadership",
+    "page": 3,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Gerald Mullally",
+    "target_actor": "Nvidia",
+    "interaction_phrase": "in collaboration with NVIDIA",
+    "occurrence_sentence": "Under his leadership, OQC launched the industry's first Quantum-AI Data Centre in collaboration with NVIDIA, with systems now deployed in London, Tokyo, New York, and Spain.",
+    "source_document": "https://oqc.tech/company/senior-leadership",
+    "page": 3,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dr Peter Leek",
+    "target_actor": "OQC",
+    "interaction_phrase": "founded OQC",
+    "occurrence_sentence": "Peter founded OQC in 2017 and is a pioneer in the field of quantum computing, particularly known for his contributions to superconducting quantum circuits.",
+    "source_document": "https://oqc.tech/company/senior-leadership",
+    "page": 3,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dr Peter Leek",
+    "target_actor": "University of Oxford",
+    "interaction_phrase": "led his own research group at the University of Oxford",
+    "occurrence_sentence": "Since 2012, he has led his own research group at the University of Oxford, where OQC's core IP was first developed.",
+    "source_document": "https://oqc.tech/company/senior-leadership",
+    "page": 3,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "founded OQC",
+    "occurrence_sentence": "Peter founded OQC in 2017 and is a pioneer in the field of quantum computing, particularly known for his contributions to superconducting quantum circuits.",
+    "page": 4,
+    "source_actor": "Dr Peter Leek",
+    "source_document": "https://oqc.tech/company/senior-leadership",
+    "target_actor": "OQC",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "led his own research group",
+    "occurrence_sentence": "Since 2012, he has led his own research group at the University of Oxford, where OQC's core IP was first developed.",
+    "page": 4,
+    "source_actor": "Dr Peter Leek",
+    "source_document": "https://oqc.tech/company/senior-leadership",
+    "target_actor": "University of Oxford",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "CFO at OQC",
+    "occurrence_sentence": "Robert Coutts is CFO at OQC, where he leads the company's global financial strategy.",
+    "page": 5,
+    "source_actor": "Robert Coutts",
+    "source_document": "https://oqc.tech/company/senior-leadership",
+    "target_actor": "OQC",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -326,7 +496,47 @@
     "source_actor": "Darko",
     "source_document": "https://oqc.tech/company/senior-leadership",
     "target_actor": "OQC",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "prior roles with the UK Ministry of Defence",
+    "occurrence_sentence": "Colin Bell, former CEO of HSBC Bank plc and HSBC Europe, bringing deep experience in banking, compliance, and risk management to OQC. His prior roles with the UK Ministry of Defence and NATO further strengthen OQC's strategic capabilities in national security, defence, and sovereign technology infrastructure.",
+    "page": 6,
+    "source_actor": "n Bell",
+    "source_document": "https://oqc.tech/company/senior-leadership",
+    "target_actor": "UK",
     "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "bringing deep experience in banking, compliance, and risk management to OQC",
+    "occurrence_sentence": "Colin Bell, former CEO of HSBC Bank plc and HSBC Europe, bringing deep experience in banking, compliance, and risk management to OQC. His prior roles with the UK Ministry of Defence and NATO further strengthen OQC's strategic capabilities in national security, defence, and sovereign technology infrastructure.",
+    "page": 6,
+    "source_actor": "n Bell",
+    "source_document": "https://oqc.tech/company/senior-leadership",
+    "target_actor": "OQC",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Nigel Higgins",
+    "target_actor": "Barclays",
+    "interaction_phrase": "Group Chairman of Barclays",
+    "occurrence_sentence": "Nigel brings more than four decades of experience in global finance. He has served as Group Chairman of Barclays since 2019, following a 36-year career at Rothschild & Co, where he held senior leadership roles including Co-Chief Executive and Deputy Chairman.",
+    "source_document": "https://oqc.tech/company/senior-leadership",
+    "page": 7,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Group Chairman",
+    "occurrence_sentence": "He has served as Group Chairman of Barclays since 2019, following a 36-year career at Rothschild & Co, where he held senior leadership roles including Co-Chief Executive and Deputy Chairman.",
+    "page": 8,
+    "source_actor": "Nigel Higgins",
+    "source_document": "https://oqc.tech/company/senior-leadership",
+    "target_actor": "Barclays",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -370,12 +580,42 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "deploying our quantum processing unit (QPU) on-premise within the CESGA High Performance",
+    "occurrence_sentence": "More recently, we achieved another global first: deploying our quantum processing unit (QPU) on-premise within the CESGA High Performance Computing (HPC) Centre in Spain – a breakthrough in hybrid architecture that enables quantum and classical compute to operate side-by-side on the same premises.",
+    "page": 3,
+    "source_actor": "OQC",
+    "source_document": "https://oqc.tech/access/deployments",
+    "target_actor": "CESGA High Performance Computing (HPC) Centre",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "deployments across the UK",
     "occurrence_sentence": "With deployments across the UK, Spain, Japan and New York, OQC is delivering quantum capability into national infrastructures, enterprise environments, and academic ecosystems.",
     "page": 3,
     "source_actor": "OQC",
     "source_document": "https://oqc.tech/access/deployments",
     "target_actor": "UK",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "deploying our quantum processing unit (QPU) on-premise within the CESGA High Performance",
+    "occurrence_sentence": "More recently, we achieved another global first: deploying our quantum processing unit (QPU) on-premise within the CESGA High Performance Computing (HPC) Centre in Spain – a breakthrough in hybrid architecture that enables quantum and classical compute to operate side-by-side on the same premises.",
+    "page": 4,
+    "source_actor": "OQC",
+    "source_document": "https://oqc.tech/access/deployments",
+    "target_actor": "CESGA High Performance Computing (HPC) Centre",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "OQC teams with major players, such as Nvidia",
+    "occurrence_sentence": "OQC teams with major players, such as Nvidia, colocated in data centres to deliver hybrid compute to customers.",
+    "page": 4,
+    "source_actor": "OQC",
+    "source_document": "https://oqc.tech/access/deployments",
+    "target_actor": "Nvidia",
     "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
@@ -390,12 +630,42 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "teams with major players, such as Nvidia",
+    "occurrence_sentence": "OQC teams with major players, such as Nvidia, colocated in data centres to deliver hybrid compute to customers.",
+    "page": 5,
+    "source_actor": "OQC",
+    "source_document": "https://oqc.tech/access/deployments",
+    "target_actor": "Nvidia",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "deployed its enterprise-grade quantum compute system inside Equinix TY11",
     "occurrence_sentence": "Oxford Quantum Circuits (OQC) has deployed its enterprise-grade quantum compute system inside Equinix TY11, one of Tokyo's most advanced and connected data centres — marking the first commercial-grade quantum deployment of its kind in Asia.",
     "page": 5,
     "source_actor": "OQC",
     "source_document": "https://oqc.tech/access/deployments",
     "target_actor": "Equinix",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "OQC",
+    "target_actor": "CentreSquare",
+    "interaction_phrase": "Our flagship quantum systems reside inside CentreSquare's enterprise-grade environments",
+    "occurrence_sentence": "Our flagship quantum systems reside inside CentreSquare's enterprise-grade environments, delivering always-on access with industrial-grade resilience.",
+    "source_document": "https://oqc.tech/access/deployments",
+    "page": 6,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "inside CentreSquare's enterprise-grade environments",
+    "occurrence_sentence": "Our flagship quantum systems reside inside CentreSquare's enterprise-grade environments, delivering always-on access with industrial-grade resilience.",
+    "page": 7,
+    "source_actor": "OQC",
+    "source_document": "https://oqc.tech/access/deployments",
+    "target_actor": "CentreSquare",
     "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
@@ -556,7 +826,7 @@
     "source_actor": "Nigel Higgins",
     "source_document": "https://oqc.tech/company/series-c-fundraise",
     "target_actor": "OQC",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -580,6 +850,26 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "Chair of Barclays",
+    "occurrence_sentence": "Nigel HigginsChair of Barclays and OQC Board Member",
+    "page": 6,
+    "source_actor": "Nigel Higgins",
+    "source_document": "https://oqc.tech/company/series-c-fundraise",
+    "target_actor": "Barclays",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "OQC Board Member",
+    "occurrence_sentence": "Nigel HigginsChair of Barclays and OQC Board Member",
+    "page": 6,
+    "source_actor": "Nigel Higgins",
+    "source_document": "https://oqc.tech/company/series-c-fundraise",
+    "target_actor": "OQC",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "support OQC at every step of the way",
     "occurrence_sentence": "OSE has been immensely proud to support OQC at every step of the way - from the early days in the research lab, through the hard yards of translating its foundational science into a growing commercial venture, to it now emerging as a global quantum computing leader.",
     "page": 7,
@@ -587,6 +877,26 @@
     "source_document": "https://oqc.tech/company/series-c-fundraise",
     "target_actor": "OQC",
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "OQC Toshiko",
+    "target_actor": "UK",
+    "interaction_phrase": "deployed in the UK",
+    "occurrence_sentence": "Our 32 qubit device is deployed in the UK, Spain and Japan.",
+    "source_document": "https://oqc.tech/tech/devices",
+    "page": 2,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "OQC Toshiko",
+    "target_actor": "UK",
+    "interaction_phrase": "deployed in the UK",
+    "occurrence_sentence": "Our 32 qubit device is deployed in the UK, Spain and Japan.",
+    "source_document": "https://oqc.tech/tech/devices",
+    "page": 3,
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {

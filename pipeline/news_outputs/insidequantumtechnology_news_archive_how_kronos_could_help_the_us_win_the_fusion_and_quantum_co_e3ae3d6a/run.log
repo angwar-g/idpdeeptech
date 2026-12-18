@@ -96,3 +96,72 @@ RUN FINISHED 2026-12-10 17:23:04  (OK)
 Started:     2026-12-10 17:23:01
 Elapsed:     3s
 ========================================================================
+
+2026-12-16T23:30:07 tools/replay_clean.py --apply: re-ran clean_actors, clean_interactions and helix on the existing LLM results (no LLM call); network.html not regenerated.
+
+========================================================================
+RUN STARTED  2026-12-16 23:39:52
+site_pipeline.py https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china/
+========================================================================
+
+[23:39:52 +0s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] === 0 crawl site ===
+[23:39:53 +1s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Cleared existing crawl_output/
+[23:39:53 +1s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] [INIT].... → Crawl4AI 0.9.6 
+[23:39:59 +7s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] [FETCH]... ↓ https://www.insidequantumtechnology.com/news-arc...he-fusion-and-quantum-computing-race-with-china/  | ✓ | ⏱: 5.43s 
+[23:39:59 +7s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] [SCRAPE].. ◆ https://www.insidequantumtechnology.com/news-arc...he-fusion-and-quantum-computing-race-with-china/  | ✓ | ⏱: 0.04s 
+[23:39:59 +7s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] [COMPLETE] ● https://www.insidequantumtechnology.com/news-arc...he-fusion-and-quantum-computing-race-with-china/  | ✓ | ⏱: 5.50s 
+[23:39:59 +7s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Saved: crawl_output/3fafe19153_www.insidequantumtechnology.com_news-archive_how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china.json
+
+[23:39:59 +7s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] === 1 actor extraction ===
+[23:39:59 +7s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china: 18821 -> 5349 chars (-72%)
+[23:39:59 +7s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Reading page (1/1): https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china
+[23:39:59 +7s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Extracting actors: https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china (1/1), chunk 1/7
+[23:40:13 +21s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Extracting actors: https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china (1/1), chunk 2/7
+[23:40:25 +33s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Extracting actors: https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china (1/1), chunk 3/7
+[23:40:27 +35s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Extracting actors: https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china (1/1), chunk 4/7
+[23:40:39 +47s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Extracting actors: https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china (1/1), chunk 5/7
+[23:40:52 +1m 0s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Extracting actors: https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china (1/1), chunk 6/7
+[23:40:59 +1m 7s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Extracting actors: https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china (1/1), chunk 7/7
+[23:41:07 +1m 15s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Saved 1_actor_results.json with 33 extracted records
+[23:41:07 +1m 15s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] COMPLETE: all pages/URLs processed without failed LLM calls.
+[23:41:07 +1m 15s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=7 input_tokens=18146 output_tokens=15364 cache_read_tokens=0 cache_write_tokens=0
+
+[23:41:07 +1m 15s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] === 2 clean actors ===
+[23:41:07 +1m 15s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Loaded 33 extracted records
+[23:41:07 +1m 15s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Saved 2_actor_nodes.json with 9 canonical actor nodes
+
+[23:41:07 +1m 15s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] === 3 interaction extraction ===
+[23:41:07 +1m 15s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[23:41:07 +1m 15s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a]   warnings.warn(
+[23:41:07 +1m 15s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] [boilerplate] article/insidequantumtechnology.com https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china: 18821 -> 5349 chars (-72%)
+[23:41:07 +1m 15s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china (1/1), chunk 1/7
+[23:41:13 +1m 21s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china (1/1), chunk 2/7
+[23:41:17 +1m 25s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china (1/1), chunk 4/7
+[23:41:26 +1m 33s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china (1/1), chunk 5/7
+[23:41:33 +1m 41s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Extracting interactions: https://www.insidequantumtechnology.com/news-archive/how-kronos-could-help-the-us-win-the-fusion-and-quantum-computing-race-with-china (1/1), chunk 6/7
+[23:41:37 +1m 45s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Saved 3_interaction_results.json with 7 extracted interactions.
+[23:41:37 +1m 45s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] COMPLETE: all pages/URLs processed without failed LLM calls.
+[23:41:37 +1m 45s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] LLM usage: provider=anthropic model=claude-haiku-5-5 calls=5 input_tokens=8535 output_tokens=4942 cache_read_tokens=0 cache_write_tokens=0
+
+[23:41:37 +1m 45s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] === 4 clean interactions ===
+[23:41:37 +1m 45s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Saved 4_edges.json with 0 cleaned interactions.
+
+[23:41:37 +1m 45s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] === 5 helix enrichment ===
+[23:41:37 +1m 45s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Wrote 5_nodes.json (9 actors)
+[23:41:37 +1m 45s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Wrote 5_edges.json (0 interactions)
+[23:41:37 +1m 45s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Actor helix counts: {'Academia': 1, 'Civil Society': 3, 'Government': 1, 'Unknown': 4}
+[23:41:37 +1m 45s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Functional-space counts: {}
+
+[23:41:38 +1m 45s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] === 6 network visualisation ===
+[23:41:38 +1m 46s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Wrote quantum_network.html
+[23:41:38 +1m 46s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Nodes: 9
+[23:41:38 +1m 46s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Edges: 0
+
+[23:41:38 +1m 46s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Done. Outputs written to: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a
+[23:41:38 +1m 46s | insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a] Log: /Users/jz/CodingProject/idp-HelixNet_Quantum_Ecosystem/pipeline/news_outputs/insidequantumtechnology_news_archive_how_kronos_could_help_the_us_win_the_fusion_and_quantum_co_e3ae3d6a/run.log
+
+========================================================================
+RUN FINISHED 2026-12-16 23:41:38  (OK)
+Started:     2026-12-16 23:39:52
+Elapsed:     1m 46s
+========================================================================

@@ -72,6 +72,24 @@
     "functional_space_review_reason": ""
   },
   {
+    "interaction_phrase": "Intel's expertise and partnership",
+    "occurrence_sentence": "\"We are excited to have Intel's expertise and partnership, along with numerous technology leaders, as part of the new Q-NEXT center.\"",
+    "page": 15,
+    "source_actor": "Department of Energy (DOE)",
+    "source_document": "https://thequantuminsider.com/2020/08/27/intel-collaborates-with-argonne-national-laboratory-doe-in-q-next-quantum-computing-research",
+    "target_actor": "Intel",
+    "relation_label": "networking",
+    "relation_label_confidence": "high",
+    "source_actor_key": "department of energy",
+    "target_actor_key": "intel",
+    "source_helix": "Government",
+    "target_helix": "Industry",
+    "helix_pair": "Government–Industry",
+    "functional_space": "Consensus",
+    "functional_space_needs_review": false,
+    "functional_space_review_reason": ""
+  },
+  {
     "interaction_phrase": "collaborates with",
     "occurrence_sentence": "Intel collaborates with Argonne National Laboratory, DOE in Q-NEXT quantum computing research",
     "page": 16,
@@ -106,5 +124,23 @@
     "functional_space": "Consensus",
     "functional_space_needs_review": false,
     "functional_space_review_reason": ""
+  },
+  {
+    "source_actor": "Matt Swayne",
+    "target_actor": "Quantum Insider (TQI)",
+    "interaction_phrase": "has served as a writer, editor and analyst",
+    "occurrence_sentence": "He has served as a writer, editor and analyst at The Quantum Insider since its inception.",
+    "source_document": "https://thequantuminsider.com/2020/08/27/intel-collaborates-with-argonne-national-laboratory-doe-in-q-next-quantum-computing-research",
+    "page": 18,
+    "relation_label": "networking",
+    "relation_label_confidence": "high",
+    "source_actor_key": "matt swayne",
+    "target_actor_key": "quantum insider",
+    "source_helix": "Academia",
+    "target_helix": "Civil Society",
+    "helix_pair": "Academia–Civil Society",
+    "functional_space": "Public",
+    "functional_space_needs_review": true,
+    "functional_space_review_reason": "source_actor_classification_needs_review"
   }
 ]

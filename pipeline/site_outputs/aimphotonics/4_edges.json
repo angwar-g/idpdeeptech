@@ -1,5 +1,25 @@
 [
   {
+    "source_actor": "U.S. Department of Defense",
+    "target_actor": "AIM Photonics",
+    "interaction_phrase": "established by the U.S. Department of Defense",
+    "occurrence_sentence": "We are one of nine Manufacturing Innovation Institutes established by the U.S. Department of Defense to advance new technology and capabilities",
+    "source_document": "https://www.aimphotonics.com",
+    "page": 6,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "established by the U.S. Department of Defense",
+    "occurrence_sentence": "We are one of nine Manufacturing Innovation Institutes established by the U.S. Department of Defense to advance new technology and capabilities",
+    "page": 8,
+    "source_actor": "U.S. Department of Defense",
+    "source_document": "https://www.aimphotonics.com",
+    "target_actor": "AIM Photonics",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "established by the United States Department of Defense (DoD)",
     "occurrence_sentence": "AIM Photonics is a manufacturing innovation institute (MII) established by the United States Department of Defense (DoD).",
     "page": 13,
@@ -120,12 +140,32 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "AIM Photonics",
+    "target_actor": "AIM Photonics Multi-Project Wafer team",
+    "interaction_phrase": "provide advanced wafer-level and die-level assembly and packaging services for",
+    "occurrence_sentence": "We provide advanced wafer-level and die-level assembly and packaging services for both AIM Photonics' multi-project wafers as well as customer-provided wafers and chips.",
+    "source_document": "https://www.aimphotonics.com/tap",
+    "page": 7,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "established by the United States Department of Defense (DoD)",
     "occurrence_sentence": "AIM Photonics is a manufacturing innovation institute (MII) established by the United States Department of Defense (DoD).",
     "page": 10,
     "source_actor": "United States Department of Defense (DoD)",
     "source_document": "https://www.aimphotonics.com/tap",
     "target_actor": "AIM Photonics",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "support all major",
+    "occurrence_sentence": "We support all major [EPDA software tools](https://www.aimphotonics.com/epda), enabling designers to choose the appropriate technology and design IP specific to their application, performance and business needs.",
+    "page": 8,
+    "source_actor": "AIM Photonics",
+    "source_document": "https://www.aimphotonics.com/pdk",
+    "target_actor": "Electronic Photonic Design Automation (EPDA)",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -210,6 +250,26 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "our 300 mm Si wafer photonics fabrication and testing facilities at the",
+    "occurrence_sentence": "As an intern, you will be paired with AIM Photonics engineers and researchers at our 300 mm Si wafer photonics fabrication and testing facilities at the Albany NanoTech Complex or at our Test, Assembly, and Packaging (TAP) facility in Rochester, NY.",
+    "page": 6,
+    "source_actor": "AIM Photonics",
+    "source_document": "https://www.aimphotonics.com/internships",
+    "target_actor": "Albany NanoTech Complex",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "at our 300 mm Si wafer photonics fabrication and testing facilities at",
+    "occurrence_sentence": "As an intern, you will be paired with AIM Photonics engineers and researchers at our 300 mm Si wafer photonics fabrication and testing facilities at the Albany NanoTech Complex or at our Test, Assembly, and Packaging (TAP) facility in Rochester, NY.",
+    "page": 7,
+    "source_actor": "AIM Photonics",
+    "source_document": "https://www.aimphotonics.com/internships",
+    "target_actor": "Albany NanoTech Complex",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "established by the United States Department of Defense (DoD)",
     "occurrence_sentence": "AIM Photonics is a manufacturing innovation institute (MII) established by the United States Department of Defense (DoD).",
     "page": 11,
@@ -266,7 +326,7 @@
     "source_actor": "U.S. Department of Defense",
     "source_document": "https://www.aimphotonics.com/photonics-workforce-roadmap",
     "target_actor": "AIM Photonics",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -286,7 +346,7 @@
     "source_actor": "U.S. Department of Defense",
     "source_document": "https://www.aimphotonics.com/photonics-workforce-roadmap",
     "target_actor": "AIM Photonics",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -320,12 +380,42 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "AIM Photonics' Test, Assembly and Packaging (TAP) Facility, ... the University of",
+    "occurrence_sentence": "Four days of interactive experiential learning at AIM Photonics' Test, Assembly and Packaging (TAP) Facility, Rochester Institute of Technology, and the University of Rochester that will teach you how to test, analyze, and package photonic integrated circuits.",
+    "page": 5,
+    "source_actor": "AIM Photonics",
+    "source_document": "https://www.aimphotonics.com/packaging-workshop",
+    "target_actor": "University of Rochester",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "AIM Photonics' Test, Assembly and Packaging (TAP) Facility, ... the University of",
+    "occurrence_sentence": "Four days of interactive experiential learning at AIM Photonics' Test, Assembly and Packaging (TAP) Facility, Rochester Institute of Technology, and the University of Rochester that will teach you how to test, analyze, and package photonic integrated circuits.",
+    "page": 6,
+    "source_actor": "AIM Photonics",
+    "source_document": "https://www.aimphotonics.com/packaging-workshop",
+    "target_actor": "University of Rochester",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "is currently an assistant professor in The Institute of Optics at the",
     "occurrence_sentence": "Jaime Cardenas is currently an assistant professor in The Institute of Optics at the University of Rochester with a secondary appointment at the Department of Physics and Astronomy.",
     "page": 12,
     "source_actor": "Jaime Cardenas",
     "source_document": "https://www.aimphotonics.com/packaging-workshop",
     "target_actor": "University of Rochester",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "lead instructor of the AIM Photonics online course",
+    "occurrence_sentence": "Preble is the lead instructor of the AIM Photonics online course \"PIC1: Fabless Design of Photonic Integrated Circuits.\"",
+    "page": 13,
+    "source_actor": "Preble",
+    "source_document": "https://www.aimphotonics.com/packaging-workshop",
+    "target_actor": "AIM Photonics",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -336,7 +426,7 @@
     "source_actor": "Jaime Cardenas",
     "source_document": "https://www.aimphotonics.com/packaging-workshop",
     "target_actor": "University of Rochester",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -346,7 +436,7 @@
     "source_actor": "Chris Striemer",
     "source_document": "https://www.aimphotonics.com/packaging-workshop",
     "target_actor": "AIM Photonics",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {

@@ -30,6 +30,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "selection for the prestigious Defense Advanced Research Projects Agency (DARPA) project",
+    "occurrence_sentence": "BlueQubit Inc (a leading provider of quantum-computing-software-platforms), is proud to announce its selection for the prestigious Defense Advanced Research Projects Agency (DARPA) project under the Imagining Practical Applications for a Quantum Tomorrow (IMPAQT) program.",
+    "page": 4,
+    "source_actor": "Defense Advanced Research Projects Agency (DARPA)",
+    "source_document": "https://www.bluequbit.io/blog/bluequbit-darpa",
+    "target_actor": "BlueQubit Inc",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "collaboration with the renowned quantum hardware company, QuEra",
     "occurrence_sentence": "Particularly noteworthy is BlueQubit's collaboration with the renowned quantum hardware company, QuEra.",
     "page": 4,
@@ -41,12 +51,52 @@
   },
   {
     "source_actor": "BlueQubit Inc",
+    "target_actor": "Defense Advanced Research Projects Agency (DARPA)",
+    "interaction_phrase": "DARPA IMPAQT award",
+    "occurrence_sentence": "\"We're on the cusp of a quantum leap in computing, and the DARPA IMPAQT award is a testament to the potential our team brings,\" - Hrant Gharibyan.",
+    "source_document": "https://www.bluequbit.io/blog/bluequbit-darpa",
+    "page": 5,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "BlueQubit Inc",
     "target_actor": "QuEra",
     "interaction_phrase": "collaboration with the renowned quantum hardware company, QuEra",
     "occurrence_sentence": "Particularly noteworthy is BlueQubit's collaboration with the renowned quantum hardware company, QuEra.",
     "source_document": "https://www.bluequbit.io/blog/bluequbit-darpa",
     "page": 5,
     "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Hrant Gharibyan",
+    "target_actor": "BlueQubit Inc",
+    "interaction_phrase": "CEO at BlueQubit Inc",
+    "occurrence_sentence": "\"As technology continues to progress, we've identified areas where classical methods fall short, particularly in Gibbs sampling, that are pivotal in numerous scientific, commercial, and defense applications.\" - Hrant Gharibyan, CEO at BlueQubit Inc.",
+    "source_document": "https://www.bluequbit.io/blog/bluequbit-darpa",
+    "page": 5,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Hayk Tepanyan",
+    "target_actor": "BlueQubit Inc",
+    "interaction_phrase": "CTO at BlueQubit Inc",
+    "occurrence_sentence": "\"We're venturing into uncharted territories, focusing on hybrid computing environments. Quantum/classical hybrid algorithms, like QAOA, are the game-changers we're betting on.\" - Hayk Tepanyan, CTO at BlueQubit Inc",
+    "source_document": "https://www.bluequbit.io/blog/bluequbit-darpa",
+    "page": 5,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "BlueQubit",
+    "target_actor": "Defense Advanced Research Projects Agency (DARPA)",
+    "interaction_phrase": "DARPA IMPAQT award",
+    "occurrence_sentence": "\"We're on the cusp of a quantum leap in computing, and the DARPA IMPAQT award is a testament to the potential our team brings,\" - Hrant Gharibyan.",
+    "source_document": "https://www.bluequbit.io/blog/bluequbit-darpa",
+    "page": 6,
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -67,6 +117,66 @@
     "source_document": "https://www.bluequbit.io/quantum-computing-software-platforms",
     "page": 2,
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "BlueQubit",
+    "target_actor": "Defense Advanced Research Projects Agency (DARPA)",
+    "interaction_phrase": "developed with DARPA",
+    "occurrence_sentence": "Refine your probabilistic models using our next-gen quantum MCMC techniques developed with DARPA.",
+    "source_document": "https://www.bluequbit.io/team",
+    "page": 4,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "BlueQubit",
+    "target_actor": "Defense Advanced Research Projects Agency (DARPA)",
+    "interaction_phrase": "developed with DARPA",
+    "occurrence_sentence": "Refine your probabilistic models using our next-gen quantum MCMC techniques developed with DARPA.",
+    "source_document": "https://www.bluequbit.io/team",
+    "page": 5,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Hayk Tepanyan",
+    "target_actor": "Stanford University",
+    "interaction_phrase": "Stanford graduate",
+    "occurrence_sentence": "Hayk, a Stanford graduate with a background in Computer Science, began his journey as a competitive programmer and later gained significant experience in AI/ML infrastructure during his years at Google.",
+    "source_document": "https://www.bluequbit.io/blog-author/hayk-tepanyan",
+    "page": 1,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Hayk Tepanyan",
+    "target_actor": "Google",
+    "interaction_phrase": "years at Google",
+    "occurrence_sentence": "Hayk, a Stanford graduate with a background in Computer Science, began his journey as a competitive programmer and later gained significant experience in AI/ML infrastructure during his years at Google.",
+    "source_document": "https://www.bluequbit.io/blog-author/hayk-tepanyan",
+    "page": 1,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Hayk Tepanyan",
+    "target_actor": "Google",
+    "interaction_phrase": "years at Google",
+    "occurrence_sentence": "Hayk, a Stanford graduate with a background in Computer Science, began his journey as a competitive programmer and later gained significant experience in AI/ML infrastructure during his years at Google.",
+    "source_document": "https://www.bluequbit.io/blog-author/hayk-tepanyan",
+    "page": 2,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Hayk Tepanyan",
+    "target_actor": "Stanford University",
+    "interaction_phrase": "Stanford graduate",
+    "occurrence_sentence": "Hayk, a Stanford graduate with a background in Computer Science, began his journey as a competitive programmer and later gained significant experience in AI/ML infrastructure during his years at Google.",
+    "source_document": "https://www.bluequbit.io/blog-author/hayk-tepanyan",
+    "page": 2,
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -130,6 +240,36 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "Grover's algorithm",
+    "occurrence_sentence": "It is commonly known that quantum computers offer superior speed when it comes to searching databases compared to classical computers. This enhanced capability is demonstrated by Grover's algorithm, created by an Indian-American computer scientist Lov Grover in 1996.",
+    "page": 3,
+    "source_actor": "BlueQubit",
+    "source_document": "https://www.bluequbit.io/quantum-computing-algorithms",
+    "target_actor": "Lov Grover",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "BlueQubit",
+    "target_actor": "Rigetti",
+    "interaction_phrase": "We support Rigetti's 79-qubit Aspen-M-3 quantum computer",
+    "occurrence_sentence": "Can I access a Quantum Computer? Yes! We support Rigetti's 79-qubit Aspen-M-3 quantum computer. It comes online only 5 hours a day but you can submit and queue jobs to it any time!",
+    "source_document": "https://www.bluequbit.io/quantum-computing-algorithms",
+    "page": 8,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "BlueQubit",
+    "target_actor": "Rigetti",
+    "interaction_phrase": "support Rigetti's 79-qubit Aspen-M-3 quantum computer",
+    "occurrence_sentence": "Can I access a Quantum Computer? Yes! We support Rigetti's 79-qubit Aspen-M-3 quantum computer.",
+    "source_document": "https://www.bluequbit.io/quantum-computing-algorithms",
+    "page": 9,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Hrant Gharibyan",
     "target_actor": "BlueQubit",
     "interaction_phrase": "Co-founder & CEO",
@@ -137,6 +277,16 @@
     "source_document": "https://www.bluequbit.io/blog/quantum-mechanical-model",
     "page": 3,
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Qiskit",
+    "target_actor": "BlueQubit",
+    "interaction_phrase": "A Qiskit provider for accessing BlueQubit backend",
+    "occurrence_sentence": "class bluequbit.BlueQubitProvider(_*_ , _api_token =None_, _backend =None_)[¶](https://app.bluequbit.io/sdk-docs/bluequbit.sdk.html#bluequbit.BlueQubitProvider \"Link to this definition\") A Qiskit provider for accessing BlueQubit backend.",
+    "source_document": "https://app.bluequbit.io/sdk-docs/bluequbit.sdk.html",
+    "page": 16,
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -186,7 +336,7 @@
     "source_actor": "JPMorgan Chase",
     "source_document": "https://www.bluequbit.io/blog/quantum-financial-system",
     "target_actor": "IBM",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -196,7 +346,7 @@
     "source_actor": "JPMorgan Chase",
     "source_document": "https://www.bluequbit.io/blog/quantum-financial-system",
     "target_actor": "Google",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -250,6 +400,86 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "BlueQubit",
+    "target_actor": "NVIDIA",
+    "interaction_phrase": "NVIDIA GPU-powered simulators",
+    "occurrence_sentence": "Its NVIDIA GPU-powered simulators deliver high-speed performance for large-scale quantum circuit experiments, while direct access to QPUs guarantees efficient hardware resource optimization.",
+    "source_document": "https://www.bluequbit.io/quantum-computing-companies",
+    "page": 4,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "BlueQubit",
+    "target_actor": "NVIDIA",
+    "interaction_phrase": "NVIDIA GPU-powered simulators",
+    "occurrence_sentence": "Its NVIDIA GPU-powered simulators deliver high-speed performance for large-scale quantum circuit experiments, while direct access to QPUs guarantees efficient hardware resource optimization.",
+    "source_document": "https://www.bluequbit.io/quantum-computing-companies",
+    "page": 5,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "access to quantum processors from providers like IonQ",
+    "occurrence_sentence": "It provides access to quantum processors from providers like IonQ, Rigetti, and D-Wave, along with a simulator for debugging and optimization.",
+    "page": 8,
+    "source_actor": "Amazon Braket",
+    "source_document": "https://www.bluequbit.io/quantum-computing-companies",
+    "target_actor": "IonQ",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "access to quantum processors from providers like Rigetti",
+    "occurrence_sentence": "It provides access to quantum processors from providers like IonQ, Rigetti, and D-Wave, along with a simulator for debugging and optimization.",
+    "page": 8,
+    "source_actor": "Amazon Braket",
+    "source_document": "https://www.bluequbit.io/quantum-computing-companies",
+    "target_actor": "Rigetti",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "access to quantum processors from providers like D-Wave",
+    "occurrence_sentence": "It provides access to quantum processors from providers like IonQ, Rigetti, and D-Wave, along with a simulator for debugging and optimization.",
+    "page": 8,
+    "source_actor": "Amazon Braket",
+    "source_document": "https://www.bluequbit.io/quantum-computing-companies",
+    "target_actor": "D-Wave",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Amazon Braket",
+    "target_actor": "IonQ",
+    "interaction_phrase": "quantum processors from providers like IonQ",
+    "occurrence_sentence": "It provides access to quantum processors from providers like IonQ, Rigetti, and D-Wave, along with a simulator for debugging and optimization.",
+    "source_document": "https://www.bluequbit.io/quantum-computing-companies",
+    "page": 9,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Amazon Braket",
+    "target_actor": "Rigetti",
+    "interaction_phrase": "quantum processors from providers like Rigetti",
+    "occurrence_sentence": "It provides access to quantum processors from providers like IonQ, Rigetti, and D-Wave, along with a simulator for debugging and optimization.",
+    "source_document": "https://www.bluequbit.io/quantum-computing-companies",
+    "page": 9,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Amazon Braket",
+    "target_actor": "D-Wave",
+    "interaction_phrase": "quantum processors from providers like D-Wave",
+    "occurrence_sentence": "It provides access to quantum processors from providers like IonQ, Rigetti, and D-Wave, along with a simulator for debugging and optimization.",
+    "source_document": "https://www.bluequbit.io/quantum-computing-companies",
+    "page": 9,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Xanadu",
     "target_actor": "University of Toronto",
     "interaction_phrase": "University of Toronto postdoctoral physics researcher",
@@ -257,6 +487,16 @@
     "source_document": "https://www.bluequbit.io/quantum-computing-companies",
     "page": 9,
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Xanadu",
+    "target_actor": "Pennylane",
+    "interaction_phrase": "accessible through PennyLane",
+    "occurrence_sentence": "It is accessible through PennyLane, an open-source quantum machine learning library, allowing researchers to develop and execute quantum algorithms efficiently.",
+    "source_document": "https://www.bluequbit.io/quantum-computing-companies",
+    "page": 10,
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -276,7 +516,7 @@
     "occurrence_sentence": "Honeywell Quantum Solutions and Cambridge Quantum teamed together to form Quantinuum, a quantum computing powerhouse that has quickly established itself as the world's largest integrated quantum computing company.",
     "source_document": "https://www.bluequbit.io/quantum-computing-companies",
     "page": 11,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -420,13 +660,63 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "part of Alphabet Inc.",
+    "occurrence_sentence": "Google Quantum AI is part of Alphabet Inc., which trades under the stock symbols GOOGL (Class A shares) and GOOG (Class C shares).",
+    "page": 18,
+    "source_actor": "Google Quantum AI",
+    "source_document": "https://www.bluequbit.io/google-quantum-computer",
+    "target_actor": "Alphabet Inc. (GOOGL)",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "part of Alphabet Inc.",
+    "occurrence_sentence": "Google Quantum AI is part of Alphabet Inc., which trades under the stock symbols GOOGL (Class A shares) and GOOG (Class C shares).",
+    "page": 18,
+    "source_actor": "Google Quantum AI",
+    "source_document": "https://www.bluequbit.io/google-quantum-computer",
+    "target_actor": "Alphabet",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "part of Alphabet Inc.",
+    "occurrence_sentence": "Google Quantum AI is part of Alphabet Inc., which trades under the stock symbols GOOGL (Class A shares) and GOOG (Class C shares).",
+    "page": 18,
+    "source_actor": "Google",
+    "source_document": "https://www.bluequbit.io/google-quantum-computer",
+    "target_actor": "Alphabet Inc. (GOOGL)",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "part of Alphabet Inc.",
+    "occurrence_sentence": "Google Quantum AI is part of Alphabet Inc., which trades under the stock symbols GOOGL (Class A shares) and GOOG (Class C shares).",
+    "page": 18,
+    "source_actor": "Google",
+    "source_document": "https://www.bluequbit.io/google-quantum-computer",
+    "target_actor": "Alphabet",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "part of Alphabet Inc.",
+    "occurrence_sentence": "What is the stock symbol for Google Quantum AI? Google Quantum AI is part of Alphabet Inc., which trades under the stock symbols GOOGL (Class A shares) and GOOG (Class C shares).",
+    "page": 19,
+    "source_actor": "Google Quantum AI",
+    "source_document": "https://www.bluequbit.io/google-quantum-computer",
+    "target_actor": "Alphabet Inc.",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "IBM's Quantum System One",
     "occurrence_sentence": "IBM's Quantum System One has the capacity to integrate advanced QEC protocols, supporting its plan to achieve [quantum advantage.](https://www.bluequbit.io/blog/quantum-advantage)",
     "page": 8,
     "source_actor": "IBM's Quantum System One",
     "source_document": "https://www.bluequbit.io/blog/quantum-error-correction",
     "target_actor": "IBM",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -436,7 +726,87 @@
     "source_actor": "IBM",
     "source_document": "https://www.bluequbit.io/blog/quantum-error-correction",
     "target_actor": "IBM's Quantum System One",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "NVIDIA GPU-powered simulators",
+    "occurrence_sentence": "Its NVIDIA GPU-powered simulators deliver high-speed performance for large-scale quantum circuit experiments, while direct access to QPUs guarantees efficient hardware resource optimization.",
+    "page": 4,
+    "source_actor": "BlueQubit",
+    "source_document": "https://www.bluequbit.io/blog/quantum-computing-companies",
+    "target_actor": "NVIDIA",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "BlueQubit",
+    "target_actor": "NVIDIA",
+    "interaction_phrase": "NVIDIA GPU-powered simulators",
+    "occurrence_sentence": "Its NVIDIA GPU-powered simulators deliver high-speed performance for large-scale quantum circuit experiments, while direct access to QPUs guarantees efficient hardware resource optimization.",
+    "source_document": "https://www.bluequbit.io/blog/quantum-computing-companies",
+    "page": 5,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Amazon Braket",
+    "target_actor": "IonQ",
+    "interaction_phrase": "access to quantum processors from providers like IonQ",
+    "occurrence_sentence": "It provides access to quantum processors from providers like IonQ, Rigetti, and D-Wave, along with a simulator for debugging and optimization.",
+    "source_document": "https://www.bluequbit.io/blog/quantum-computing-companies",
+    "page": 8,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Amazon Braket",
+    "target_actor": "Rigetti",
+    "interaction_phrase": "access to quantum processors from providers like Rigetti",
+    "occurrence_sentence": "It provides access to quantum processors from providers like IonQ, Rigetti, and D-Wave, along with a simulator for debugging and optimization.",
+    "source_document": "https://www.bluequbit.io/blog/quantum-computing-companies",
+    "page": 8,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Amazon Braket",
+    "target_actor": "D-Wave",
+    "interaction_phrase": "access to quantum processors from providers like D-Wave",
+    "occurrence_sentence": "It provides access to quantum processors from providers like IonQ, Rigetti, and D-Wave, along with a simulator for debugging and optimization.",
+    "source_document": "https://www.bluequbit.io/blog/quantum-computing-companies",
+    "page": 8,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "access to quantum processors from providers like IonQ",
+    "occurrence_sentence": "It provides access to quantum processors from providers like IonQ, Rigetti, and D-Wave, along with a simulator for debugging and optimization.",
+    "page": 9,
+    "source_actor": "Amazon Braket",
+    "source_document": "https://www.bluequbit.io/blog/quantum-computing-companies",
+    "target_actor": "IonQ",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "access to quantum processors from providers like Rigetti",
+    "occurrence_sentence": "It provides access to quantum processors from providers like IonQ, Rigetti, and D-Wave, along with a simulator for debugging and optimization.",
+    "page": 9,
+    "source_actor": "Amazon Braket",
+    "source_document": "https://www.bluequbit.io/blog/quantum-computing-companies",
+    "target_actor": "Rigetti",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "access to quantum processors from providers like D-Wave",
+    "occurrence_sentence": "It provides access to quantum processors from providers like IonQ, Rigetti, and D-Wave, along with a simulator for debugging and optimization.",
+    "page": 9,
+    "source_actor": "Amazon Braket",
+    "source_document": "https://www.bluequbit.io/blog/quantum-computing-companies",
+    "target_actor": "D-Wave",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -450,13 +820,33 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Xanadu",
+    "target_actor": "Pennylane",
+    "interaction_phrase": "accessible through",
+    "occurrence_sentence": "It is accessible through PennyLane, an open-source quantum machine learning library, allowing researchers to develop and execute quantum algorithms efficiently.",
+    "source_document": "https://www.bluequbit.io/blog/quantum-computing-companies",
+    "page": 10,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Xanadu",
+    "target_actor": "Pennylane",
+    "interaction_phrase": "accessible through PennyLane",
+    "occurrence_sentence": "It is accessible through PennyLane, an open-source quantum machine learning library, allowing researchers to develop and execute quantum algorithms efficiently.",
+    "source_document": "https://www.bluequbit.io/blog/quantum-computing-companies",
+    "page": 11,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Honeywell",
     "target_actor": "Quantinuum",
     "interaction_phrase": "Honeywell Quantum Solutions and Cambridge Quantum teamed together to form Quantinuum",
     "occurrence_sentence": "Honeywell Quantum Solutions and Cambridge Quantum teamed together to form Quantinuum, a quantum computing powerhouse that has quickly established itself as the world's largest integrated quantum computing company.",
     "source_document": "https://www.bluequbit.io/blog/quantum-computing-companies",
     "page": 11,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -500,6 +890,26 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "BlueQubit",
+    "target_actor": "Rigetti",
+    "interaction_phrase": "support Rigetti's 79-qubit Aspen-M-3 quantum computer",
+    "occurrence_sentence": "Yes! We support Rigetti's 79-qubit Aspen-M-3 quantum computer.",
+    "source_document": "https://www.bluequbit.io/free-access",
+    "page": 7,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "BlueQubit",
+    "target_actor": "Rigetti",
+    "interaction_phrase": "support Rigetti's 79-qubit Aspen-M-3 quantum computer",
+    "occurrence_sentence": "Yes! We support Rigetti's 79-qubit Aspen-M-3 quantum computer.",
+    "source_document": "https://www.bluequbit.io/free-access",
+    "page": 8,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "Co-founder & CTO",
     "occurrence_sentence": "[Hayk Tepanyan Co-founder & CTO](https://www.bluequbit.io/blog-author/hayk-tepanyan)",
     "page": 3,
@@ -516,7 +926,7 @@
     "occurrence_sentence": "By collaborating with the European Space Agency (ESA), the EU plans to develop a quantum-secure space communication network using QKD to detect any interception attempts.",
     "source_document": "https://www.bluequbit.io/blog/quantum-internet",
     "page": 15,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -526,7 +936,7 @@
     "source_actor": "European Union",
     "source_document": "https://www.bluequbit.io/blog/quantum-internet",
     "target_actor": "European Space Agency (ESA)",
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -536,6 +946,26 @@
     "source_actor": "European Union",
     "source_document": "https://www.bluequbit.io/blog/quantum-internet",
     "target_actor": "China",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Governments and private companies worldwide, including the U.S., EU, and China, are",
+    "occurrence_sentence": "The cost of building the quantum internet is still hard to estimate accurately. However, it's expected to require billions of dollars in investment over the next decades. This is mainly because of the advanced nature of quantum hardware, satellite infrastructure, and fiber-optic entanglement networks. Governments and private companies worldwide, including the U.S., EU, and China, are already funding multi-billion-dollar quantum initiatives to speed up the development of this technology.",
+    "page": 17,
+    "source_actor": "European Union",
+    "source_document": "https://www.bluequbit.io/blog/quantum-internet",
+    "target_actor": "Defense Advanced Research Projects Agency (DARPA)",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Governments and private companies worldwide, including the U.S., EU, and China, are",
+    "occurrence_sentence": "The cost of building the quantum internet is still hard to estimate accurately. However, it's expected to require billions of dollars in investment over the next decades. This is mainly because of the advanced nature of quantum hardware, satellite infrastructure, and fiber-optic entanglement networks. Governments and private companies worldwide, including the U.S., EU, and China, are already funding multi-billion-dollar quantum initiatives to speed up the development of this technology.",
+    "page": 17,
+    "source_actor": "China",
+    "source_document": "https://www.bluequbit.io/blog/quantum-internet",
+    "target_actor": "Defense Advanced Research Projects Agency (DARPA)",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -696,7 +1126,7 @@
     "source_actor": "JPMorgan",
     "source_document": "https://www.bluequbit.io/blog/quantum-computing-applications",
     "target_actor": "IBM",
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -706,7 +1136,7 @@
     "occurrence_sentence": "JPMorgan has partnered with IBM Quantum to develop advanced portfolio optimization and risk analysis algorithms.",
     "source_document": "https://www.bluequbit.io/blog/quantum-computing-applications",
     "page": 9,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -716,7 +1146,7 @@
     "occurrence_sentence": "Goldman Sachs is also invested in quantum research, collaborating with quantum startup QC Ware to create algorithms tailored for financial applications.",
     "source_document": "https://www.bluequbit.io/blog/quantum-computing-applications",
     "page": 9,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -726,7 +1156,7 @@
     "occurrence_sentence": "Goldman Sachs is also invested in quantum research, collaborating with quantum startup QC Ware to create algorithms tailored for financial applications.",
     "source_document": "https://www.bluequbit.io/blog/quantum-computing-applications",
     "page": 10,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -740,6 +1170,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Alphabet",
+    "target_actor": "Alphabet's Quantum AI division",
+    "interaction_phrase": "Alphabet's Quantum AI division",
+    "occurrence_sentence": "A number of companies are pioneering quantum cloud computing applications in machine learning and NLP, including Xanadu and Alphabet's Quantum AI division.",
+    "source_document": "https://www.bluequbit.io/blog/quantum-computing-applications",
+    "page": 11,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Xanadu",
     "target_actor": "Pennylane",
     "interaction_phrase": "has developed a quantum machine learning platform called PennyLane",
@@ -747,6 +1187,16 @@
     "source_document": "https://www.bluequbit.io/blog/quantum-computing-applications",
     "page": 12,
     "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Alphabet",
+    "target_actor": "Alphabet's Quantum AI division",
+    "interaction_phrase": "Alphabet's Quantum AI division",
+    "occurrence_sentence": "A number of companies are pioneering quantum cloud computing applications in machine learning and NLP, including Xanadu and Alphabet's Quantum AI division.",
+    "source_document": "https://www.bluequbit.io/blog/quantum-computing-applications",
+    "page": 12,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -796,7 +1246,7 @@
     "occurrence_sentence": "Pfizer is investing in quantum computing in collaboration with IBM to accelerate its drug discovery efforts.",
     "source_document": "https://www.bluequbit.io/blog/quantum-computing-applications",
     "page": 15,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -806,7 +1256,7 @@
     "occurrence_sentence": "Pfizer is investing in quantum computing in collaboration with IBM to accelerate its drug discovery efforts.",
     "source_document": "https://www.bluequbit.io/blog/quantum-computing-applications",
     "page": 16,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -860,6 +1310,56 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "part of Alphabet Inc.",
+    "occurrence_sentence": "Google Quantum AI is part of Alphabet Inc., which trades under the stock symbols GOOGL (Class A shares) and GOOG (Class C shares).",
+    "page": 18,
+    "source_actor": "Google Quantum AI",
+    "source_document": "https://www.bluequbit.io/blog/google-quantum-computer",
+    "target_actor": "Alphabet Inc. (GOOGL)",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "part of Alphabet Inc.",
+    "occurrence_sentence": "Google Quantum AI is part of Alphabet Inc., which trades under the stock symbols GOOGL (Class A shares) and GOOG (Class C shares).",
+    "page": 18,
+    "source_actor": "Google Quantum AI",
+    "source_document": "https://www.bluequbit.io/blog/google-quantum-computer",
+    "target_actor": "Alphabet",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "part of Alphabet Inc.",
+    "occurrence_sentence": "Google Quantum AI is part of Alphabet Inc., which trades under the stock symbols GOOGL (Class A shares) and GOOG (Class C shares).",
+    "page": 18,
+    "source_actor": "Google",
+    "source_document": "https://www.bluequbit.io/blog/google-quantum-computer",
+    "target_actor": "Alphabet Inc. (GOOGL)",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "part of Alphabet Inc.",
+    "occurrence_sentence": "Google Quantum AI is part of Alphabet Inc., which trades under the stock symbols GOOGL (Class A shares) and GOOG (Class C shares).",
+    "page": 18,
+    "source_actor": "Google",
+    "source_document": "https://www.bluequbit.io/blog/google-quantum-computer",
+    "target_actor": "Alphabet",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Google Quantum AI is part of Alphabet Inc.",
+    "occurrence_sentence": "What is the stock symbol for Google Quantum AI? Google Quantum AI is part of Alphabet Inc., which trades under the stock symbols GOOGL (Class A shares) and GOOG (Class C shares).",
+    "page": 19,
+    "source_actor": "Google Quantum AI",
+    "source_document": "https://www.bluequbit.io/blog/google-quantum-computer",
+    "target_actor": "Alphabet Inc.",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "pure-play quantum companies like IonQ or Rigetti",
     "occurrence_sentence": "Investors typically choose between pure-play quantum companies like IonQ or Rigetti and large tech firms such as IBM, Alphabet, or Microsoft that invest in quantum alongside profitable core businesses.",
     "page": 14,
@@ -937,6 +1437,26 @@
     "source_document": "https://www.bluequbit.io/blog/quantum-computing-stocks",
     "target_actor": "Microsoft",
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "sets this cookie",
+    "occurrence_sentence": "YouTube sets this cookie to manage feature rollout and experimentation. It helps Google control which new features or interface changes are shown to users as part of testing and staged rollouts, ensuring consistent experience for a given user during an experiment.",
+    "page": 4,
+    "source_actor": "YouTube",
+    "source_document": "https://www.bluequbit.io/contact-us",
+    "target_actor": "Google",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "helps Google control",
+    "occurrence_sentence": "YouTube sets this cookie to manage feature rollout and experimentation. It helps Google control which new features or interface changes are shown to users as part of testing and staged rollouts, ensuring consistent experience for a given user during an experiment.",
+    "page": 5,
+    "source_actor": "YouTube",
+    "source_document": "https://www.bluequbit.io/contact-us",
+    "target_actor": "Google",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -980,6 +1500,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Maurice Benson",
+    "target_actor": "POLARISqb",
+    "interaction_phrase": "Principal Software Engineer at",
+    "occurrence_sentence": "Maurice Benson Principal Software Engineer at POLARISqb",
+    "source_document": "https://www.bluequbit.io",
+    "page": 9,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Tal David",
     "target_actor": "Quantum Art",
     "interaction_phrase": "Co-Founder and CEO @",
@@ -1010,6 +1540,26 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "IBM's Qiskit",
+    "occurrence_sentence": "For beginners and researchers, IBM's Qiskit and Google's Cirq offer easy access to simulate quantum circuits.",
+    "page": 12,
+    "source_actor": "IBM",
+    "source_document": "https://www.bluequbit.io/quantum-computing-simulators",
+    "target_actor": "Qiskit",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Google's Cirq",
+    "occurrence_sentence": "For beginners and researchers, IBM's Qiskit and Google's Cirq offer easy access to simulate quantum circuits.",
+    "page": 12,
+    "source_actor": "Google",
+    "source_document": "https://www.bluequbit.io/quantum-computing-simulators",
+    "target_actor": "Cirq",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "BlueQubit",
     "target_actor": "AWS Braket",
     "interaction_phrase": "BlueQubit's BQ-CPU is approximately 13x faster than AWS Braket",
@@ -1017,6 +1567,66 @@
     "source_document": "https://www.bluequbit.io/blog/quantum-computing-simulators",
     "page": 8,
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "IBM's Qiskit",
+    "occurrence_sentence": "For beginners and researchers, IBM's Qiskit and Google's Cirq offer easy access to simulate quantum circuits.",
+    "page": 12,
+    "source_actor": "IBM",
+    "source_document": "https://www.bluequbit.io/blog/quantum-computing-simulators",
+    "target_actor": "Qiskit",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Google's Cirq",
+    "occurrence_sentence": "For beginners and researchers, IBM's Qiskit and Google's Cirq offer easy access to simulate quantum circuits.",
+    "page": 12,
+    "source_actor": "Google",
+    "source_document": "https://www.bluequbit.io/blog/quantum-computing-simulators",
+    "target_actor": "Cirq",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "IBM's Qiskit",
+    "occurrence_sentence": "For beginners and researchers, IBM's Qiskit and Google's Cirq offer easy access to simulate quantum circuits.",
+    "page": 13,
+    "source_actor": "IBM",
+    "source_document": "https://www.bluequbit.io/blog/quantum-computing-simulators",
+    "target_actor": "Qiskit",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Google's Cirq",
+    "occurrence_sentence": "For beginners and researchers, IBM's Qiskit and Google's Cirq offer easy access to simulate quantum circuits.",
+    "page": 13,
+    "source_actor": "Google",
+    "source_document": "https://www.bluequbit.io/blog/quantum-computing-simulators",
+    "target_actor": "Cirq",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "BlueQubit",
+    "target_actor": "Defense Advanced Research Projects Agency (DARPA)",
+    "interaction_phrase": "developed with DARPA",
+    "occurrence_sentence": "Refine your probabilistic models using our next-gen quantum MCMC techniques developed with DARPA.",
+    "source_document": "https://www.bluequbit.io/platform",
+    "page": 4,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "BlueQubit",
+    "target_actor": "Defense Advanced Research Projects Agency (DARPA)",
+    "interaction_phrase": "developed with DARPA",
+    "occurrence_sentence": "Refine your probabilistic models using our next-gen quantum MCMC techniques developed with DARPA.",
+    "source_document": "https://www.bluequbit.io/platform",
+    "page": 5,
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {

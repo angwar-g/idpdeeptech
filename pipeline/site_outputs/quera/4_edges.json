@@ -30,6 +30,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "collaboration with research institutions and government programs worldwide",
+    "occurrence_sentence": "At QuEra, we put quantum to work for these programs, delivering impact today while building the foundation for tomorrow. We bring state-of-the-art neutral-atom systems, deep technical expertise, and a proven record of collaboration with research institutions and government programs worldwide.",
+    "page": 5,
+    "source_actor": "United States",
+    "source_document": "https://www.quera.com/national-programs",
+    "target_actor": "QuEra",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "QuEra",
     "target_actor": "Bloqade",
     "interaction_phrase": "Bloqade SDK and Emulators",
@@ -106,6 +116,16 @@
     "occurrence_sentence": "After spending time to carefully understand AIST & G-QuAT's HPC initiatives, QuEra developed a custom solution based on the Gemini class system technology.",
     "source_document": "https://www.quera.com/hpc-centers",
     "page": 10,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Installing QuEra's cutting-edge technology",
+    "occurrence_sentence": "Installing QuEra's cutting-edge technology alongside our existing computing infrastructure is a crucial step in Japan's quantum initiatives.",
+    "page": 11,
+    "source_actor": "QuEra",
+    "source_document": "https://www.quera.com/hpc-centers",
+    "target_actor": "G-QuAT",
     "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
@@ -210,6 +230,26 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Dean Bogdanovic",
+    "target_actor": "Alef",
+    "interaction_phrase": "previously served as CTO of Alef",
+    "occurrence_sentence": "He previously served as CTO of Alef and was Co-Founder and CEO of Volta Networks, a cloud-native virtual routing pioneer acquired by IBM in 2021.",
+    "source_document": "https://www.quera.com/about",
+    "page": 8,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Dean Bogdanovic",
+    "target_actor": "Alef",
+    "interaction_phrase": "previously served as CTO of Alef",
+    "occurrence_sentence": "He previously served as CTO of Alef and was Co-Founder and CEO of Volta Networks, a cloud-native virtual routing pioneer acquired by IBM in 2021.",
+    "source_document": "https://www.quera.com/about",
+    "page": 9,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Yuval Boger",
     "target_actor": "QuEra",
     "interaction_phrase": "owns QuEra's global marketing and sales",
@@ -231,12 +271,102 @@
   },
   {
     "source_actor": "Ed Durkin",
+    "target_actor": "Casa Systems",
+    "interaction_phrase": "served as CFO of Casa Systems",
+    "occurrence_sentence": "He served as CFO of Casa Systems, a public networking company, where he oversaw all financial, investor relations, and corporate development functions.",
+    "source_document": "https://www.quera.com/about",
+    "page": 11,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Ed Durkin",
     "target_actor": "QuEra",
     "interaction_phrase": "joined QuEra",
     "occurrence_sentence": "Ed Durkin leads QuEra's financial operations and general administration, including strategic financial planning, investor relations, capital strategy and financing initiatives, and corporate development. He joined QuEra in mid-2024 as the company moved from early customer adoption toward commercial scale in neutral-atom quantum computing.",
     "source_document": "https://www.quera.com/about",
     "page": 11,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "CFO of Casa Systems",
+    "occurrence_sentence": "He served as CFO of Casa Systems, a public networking company, where he oversaw all financial, investor relations, and corporate development functions.",
+    "page": 12,
+    "source_actor": "Ed Durkin",
+    "source_document": "https://www.quera.com/about",
+    "target_actor": "Casa Systems",
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "CFO of Fuze",
+    "occurrence_sentence": "Earlier, he was CFO of Fuze, a unified communications company acquired by 8x8,",
+    "page": 12,
+    "source_actor": "Ed Durkin",
+    "source_document": "https://www.quera.com/about",
+    "target_actor": "Fuze",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Ed Durkin",
+    "target_actor": "Google",
+    "interaction_phrase": "acquired by Google",
+    "occurrence_sentence": "Earlier, he was CFO of Fuze, a unified communications company acquired by 8x8, CFO of Actifio, a data management company acquired by Google, and President and CEO at Tactical Communications Group which was acquired by Curtiss-Wright.",
+    "source_document": "https://www.quera.com/about",
+    "page": 13,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Nathan Gemelke",
+    "target_actor": "QuEra",
+    "interaction_phrase": "co-founder of QuEra",
+    "occurrence_sentence": "Nate Gemelke is a co-founder of QuEra and serves as its Chief Technology Strategist, shaping the company's long-term technical direction across hardware, software, and applications.",
+    "source_document": "https://www.quera.com/about",
+    "page": 13,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Nathan Gemelke",
+    "target_actor": "QuEra",
+    "interaction_phrase": "co-founder of QuEra",
+    "occurrence_sentence": "Nate Gemelke is a co-founder of QuEra and serves as its Chief Technology Strategist, shaping the company's long-term technical direction across hardware, software, and applications.",
+    "source_document": "https://www.quera.com/about",
+    "page": 14,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Nathan Gemelke",
+    "target_actor": "QuEra",
+    "interaction_phrase": "Chief Technology Officer from the company's early days",
+    "occurrence_sentence": "He was QuEra's Chief Technology Officer from the company's early days, where he led the technical development of its neutral-atom quantum computers, built out the scientific and engineering team, and worked closely with early users of the systems.",
+    "source_document": "https://www.quera.com/about",
+    "page": 14,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Nathan Gemelke",
+    "target_actor": "Penn State University",
+    "interaction_phrase": "Assistant Professor of Physics at Penn State University",
+    "occurrence_sentence": "He was an Assistant Professor of Physics at Penn State University, a Research Associate at Harvard University working on quantum information processing with neutral atoms, and a postdoctoral fellow at the University of Chicago.",
+    "source_document": "https://www.quera.com/about",
+    "page": 14,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Representative Director and President",
+    "occurrence_sentence": "He serves on the company's board of directors and leads QuEra Computing Japan as Representative Director and President, driving the company's role in Japan's national quantum strategy, including QuEra's first on-premises deployment at AIST in Tsukuba.",
+    "page": 15,
+    "source_actor": "Takuya Kitagawa",
+    "source_document": "https://www.quera.com/about",
+    "target_actor": "QuEra Computing Japan",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -246,7 +376,47 @@
     "source_actor": "Takuya Kitagawa",
     "source_document": "https://www.quera.com/about",
     "target_actor": "QuEra",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Assistant Professor of Physics",
+    "occurrence_sentence": "He was an Assistant Professor of Physics at Penn State University, a Research Associate at Harvard University working on quantum information processing with neutral atoms, and a postdoctoral fellow at the University of Chicago.",
+    "page": 15,
+    "source_actor": "Nathan Gemelke",
+    "source_document": "https://www.quera.com/about",
+    "target_actor": "Penn State University",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Takuya Kitagawa",
+    "target_actor": "QuEra Computing",
+    "interaction_phrase": "leads QuEra's products and operations",
+    "occurrence_sentence": "President Takuya Kitagawa leads QuEra's products and operations and co-leads its corporate strategy, partnerships, organization, and fundraising.",
+    "source_document": "https://www.quera.com/about",
+    "page": 16,
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Takuya Kitagawa",
+    "target_actor": "QuEra Computing Japan",
+    "interaction_phrase": "leads QuEra Computing Japan as Representative Director and President",
+    "occurrence_sentence": "He serves on the company's board of directors and leads QuEra Computing Japan as Representative Director and President, driving the company's role in Japan's national quantum strategy, including QuEra's first on-premises deployment at AIST in Tsukuba.",
+    "source_document": "https://www.quera.com/about",
+    "page": 16,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Takuya Kitagawa",
+    "target_actor": "QuEra",
+    "interaction_phrase": "joining in 2023",
+    "occurrence_sentence": "Since joining in 2023, he has paired deep scientific expertise with operating experience to accelerate QuEra's commercial growth.",
+    "source_document": "https://www.quera.com/about",
+    "page": 16,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -311,6 +481,16 @@
   },
   {
     "source_actor": "Vladan Vuletić",
+    "target_actor": "American Physical Society (APS)",
+    "interaction_phrase": "fellow",
+    "occurrence_sentence": "He is a fellow of the American Physical Society and the American Association for the Advancement of Science, and his honors include the Alfred P. Sloan Research Fellowship and the 2025 Arthur Schawlow Prize of the American Physical Society.",
+    "source_document": "https://www.quera.com/about",
+    "page": 18,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Vladan Vuletić",
     "target_actor": "Massachusetts Institute of Technology (MIT)",
     "interaction_phrase": "Professor of Physics, MIT",
     "occurrence_sentence": "Vladan Vuletić, Ph.D. Co-Founder and Chief Technology Officer, Professor of Physics, MIT",
@@ -350,6 +530,36 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Takuya Kitagawa",
+    "target_actor": "QuEra Computing Japan",
+    "interaction_phrase": "leads QuEra Computing Japan as Representative Director and President",
+    "occurrence_sentence": "He serves on the company's board of directors and leads QuEra Computing Japan as Representative Director and President, driving the company's role in Japan's national quantum strategy, including QuEra's first on-premises deployment at AIST in Tsukuba.",
+    "source_document": "https://www.quera.com/about",
+    "page": 22,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Takuya Kitagawa",
+    "target_actor": "QuEra Computing",
+    "interaction_phrase": "leads QuEra's products and operations",
+    "occurrence_sentence": "President Takuya Kitagawa leads QuEra's products and operations and co-leads its corporate strategy, partnerships, organization, and fundraising.",
+    "source_document": "https://www.quera.com/about",
+    "page": 23,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Takuya Kitagawa",
+    "target_actor": "QuEra Computing Japan",
+    "interaction_phrase": "leads QuEra Computing Japan as Representative Director and President",
+    "occurrence_sentence": "He serves on the company's board of directors and leads QuEra Computing Japan as Representative Director and President, driving the company's role in Japan's national quantum strategy, including QuEra's first on-premises deployment at AIST in Tsukuba.",
+    "source_document": "https://www.quera.com/about",
+    "page": 23,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Mikhail Lukin",
     "target_actor": "Harvard University",
     "interaction_phrase": "Professor of Physics, Harvard University",
@@ -381,6 +591,16 @@
   },
   {
     "source_actor": "Vladan Vuletić",
+    "target_actor": "American Physical Society",
+    "interaction_phrase": "fellow",
+    "occurrence_sentence": "He is a fellow of the American Physical Society and the American Association for the Advancement of Science, and his honors include the Alfred P. Sloan Research Fellowship and the 2025 Arthur Schawlow Prize of the American Physical Society.",
+    "source_document": "https://www.quera.com/about",
+    "page": 24,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Vladan Vuletić",
     "target_actor": "QuEra",
     "interaction_phrase": "co-founder of QuEra",
     "occurrence_sentence": "Vladan Vuletić is a co-founder of QuEra and serves as its Chief Technology Officer, shaping the scientific and technical direction of the company's neutral-atom quantum computers.",
@@ -400,6 +620,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Vladan Vuletić",
+    "target_actor": "American Physical Society (APS)",
+    "interaction_phrase": "fellow of the American Physical Society",
+    "occurrence_sentence": "He is a fellow of the American Physical Society and the American Association for the Advancement of Science, and his honors include the Alfred P. Sloan Research Fellowship and the 2025 Arthur Schawlow Prize of the American Physical Society.",
+    "source_document": "https://www.quera.com/about",
+    "page": 25,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Ed Durkin",
     "target_actor": "Casa Systems",
     "interaction_phrase": "served as CFO of Casa Systems",
@@ -410,12 +640,42 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "CFO of Casa Systems",
+    "occurrence_sentence": "He served as CFO of Casa Systems, a public networking company, where he oversaw all financial, investor relations, and corporate development functions.",
+    "page": 26,
+    "source_actor": "Ed Durkin",
+    "source_document": "https://www.quera.com/about",
+    "target_actor": "Casa Systems",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "CFO of Fuze",
+    "occurrence_sentence": "Earlier, he was CFO of Fuze, a unified communications company acquired by 8x8,",
+    "page": 26,
+    "source_actor": "Ed Durkin",
+    "source_document": "https://www.quera.com/about",
+    "target_actor": "Fuze",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "Professor of Physics, MIT",
     "occurrence_sentence": "Vladan Vuletić, Ph.D. Co-Founder and Chief Technology Officer, Professor of Physics, MIT",
     "page": 26,
     "source_actor": "Vladan Vuletić",
     "source_document": "https://www.quera.com/about",
     "target_actor": "Massachusetts Institute of Technology (MIT)",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Ed Durkin",
+    "target_actor": "Fuze",
+    "interaction_phrase": "CFO of Fuze",
+    "occurrence_sentence": "Earlier, he was CFO of Fuze, a unified communications company acquired by 8x8, CFO of Actifio, a data management company acquired by Google, and President and CEO at Tactical Communications Group which was acquired by Curtiss-Wright.",
+    "source_document": "https://www.quera.com/about",
+    "page": 27,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -546,7 +806,7 @@
     "occurrence_sentence": "QuEra is selected from global ecosystem to participate in multi-stage evaluation process by the United States to determine if a commercially viable quantum computer can be developed by 2030.",
     "source_document": "https://www.quera.com/about",
     "page": 30,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -586,7 +846,7 @@
     "source_actor": "United States",
     "source_document": "https://www.quera.com/about",
     "target_actor": "QuEra",
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -677,7 +937,7 @@
     "source_document": "https://www.quera.com/blog",
     "page": 12,
     "relation_label": "networking",
-    "relation_label_confidence": "medium"
+    "relation_label_confidence": "high"
   },
   {
     "source_actor": "Kipu Quantum",
@@ -687,7 +947,7 @@
     "source_document": "https://www.quera.com/blog",
     "page": 12,
     "relation_label": "networking",
-    "relation_label_confidence": "medium"
+    "relation_label_confidence": "high"
   },
   {
     "source_actor": "Cinfo",
@@ -697,7 +957,7 @@
     "source_document": "https://www.quera.com/blog",
     "page": 13,
     "relation_label": "networking",
-    "relation_label_confidence": "medium"
+    "relation_label_confidence": "high"
   },
   {
     "source_actor": "Cinfo",
@@ -707,7 +967,7 @@
     "source_document": "https://www.quera.com/blog",
     "page": 13,
     "relation_label": "networking",
-    "relation_label_confidence": "medium"
+    "relation_label_confidence": "high"
   },
   {
     "source_actor": "QuEra",
@@ -717,7 +977,7 @@
     "source_document": "https://www.quera.com/blog",
     "page": 13,
     "relation_label": "networking",
-    "relation_label_confidence": "medium"
+    "relation_label_confidence": "high"
   },
   {
     "source_actor": "QuEra",
@@ -860,6 +1120,36 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Los Alamos National Laboratory (LANL)",
+    "target_actor": "QuEra",
+    "interaction_phrase": "made to bring the field of quantum computing through this tipping point",
+    "occurrence_sentence": "Our co-design work with QuEra to use their neutral atom quantum computer to study problems in nuclear dynamics is a significant investment that we have made to bring the field of quantum computing through this tipping point.",
+    "source_document": "https://www.quera.com/co-design",
+    "page": 8,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "National Energy Research Scientific Computing Center (NERSC)",
+    "target_actor": "Lawrence Berkeley National Laboratory",
+    "interaction_phrase": "located at",
+    "occurrence_sentence": "The National Energy Research Scientific Computing Center (NERSC), located at Lawrence Berkeley National Laboratory, is the primary scientific computing facility for the U.S. Department of Energy Office of Science.",
+    "source_document": "https://www.quera.com/partners",
+    "page": 10,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Lawrence Berkeley National Laboratory",
+    "target_actor": "National Energy Research Scientific Computing Center (NERSC)",
+    "interaction_phrase": "located at",
+    "occurrence_sentence": "The National Energy Research Scientific Computing Center (NERSC), located at Lawrence Berkeley National Laboratory, is the primary scientific computing facility for the U.S. Department of Energy Office of Science.",
+    "source_document": "https://www.quera.com/partners",
+    "page": 11,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Australia's Quantum Supercomputing Innovation Hub",
     "target_actor": "Pawsey",
     "interaction_phrase": "hosting Australia's Quantum Supercomputing Innovation Hub",
@@ -876,7 +1166,7 @@
     "occurrence_sentence": "QPerfect A spin-off of the European Center for Quantum Sciences in Strasbourg, pioneers high-performance quantum computing emulation, enhancing quantum computer performance to unlock large-scale, industry-relevant applications.",
     "source_document": "https://www.quera.com/partners",
     "page": 15,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -886,7 +1176,7 @@
     "occurrence_sentence": "QPerfect A spin-off of the European Center for Quantum Sciences in Strasbourg, pioneers high-performance quantum computing emulation, enhancing quantum computer performance to unlock large-scale, industry-relevant applications.",
     "source_document": "https://www.quera.com/partners",
     "page": 16,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -976,6 +1266,26 @@
     "occurrence_sentence": "Leveraging these strengths, QuEra, Harvard, MIT and additional collaborators have achieved several QEC milestones that underscore our leadership in the field.",
     "source_document": "https://www.quera.com/quantum-error-correction",
     "page": 7,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QuEra",
+    "target_actor": "Harvard University",
+    "interaction_phrase": "collaboration",
+    "occurrence_sentence": "In this work led by our QEC team, in collaboration with Harvard and Yale researchers, we propose a novel framework for transversal algorithmic fault tolerance in quantum computing, focusing on reducing the overall space-time volume required for computations.",
+    "source_document": "https://www.quera.com/quantum-error-correction",
+    "page": 7,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "in our collaboration with researchers at Harvard",
+    "occurrence_sentence": "In our collaboration with researchers at Harvard, Chicago, Caltech, and Arizona, we propose physical realizations of high-rate quantum low-density parity-check (qLDPC) codes, which hold promise in reducing the space overhead of QEC, using currently available tools in neutral atom arrays.",
+    "page": 10,
+    "source_actor": "Harvard University",
+    "source_document": "https://www.quera.com/quantum-error-correction",
+    "target_actor": "Nature",
     "relation_label": "networking",
     "relation_label_confidence": "high"
   }
