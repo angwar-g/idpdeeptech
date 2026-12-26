@@ -171,7 +171,8 @@ Each run writes `<output_dir>/run.log` with timestamped output. Batch failures a
 1_actor_results.json       # raw actor LLM output
 2_actor_nodes.json         # cleaned, deduplicated actors
 3_interaction_results.json # raw interaction LLM output
-4_edges.json               # cleaned interactions
+4_verdicts.json            # LLM check of each cleaned interaction (verify_edges.py)
+4_edges.json               # cleaned and checked interactions
 5_nodes.json               # actors enriched with helix classification
 5_edges.json               # edges enriched with relation labels
 network.html               # per-doc pyvis visualisation

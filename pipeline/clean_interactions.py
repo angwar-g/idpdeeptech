@@ -3,6 +3,8 @@ import json
 import re
 from pathlib import Path
 
+from edge_verdicts import VERDICTS_FILE, apply_verdicts, load_verdict_file
+
 
 def _load_sibling(name: str):
     """Import pipeline/<name>.py from this file's own folder.
@@ -2011,6 +2013,12 @@ def main():
     category_index = load_category_index(ACTOR_NODES_JSON)
 
     cleaned = clean_edges(raw_edges, alias_index, category_index)
+
+    # Edges that verify_edges.py checked and rejected earlier stay out.
+    n_rules = len(cleaned)
+    cleaned = apply_verdicts(cleaned, load_verdict_file(OUTPUT_JSON.parent)["verdicts"])
+    if len(cleaned) < n_rules:
+        print(f"Dropped {n_rules - len(cleaned)} edges rejected by the edge check ({VERDICTS_FILE}).")
 
     OUTPUT_JSON.write_text(
         json.dumps(cleaned, indent=2, ensure_ascii=False),

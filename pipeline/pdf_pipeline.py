@@ -268,6 +268,15 @@ def main():
         # 4. Clean interactions  --- ALWAYS RUNS
         run_step("4 clean interactions", "clean_interactions.py", out_dir, log)
 
+        # 4b. Check the edges with the LLM (skipped with --skip-interactions,
+        # which makes no LLM calls; stored verdicts are applied in step 4).
+        if skip_interaction_llm:
+            log_print("\n=== 4b edge check (skipped, stored verdicts applied in step 4) ===", log)
+        else:
+            rc = run_llm_step("4b edge check", "verify_edges.py", out_dir, log)
+            if rc == EXIT_INCOMPLETE:
+                incomplete_steps.append("edge check")
+
         # 5. Helix enrichment
         log_print("\n=== 5 helix enrichment ===", log)
         run_subprocess_logged(

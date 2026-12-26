@@ -563,9 +563,12 @@ async def _complete_anthropic(prompt: str, model: str, max_tokens: int | None) -
             "retries; lower --workers or raise LLM_MAX_RETRIES."
         ) from e
     except anthropic.BadRequestError as e:
-        # "Your credit balance is too low" arrives as HTTP 400 and will hit
-        # every further call, so treat it as fatal.
-        err_cls = LLMFatalError if "credit balance" in str(e.message).lower() else RuntimeError
+        # "Your credit balance is too low" and "You have reached your specified
+        # API usage limits" arrive as HTTP 400 and will hit every further
+        # call, so treat them as fatal.
+        message = str(e.message).lower()
+        fatal = "credit balance" in message or "usage limit" in message
+        err_cls = LLMFatalError if fatal else RuntimeError
         raise err_cls(
             f"Anthropic rejected the request (HTTP {e.status_code}): {e.message}"
         ) from e

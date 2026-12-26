@@ -356,7 +356,8 @@ Each processed source has its own output folder. The most useful files are:
 1_actor_results.json       Actors identified by the AI
 2_actor_nodes.json         Cleaned actors
 3_interaction_results.json Relationships identified by the AI
-4_edges.json               Cleaned relationships
+4_verdicts.json            Edge check: AI verdict per actor pair and sentence
+4_edges.json               Cleaned and checked relationships
 5_nodes.json               Final classified actors
 5_edges.json               Final classified relationships
 network.html               Network for checking this source
@@ -506,6 +507,40 @@ earlier extraction (the version on `main`) had found and the Haiku rerun did
 not find again were appended to `3_interaction_results.json` and
 `1_actor_results.json`. They carry the field `restored_from`. A full rerun of
 such a PDF replaces these files, so the restored records are lost then.
+
+## Edge check (AI)
+
+Word rules cannot tell a place from a government, a product from its maker or
+a plan from a fact. After the cleaning rules, `verify_edges.py` (pipeline step
+4b) therefore shows the AI each actor pair with its sentence and, for web
+pages, the text around it. The answers are stored in `4_verdicts.json`:
+
+- `yes`: the text states a relation. The edge is kept.
+- `list`: both actors are only named in the same list, consortium or event.
+- `no`: no relation, or one side is not an actor. The field `r` gives the reason.
+
+`list` and `no` edges are dropped by `clean_interactions.py`, so re-cleaning
+needs no new AI calls. Edges without a record are kept. To keep or drop an
+edge by hand, set `"v"` in its record and add `"by": "manual"`; such records
+are never asked again.
+
+```bash
+cd pipeline
+python verify_edges.py --all --dry-run   # how many questions are open
+python verify_edges.py --all             # ask them (about 3 USD for 32,000 with Haiku 5.5)
+python tools/replay_clean.py --apply     # apply the verdicts to 4_ and 5_
+python merge_all.py
+```
+
+After changing the prompt in `verify_edges.py`, raise `PROMPT_VERSION` and run
+with `--refresh`.
+
+Known limits (December 2026): in a blind sample of 80 kept edges per source
+type, news were 100%, company sites 96% and PDFs 76% correct. PDFs still
+contain links between an institution and its own country, and plans read as
+facts. The check is also a little too strict: of 684 edges from the original
+`main` data that it dropped, 119 were correct. 111 of these are back as manual
+records; edges from newer sources were not reviewed one by one.
 
 ## Cleaning rules (summary)
 
@@ -732,6 +767,7 @@ After processing and checking the sources:
 | Review a failed source | Its `run.log` and `*.progress.json` (failed calls) |
 | Website/news furniture lists | `pipeline/boilerplate_data/`, rebuilt by `pipeline/tools/build_boilerplate_chrome.py` |
 | Replay cleaning on existing outputs (compare, or `--apply` in place) | `pipeline/tools/replay_clean.py` |
+| See why an edge was dropped by the AI check | `4_verdicts.json` in the document folder |
 | Review the final data quality | `pipeline/merged_outputs/merge_report.json` |
 
 ## Contact

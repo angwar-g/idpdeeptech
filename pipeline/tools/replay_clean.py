@@ -56,6 +56,8 @@ import sys
 from pathlib import Path
 
 PIPELINE = Path(__file__).resolve().parent.parent
+if str(PIPELINE) not in sys.path:  # the stages import edge_verdicts.py
+    sys.path.insert(0, str(PIPELINE))
 STAGE_MODULES = ("clean_actors", "clean_interactions", "helix")
 WEAK_PDFS = [
     "TexasBill25", "France23", "UK24", "UAE25", "Luxembourg25", "Bavaria",
@@ -139,7 +141,49 @@ def select_docs(args, outputs_root: Path = PIPELINE) -> list[tuple[str, Path]]:
     return docs
 
 
+# Inputs of the replay; 4_verdicts.json is optional (edge check results).
+RAW_FILES = ("1_actor_results.json", "3_interaction_results.json", "4_verdicts.json")
 APPLIED_FILES = ("2_actor_nodes.json", "4_edges.json", "5_nodes.json", "5_edges.json")
+
+
+_APPLY_MODS: dict | None = None
+
+
+def _apply_one(task: tuple[Path, Path, str]) -> dict:
+    """Re-clean one document folder in place; returns its counts."""
+    global _APPLY_MODS
+    if _APPLY_MODS is None:
+        _APPLY_MODS = load_stage_set("apply", PIPELINE)
+    src, work, stamp = task
+    work.mkdir()
+    for name in RAW_FILES:
+        if (src / name).exists():
+            shutil.copy2(src / name, work / name)
+    run_stages(_APPLY_MODS, work)
+    row = {"docs": 1, "nodes_before": count(src / "5_nodes.json") or 0,
+           "edges_before": count(src / "5_edges.json") or 0}
+    for name in APPLIED_FILES:
+        partial = src / f".{name}.replay_tmp"
+        shutil.copyfile(work / name, partial)
+        os.replace(partial, src / name)  # same folder: atomic
+    row["nodes_after"] = count(src / "5_nodes.json") or 0
+    row["edges_after"] = count(src / "5_edges.json") or 0
+    log = src / "run.log"
+    if log.exists():
+        with log.open("a", encoding="utf-8") as f:
+            f.write(f"\n{stamp} tools/replay_clean.py --apply: re-ran clean_actors, "
+                    f"clean_interactions and helix on the existing LLM results (no LLM call); "
+                    f"network.html not regenerated.\n")
+    shutil.rmtree(work)
+    return row
+
+
+def _collect(rows, totals: dict, n: int) -> None:
+    for i, row in enumerate(rows, 1):
+        for key, value in row.items():
+            totals[key] += value
+        if i % 500 == 0:
+            print(f"  applied {i}/{n}", file=sys.stderr)
 
 
 def apply_in_place(args, outputs_root: Path = PIPELINE) -> None:
@@ -147,37 +191,22 @@ def apply_in_place(args, outputs_root: Path = PIPELINE) -> None:
     the document folders (see --apply in the module docstring)."""
     import datetime
     import tempfile
+    from concurrent.futures import ProcessPoolExecutor
 
-    mods = load_stage_set("apply", PIPELINE)
     docs = select_docs(args, outputs_root)
     stamp = datetime.datetime.now().isoformat(timespec="seconds")
     totals = {"docs": 0, "nodes_before": 0, "nodes_after": 0, "edges_before": 0, "edges_after": 0}
+    # One document per task: folders are independent, and each worker process
+    # has its own working directory and its own copy of the stage modules.
     with tempfile.TemporaryDirectory(prefix="replay_apply_") as tmp:
-        for i, (corpus, src) in enumerate(docs, 1):
-            work = Path(tmp) / f"{i:05d}"
-            work.mkdir()
-            for name in ("1_actor_results.json", "3_interaction_results.json"):
-                if (src / name).exists():
-                    shutil.copy2(src / name, work / name)
-            run_stages(mods, work)
-            totals["docs"] += 1
-            totals["nodes_before"] += count(src / "5_nodes.json") or 0
-            totals["edges_before"] += count(src / "5_edges.json") or 0
-            for name in APPLIED_FILES:
-                partial = src / f".{name}.replay_tmp"
-                shutil.copyfile(work / name, partial)
-                os.replace(partial, src / name)  # same folder: atomic
-            totals["nodes_after"] += count(src / "5_nodes.json") or 0
-            totals["edges_after"] += count(src / "5_edges.json") or 0
-            log = src / "run.log"
-            if log.exists():
-                with log.open("a", encoding="utf-8") as f:
-                    f.write(f"\n{stamp} tools/replay_clean.py --apply: re-ran clean_actors, "
-                            f"clean_interactions and helix on the existing LLM results (no LLM call); "
-                            f"network.html not regenerated.\n")
-            shutil.rmtree(work)
-            if i % 100 == 0:
-                print(f"  applied {i}/{len(docs)}", file=sys.stderr)
+        tasks = [(src, Path(tmp) / f"{i:05d}", stamp) for i, (_corpus, src) in enumerate(docs)]
+        jobs = max(1, min(getattr(args, "jobs", None) or 1, len(tasks) or 1))
+        if jobs == 1:
+            results = map(_apply_one, tasks)
+            _collect(results, totals, len(tasks))
+        else:
+            with ProcessPoolExecutor(max_workers=jobs) as pool:
+                _collect(pool.map(_apply_one, tasks, chunksize=8), totals, len(tasks))
     print(f"Applied to {totals['docs']} document folder(s): "
           f"5_nodes {totals['nodes_before']} -> {totals['nodes_after']}, "
           f"5_edges {totals['edges_before']} -> {totals['edges_after']}.")
@@ -212,6 +241,8 @@ def main() -> None:
     ap.add_argument("--sites", type=int, default=None,
                     help="Random site docs to include (0 = none; default 20, with --apply all).")
     ap.add_argument("--seed", type=int, default=7)
+    ap.add_argument("--jobs", type=int, default=max(1, (os.cpu_count() or 2) - 2),
+                    help="Parallel processes for --apply (default: CPU count minus 2).")
     ap.add_argument("--only-pdf", nargs="*", default=None, help="Restrict PDFs to these stems.")
     args = ap.parse_args()
 
@@ -253,7 +284,7 @@ def main() -> None:
             if work.exists():
                 shutil.rmtree(work)
             work.mkdir(parents=True)
-            for name in ("1_actor_results.json", "3_interaction_results.json"):
+            for name in RAW_FILES:
                 if (src / name).exists():
                     shutil.copy2(src / name, work / name)
             run_stages(mods, work)
