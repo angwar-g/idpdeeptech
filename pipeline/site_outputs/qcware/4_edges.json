@@ -1,12 +1,72 @@
 [
   {
-    "source_actor": "Europe",
-    "target_actor": "Q2B",
-    "interaction_phrase": "Q2B is Europe's leading quantum conference",
-    "occurrence_sentence": "Q2B is Europe's leading quantum conference, bringing together global experts, industry leaders, and policymakers to explore breakthroughs, assess technologies, and unlock business value in the evolving quantum ecosystem.",
-    "source_document": "https://q2b.qcware.com/conference/2025-paris",
+    "source_actor": "Top 15 Global Pharmaceutical Company",
+    "target_actor": "Promethium",
+    "interaction_phrase": "hosted on AWS",
+    "occurrence_sentence": "We like Promethium not only for its performance, but also for the fact that it's hosted on AWS, allowing us to consolidate all our digital tools onto one single platform\"",
+    "source_document": "https://www.promethium.qcware.com",
     "page": 3,
-    "relation_label": "networking",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Top 15 Global Pharmaceutical Company",
+    "target_actor": "AWS",
+    "interaction_phrase": "hosted on AWS",
+    "occurrence_sentence": "We like Promethium not only for its performance, but also for the fact that it's hosted on AWS, allowing us to consolidate all our digital tools onto one single platform",
+    "source_document": "https://www.promethium.qcware.com",
+    "page": 4,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Secretary General for Investment in charge of the France 2030 plan",
+    "occurrence_sentence": "Bruno Bonnell Secretary General, Secretary General for Investment in charge of the France 2030 plan, Prime Minister Office",
+    "page": 4,
+    "source_actor": "General Secretariat for Investment",
+    "source_document": "https://q2b.qcware.com/conference/2025-paris",
+    "target_actor": "France",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Secretary General for Investment",
+    "occurrence_sentence": "Bruno Bonnell Secretary General, Secretary General for Investment in charge of the France 2030 plan, Prime Minister Office",
+    "page": 4,
+    "source_actor": "Bruno Bonnell",
+    "source_document": "https://q2b.qcware.com/conference/2025-paris",
+    "target_actor": "General Secretariat for Investment",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "General Secretariat for Investment",
+    "target_actor": "Bruno Bonnell",
+    "interaction_phrase": "Secretary General, Secretary General for Investment",
+    "occurrence_sentence": "Bruno Bonnell Secretary General, Secretary General for Investment in charge of the France 2030 plan, Prime Minister Office",
+    "source_document": "https://q2b.qcware.com/conference/2025-paris",
+    "page": 5,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Giuseppe Palestra",
+    "target_actor": "Hero SRL",
+    "interaction_phrase": "Founder",
+    "occurrence_sentence": "Dr. Giuseppe Palestra Founder Hero SRL",
+    "source_document": "https://q2b.qcware.com/conference/2025-paris",
+    "page": 8,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Giuseppe Palestra",
+    "target_actor": "Hero SRL",
+    "interaction_phrase": "Founder",
+    "occurrence_sentence": "Giuseppe Palestra Founder Hero SRL",
+    "source_document": "https://q2b.qcware.com/conference/2025-paris",
+    "page": 9,
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -30,6 +90,26 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "QuantumNet",
+    "target_actor": "IBM",
+    "interaction_phrase": "is part of the IBM Quantum Startup Program",
+    "occurrence_sentence": "It develops hybrid quantum-classical solutions, fosters research and education, and is part of the IBM Quantum Startup Program.",
+    "source_document": "https://q2b.qcware.com/conference/2025-paris",
+    "page": 32,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QuantumNet",
+    "target_actor": "IBM",
+    "interaction_phrase": "part of the IBM Quantum Startup Program",
+    "occurrence_sentence": "It develops hybrid quantum-classical solutions, fosters research and education, and is part of the IBM Quantum Startup Program.",
+    "source_document": "https://q2b.qcware.com/conference/2025-paris",
+    "page": 33,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "in collaboration with",
     "occurrence_sentence": "HorizonX, in collaboration with MIT, invites senior executives to a session on the urgent need for quantum education and leadership readiness.",
     "page": 38,
@@ -47,16 +127,6 @@
     "source_document": "https://q2b.qcware.com/conference/2025-paris",
     "target_actor": "Massachusetts Institute of Technology (MIT)",
     "relation_label": "networking",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Cosylab",
-    "target_actor": "Quantum",
-    "interaction_phrase": "co-developed a compact RFSoC FPGA-based control system for a diamond NV-centre quantum",
-    "occurrence_sentence": "In this talk, we present Cosylab's experience from the GIRAFFE project, where we co-developed a compact RFSoC FPGA-based control system for a diamond NV-centre quantum gyroscope.",
-    "source_document": "https://q2b.qcware.com/conference/2025-paris",
-    "page": 41,
-    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -80,113 +150,153 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "backed by the French government",
+    "occurrence_sentence": "Systematic is backed by the French government, the European Regional Development Fund, and regional authorities, positioning Île-de-France as a \"French Silicon Valley\" for complex systems and ICT.",
+    "page": 52,
     "source_actor": "Systematic Paris Region",
-    "target_actor": "Europe",
-    "interaction_phrase": "the first cluster in Deep Tech in Europe",
-    "occurrence_sentence": "Systematic Paris Region has structured, organized, and managed a full ecosystem of deep tech in 20 years to become the first cluster in Deep Tech in Europe.",
     "source_document": "https://q2b.qcware.com/conference/2025-paris",
-    "page": 51,
+    "target_actor": "France",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "Airbus",
-    "target_actor": "Pasqal",
-    "interaction_phrase": "united Airbus, Pasqal",
-    "occurrence_sentence": "The EQUALITY consortium united Airbus, Pasqal, UniLeiden, INRIA, DLR, Fraunhofer, DaVinci Labs, and Capgemini in effort to develop quantum algorithms tailored to key industrial challenges in the domains of energy and aerospace.",
+    "source_actor": "Systematic",
+    "target_actor": "French government",
+    "interaction_phrase": "backed by",
+    "occurrence_sentence": "Systematic is backed by the French government, the European Regional Development Fund, and regional authorities, positioning Île-de-France as a \"French Silicon Valley\" for complex systems and ICT.",
     "source_document": "https://q2b.qcware.com/conference/2025-paris",
     "page": 53,
-    "relation_label": "networking",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "Airbus",
-    "target_actor": "INRIA",
-    "interaction_phrase": "united Airbus, INRIA",
-    "occurrence_sentence": "The EQUALITY consortium united Airbus, Pasqal, UniLeiden, INRIA, DLR, Fraunhofer, DaVinci Labs, and Capgemini in effort to develop quantum algorithms tailored to key industrial challenges in the domains of energy and aerospace.",
-    "source_document": "https://q2b.qcware.com/conference/2025-paris",
-    "page": 53,
-    "relation_label": "networking",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Pasqal",
-    "target_actor": "INRIA",
-    "interaction_phrase": "united Pasqal, INRIA",
-    "occurrence_sentence": "The EQUALITY consortium united Airbus, Pasqal, UniLeiden, INRIA, DLR, Fraunhofer, DaVinci Labs, and Capgemini in effort to develop quantum algorithms tailored to key industrial challenges in the domains of energy and aerospace.",
-    "source_document": "https://q2b.qcware.com/conference/2025-paris",
-    "page": 53,
-    "relation_label": "networking",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Airbus",
-    "target_actor": "Pasqal",
-    "interaction_phrase": "united Airbus, Pasqal",
-    "occurrence_sentence": "The EQUALITY consortium united Airbus, Pasqal, UniLeiden, INRIA, DLR, Fraunhofer, DaVinci Labs, and Capgemini in effort to develop quantum algorithms tailored to key industrial challenges in the domains of energy and aerospace.",
+    "source_actor": "Quandela",
+    "target_actor": "Orange",
+    "interaction_phrase": "partnering with Orange",
+    "occurrence_sentence": "To explore concrete applications, we are partnering with Orange to investigate the use of photonic QCNNs for malware detection in cybersecurity.",
     "source_document": "https://q2b.qcware.com/conference/2025-paris",
     "page": 54,
     "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "Airbus",
-    "target_actor": "INRIA",
-    "interaction_phrase": "united Airbus, INRIA",
-    "occurrence_sentence": "The EQUALITY consortium united Airbus, Pasqal, UniLeiden, INRIA, DLR, Fraunhofer, DaVinci Labs, and Capgemini in effort to develop quantum algorithms tailored to key industrial challenges in the domains of energy and aerospace.",
+    "source_actor": "Quandela",
+    "target_actor": "Orange",
+    "interaction_phrase": "partnering with Orange",
+    "occurrence_sentence": "To explore concrete applications, we are partnering with Orange to investigate the use of photonic QCNNs for malware detection in cybersecurity.",
     "source_document": "https://q2b.qcware.com/conference/2025-paris",
-    "page": 54,
+    "page": 55,
     "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "Pasqal",
-    "target_actor": "INRIA",
-    "interaction_phrase": "united Pasqal, INRIA",
-    "occurrence_sentence": "The EQUALITY consortium united Airbus, Pasqal, UniLeiden, INRIA, DLR, Fraunhofer, DaVinci Labs, and Capgemini in effort to develop quantum algorithms tailored to key industrial challenges in the domains of energy and aerospace.",
-    "source_document": "https://q2b.qcware.com/conference/2025-paris",
-    "page": 54,
+    "source_actor": "Marcus Doherty",
+    "target_actor": "Quantum Brilliance",
+    "interaction_phrase": "Co founder & CTO",
+    "occurrence_sentence": "Marcus Doherty Co founder & CTO Quantum brilliance",
+    "source_document": "https://q2b.qcware.com/conference/2025-tokyo",
+    "page": 7,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Marcus Doherty",
+    "target_actor": "Quantum Brilliance",
+    "interaction_phrase": "Co founder & CTO",
+    "occurrence_sentence": "Marcus Doherty Co founder & CTO Quantum brilliance",
+    "source_document": "https://q2b.qcware.com/conference/2025-tokyo",
+    "page": 8,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Izhar Medalsy",
+    "target_actor": "Quantum Elements",
+    "interaction_phrase": "Co Founder & CEO",
+    "occurrence_sentence": "Izhar Medalsy Co Founder & CEO Quantum Elements",
+    "source_document": "https://q2b.qcware.com/conference/2025-tokyo",
+    "page": 10,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Juha Vartiainen",
+    "target_actor": "IQM",
+    "interaction_phrase": "Co-founder and Chief Global Affairs Officer",
+    "occurrence_sentence": "Juha Vartiainen Co-founder and Chief Global Affairs Officer IQM",
+    "source_document": "https://q2b.qcware.com/conference/2025-tokyo",
+    "page": 10,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Sabrina Maniscalco",
+    "target_actor": "Algorithmiq",
+    "interaction_phrase": "CEO & Co founder",
+    "occurrence_sentence": "Sabrina Maniscalco CEO & Co founder Algorithmiq",
+    "source_document": "https://q2b.qcware.com/conference/2025-tokyo",
+    "page": 11,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Juha Vartiainen",
+    "target_actor": "IQM",
+    "interaction_phrase": "Co-founder and Chief Global Affairs Officer",
+    "occurrence_sentence": "Juha Vartiainen Co-founder and Chief Global Affairs Officer IQM",
+    "source_document": "https://q2b.qcware.com/conference/2025-tokyo",
+    "page": 11,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Hiroshi Yamauchi",
+    "target_actor": "SoftBank Corp.",
+    "interaction_phrase": "Institute of Advanced Technology Senior Researcher",
+    "occurrence_sentence": "Hiroshi Yamauchi Institute of Advanced Technology Senior Researcher Softbank Corp.",
+    "source_document": "https://q2b.qcware.com/conference/2025-tokyo",
+    "page": 11,
     "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "BTQ",
-    "target_actor": "arXiv",
-    "interaction_phrase": "their recent proposal on quantum Proof-of-Work [arXiv:2305.19865]",
-    "occurrence_sentence": "To explore business applications of this finding, we are partnering with BTQ to investigate the role of energy-efficient photonic sampling in blockchain consensus protocols, as outlined in their recent proposal on quantum Proof-of-Work [arXiv:2305.19865].",
-    "source_document": "https://q2b.qcware.com/conference/2025-paris",
-    "page": 60,
+    "source_actor": "Sabrina Maniscalco",
+    "target_actor": "Algorithmiq",
+    "interaction_phrase": "CEO & Co founder",
+    "occurrence_sentence": "Sabrina Maniscalco CEO & Co founder Algorithmiq",
+    "source_document": "https://q2b.qcware.com/conference/2025-tokyo",
+    "page": 12,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Tsuyoshi Okubo",
+    "target_actor": "University of Tokyo",
+    "interaction_phrase": "Project Associate Professor",
+    "occurrence_sentence": "Prof. Tsuyoshi Okubo Project Associate Professor Graduate School of Science,The University of Tokyo",
+    "source_document": "https://q2b.qcware.com/conference/2025-tokyo",
+    "page": 12,
     "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "BTQ",
-    "target_actor": "arXiv",
-    "interaction_phrase": "their recent proposal on quantum Proof-of-Work [arXiv:2305.19865]",
-    "occurrence_sentence": "To explore business applications of this finding, we are partnering with BTQ to investigate the role of energy-efficient photonic sampling in blockchain consensus protocols, as outlined in their recent proposal on quantum Proof-of-Work [arXiv:2305.19865].",
-    "source_document": "https://q2b.qcware.com/conference/2025-paris",
-    "page": 61,
+    "source_actor": "Hiroshi Yamauchi",
+    "target_actor": "SoftBank Corp.",
+    "interaction_phrase": "Institute of Advanced Technology Senior Researcher",
+    "occurrence_sentence": "Hiroshi Yamauchi Institute of Advanced Technology Senior Researcher Softbank Corp.",
+    "source_document": "https://q2b.qcware.com/conference/2025-tokyo",
+    "page": 12,
     "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "QuEra",
-    "target_actor": "Pasqal",
-    "interaction_phrase": "Analog quantum devices, like those developed at QuEra and Pasqal",
-    "occurrence_sentence": "Analog quantum devices, like those developed at QuEra and Pasqal, offer the unique capability of efficient control of all of the",
-    "source_document": "https://q2b.qcware.com/conference/2025-paris",
-    "page": 61,
-    "relation_label": "technology_transfer",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "QuEra",
-    "target_actor": "Pasqal",
-    "interaction_phrase": "like those developed at QuEra and Pasqal",
-    "occurrence_sentence": "Analog quantum devices, like those developed at QuEra and Pasqal, offer the unique capability of efficient control of all of the qubits simultaneously, referred to as global control.",
-    "source_document": "https://q2b.qcware.com/conference/2025-paris",
-    "page": 62,
-    "relation_label": "technology_transfer",
+    "source_actor": "Tsuyoshi Okubo",
+    "target_actor": "University of Tokyo",
+    "interaction_phrase": "Project Associate Professor",
+    "occurrence_sentence": "Tsuyoshi Okubo Project Associate Professor Graduate School of Science,The University of Tokyo",
+    "source_document": "https://q2b.qcware.com/conference/2025-tokyo",
+    "page": 13,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -210,13 +320,33 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "President & CEO of Quemix",
+    "occurrence_sentence": "Matsushita, President & CEO of Quemix, who has been consistently leading algorithm development for fault-tolerant quantum computing (FTQC) since the company's founding;",
+    "page": 38,
+    "source_actor": "Matsushita",
+    "source_document": "https://q2b.qcware.com/conference/2025-tokyo",
+    "target_actor": "Quemix",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "Representative Director, CEO (Japan) of Quantinuum",
     "occurrence_sentence": "Kekke, Representative Director, CEO (Japan) of Quantinuum, a global leader in commercializing ion-trap QC and FTQC technologies;",
     "page": 38,
     "source_actor": "Kekke",
     "source_document": "https://q2b.qcware.com/conference/2025-tokyo",
     "target_actor": "Quantinuum",
-    "relation_label": "technology_transfer",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Matsushita",
+    "target_actor": "Quemix",
+    "interaction_phrase": "President & CEO of Quemix",
+    "occurrence_sentence": "Matsushita, President & CEO of Quemix, who has been consistently leading algorithm development for fault-tolerant quantum computing (FTQC) since the company's founding;",
+    "source_document": "https://q2b.qcware.com/conference/2025-tokyo",
+    "page": 39,
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -226,47 +356,77 @@
     "occurrence_sentence": "Kekke, Representative Director, CEO (Japan) of Quantinuum, a global leader in commercializing ion-trap QC and FTQC technologies;",
     "source_document": "https://q2b.qcware.com/conference/2025-tokyo",
     "page": 39,
-    "relation_label": "technology_transfer",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
-    "interaction_phrase": "ARM core",
-    "occurrence_sentence": "As momentum builds for silicon based quantum systems, this talk will update on the latest developments on including increasing qubit fidelity and qubit count, advancements in cryo CMOS controller chip including ARM core at 300mK and the first silicon rack-mounted quantum computer launched in March 2025 Bell-1.",
-    "page": 44,
-    "source_actor": "ARM",
+    "interaction_phrase": "collaborative project",
+    "occurrence_sentence": "Additionally, we will discuss our collaborative project with RIKEN on the development of a quantum-supercomputers hybrid platform.",
+    "page": 54,
+    "source_actor": "SoftBank",
     "source_document": "https://q2b.qcware.com/conference/2025-tokyo",
-    "target_actor": "Quantum",
+    "target_actor": "RIKEN",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Marco Pistoia",
+    "target_actor": "JPMorgan Chase",
+    "interaction_phrase": "Head of Global Technology Applied Research",
+    "occurrence_sentence": "Marco Pistoia, Head of Global Technology Applied Research at JPMorgan Chase",
+    "source_document": "https://www.qcware.com/customers",
+    "page": 3,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
-    "interaction_phrase": "ARM core at 300mK",
-    "occurrence_sentence": "As momentum builds for silicon based quantum systems, this talk will update on the latest developments on including increasing qubit fidelity and qubit count, advancements in cryo CMOS controller chip including ARM core at 300mK and the first silicon rack-mounted quantum computer launched in March 2025 Bell-1.",
-    "page": 45,
-    "source_actor": "ARM",
-    "source_document": "https://q2b.qcware.com/conference/2025-tokyo",
-    "target_actor": "Quantum",
+    "source_actor": "Covestro",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "joint research with QC Ware",
+    "occurrence_sentence": "\"Our joint research with QC Ware over the next five years aims to develop new tools which our R&D team can use to develop new material classes and more efficient production processes that require less resources.\"",
+    "source_document": "https://www.qcware.com/customers",
+    "page": 3,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Marco Pistoia",
+    "target_actor": "JPMorgan Chase",
+    "interaction_phrase": "Head of Global Technology Applied Research at",
+    "occurrence_sentence": "Marco Pistoia, Head of Global Technology Applied Research at JPMorgan Chase",
+    "source_document": "https://www.qcware.com/customers",
+    "page": 4,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
-    "interaction_phrase": "Challenges in Creating a Quantum Industry in Japan and Introduction to Research",
-    "occurrence_sentence": "We will introduce Deloitte Tohmatsu's efforts in research, ecosystem creation, and industry support. Among these, we will present specific examples of quantum circuit compression and algorithm research in the field of chemistry, which are expected to be challenging in the era of FTQC.",
-    "page": 50,
-    "source_actor": "Deloitte Tohmatsu",
-    "source_document": "https://q2b.qcware.com/conference/2025-tokyo",
-    "target_actor": "Quantum",
-    "relation_label": "collaborative_leadership",
+    "source_actor": "Covestro",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "joint research with QC Ware",
+    "occurrence_sentence": "Our joint research with QC Ware over the next five years aims to develop new tools which our R&D team can use to develop new material classes and more efficient production processes that require less resources.",
+    "source_document": "https://www.qcware.com/customers",
+    "page": 4,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
-    "interaction_phrase": "quantum computing",
-    "occurrence_sentence": "QC Ware's solutions offer both a quantum improvement and a conventional improvement (see: [news article]). This means that our software not only solves a problem better classically, but is ready to take advantage of quantum computing when it surpasses classical computing for that use-case.",
-    "page": 10,
-    "source_actor": "QC Ware",
-    "source_document": "https://www.qcware.com/solutions",
-    "target_actor": "Quantum",
-    "relation_label": "collaborative_leadership",
+    "source_actor": "Aisin Group",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "We are happy to work with QC Ware",
+    "occurrence_sentence": "\"We are happy to work with QC Ware.",
+    "source_document": "https://www.qcware.com/customers",
+    "page": 6,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "AISIN Group",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "work with QC Ware",
+    "occurrence_sentence": "We are happy to work with QC Ware.",
+    "source_document": "https://www.qcware.com/customers",
+    "page": 7,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -290,6 +450,96 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Matt Johnson",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "Co-Founder & CEO",
+    "occurrence_sentence": "Matt Johnson Co-Founder & CEO MBA (UPenn, Wharton) BS (US Air Force Academy) Matt leads QC Ware's business and he serves on the QED-C governing board.",
+    "source_document": "https://www.qcware.com/team",
+    "page": 1,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Matt Johnson",
+    "target_actor": "QED-C",
+    "interaction_phrase": "serves on the QED-C governing board",
+    "occurrence_sentence": "Matt Johnson Co-Founder & CEO MBA (UPenn, Wharton) BS (US Air Force Academy) Matt leads QC Ware's business and he serves on the QED-C governing board.",
+    "source_document": "https://www.qcware.com/team",
+    "page": 1,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Matt Johnson",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "Co-Founder & CEO",
+    "occurrence_sentence": "Matt leads QC Ware's business and he serves on the QED-C governing board.",
+    "source_document": "https://www.qcware.com/team",
+    "page": 4,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Peter McMahon",
+    "target_actor": "Cornell University",
+    "interaction_phrase": "Associate Professor at Cornell University",
+    "occurrence_sentence": "He is an Associate Professor at Cornell University, where he leads a research group exploring unconventional computing across classical and quantum systems.",
+    "source_document": "https://www.qcware.com/team",
+    "page": 7,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Peter McMahon",
+    "target_actor": "Cornell University",
+    "interaction_phrase": "Associate Professor at Cornell University",
+    "occurrence_sentence": "He is an Associate Professor at Cornell University, where he leads a research group exploring unconventional computing across classical and quantum systems.",
+    "source_document": "https://www.qcware.com/team",
+    "page": 8,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Tommaso Demarie",
+    "target_actor": "QuEra Computing, Inc.",
+    "interaction_phrase": "Co founder & CEO",
+    "occurrence_sentence": "Tommaso Demarie Co founder & CEO QuEra Computing Inc.",
+    "source_document": "https://q2b.qcware.com",
+    "page": 7,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Tommaso Demarie",
+    "target_actor": "QuEra Computing, Inc.",
+    "interaction_phrase": "Co founder & CEO",
+    "occurrence_sentence": "Tommaso Demarie Co founder & CEO QuEra Computing Inc.",
+    "source_document": "https://q2b.qcware.com",
+    "page": 8,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "JPMorgan Chase",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "and QC Ware Collaborate on Quantum Finance Breakthrough in Deep Hedging",
+    "occurrence_sentence": "Article JPMorgan Chase and QC Ware Collaborate on Quantum Finance Breakthrough in Deep Hedging Forbes 5/22/2023",
+    "source_document": "https://www.qcware.com/news",
+    "page": 2,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "JPMorgan Chase",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "Collaborate on Quantum Finance Breakthrough in Deep Hedging",
+    "occurrence_sentence": "Article JPMorgan Chase and QC Ware Collaborate on Quantum Finance Breakthrough in Deep Hedging Forbes 5/22/2023",
+    "source_document": "https://www.qcware.com/news",
+    "page": 3,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Covestro",
     "target_actor": "QC Ware",
     "interaction_phrase": "Partner to Develop Quantum Algorithms for Materials R&D",
@@ -306,6 +556,46 @@
     "occurrence_sentence": "Covestro and QC Ware partner to develop quantum algorithms for materials R&D.",
     "source_document": "https://www.qcware.com/news",
     "page": 7,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QC Ware",
+    "target_actor": "Matt Johnson",
+    "interaction_phrase": "CEO of QC Ware",
+    "occurrence_sentence": "Matt Johnson, CEO of QC Ware, on Quantum Computing.",
+    "source_document": "https://www.qcware.com/news",
+    "page": 7,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Matt Johnson",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "Matt Johnson, CEO of QC Ware",
+    "occurrence_sentence": "Episode 51: Matt Johnson, CEO of QC Ware, on Quantum Computing",
+    "source_document": "https://www.qcware.com/news",
+    "page": 8,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QC Ware",
+    "target_actor": "Goldman Sachs",
+    "interaction_phrase": "Collaborations with Goldman Sachs",
+    "occurrence_sentence": "Article QC Ware Announces Collaborations with Goldman Sachs and the Air Force Research Laboratory (AFRL) Quantum Computing Report 4/30/2021",
+    "source_document": "https://www.qcware.com/news",
+    "page": 10,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QC Ware",
+    "target_actor": "US Air Force Research Laboratory",
+    "interaction_phrase": "Collaborations with the Air Force Research Laboratory (AFRL)",
+    "occurrence_sentence": "Article QC Ware Announces Collaborations with Goldman Sachs and the Air Force Research Laboratory (AFRL) Quantum Computing Report 4/30/2021",
+    "source_document": "https://www.qcware.com/news",
+    "page": 10,
     "relation_label": "networking",
     "relation_label_confidence": "high"
   },
@@ -330,6 +620,26 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "QC Ware",
+    "target_actor": "Goldman Sachs",
+    "interaction_phrase": "Collaborations with Goldman Sachs",
+    "occurrence_sentence": "Article QC Ware Announces Collaborations with Goldman Sachs and the Air Force Research Laboratory (AFRL)",
+    "source_document": "https://www.qcware.com/news",
+    "page": 11,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QC Ware",
+    "target_actor": "US Air Force Research Laboratory",
+    "interaction_phrase": "Collaborations with the Air Force Research Laboratory (AFRL)",
+    "occurrence_sentence": "Article QC Ware Announces Collaborations with Goldman Sachs and the Air Force Research Laboratory (AFRL)",
+    "source_document": "https://www.qcware.com/news",
+    "page": 11,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Goldman Sachs",
     "target_actor": "QC Ware",
     "interaction_phrase": "Goldman Sachs and QC Ware Collaboration",
@@ -350,13 +660,73 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "QC Ware",
+    "target_actor": "AISIN Group",
+    "interaction_phrase": "enlists QC Ware for joint quantum computing research",
+    "occurrence_sentence": "Japan's Global AISIN Group Enlists QC Ware for Joint Quantum Computing Research to Advance Digital Transformation",
+    "source_document": "https://www.qcware.com/news",
+    "page": 14,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QC Ware",
+    "target_actor": "Bpifrance",
+    "interaction_phrase": "QC Ware Wins BPIFrance Concours d'Innovation i-Nov Award",
+    "occurrence_sentence": "QC Ware Wins BPIFrance Concours d'Innovation i-Nov Award to Accelerate Quantum Machine Learning in France",
+    "source_document": "https://www.qcware.com/news",
+    "page": 14,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "AISIN Group",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "Japan's Global AISIN Group Enlists QC Ware",
+    "occurrence_sentence": "Press Release Japan's Global AISIN Group Enlists QC Ware for Joint Quantum Computing Research to Advance Digital Transformation PR Newswire 6/3/2020",
+    "source_document": "https://www.qcware.com/news",
+    "page": 15,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QC Ware",
+    "target_actor": "Bpifrance",
+    "interaction_phrase": "QC Ware Wins BPIFrance Concours d'Innovation i-Nov Award",
+    "occurrence_sentence": "Press Release QC Ware Wins BPIFrance Concours d'Innovation i-Nov Award to Accelerate Quantum Machine Learning in France PR Newswire 4/9/2020",
+    "source_document": "https://www.qcware.com/news",
+    "page": 15,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Goldman Sachs",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "Goldman Sachs and QC Ware Join Forces",
+    "occurrence_sentence": "Press Release Goldman Sachs and QC Ware Join Forces to Develop Quantum Algorithms in Finance PR Newswire 12/10/2019",
+    "source_document": "https://www.qcware.com/news",
+    "page": 15,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Goldman Sachs",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "Join Forces",
+    "occurrence_sentence": "Goldman Sachs and QC Ware Join Forces to Develop Quantum Algorithms in Finance",
+    "source_document": "https://www.qcware.com/news",
+    "page": 16,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "IBM Research",
     "target_actor": "IBM",
     "interaction_phrase": "The IBM Q Network",
     "occurrence_sentence": "Blog The IBM Q Network: Organizations Collaborate on Quantum Goals IBM Research Blog",
     "source_document": "https://www.qcware.com/news",
     "page": 19,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -440,6 +810,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Goldman Sachs",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "join forces",
+    "occurrence_sentence": "Goldman Sachs and QC Ware Join Forces to Develop Quantum Algorithms in Finance",
+    "source_document": "https://www.qcware.com/news",
+    "page": 24,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "US Air Force Research Laboratory",
     "target_actor": "QC Ware",
     "interaction_phrase": "partners with",
@@ -447,6 +827,46 @@
     "source_document": "https://www.qcware.com/news",
     "page": 24,
     "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "AISIN Group",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "enlists",
+    "occurrence_sentence": "Japan's Global AISIN Group Enlists QC Ware for Joint Quantum Computing Research to Advance Digital Transformation",
+    "source_document": "https://www.qcware.com/news",
+    "page": 24,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "AISIN Group",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "enlists QC Ware for joint quantum computing research",
+    "occurrence_sentence": "Japan's Global AISIN Group enlists QC Ware for joint quantum computing research to advance digital transformation.",
+    "source_document": "https://www.qcware.com/news",
+    "page": 25,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QC Ware",
+    "target_actor": "Bpifrance",
+    "interaction_phrase": "wins BPIFrance Concours d'Innovation i-Nov Award",
+    "occurrence_sentence": "QC Ware wins BPIFrance Concours d'Innovation i-Nov Award to accelerate quantum machine learning in France.",
+    "source_document": "https://www.qcware.com/news",
+    "page": 25,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Goldman Sachs",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "join forces to develop quantum algorithms in finance",
+    "occurrence_sentence": "Goldman Sachs and QC Ware join forces to develop quantum algorithms in finance.",
+    "source_document": "https://www.qcware.com/news",
+    "page": 25,
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -470,33 +890,83 @@
     "relation_label_confidence": "high"
   },
   {
-    "interaction_phrase": "Quantum Computing Challenge",
-    "occurrence_sentence": "Winners announced in the BMW Group Quantum Computing Challenge",
+    "source_actor": "JPMorgan Chase",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "Collaborate on Quantum Finance Breakthrough",
+    "occurrence_sentence": "JPMorgan Chase and QC Ware Collaborate on Quantum Finance Breakthrough in Deep Hedging",
+    "source_document": "https://www.qcware.com/news",
+    "page": 27,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "JPMorgan Chase",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "Collaborate",
+    "occurrence_sentence": "JPMorgan Chase and QC Ware Collaborate on Quantum Finance Breakthrough in Deep Hedging",
+    "source_document": "https://www.qcware.com/news",
+    "page": 28,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "CEO of QC Ware",
+    "occurrence_sentence": "Episode 51: Matt Johnson, CEO of QC Ware, on Quantum Computing",
     "page": 29,
-    "source_actor": "BMW Group",
+    "source_actor": "Matt Johnson",
     "source_document": "https://www.qcware.com/news",
-    "target_actor": "Quantum",
+    "target_actor": "QC Ware",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "BMW Group",
-    "target_actor": "Quantum",
-    "interaction_phrase": "Quantum Computing Challenge",
-    "occurrence_sentence": "Winners announced in the BMW Group Quantum Computing Challenge",
+    "source_actor": "Matt Johnson",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "CEO of QC Ware",
+    "occurrence_sentence": "Episode 51: Matt Johnson, CEO of QC Ware, on Quantum Computing",
     "source_document": "https://www.qcware.com/news",
     "page": 30,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "BMW Group",
-    "target_actor": "AWS",
-    "interaction_phrase": "BMW Group Quantum Computing Challenge AWS Quantum Computing Blog",
-    "occurrence_sentence": "Winners announced in the BMW Group Quantum Computing Challenge AWS Quantum Computing Blog",
+    "source_actor": "QC Ware",
+    "target_actor": "Goldman Sachs",
+    "interaction_phrase": "Collaborations with Goldman Sachs",
+    "occurrence_sentence": "QC Ware Announces Collaborations with Goldman Sachs and the Air Force Research Laboratory (AFRL)",
     "source_document": "https://www.qcware.com/news",
-    "page": 30,
-    "relation_label": "collaborative_leadership",
+    "page": 32,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QC Ware",
+    "target_actor": "US Air Force Research Laboratory",
+    "interaction_phrase": "Collaborations with the Air Force Research Laboratory (AFRL)",
+    "occurrence_sentence": "QC Ware Announces Collaborations with Goldman Sachs and the Air Force Research Laboratory (AFRL)",
+    "source_document": "https://www.qcware.com/news",
+    "page": 32,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QC Ware",
+    "target_actor": "Goldman Sachs",
+    "interaction_phrase": "collaborations with Goldman Sachs",
+    "occurrence_sentence": "Article QC Ware Announces Collaborations with Goldman Sachs and the Air Force Research Laboratory (AFRL) Quantum Computing Report 4/30/2021",
+    "source_document": "https://www.qcware.com/news",
+    "page": 33,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "QC Ware",
+    "target_actor": "US Air Force Research Laboratory",
+    "interaction_phrase": "collaborations with the Air Force Research Laboratory",
+    "occurrence_sentence": "Article QC Ware Announces Collaborations with Goldman Sachs and the Air Force Research Laboratory (AFRL) Quantum Computing Report 4/30/2021",
+    "source_document": "https://www.qcware.com/news",
+    "page": 33,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -510,12 +980,22 @@
     "relation_label_confidence": "high"
   },
   {
-    "interaction_phrase": "quantum computing",
-    "occurrence_sentence": "QC Ware's solutions offer both a quantum improvement and a conventional improvement (see: [news article]). This means that our software not only solves a problem better classically, but is ready to take advantage of quantum computing when it surpasses classical computing for that use-case.",
-    "page": 10,
-    "source_actor": "QC Ware",
-    "source_document": "https://www.qcware.com/use-cases",
-    "target_actor": "Quantum",
+    "source_actor": "JPMorgan Chase",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "Learn from JPMC and QC Ware",
+    "occurrence_sentence": "Learn from JPMC and QC Ware on how quantum computing is reshaping risk assessment, hedging strategies, and computational finance.",
+    "source_document": "https://www.qcware.com/webinars",
+    "page": 2,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "JPMorgan Chase",
+    "target_actor": "QC Ware",
+    "interaction_phrase": "Learn from JPMC and QC Ware",
+    "occurrence_sentence": "Learn from JPMC and QC Ware on how quantum computing is reshaping risk assessment, hedging strategies, and computational finance.",
+    "source_document": "https://www.qcware.com/webinars",
+    "page": 3,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -560,12 +1040,112 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Daan Kuitenbrouwer",
+    "target_actor": "Delft Circuits",
+    "interaction_phrase": "COO & Founder",
+    "occurrence_sentence": "Daan Kuitenbrouwer COO & Founder Delft Circuits",
+    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
+    "page": 12,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Daan Kuitenbrouwer",
+    "target_actor": "Delft Circuits",
+    "interaction_phrase": "COO & Founder",
+    "occurrence_sentence": "Daan Kuitenbrouwer COO & Founder Delft Circuits",
+    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
+    "page": 13,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Maud Vinet",
+    "target_actor": "Quobly",
+    "interaction_phrase": "Co founder & CEO",
+    "occurrence_sentence": "Maud Vinet Co founder & CEO Quobly",
+    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
+    "page": 15,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Maud Vinet",
+    "target_actor": "Quobly",
+    "interaction_phrase": "Co founder & CEO",
+    "occurrence_sentence": "Maud Vinet Co founder & CEO Quobly",
+    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
+    "page": 16,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Nardo Manaloto",
     "target_actor": "Qubits Ventures",
     "interaction_phrase": "General Partner",
     "occurrence_sentence": "Nardo Manaloto General Partner Qubits Ventures",
     "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
     "page": 17,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Tommaso Demarie",
+    "target_actor": "Entropica Labs",
+    "interaction_phrase": "Co founder & CEO",
+    "occurrence_sentence": "Tommaso Demarie Co founder & CEO Entropica Labs",
+    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
+    "page": 18,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Tommaso Demarie",
+    "target_actor": "Entropica Labs",
+    "interaction_phrase": "Co founder & CEO",
+    "occurrence_sentence": "Tommaso Demarie Co founder & CEO Entropica Labs",
+    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
+    "page": 19,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Andrew Dzurak",
+    "target_actor": "Diraq Pty Ltd",
+    "interaction_phrase": "CEO & Founder",
+    "occurrence_sentence": "Andrew Dzurak CEO & Founder Diraq Pty Ltd",
+    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
+    "page": 19,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Andrew Dzurak",
+    "target_actor": "Diraq Pty Ltd",
+    "interaction_phrase": "CEO & Founder",
+    "occurrence_sentence": "Andrew Dzurak CEO & Founder Diraq Pty Ltd",
+    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
+    "page": 20,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "joint research with Sumitomo Rubber Industries",
+    "occurrence_sentence": "Quemix will present a breakthrough quantum computing use case that tackles real-world Computer-Aided Engineering (CAE) challenges, validated at a practical level through joint research with Sumitomo Rubber Industries.",
+    "page": 30,
+    "source_actor": "Quemix",
+    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
+    "target_actor": "Sumitomo Rubber Industries",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Quemix",
+    "target_actor": "Sumitomo Rubber Industries",
+    "interaction_phrase": "joint research with",
+    "occurrence_sentence": "Quemix will present a breakthrough quantum computing use case that tackles real-world Computer-Aided Engineering (CAE) challenges, validated at a practical level through joint research with Sumitomo Rubber Industries.",
+    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
+    "page": 31,
     "relation_label": "networking",
     "relation_label_confidence": "high"
   },
@@ -591,6 +1171,26 @@
   },
   {
     "source_actor": "Infleqtion",
+    "target_actor": "University of Chicago",
+    "interaction_phrase": "collaborative research effort between Infleqtion, the University of Chicago, and MIT",
+    "occurrence_sentence": "In this talk, we present results from a collaborative research effort between Infleqtion, the University of Chicago, and MIT as part of the Wellcome Leap Q4Bio project.",
+    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
+    "page": 43,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Infleqtion",
+    "target_actor": "University of Chicago",
+    "interaction_phrase": "collaborative research effort between Infleqtion, the University of Chicago, and MIT",
+    "occurrence_sentence": "Analysis of multimodal cancer data is a computationally demanding but clinically important task. In this talk, we present results from a collaborative research effort between Infleqtion, the University of Chicago, and MIT as part of the Wellcome Leap Q4Bio project.",
+    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
+    "page": 44,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Infleqtion",
     "target_actor": "Eaton",
     "interaction_phrase": "Infleqtion and Eaton are partnering",
     "occurrence_sentence": "Infleqtion and Eaton are partnering to tackle these challenges in contingency analysis using quantum computing.",
@@ -610,10 +1210,20 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "General Dynamics Information Technology (GDIT)",
-    "target_actor": "Quantum",
-    "interaction_phrase": "key quantum partners",
-    "occurrence_sentence": "GDIT hosts a fireside chat with key quantum partners to garner insights on how addressing customer mission requirements impacted technology / product / team capabilities.",
+    "interaction_phrase": "Co-Founder",
+    "occurrence_sentence": "In this Talk, Daan Kuitenbrouwer, Co-Founder of Delft Circuits will explain the companies' state-of-the-art i/o technology, Cri/oFlex(R).",
+    "page": 46,
+    "source_actor": "Daan Kuitenbrouwer",
+    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
+    "target_actor": "Delft Circuits",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Daan Kuitenbrouwer",
+    "target_actor": "Delft Circuits",
+    "interaction_phrase": "Co-Founder of Delft Circuits",
+    "occurrence_sentence": "In this Talk, Daan Kuitenbrouwer, Co-Founder of Delft Circuits will explain the companies' state-of-the-art i/o technology, Cri/oFlex(R).",
     "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
     "page": 47,
     "relation_label": "collaborative_leadership",
@@ -640,6 +1250,26 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "Maud Vinet, CEO and co-founder, will outline Quobly's architecture",
+    "occurrence_sentence": "Quobly is advancing silicon-based quantum computing by engineering qubit devices fully compatible with industrial CMOS flows. Maud Vinet, CEO and co-founder, will outline Quobly's architecture and fabrication strategy for scalable spin-qubit platforms.",
+    "page": 50,
+    "source_actor": "Quobly",
+    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
+    "target_actor": "Maud Vinet",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Maud Vinet",
+    "target_actor": "Quobly",
+    "interaction_phrase": "CEO and co-founder",
+    "occurrence_sentence": "Maud Vinet, CEO and co-founder, will outline Quobly's architecture and fabrication strategy for scalable spin-qubit platforms.",
+    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
+    "page": 51,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Riverlane",
     "target_actor": "Rigetti",
     "interaction_phrase": "working together in a long-term collaboration",
@@ -660,6 +1290,26 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Riverlane",
+    "target_actor": "Rigetti",
+    "interaction_phrase": "integrated with Rigetti's quantum computer",
+    "occurrence_sentence": "In a recent project, Riverlane's QEC stack Deltaflow, was integrated with Rigetti's quantum computer, as part of a series of testbeds at the UK's National Quantum Computing Centre (NQCC).",
+    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
+    "page": 55,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "integrated with Rigetti's quantum computer",
+    "occurrence_sentence": "In a recent project, Riverlane's QEC stack Deltaflow, was integrated with Rigetti's quantum computer, as part of a series of testbeds at the UK's National Quantum Computing Centre (NQCC).",
+    "page": 56,
+    "source_actor": "Riverlane",
+    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
+    "target_actor": "Rigetti",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "collaboration between Entropica Labs and Quantum Machines",
     "occurrence_sentence": "This talk presents a complete automated pipeline for real-time QEC implementation, developed through collaboration between Entropica Labs and Quantum Machines at the Israeli Quantum Computing Centre.",
     "page": 60,
@@ -667,7 +1317,7 @@
     "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
     "target_actor": "Quantum Machines",
     "relation_label": "networking",
-    "relation_label_confidence": "medium"
+    "relation_label_confidence": "high"
   },
   {
     "source_actor": "Entropica Labs",
@@ -677,16 +1327,6 @@
     "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
     "page": 61,
     "relation_label": "networking",
-    "relation_label_confidence": "medium"
-  },
-  {
-    "interaction_phrase": "international quantum ecosystems",
-    "occurrence_sentence": "Quantinuum has firmly established itself as the clear industry leader in quantum computing, marking a landmark year of breakthroughs across hardware, software, and real-world applications and driving growth across international quantum ecosystems.",
-    "page": 64,
-    "source_actor": "Quantinuum",
-    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
-    "target_actor": "Quantum",
-    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -696,7 +1336,7 @@
     "source_actor": "Purdue Northwest",
     "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
     "target_actor": "Roberts Impact Lab",
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -706,16 +1346,6 @@
     "source_actor": "Purdue Northwest",
     "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
     "target_actor": "Roberts Impact Lab",
-    "relation_label": "technology_transfer",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "G-QuAT",
-    "target_actor": "Google",
-    "interaction_phrase": "Google calendar",
-    "occurrence_sentence": "Quantum Master Class Mission City Ballroom 10:50 am - 11:10 am December 11, 2025 Quantum-AI Industry Strategy in G-QuAT G-QuAT started operating a GPU-HPC system for quantum computing research and QPUs this year. Testing services are also provided for suppliers and vendors. G-QuAT's main mission is market creation; therefore, we cover fundamental activities such as leading-edge research, fabrication and testing services, standardization, and other related areas. Market creation through quantum computing requires international collaboration in both R&D and business. This involves not only collaborative research and development, but also enhancing global workforce mobility. [Google calendar](https://q2b.qcware.com/conference/2025-silicon-valley)[Ical/Outlook](https://q2b.qcware.com/conference/2025-silicon-valley)",
-    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
-    "page": 82,
     "relation_label": "networking",
     "relation_label_confidence": "high"
   },
@@ -726,7 +1356,7 @@
     "source_actor": "QuantWare",
     "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
     "target_actor": "Q-CTRL",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -736,7 +1366,7 @@
     "source_actor": "QuantWare",
     "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
     "target_actor": "Q-CTRL",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -746,27 +1376,7 @@
     "source_actor": "Illinois",
     "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
     "target_actor": "Wisconsin",
-    "relation_label": "technology_transfer",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Illinois",
-    "target_actor": "Quantum",
-    "interaction_phrase": "advance quantum information science and technology",
-    "occurrence_sentence": "Over the past decade, Illinois, Wisconsin, and Indiana have come together to advance quantum information science and technology, prepare the workforce, and drive innovation and commercialization.",
-    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
-    "page": 92,
-    "relation_label": "technology_transfer",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Wisconsin",
-    "target_actor": "Quantum",
-    "interaction_phrase": "advance quantum information science and technology",
-    "occurrence_sentence": "Over the past decade, Illinois, Wisconsin, and Indiana have come together to advance quantum information science and technology, prepare the workforce, and drive innovation and commercialization.",
-    "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
-    "page": 92,
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -776,27 +1386,7 @@
     "occurrence_sentence": "Over the past decade, Illinois, Wisconsin, and Indiana have come together to advance quantum information science and technology, prepare the workforce, and drive innovation and commercialization.",
     "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley",
     "page": 92,
-    "relation_label": "technology_transfer",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Quantum",
-    "target_actor": "arXiv",
-    "interaction_phrase": "[arXiv",
-    "occurrence_sentence": "Machine Learning ##### Quantum algorithms for Second-Order Cone Programming and Support Vector Machines April 8, 2021 [Quantum ![](https://cdn.prod.website-files.com/6075b7eba233511cc5d0dbc1/623025ab510daaf32c21954e_arrow-right-black.svg)](https://quantum-journal.org/papers/q-2021-04-08-427/)[arXiv ![](https://cdn.prod.website-files.com/6075b7eba233511cc5d0dbc1/623025ab510daaf32c21954e_arrow-right-black.svg)](https://arxiv.org/abs/1908.06720)[Hear from the authors ![](https://cdn.prod.website-files.com/6075b7eba233511cc5d0dbc1/623025ab510daaf32c21954e_arrow-right-black.svg)](https://www.qcware.com/research)",
-    "source_document": "https://www.qcware.com/research",
-    "page": 18,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Quantum",
-    "target_actor": "arXiv",
-    "interaction_phrase": "[arXiv",
-    "occurrence_sentence": "ond-Order Cone Programming and Support Vector Machines April 8, 2021 [Quantum ![](https://cdn.prod.website-files.com/6075b7eba233511cc5d0dbc1/623025ab510daaf32c21954e_arrow-right-black.svg)](https://quantum-journal.org/papers/q-2021-04-08-427/)[arXiv ![](https://cdn.prod.website-files.com/6075b7eba233511cc5d0dbc1/623025ab510daaf32c21954e_arrow-right-black.svg)](https://arxiv.org/abs/1908.06720)",
-    "source_document": "https://www.qcware.com/research",
-    "page": 31,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   }
 ]

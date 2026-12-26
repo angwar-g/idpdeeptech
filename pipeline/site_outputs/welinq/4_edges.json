@@ -46,7 +46,7 @@
     "source_actor": "Pasqal",
     "source_document": "https://www.welinq.fr/blog/welinq-and-pasqal-partnership",
     "target_actor": "Welinq",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -97,6 +97,16 @@
     "source_document": "https://www.welinq.fr/blog/welinq-and-pasqal-partnership",
     "page": 5,
     "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Tom Darras",
+    "target_actor": "Welinq",
+    "interaction_phrase": "CEO & Co-founder of Welinq",
+    "occurrence_sentence": "\"I am delighted to see that Welinq's unique vision for the scale-up of quantum computing is in alignment with quantum computing leaders like Pasqal.\" said Tom Darras, CEO & Co-founder of Welinq.",
+    "source_document": "https://www.welinq.fr/blog/welinq-and-pasqal-partnership",
+    "page": 5,
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -156,7 +166,7 @@
     "occurrence_sentence": "Welinq is a spin-out from Sorbonne Université, CNRS and PSL-University, founded in 2022 by Tom Darras, Prof. Julien Laurat, Dr. Eleni Diamanti and Jean Lautier-Gaud.",
     "source_document": "https://www.welinq.fr/blog/welinq-and-pasqal-partnership",
     "page": 5,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -166,6 +176,16 @@
     "occurrence_sentence": "Welinq is a spin-out from Sorbonne Université, CNRS and PSL-University, founded in 2022 by Tom Darras, Prof. Julien Laurat, Dr. Eleni Diamanti and Jean Lautier-Gaud.",
     "source_document": "https://www.welinq.fr/blog/welinq-and-pasqal-partnership",
     "page": 5,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Tom Darras",
+    "target_actor": "Welinq",
+    "interaction_phrase": "CEO & Co-founder",
+    "occurrence_sentence": "Georges-Olivier Reymond, CEO & Co-founder Pasqal and Tom Darras, CEO & Co-founder Welinq",
+    "source_document": "https://www.welinq.fr/blog/welinq-and-pasqal-partnership",
+    "page": 6,
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -250,22 +270,72 @@
     "relation_label_confidence": "high"
   },
   {
-    "interaction_phrase": "Paris, France",
-    "occurrence_sentence": "March 19th, 2025 – Paris, France – Welinq, a leader in quantum networking technology, has launched the first commercial quantum memory designed specifically for quantum data centers with world-record performance.",
-    "page": 2,
-    "source_actor": "Welinq",
+    "interaction_phrase": "Co-founder of Welinq",
+    "occurrence_sentence": "Julien Laurat, Professor at Sorbonne Université, CSO Hardware and Co-founder of Welinq, the pioneer of this technology, says:",
+    "page": 4,
+    "source_actor": "Julien Laurat",
     "source_document": "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out",
-    "target_actor": "France",
+    "target_actor": "Welinq",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
-    "interaction_phrase": "Paris, France",
-    "occurrence_sentence": "March 19th, 2025 – Paris, France – Welinq, a leader in quantum networking technology, has launched the first commercial quantum memory designed specifically for quantum data centers with world-record performance.",
-    "page": 3,
-    "source_actor": "Welinq",
+    "interaction_phrase": "Professor at Sorbonne Université",
+    "occurrence_sentence": "Julien Laurat, Professor at Sorbonne Université, CSO Hardware and Co-founder of Welinq, the pioneer of this technology, says:",
+    "page": 4,
+    "source_actor": "Julien Laurat",
     "source_document": "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out",
-    "target_actor": "France",
+    "target_actor": "Sorbonne Université",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Co-founder of Welinq",
+    "occurrence_sentence": "Julien Laurat, Professor at Sorbonne Université, CSO Hardware and Co-founder of Welinq, the pioneer of this technology, says:",
+    "page": 5,
+    "source_actor": "Julien Laurat",
+    "source_document": "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out",
+    "target_actor": "Welinq",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "co-founder of Welinq",
+    "occurrence_sentence": "says Eleni Diamanti, Research Director at CNRS, Lead of the Paris Center for Quantum Technologies, CSO Protocols and co-founder of Welinq.",
+    "page": 5,
+    "source_actor": "Eleni Diamanti",
+    "source_document": "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out",
+    "target_actor": "Welinq",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Professor at Sorbonne Université",
+    "occurrence_sentence": "Julien Laurat, Professor at Sorbonne Université, CSO Hardware and Co-founder of Welinq, the pioneer of this technology, says:",
+    "page": 5,
+    "source_actor": "Julien Laurat",
+    "source_document": "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out",
+    "target_actor": "Sorbonne Université",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Research Director at CNRS",
+    "occurrence_sentence": "says Eleni Diamanti, Research Director at CNRS, Lead of the Paris Center for Quantum Technologies, CSO Protocols and co-founder of Welinq.",
+    "page": 5,
+    "source_actor": "Eleni Diamanti",
+    "source_document": "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out",
+    "target_actor": "CNRS",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "co-founder of Welinq",
+    "occurrence_sentence": "says Eleni Diamanti, Research Director at CNRS, Lead of the Paris Center for Quantum Technologies, CSO Protocols and co-founder of Welinq.",
+    "page": 6,
+    "source_actor": "Eleni Diamanti",
+    "source_document": "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out",
+    "target_actor": "Welinq",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -276,7 +346,7 @@
     "source_actor": "Welinq",
     "source_document": "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out",
     "target_actor": "Pasqal",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -286,7 +356,7 @@
     "source_actor": "Welinq",
     "source_document": "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out",
     "target_actor": "Quandela",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -296,6 +366,16 @@
     "source_actor": "Welinq",
     "source_document": "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out",
     "target_actor": "Qphox",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "CEO and co-founder of Welinq",
+    "occurrence_sentence": "Tom Darras, CEO and co-founder of Welinq, concludes:",
+    "page": 6,
+    "source_actor": "Tom Darras",
+    "source_document": "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out",
+    "target_actor": "Welinq",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -330,33 +410,13 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "Sorbonne Université",
-    "target_actor": "Welinq",
-    "interaction_phrase": "spin-out",
-    "occurrence_sentence": "A spin-out from Sorbonne Université, CNRS, and PSL-University, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "source_document": "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out",
-    "page": 7,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "CNRS",
-    "target_actor": "Welinq",
-    "interaction_phrase": "spin-out",
-    "occurrence_sentence": "A spin-out from Sorbonne Université, CNRS, and PSL-University, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "source_document": "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out",
-    "page": 7,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
     "source_actor": "Welinq",
     "target_actor": "Pasqal",
     "interaction_phrase": "key partnerships",
     "occurrence_sentence": "Welinq has recently announced key partnerships with Pasqal, Quandela, and QphoX",
     "source_document": "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out",
     "page": 7,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -366,7 +426,7 @@
     "occurrence_sentence": "Welinq has recently announced key partnerships with Pasqal, Quandela, and QphoX",
     "source_document": "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out",
     "page": 7,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -376,7 +436,7 @@
     "occurrence_sentence": "Welinq has recently announced key partnerships with Pasqal, Quandela, and QphoX",
     "source_document": "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out",
     "page": 7,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -387,26 +447,6 @@
     "source_document": "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out",
     "page": 7,
     "relation_label": "networking",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Sorbonne Université",
-    "target_actor": "Welinq",
-    "interaction_phrase": "spin-out from Sorbonne Université",
-    "occurrence_sentence": "A spin-out from Sorbonne Université, CNRS, and PSL-University, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "source_document": "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out",
-    "page": 8,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "CNRS",
-    "target_actor": "Welinq",
-    "interaction_phrase": "spin-out from CNRS",
-    "occurrence_sentence": "A spin-out from Sorbonne Université, CNRS, and PSL-University, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "source_document": "https://www.welinq.fr/blog/welinq-launches-its-world-record-storage-solution-for-quantum-computing-scale-out",
-    "page": 8,
-    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -466,7 +506,7 @@
     "occurrence_sentence": "Quantum technology leaders Welinq and QphoX have announced a partnership to develop optical quantum interconnects for superconducting quantum computers, enabling a significant increase in computing power.",
     "source_document": "https://www.welinq.fr/blog/welinq-and-qphox-partner-to-create-seamless-connections-between-superconducting-quantum-processors-for-scalable-computing",
     "page": 3,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -476,7 +516,17 @@
     "source_actor": "Welinq",
     "source_document": "https://www.welinq.fr/blog/welinq-and-qphox-partner-to-create-seamless-connections-between-superconducting-quantum-processors-for-scalable-computing",
     "target_actor": "Qphox",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "working with",
+    "occurrence_sentence": "QphoX specializes in converting quantum signals for transfer between superconducting and optics-based QPUs and is already working with suppliers such as IQM and Rigetti Computing.",
+    "page": 4,
+    "source_actor": "Qphox",
+    "source_document": "https://www.welinq.fr/blog/welinq-and-qphox-partner-to-create-seamless-connections-between-superconducting-quantum-processors-for-scalable-computing",
+    "target_actor": "IQM",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -486,6 +536,36 @@
     "source_actor": "Welinq",
     "source_document": "https://www.welinq.fr/blog/welinq-and-qphox-partner-to-create-seamless-connections-between-superconducting-quantum-processors-for-scalable-computing",
     "target_actor": "Qphox",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "joining forces",
+    "occurrence_sentence": "Welinq and Qphox, the two main European players in quantum interconnection, are joining forces to position Europe at the forefront of modular quantum computing.",
+    "page": 5,
+    "source_actor": "Welinq",
+    "source_document": "https://www.welinq.fr/blog/welinq-and-qphox-partner-to-create-seamless-connections-between-superconducting-quantum-processors-for-scalable-computing",
+    "target_actor": "Qphox",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "CEO of Welinq",
+    "occurrence_sentence": "**Tom Darras** , CEO of Welinq, said:",
+    "page": 5,
+    "source_actor": "Tom Darras",
+    "source_document": "https://www.welinq.fr/blog/welinq-and-qphox-partner-to-create-seamless-connections-between-superconducting-quantum-processors-for-scalable-computing",
+    "target_actor": "Welinq",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Welinq",
+    "target_actor": "Qphox",
+    "interaction_phrase": "joining forces",
+    "occurrence_sentence": "Welinq and QphoX, the two main European players in quantum interconnection, are joining forces to position Europe at the forefront of modular quantum computing.",
+    "source_document": "https://www.welinq.fr/blog/welinq-and-qphox-partner-to-create-seamless-connections-between-superconducting-quantum-processors-for-scalable-computing",
+    "page": 6,
     "relation_label": "networking",
     "relation_label_confidence": "high"
   },
@@ -500,13 +580,23 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Tom Darras",
+    "target_actor": "Welinq",
+    "interaction_phrase": "CEO of Welinq",
+    "occurrence_sentence": "**Tom Darras** , CEO of Welinq, said:",
+    "source_document": "https://www.welinq.fr/blog/welinq-and-qphox-partner-to-create-seamless-connections-between-superconducting-quantum-processors-for-scalable-computing",
+    "page": 6,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Welinq",
     "target_actor": "Sorbonne Université",
     "interaction_phrase": "spin-out from Sorbonne Université",
     "occurrence_sentence": "Welinq is a spin-out from Sorbonne Université, CNRS and PSL-University, founded in 2022 by Tom Darras, Prof. Julien Laurat and Dr. Eleni Diamanti.",
     "source_document": "https://www.welinq.fr/blog/welinq-and-qphox-partner-to-create-seamless-connections-between-superconducting-quantum-processors-for-scalable-computing",
     "page": 6,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -516,7 +606,7 @@
     "occurrence_sentence": "Welinq is a spin-out from Sorbonne Université, CNRS and PSL-University, founded in 2022 by Tom Darras, Prof. Julien Laurat and Dr. Eleni Diamanti.",
     "source_document": "https://www.welinq.fr/blog/welinq-and-qphox-partner-to-create-seamless-connections-between-superconducting-quantum-processors-for-scalable-computing",
     "page": 6,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -566,7 +656,7 @@
     "source_actor": "Welinq",
     "source_document": "https://www.welinq.fr/blog/welinq-and-qphox-partner-to-create-seamless-connections-between-superconducting-quantum-processors-for-scalable-computing",
     "target_actor": "Sorbonne Université",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -576,7 +666,7 @@
     "source_actor": "Welinq",
     "source_document": "https://www.welinq.fr/blog/welinq-and-qphox-partner-to-create-seamless-connections-between-superconducting-quantum-processors-for-scalable-computing",
     "target_actor": "CNRS",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -616,6 +706,46 @@
     "occurrence_sentence": "Welinq and Qphox partner to create seamless connections between superconducting quantum processors for scalable computing",
     "source_document": "https://www.welinq.fr/blog/welinq-and-qphox-partner-to-create-seamless-connections-between-superconducting-quantum-processors-for-scalable-computing",
     "page": 9,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Professor Artur Ekert",
+    "target_actor": "University of Oxford",
+    "interaction_phrase": "Professor of Quantum Physics at the University of Oxford",
+    "occurrence_sentence": "Artur Ekert is a Professor of Quantum Physics at the University of Oxford, whose work has been instrumental in advancing secure quantum communication protocols.",
+    "source_document": "https://www.welinq.fr/blog/welinq-scientific-board",
+    "page": 3,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Professor Artur Ekert",
+    "target_actor": "Royal Society",
+    "interaction_phrase": "Fellow of the Royal Society",
+    "occurrence_sentence": "He is a Fellow of the Royal Society (FRS) and the founding director of the Centre for Quantum Technologies (CQT) at the National University of Singapore.",
+    "source_document": "https://www.welinq.fr/blog/welinq-scientific-board",
+    "page": 3,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Professor Artur Ekert",
+    "target_actor": "University of Oxford",
+    "interaction_phrase": "Professor of Quantum Physics at the University of Oxford",
+    "occurrence_sentence": "A pioneer in quantum cryptography and entangled-based qauntum communications, Artur Ekert is a Professor of Quantum Physics at the University of Oxford, whose work has been instrumental in advancing secure quantum communication protocols.",
+    "source_document": "https://www.welinq.fr/blog/welinq-scientific-board",
+    "page": 4,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Professor Artur Ekert",
+    "target_actor": "Royal Society",
+    "interaction_phrase": "Fellow of the Royal Society",
+    "occurrence_sentence": "He is a Fellow of the Royal Society (FRS) and the founding director of the Centre for Quantum Technologies (CQT) at the National University of Singapore.",
+    "source_document": "https://www.welinq.fr/blog/welinq-scientific-board",
+    "page": 4,
     "relation_label": "networking",
     "relation_label_confidence": "high"
   },
@@ -666,7 +796,7 @@
     "source_actor": "Sorbonne Université",
     "source_document": "https://www.welinq.fr/blog/welinq-scientific-board",
     "target_actor": "Welinq",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -676,7 +806,7 @@
     "source_actor": "CNRS",
     "source_document": "https://www.welinq.fr/blog/welinq-scientific-board",
     "target_actor": "Welinq",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -726,7 +856,7 @@
     "occurrence_sentence": "Welinq is a spin-out from Sorbonne Université, CNRS and PSL-University, founded in 2022 by Tom Darras, Prof. Julien Laurat, Dr. Eleni Diamanti and Jean Lautier-Gaud.",
     "source_document": "https://www.welinq.fr/blog/welinq-scientific-board",
     "page": 8,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -736,7 +866,7 @@
     "occurrence_sentence": "Welinq is a spin-out from Sorbonne Université, CNRS and PSL-University, founded in 2022 by Tom Darras, Prof. Julien Laurat, Dr. Eleni Diamanti and Jean Lautier-Gaud.",
     "source_document": "https://www.welinq.fr/blog/welinq-scientific-board",
     "page": 8,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -766,7 +896,7 @@
     "source_actor": "Welinq",
     "source_document": "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe",
     "target_actor": "Institute of Physics, Slovak Academy of Sciences (IP SAS)",
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -776,7 +906,7 @@
     "source_actor": "Welinq",
     "source_document": "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe",
     "target_actor": "Institute of Physics, Slovak Academy of Sciences (IP SAS)",
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -821,112 +951,82 @@
   },
   {
     "source_actor": "Welinq",
-    "target_actor": "Quantum Internet Alliance",
-    "interaction_phrase": "research supported by the Quantum Internet Alliance",
+    "target_actor": "European Innovation Council",
+    "interaction_phrase": "participation in EIC-backed programs",
     "occurrence_sentence": "Its foundations lie in research supported by the Quantum Internet Alliance (QIA) , and its development was accelerated through Welinq's participation in EIC-backed programs.",
     "source_document": "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe",
     "page": 5,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Tom Darras",
+    "target_actor": "Welinq",
+    "interaction_phrase": "founded in 2022 by Tom Darras",
+    "occurrence_sentence": "Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
+    "source_document": "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe",
+    "page": 5,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Julien Laurat",
+    "target_actor": "Welinq",
+    "interaction_phrase": "founded in 2022 by Julien Laurat",
+    "occurrence_sentence": "Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
+    "source_document": "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe",
+    "page": 5,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Eleni Diamanti",
+    "target_actor": "Welinq",
+    "interaction_phrase": "founded in 2022 by Eleni Diamanti",
+    "occurrence_sentence": "Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
+    "source_document": "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe",
+    "page": 5,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Tom Darras",
+    "target_actor": "Welinq",
+    "interaction_phrase": "founded in 2022 by Tom Darras",
+    "occurrence_sentence": "A spin-off from Sorbonne University, CNRS,and PSLUniversity, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
+    "source_document": "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe",
+    "page": 6,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Julien Laurat",
+    "target_actor": "Welinq",
+    "interaction_phrase": "founded in 2022 by Julien Laurat",
+    "occurrence_sentence": "A spin-off from Sorbonne University, CNRS,and PSLUniversity, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
+    "source_document": "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe",
+    "page": 6,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Eleni Diamanti",
+    "target_actor": "Welinq",
+    "interaction_phrase": "founded in 2022 by Eleni Diamanti",
+    "occurrence_sentence": "A spin-off from Sorbonne University, CNRS,and PSLUniversity, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
+    "source_document": "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe",
+    "page": 6,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Institute of Physics, Slovak Academy of Sciences (IP SAS)",
+    "target_actor": "Slovak National Center for Quantum Technologies (QUTE.sk)",
+    "interaction_phrase": "is a member of",
+    "occurrence_sentence": "From 2022 IPSAS is a member of Slovak National Center for Quantum Technologies – QUTE.sk.",
+    "source_document": "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe",
+    "page": 7,
     "relation_label": "networking",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Tom Darras",
-    "target_actor": "Welinq",
-    "interaction_phrase": "founded in 2022 by Tom Darras",
-    "occurrence_sentence": "Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "source_document": "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe",
-    "page": 5,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Julien Laurat",
-    "target_actor": "Welinq",
-    "interaction_phrase": "founded in 2022 by Julien Laurat",
-    "occurrence_sentence": "Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "source_document": "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe",
-    "page": 5,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Eleni Diamanti",
-    "target_actor": "Welinq",
-    "interaction_phrase": "founded in 2022 by Eleni Diamanti",
-    "occurrence_sentence": "Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "source_document": "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe",
-    "page": 5,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Welinq",
-    "target_actor": "Sorbonne Université",
-    "interaction_phrase": "spin-off from Sorbonne University",
-    "occurrence_sentence": "A spin-off from Sorbonne University, CNRS, and PSL University, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "source_document": "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe",
-    "page": 5,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Welinq",
-    "target_actor": "CNRS",
-    "interaction_phrase": "spin-off from CNRS",
-    "occurrence_sentence": "A spin-off from Sorbonne University, CNRS, and PSL University, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "source_document": "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe",
-    "page": 5,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Welinq",
-    "target_actor": "Sorbonne Université",
-    "interaction_phrase": "a spin-off from Sorbonne University",
-    "occurrence_sentence": "A spin-off from Sorbonne University, CNRS,and PSLUniversity, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "source_document": "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe",
-    "page": 6,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Welinq",
-    "target_actor": "CNRS",
-    "interaction_phrase": "a spin-off from CNRS",
-    "occurrence_sentence": "A spin-off from Sorbonne University, CNRS,and PSLUniversity, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "source_document": "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe",
-    "page": 6,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Tom Darras",
-    "target_actor": "Welinq",
-    "interaction_phrase": "founded in 2022 by Tom Darras",
-    "occurrence_sentence": "A spin-off from Sorbonne University, CNRS,and PSLUniversity, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "source_document": "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe",
-    "page": 6,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Julien Laurat",
-    "target_actor": "Welinq",
-    "interaction_phrase": "founded in 2022 by Julien Laurat",
-    "occurrence_sentence": "A spin-off from Sorbonne University, CNRS,and PSLUniversity, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "source_document": "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe",
-    "page": 6,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Eleni Diamanti",
-    "target_actor": "Welinq",
-    "interaction_phrase": "founded in 2022 by Eleni Diamanti",
-    "occurrence_sentence": "A spin-off from Sorbonne University, CNRS,and PSLUniversity, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "source_document": "https://www.welinq.fr/blog/welinq-sells-qdrive-quantum-memory-in-europe",
-    "page": 6,
-    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -976,17 +1076,7 @@
     "occurrence_sentence": "araQne, developed by Welinq's algorithm team: central to our approach in Distributed Quantum Computing",
     "source_document": "https://www.welinq.fr/blog/araqne-welinqs-compiler-for-distributed-quantum-computing",
     "page": 3,
-    "relation_label": "technology_transfer",
-    "relation_label_confidence": "high"
-  },
-  {
-    "interaction_phrase": "led by Welinq and EDF in partnership with",
-    "occurrence_sentence": "araQne also plays a pivotal role in initiatives like AQADOC, the world's largest initiative in Distributed Quantum Computing algorithms, led by Welinq and EDF in partnership with Pasqal, Quandela, GENCI, Le Lab Quantique, LIP6 (CNRS/Sorbonne Université), Teratec, other key players in the quantum ecosystem and funded by the Ile-de-France Région.",
-    "page": 4,
-    "source_actor": "Welinq",
-    "source_document": "https://www.welinq.fr/blog/araqne-welinqs-compiler-for-distributed-quantum-computing",
-    "target_actor": "EDF",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1035,16 +1125,6 @@
     "page": 5,
     "source_actor": "Welinq",
     "source_document": "https://www.welinq.fr/blog/araqne-welinqs-compiler-for-distributed-quantum-computing",
-    "target_actor": "EDF",
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "interaction_phrase": "led by Welinq and EDF in partnership with",
-    "occurrence_sentence": "araQne also plays a pivotal role in initiatives like AQADOC, the world's largest initiative in Distributed Quantum Computing algorithms, led by Welinq and EDF in partnership with Pasqal, Quandela, GENCI, Le Lab Quantique, LIP6 (CNRS/Sorbonne Université), Teratec, other key players in the quantum ecosystem and funded by the Ile-de-France Région.",
-    "page": 5,
-    "source_actor": "Welinq",
-    "source_document": "https://www.welinq.fr/blog/araqne-welinqs-compiler-for-distributed-quantum-computing",
     "target_actor": "Pasqal",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
@@ -1076,6 +1156,26 @@
     "source_actor": "EDF",
     "source_document": "https://www.welinq.fr/blog/araqne-welinqs-compiler-for-distributed-quantum-computing",
     "target_actor": "Quandela",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "CEO and co-founder of Welinq",
+    "occurrence_sentence": "With araQne, we address a critical gap in quantum computing by providing the key software solution for quantum algorithm distribution.\", said Tom Darras , CEO and co-founder of Welinq.",
+    "page": 5,
+    "source_actor": "Tom Darras",
+    "source_document": "https://www.welinq.fr/blog/araqne-welinqs-compiler-for-distributed-quantum-computing",
+    "target_actor": "Welinq",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "CEO and co-founder of Welinq",
+    "occurrence_sentence": "\"With araQne, we address a critical gap in quantum computing by providing the key software solution for quantum algorithm distribution.\", said Tom Darras, CEO and co-founder of Welinq.",
+    "page": 6,
+    "source_actor": "Tom Darras",
+    "source_document": "https://www.welinq.fr/blog/araqne-welinqs-compiler-for-distributed-quantum-computing",
+    "target_actor": "Welinq",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -1106,7 +1206,7 @@
     "source_actor": "Sorbonne Université",
     "source_document": "https://www.welinq.fr/blog/araqne-welinqs-compiler-for-distributed-quantum-computing",
     "target_actor": "Welinq",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -1116,7 +1216,7 @@
     "source_actor": "CNRS",
     "source_document": "https://www.welinq.fr/blog/araqne-welinqs-compiler-for-distributed-quantum-computing",
     "target_actor": "Welinq",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -1156,7 +1256,7 @@
     "occurrence_sentence": "Welinq is a spin-out from Sorbonne Université, CNRS and PSL-University, founded in 2022 by Tom Darras, Prof. Julien Laurat and Dr. Eleni Diamanti.",
     "source_document": "https://www.welinq.fr/blog/araqne-welinqs-compiler-for-distributed-quantum-computing",
     "page": 7,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -1166,7 +1266,7 @@
     "occurrence_sentence": "Welinq is a spin-out from Sorbonne Université, CNRS and PSL-University, founded in 2022 by Tom Darras, Prof. Julien Laurat and Dr. Eleni Diamanti.",
     "source_document": "https://www.welinq.fr/blog/araqne-welinqs-compiler-for-distributed-quantum-computing",
     "page": 7,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -1270,33 +1370,13 @@
     "relation_label_confidence": "high"
   },
   {
-    "interaction_phrase": "Paris, France",
-    "occurrence_sentence": "February 4 th, 2026 – Paris, France – Welinq, a leader in quantum networking technology, today announced the commercial launch of its high-performance, rack-mounted Entangled Photon Pair Source.",
-    "page": 2,
-    "source_actor": "Welinq",
-    "source_document": "https://www.welinq.fr/blog/welinq-secures-first-sale-of-its-entangled-photon-pair-source",
-    "target_actor": "France",
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Welinq",
-    "target_actor": "France",
-    "interaction_phrase": "Paris, France",
-    "occurrence_sentence": "February 4 th, 2026 – Paris, France – Welinq, a leader in quantum networking technology, today announced the commercial launch of its high-performance, rack-mounted Entangled Photon Pair Source.",
-    "source_document": "https://www.welinq.fr/blog/welinq-secures-first-sale-of-its-entangled-photon-pair-source",
-    "page": 3,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
     "source_actor": "Welinq",
     "target_actor": "SkQCI",
     "interaction_phrase": "commercial delivery of its quantum memory to SkQCI",
     "occurrence_sentence": "With the recent commercial delivery of its quantum memory to SkQCI and the newly launched entangled photon pair source, Welinq now provides multiple interoperable core components required to deploy operational quantum networking systems directly on customer premises.",
     "source_document": "https://www.welinq.fr/blog/welinq-secures-first-sale-of-its-entangled-photon-pair-source",
     "page": 6,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -1330,26 +1410,6 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "Welinq",
-    "target_actor": "Sorbonne Université",
-    "interaction_phrase": "spin-off from Sorbonne University",
-    "occurrence_sentence": "A spin-off from Sorbonne University, CNRS, and PSL University, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "source_document": "https://www.welinq.fr/blog/welinq-secures-first-sale-of-its-entangled-photon-pair-source",
-    "page": 6,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Welinq",
-    "target_actor": "CNRS",
-    "interaction_phrase": "spin-off from CNRS",
-    "occurrence_sentence": "A spin-off from Sorbonne University, CNRS, and PSL University, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "source_document": "https://www.welinq.fr/blog/welinq-secures-first-sale-of-its-entangled-photon-pair-source",
-    "page": 6,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
     "source_actor": "Tom Darras",
     "target_actor": "Welinq",
     "interaction_phrase": "founded",
@@ -1380,33 +1440,13 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "Sorbonne Université",
-    "target_actor": "Welinq",
-    "interaction_phrase": "spin-off",
-    "occurrence_sentence": "A spin-off from Sorbonne University, CNRS, and PSL University, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "source_document": "https://www.welinq.fr/blog/welinq-secures-first-sale-of-its-entangled-photon-pair-source",
-    "page": 7,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "CNRS",
-    "target_actor": "Welinq",
-    "interaction_phrase": "spin-off",
-    "occurrence_sentence": "A spin-off from Sorbonne University, CNRS, and PSL University, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "source_document": "https://www.welinq.fr/blog/welinq-secures-first-sale-of-its-entangled-photon-pair-source",
-    "page": 7,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
     "source_actor": "Welinq",
     "target_actor": "SkQCI",
     "interaction_phrase": "commercial delivery",
     "occurrence_sentence": "With the recent commercial delivery of its quantum memory to SkQCI and the newly launched entangled photon pair source, Welinq now provides multiple interoperable core components required to deploy operational quantum networking systems directly on customer premises.",
     "source_document": "https://www.welinq.fr/blog/welinq-secures-first-sale-of-its-entangled-photon-pair-source",
     "page": 7,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -1430,12 +1470,32 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "Join Forces",
+    "occurrence_sentence": "Quandela and Welinq Join Forces to Create Custom Quantum Interconnects for Photonic Quantum Computing",
+    "page": 2,
+    "source_actor": "Quandela",
+    "source_document": "https://www.welinq.fr/blog/welinq-and-quandela-partnership",
+    "target_actor": "Welinq",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "combines ... with",
     "occurrence_sentence": "This collaboration combines Quandela's expertise in photonic quantum computing with Welinq's pioneering full-stack quantum interconnects technology, to provide custom quantum links for photonic quantum computers, setting new industry standards and paving the way for clusters of interconnected and error-corrected photonic quantum computers.",
     "page": 2,
     "source_actor": "Quandela",
     "source_document": "https://www.welinq.fr/blog/welinq-and-quandela-partnership",
     "target_actor": "Welinq",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Quandela",
+    "target_actor": "Welinq",
+    "interaction_phrase": "join forces",
+    "occurrence_sentence": "Quandela and Welinq Join Forces to Create Custom Quantum Interconnects for Photonic Quantum Computing",
+    "source_document": "https://www.welinq.fr/blog/welinq-and-quandela-partnership",
+    "page": 3,
     "relation_label": "networking",
     "relation_label_confidence": "high"
   },
@@ -1456,6 +1516,46 @@
     "occurrence_sentence": "This collaboration combines Quandela's expertise in photonic quantum computing with Welinq's pioneering full-stack quantum interconnects technology, to provide custom quantum links for photonic quantum computers, setting new industry standards and paving the way for clusters of interconnected and error-corrected photonic quantum computers.",
     "source_document": "https://www.welinq.fr/blog/welinq-and-quandela-partnership",
     "page": 3,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Quandela",
+    "target_actor": "Welinq",
+    "interaction_phrase": "partner with Welinq",
+    "occurrence_sentence": "We are delighted to partner with Quandela, a recognized leader in photonic quantum computing, to push the boundaries of our full-stack quantum interconnect technology and demonstrate the added value of our solution for scalability and error correction.",
+    "source_document": "https://www.welinq.fr/blog/welinq-and-quandela-partnership",
+    "page": 3,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Tom Darras",
+    "target_actor": "Welinq",
+    "interaction_phrase": "CEO and co-founder",
+    "occurrence_sentence": "Tom Darras, CEO and co-founder, Welinq and Niccolo Somaschi, CEO & co-founder, Quandela",
+    "source_document": "https://www.welinq.fr/blog/welinq-and-quandela-partnership",
+    "page": 3,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Quandela",
+    "target_actor": "Welinq",
+    "interaction_phrase": "strategic partnership with Welinq",
+    "occurrence_sentence": "This strategic partnership with Welinq marks a significant milestone in our quest to scale photonic quantum computing.",
+    "source_document": "https://www.welinq.fr/blog/welinq-and-quandela-partnership",
+    "page": 4,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Welinq",
+    "target_actor": "Quandela",
+    "interaction_phrase": "partner with Quandela",
+    "occurrence_sentence": "We are delighted to partner with Quandela, a recognized leader in photonic quantum computing, to push the boundaries of our full-stack quantum interconnect technology and demonstrate the added value of our solution for scalability and error correction.",
+    "source_document": "https://www.welinq.fr/blog/welinq-and-quandela-partnership",
+    "page": 4,
     "relation_label": "networking",
     "relation_label_confidence": "high"
   },
@@ -1496,7 +1596,7 @@
     "source_actor": "Prof. Pascale Senellart",
     "source_document": "https://www.welinq.fr/blog/welinq-and-quandela-partnership",
     "target_actor": "Quandela",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1516,7 +1616,7 @@
     "source_actor": "Welinq",
     "source_document": "https://www.welinq.fr/blog/welinq-and-quandela-partnership",
     "target_actor": "Sorbonne Université",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -1526,7 +1626,7 @@
     "source_actor": "Welinq",
     "source_document": "https://www.welinq.fr/blog/welinq-and-quandela-partnership",
     "target_actor": "CNRS",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -1536,7 +1636,7 @@
     "occurrence_sentence": "Founded in 2017 by Prof. Pascale Senellart, Niccolo Somaschi and Valérian Giesz and employing over 100 employees, Quandela is a worlwide leader in quantum transformation, at the forefront of the quantum revolution.",
     "source_document": "https://www.welinq.fr/blog/welinq-and-quandela-partnership",
     "page": 6,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1576,7 +1676,7 @@
     "occurrence_sentence": "Welinq is a spin-out from Sorbonne Université, CNRS and PSL-University, founded in 2022 by Tom Darras, Prof. Julien Laurat, Dr. Eleni Diamanti and Jean Lautier-Gaud.",
     "source_document": "https://www.welinq.fr/blog/welinq-and-quandela-partnership",
     "page": 6,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -1586,7 +1686,7 @@
     "occurrence_sentence": "Welinq is a spin-out from Sorbonne Université, CNRS and PSL-University, founded in 2022 by Tom Darras, Prof. Julien Laurat, Dr. Eleni Diamanti and Jean Lautier-Gaud.",
     "source_document": "https://www.welinq.fr/blog/welinq-and-quandela-partnership",
     "page": 6,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -1616,7 +1716,17 @@
     "source_actor": "Welinq",
     "source_document": "https://www.welinq.fr/blog/welinq-ovhcloud-partner-on-networked-quantum-computing-architectures",
     "target_actor": "OVHcloud",
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Welinq's CEO & cofounder",
+    "occurrence_sentence": "As a statement, Welinq's CEO & cofounder Tom Darras said: \"The future of quantum computing will not be decided solely by the power of quantum computers, but by their ability to be networked and orchestrated within computing infrastructures.",
+    "page": 3,
+    "source_actor": "Tom Darras",
+    "source_document": "https://www.welinq.fr/blog/welinq-ovhcloud-partner-on-networked-quantum-computing-architectures",
+    "target_actor": "Welinq",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -1626,7 +1736,7 @@
     "source_actor": "OVHcloud",
     "source_document": "https://www.welinq.fr/blog/welinq-ovhcloud-partner-on-networked-quantum-computing-architectures",
     "target_actor": "Welinq",
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1636,7 +1746,67 @@
     "source_actor": "OVHcloud",
     "source_document": "https://www.welinq.fr/blog/welinq-ovhcloud-partner-on-networked-quantum-computing-architectures",
     "target_actor": "Welinq",
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "OVHcloud",
+    "target_actor": "Welinq",
+    "interaction_phrase": "partner on networked quantum computing architectures",
+    "occurrence_sentence": "We are proud to count OVHcloud among the first players to deploy this new generation of technologies and to contribute with us to the emergence of the future quantum data centres.",
+    "source_document": "https://www.welinq.fr/blog/welinq-ovhcloud-partner-on-networked-quantum-computing-architectures",
+    "page": 5,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Welinq",
+    "target_actor": "EDF",
+    "interaction_phrase": "led by Welinq and EDF",
+    "occurrence_sentence": "Today, we are very proud to officially announce the AQADOC project funded by the Ile-de-France Region! You can find the Press Release in 🇬🇧 English and 🇫🇷 French by clicking on the links or below. Welinq's mission is to provide the quantum networking hardware, software, and services to make multiple quantum processor units work together. This approach allows us to overcome the limitations of individual QPUs, such as the finite number of qubits, by parallelizing computations across several interconnected devices.",
+    "source_document": "https://www.welinq.fr/blog/aqadoc-a-federating-initiative-led-by-welinq-and-edf",
+    "page": 2,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Welinq",
+    "target_actor": "EDF",
+    "interaction_phrase": "led by Welinq and EDF",
+    "occurrence_sentence": "Today, we are very proud to officially announce the AQADOC project funded by the Ile-de-France Region! You can find the Press Release in 🇬🇧 English and 🇫🇷 French by clicking on the links or below. Welinq's mission is to provide the quantum networking hardware, software, and services to make multiple quantum processor units work together. This approach allows us to overcome the limitations of individual QPUs, such as the finite number of qubits, by parallelizing computations across several interconnected devices.",
+    "source_document": "https://www.welinq.fr/blog/aqadoc-a-federating-initiative-led-by-welinq-and-edf",
+    "page": 3,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Welinq",
+    "target_actor": "EDF",
+    "interaction_phrase": "in partnership with EDF",
+    "occurrence_sentence": "We will have the pleasure to lead this groundbreaking consortium in partnership with EDF, joined by key players in the quantum ecosystem: Pasqal, Quandela, Lip6, Le Lab Quantique, Teratec, and with the key support of GENCI, which operates HPC centers in France.",
+    "source_document": "https://www.welinq.fr/blog/aqadoc-a-federating-initiative-led-by-welinq-and-edf",
+    "page": 3,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Welinq",
+    "target_actor": "Pasqal",
+    "interaction_phrase": "joined by key players in the quantum ecosystem: Pasqal",
+    "occurrence_sentence": "We will have the pleasure to lead this groundbreaking consortium in partnership with EDF, joined by key players in the quantum ecosystem: Pasqal, Quandela, Lip6, Le Lab Quantique, Teratec, and with the key support of GENCI, which operates HPC centers in France.",
+    "source_document": "https://www.welinq.fr/blog/aqadoc-a-federating-initiative-led-by-welinq-and-edf",
+    "page": 3,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Welinq",
+    "target_actor": "Quandela",
+    "interaction_phrase": "joined by key players in the quantum ecosystem: Quandela",
+    "occurrence_sentence": "We will have the pleasure to lead this groundbreaking consortium in partnership with EDF, joined by key players in the quantum ecosystem: Pasqal, Quandela, Lip6, Le Lab Quantique, Teratec, and with the key support of GENCI, which operates HPC centers in France.",
+    "source_document": "https://www.welinq.fr/blog/aqadoc-a-federating-initiative-led-by-welinq-and-edf",
+    "page": 3,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1646,7 +1816,7 @@
     "occurrence_sentence": "We will have the pleasure to lead this groundbreaking consortium in partnership with EDF, joined by key players in the quantum ecosystem: Pasqal, Quandela, Lip6, Le Lab Quantique, Teratec, and with the key support of GENCI, which operates HPC centers in France.",
     "source_document": "https://www.welinq.fr/blog/aqadoc-a-federating-initiative-led-by-welinq-and-edf",
     "page": 3,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1656,7 +1826,67 @@
     "occurrence_sentence": "We will have the pleasure to lead this groundbreaking consortium in partnership with EDF, joined by key players in the quantum ecosystem: Pasqal, Quandela, Lip6, Le Lab Quantique, Teratec, and with the key support of GENCI, which operates HPC centers in France.",
     "source_document": "https://www.welinq.fr/blog/aqadoc-a-federating-initiative-led-by-welinq-and-edf",
     "page": 3,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "built, together with EDF",
+    "occurrence_sentence": "Aligned with this mission, we have built, together with EDF (Electricite de France), a world-first consortium dedicated to distributed quantum computing and focused on the pressing use cases related to energy transition.",
+    "page": 4,
+    "source_actor": "Welinq",
+    "source_document": "https://www.welinq.fr/blog/aqadoc-a-federating-initiative-led-by-welinq-and-edf",
+    "target_actor": "EDF",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "joined by key players in the quantum ecosystem: Pasqal",
+    "occurrence_sentence": "We will have the pleasure to lead this groundbreaking consortium in partnership with EDF, joined by key players in the quantum ecosystem: Pasqal, Quandela, Lip6, Le Lab Quantique, Teratec, and with the key support of GENCI, which operates HPC centers in France.",
+    "page": 4,
+    "source_actor": "Welinq",
+    "source_document": "https://www.welinq.fr/blog/aqadoc-a-federating-initiative-led-by-welinq-and-edf",
+    "target_actor": "Pasqal",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "joined by key players in the quantum ecosystem: Quandela",
+    "occurrence_sentence": "We will have the pleasure to lead this groundbreaking consortium in partnership with EDF, joined by key players in the quantum ecosystem: Pasqal, Quandela, Lip6, Le Lab Quantique, Teratec, and with the key support of GENCI, which operates HPC centers in France.",
+    "page": 4,
+    "source_actor": "Welinq",
+    "source_document": "https://www.welinq.fr/blog/aqadoc-a-federating-initiative-led-by-welinq-and-edf",
+    "target_actor": "Quandela",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "in partnership with EDF",
+    "occurrence_sentence": "We will have the pleasure to lead this groundbreaking consortium in partnership with EDF, joined by key players in the quantum ecosystem: Pasqal, Quandela, Lip6, Le Lab Quantique, Teratec, and with the key support of GENCI, which operates HPC centers in France.",
+    "page": 4,
+    "source_actor": "Welinq",
+    "source_document": "https://www.welinq.fr/blog/aqadoc-a-federating-initiative-led-by-welinq-and-edf",
+    "target_actor": "EDF",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "the Quandela and Pasqal companies",
+    "occurrence_sentence": "The project also involves the LIP6 laboratory (CNRS/Sorbonne University), with its expertise in quantum protocols and algorithms, and the Quandela and Pasqal companies, and will therefore include from the outset the specific features linked to the types of quantum processors developed by these two manufacturers (based respectively on photons and neutral atoms).",
+    "page": 4,
+    "source_actor": "Welinq",
+    "source_document": "https://www.welinq.fr/blog/aqadoc-a-federating-initiative-led-by-welinq-and-edf",
+    "target_actor": "Pasqal",
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "the Quandela and Pasqal companies",
+    "occurrence_sentence": "The project also involves the LIP6 laboratory (CNRS/Sorbonne University), with its expertise in quantum protocols and algorithms, and the Quandela and Pasqal companies, and will therefore include from the outset the specific features linked to the types of quantum processors developed by these two manufacturers (based respectively on photons and neutral atoms).",
+    "page": 4,
+    "source_actor": "Welinq",
+    "source_document": "https://www.welinq.fr/blog/aqadoc-a-federating-initiative-led-by-welinq-and-edf",
+    "target_actor": "Quandela",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -1676,6 +1906,36 @@
     "occurrence_sentence": "Welinq and OVHCloud Partner on Networked Quantum Computing Architectures",
     "source_document": "https://www.welinq.fr/blog/aqadoc-a-federating-initiative-led-by-welinq-and-edf",
     "page": 6,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Prof. Kae Nemoto",
+    "target_actor": "American Physical Society",
+    "interaction_phrase": "Fellow of the American Physical Society",
+    "occurrence_sentence": "Prof. Kae Nemoto * Fellow of the American Physical Society",
+    "source_document": "https://www.welinq.fr/team",
+    "page": 9,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Prof. Artur Ekert",
+    "target_actor": "Royal Society",
+    "interaction_phrase": "Fellow of the Royal Society",
+    "occurrence_sentence": "Prof. Artur Ekert * Fellow of the Royal Society",
+    "source_document": "https://www.welinq.fr/team",
+    "page": 9,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Prof. Artur Ekert",
+    "target_actor": "Royal Society",
+    "interaction_phrase": "Fellow of the Royal Society",
+    "occurrence_sentence": "Prof. Artur Ekert * Micius Quantum Prize 2019 * Fellow of the Royal Society",
+    "source_document": "https://www.welinq.fr/team",
+    "page": 10,
     "relation_label": "networking",
     "relation_label_confidence": "high"
   },
@@ -1726,7 +1986,7 @@
     "source_actor": "Welinq",
     "source_document": "https://www.welinq.fr/blog/meet-q-announcement",
     "target_actor": "Qphox",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1736,7 +1996,7 @@
     "source_actor": "Welinq",
     "source_document": "https://www.welinq.fr/blog/meet-q-announcement",
     "target_actor": "Sorbonne Université",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1746,7 +2006,7 @@
     "source_actor": "Qphox",
     "source_document": "https://www.welinq.fr/blog/meet-q-announcement",
     "target_actor": "Sorbonne Université",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1756,7 +2016,7 @@
     "source_actor": "Welinq",
     "source_document": "https://www.welinq.fr/blog/meet-q-announcement",
     "target_actor": "Qphox",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1766,7 +2026,7 @@
     "source_actor": "Welinq",
     "source_document": "https://www.welinq.fr/blog/meet-q-announcement",
     "target_actor": "Sorbonne Université",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1776,7 +2036,7 @@
     "source_actor": "Qphox",
     "source_document": "https://www.welinq.fr/blog/meet-q-announcement",
     "target_actor": "Sorbonne Université",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -1807,26 +2067,6 @@
     "source_document": "https://www.welinq.fr/blog/meet-q-announcement",
     "target_actor": "Qphox",
     "relation_label": "networking",
-    "relation_label_confidence": "high"
-  },
-  {
-    "interaction_phrase": "A spin-off from Sorbonne University",
-    "occurrence_sentence": "Basedin Paris, Welinq is an innovative company specializing in quantum networking technologies, developing both hardware and software solutions for scalable quantum computing. A spin-off from Sorbonne University, CNRS, and PSLUniversity, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "page": 4,
-    "source_actor": "Welinq",
-    "source_document": "https://www.welinq.fr/blog/meet-q-announcement",
-    "target_actor": "Sorbonne Université",
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "interaction_phrase": "A spin-off from Sorbonne University, CNRS, and PSLUniversity",
-    "occurrence_sentence": "Basedin Paris, Welinq is an innovative company specializing in quantum networking technologies, developing both hardware and software solutions for scalable quantum computing. A spin-off from Sorbonne University, CNRS, and PSLUniversity, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "page": 4,
-    "source_actor": "Welinq",
-    "source_document": "https://www.welinq.fr/blog/meet-q-announcement",
-    "target_actor": "CNRS",
-    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -1890,26 +2130,6 @@
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "Sorbonne Université",
-    "target_actor": "Welinq",
-    "interaction_phrase": "spin-off",
-    "occurrence_sentence": "A spin-off from Sorbonne University, CNRS, and PSLUniversity, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "source_document": "https://www.welinq.fr/blog/meet-q-announcement",
-    "page": 5,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "CNRS",
-    "target_actor": "Welinq",
-    "interaction_phrase": "spin-off",
-    "occurrence_sentence": "A spin-off from Sorbonne University, CNRS, and PSLUniversity, Welinq was founded in 2022 by Tom Darras, Julien Laurat, and Eleni Diamanti.",
-    "source_document": "https://www.welinq.fr/blog/meet-q-announcement",
-    "page": 5,
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
     "source_actor": "Welinq",
     "target_actor": "OVHcloud",
     "interaction_phrase": "Partner on",
@@ -1950,6 +2170,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "EIC Transition grant",
+    "occurrence_sentence": "Welinq, a pioneering company in quantum interconnects, is delighted to announce the awarding of a highly-competitive EIC Transition grant of 2.5M€.",
+    "page": 2,
+    "source_actor": "Welinq",
+    "source_document": "https://www.welinq.fr/blog/eic-transition",
+    "target_actor": "European Innovation Council",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "support from the European Union",
     "occurrence_sentence": "This support from the European Union will give Welinq the ressources to develop key products to enable the much-anticipated quantum internet, a stepping stone towards the clustering of quantum computers.",
     "page": 2,
@@ -1960,12 +2190,62 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "ramp-up phase of QIA's quantum flagship",
+    "occurrence_sentence": "This substantial grant is a testament to the company's innovative approach to neutral atom quantum memory, a technology which has been developed as part of the ramp-up phase of QIA's quantum flagship in the framework of Sorbonne University and CNRS.",
+    "page": 2,
+    "source_actor": "Welinq",
+    "source_document": "https://www.welinq.fr/blog/eic-transition",
+    "target_actor": "Quantum Internet Alliance (QIA)",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "framework of Sorbonne University",
+    "occurrence_sentence": "This substantial grant is a testament to the company's innovative approach to neutral atom quantum memory, a technology which has been developed as part of the ramp-up phase of QIA's quantum flagship in the framework of Sorbonne University and CNRS.",
+    "page": 2,
+    "source_actor": "Welinq",
+    "source_document": "https://www.welinq.fr/blog/eic-transition",
+    "target_actor": "Sorbonne Université",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "framework of Sorbonne University and CNRS",
+    "occurrence_sentence": "This substantial grant is a testament to the company's innovative approach to neutral atom quantum memory, a technology which has been developed as part of the ramp-up phase of QIA's quantum flagship in the framework of Sorbonne University and CNRS.",
+    "page": 2,
+    "source_actor": "Welinq",
+    "source_document": "https://www.welinq.fr/blog/eic-transition",
+    "target_actor": "CNRS",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "EIC Transition grant",
+    "occurrence_sentence": "Welinq, a pioneering company in quantum interconnects, is delighted to announce the awarding of a highly-competitive EIC Transition grant of 2.5M€.",
+    "page": 3,
+    "source_actor": "Welinq",
+    "source_document": "https://www.welinq.fr/blog/eic-transition",
+    "target_actor": "European Innovation Council",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "support from the European Union",
     "occurrence_sentence": "This support from the European Union will give Welinq the ressources to develop key products to enable the much-anticipated quantum internet, a stepping stone towards the clustering of quantum computers.",
     "page": 3,
     "source_actor": "Welinq",
     "source_document": "https://www.welinq.fr/blog/eic-transition",
     "target_actor": "European Union",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "CEO & Co-founder Welinq",
+    "occurrence_sentence": "Tom Darras, CEO & Co-founder Welinq",
+    "page": 3,
+    "source_actor": "Tom Darras",
+    "source_document": "https://www.welinq.fr/blog/eic-transition",
+    "target_actor": "Welinq",
     "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
@@ -2016,7 +2296,7 @@
     "occurrence_sentence": "Welinq is a spin-out from Sorbonne Université, CNRS and PSL-University, founded in 2022 by Tom Darras, Prof. Julien Laurat, Dr. Eleni Diamanti and Jean Lautier-Gaud.",
     "source_document": "https://www.welinq.fr/blog/eic-transition",
     "page": 4,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -2026,7 +2306,27 @@
     "occurrence_sentence": "Welinq is a spin-out from Sorbonne Université, CNRS and PSL-University, founded in 2022 by Tom Darras, Prof. Julien Laurat, Dr. Eleni Diamanti and Jean Lautier-Gaud.",
     "source_document": "https://www.welinq.fr/blog/eic-transition",
     "page": 4,
+    "relation_label": "technology_transfer",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Welinq",
+    "target_actor": "European Innovation Council",
+    "interaction_phrase": "support from the EIC Transition",
+    "occurrence_sentence": "This support from the EIC Transition will help Welinq to translate cutting-edge research into industrial quantum information network products, which are critical for Europe's strategic autonomy, and to advance Welinq's qantum memory technology towards broader applications in distributed quantum computing.",
+    "source_document": "https://www.welinq.fr/blog/eic-transition",
+    "page": 4,
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Eleni Diamanti",
+    "target_actor": "Sorbonne Université",
+    "interaction_phrase": "CNRS research director at the LIP6 laboratory of Sorbonne Université",
+    "occurrence_sentence": "\"I'm excited to see such a product integrated into a European testbed for the first time. This is a major step forward for quantum communications and will enable projects already underway, such as FranceQCI, to deliver even more results. \" **Eleni Diamanti, CSO Protocols Welinq, CNRS research director at the LIP6 laboratory of Sorbonne Université**",
+    "source_document": "https://www.welinq.fr/blog/eic-transition",
+    "page": 4,
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -2076,7 +2376,7 @@
     "occurrence_sentence": "Welinq is a spin-out from Sorbonne Université, CNRS and PSL-University, founded in 2022 by Tom Darras, Prof. Julien Laurat, Dr. Eleni Diamanti and Jean Lautier-Gaud.",
     "source_document": "https://www.welinq.fr/blog/eic-transition",
     "page": 5,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -2086,7 +2386,7 @@
     "occurrence_sentence": "Welinq is a spin-out from Sorbonne Université, CNRS and PSL-University, founded in 2022 by Tom Darras, Prof. Julien Laurat, Dr. Eleni Diamanti and Jean Lautier-Gaud.",
     "source_document": "https://www.welinq.fr/blog/eic-transition",
     "page": 5,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "technology_transfer",
     "relation_label_confidence": "high"
   },
   {
@@ -2156,7 +2456,7 @@
     "occurrence_sentence": "The project includes a bilateral industrial partnership between Pasqal and Welinq, alongside a dedicated research collaboration led by Pasqal with the group of Alexei Ourjoumtsev at Collège de France (JEIP), a leading expert in quantum optics and strong light–matter interactions.",
     "source_document": "https://www.welinq.fr/blog/welinq-and-pasqal-accelerate-networked-quantum-computing-with-neutral-atom-technology",
     "page": 3,
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -2166,17 +2466,7 @@
     "source_actor": "Pasqal",
     "source_document": "https://www.welinq.fr/blog/welinq-and-pasqal-accelerate-networked-quantum-computing-with-neutral-atom-technology",
     "target_actor": "Welinq",
-    "relation_label": "collaborative_leadership",
-    "relation_label_confidence": "high"
-  },
-  {
-    "interaction_phrase": "operating two quantum manufacturing facilities in France",
-    "occurrence_sentence": "Pasqal has established itself as an industrial leader in neutral-atom quantum computing, operating two quantum manufacturing facilities in France and Canada.",
-    "page": 4,
-    "source_actor": "Pasqal",
-    "source_document": "https://www.welinq.fr/blog/welinq-and-pasqal-accelerate-networked-quantum-computing-with-neutral-atom-technology",
-    "target_actor": "France",
-    "relation_label": "collaborative_leadership",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -2190,13 +2480,13 @@
     "relation_label_confidence": "high"
   },
   {
-    "interaction_phrase": "operating two quantum manufacturing facilities in France",
-    "occurrence_sentence": "Pasqal has established itself as an industrial leader in neutral-atom quantum computing, operating two quantum manufacturing facilities in France and Canada.",
-    "page": 5,
-    "source_actor": "Pasqal",
+    "interaction_phrase": "collaboration with Welinq",
+    "occurrence_sentence": "Our collaboration with Welinq through the InterQo program lays essential groundwork for this transition.",
+    "page": 6,
+    "source_actor": "Welinq",
     "source_document": "https://www.welinq.fr/blog/welinq-and-pasqal-accelerate-networked-quantum-computing-with-neutral-atom-technology",
-    "target_actor": "France",
-    "relation_label": "collaborative_leadership",
+    "target_actor": "Pasqal",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -2220,6 +2510,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "interaction_phrase": "collaboration with Welinq",
+    "occurrence_sentence": "While we have operational QPUs deployed worldwide today, one next major scaling challenge will be connecting individual processors into networked quantum clusters. Our collaboration with Welinq through the InterQo program lays essential groundwork for this transition.",
+    "page": 7,
+    "source_actor": "Pasqal",
+    "source_document": "https://www.welinq.fr/blog/welinq-and-pasqal-accelerate-networked-quantum-computing-with-neutral-atom-technology",
+    "target_actor": "Welinq",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "interaction_phrase": "collaboration with Pasqal",
     "occurrence_sentence": "Welinq is delighted to continue its successful collaboration with Pasqal,",
     "page": 7,
@@ -2236,7 +2536,7 @@
     "source_actor": "Pasqal",
     "source_document": "https://www.welinq.fr/blog/welinq-and-pasqal-accelerate-networked-quantum-computing-with-neutral-atom-technology",
     "target_actor": "Welinq",
-    "relation_label": "technology_transfer",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {

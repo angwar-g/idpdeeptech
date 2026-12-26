@@ -1,14 +1,51 @@
 [
   {
+    "entity": "Aarhus University",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "universities",
+    "role_in_text": "Strong academic research cluster supporting Denmark's quantum ecosystem",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "The strongest academic research clusters to support this ecosystem are located at the University of Copenhagen, Technical University of Denmark, and Aarhus University.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 4,
+    "confidence": "high",
+    "canonical_actor_key": "aarhus university",
+    "aliases": [
+      "Aarhus University"
+    ],
+    "pages": [
+      4
+    ],
+    "mentions": [
+      {
+        "entity": "Aarhus University",
+        "page": 4,
+        "role_in_text": "Strong academic research cluster supporting Denmark's quantum ecosystem",
+        "occurrence_sentence": "The strongest academic research clusters to support this ecosystem are located at the University of Copenhagen, Technical University of Denmark, and Aarhus University.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
     "entity": "Australia",
     "status": "entity",
     "excluded_reason": "Null",
     "category": "country",
-    "role_in_text": "international partner",
-    "technology_area": "quantum computing",
-    "occurrence_sentence": "Since 2021, additional quantum MoUs or partnerships have been announced with several countries, including Australia, Canada, Denmark, South Korea, and Germany [20",
+    "role_in_text": "Country with which additional quantum MoUs or partnerships have been announced since 2021.",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "Since 2021, additional quantum MoUs or partnerships have been announced with several countries, including Australia, Canada, Denmark, South Korea, and Germany [20].",
     "source_document": "GlobalQuantumStrategies26.pdf",
     "page": 8,
+    "confidence": "high",
     "canonical_actor_key": "australia",
     "aliases": [
       "Australia"
@@ -20,8 +57,8 @@
       {
         "entity": "Australia",
         "page": 8,
-        "role_in_text": "international partner",
-        "occurrence_sentence": "Since 2021, additional quantum MoUs or partnerships have been announced with several countries, including Australia, Canada, Denmark, South Korea, and Germany [20",
+        "role_in_text": "Country with which additional quantum MoUs or partnerships have been announced since 2021.",
+        "occurrence_sentence": "Since 2021, additional quantum MoUs or partnerships have been announced with several countries, including Australia, Canada, Denmark, South Korea, and Germany [20].",
         "source_document": "GlobalQuantumStrategies26.pdf"
       }
     ],
@@ -35,57 +72,71 @@
     "classification_review_reason": "unmapped_category:country"
   },
   {
-    "entity": "Brendan Kar ch",
+    "entity": "Brendan Karch",
     "status": "entity",
     "excluded_reason": "Null",
-    "category": "individual",
-    "role_in_text": "author",
+    "category": "innovation organizer",
+    "role_in_text": "Chief of Staff and Head of Research at Swissnex; leads Project Quantum to connect the Swiss quantum ecosystem globally",
     "technology_area": "quantum computing",
-    "occurrence_sentence": "Brendan Kar ch",
+    "occurrence_sentence": "Brendan Karch is Chief of Staff and Head of Research at Swissnex in Boston and New York. Karch leads Swissnex's Project Quantum which works to connect the Swiss quantum ecosystem globally.",
     "source_document": "GlobalQuantumStrategies26.pdf",
-    "page": 1,
+    "page": 12,
     "confidence": "high",
-    "canonical_actor_key": "brendan kar ch",
+    "canonical_actor_key": "brendan karch",
     "aliases": [
-      "Brendan Kar ch"
+      "Brendan Karch"
     ],
     "pages": [
-      1
+      1,
+      12
     ],
     "mentions": [
       {
-        "entity": "Brendan Kar ch",
+        "entity": "Brendan Karch",
         "page": 1,
-        "role_in_text": "author",
-        "occurrence_sentence": "Brendan Kar ch",
+        "role_in_text": "Author of Chapter 18, 'Global Quantum Strategies'; affiliated with Swissnex in Boston.",
+        "occurrence_sentence": "B. Karch ( ) Swissnex, B oston, MA, USA",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Brendan Karch",
+        "page": 12,
+        "role_in_text": "Chief of Staff and Head of Research at Swissnex; leads Project Quantum to connect the Swiss quantum ecosystem globally",
+        "occurrence_sentence": "Brendan Karch is Chief of Staff and Head of Research at Swissnex in Boston and New York. Karch leads Swissnex's Project Quantum which works to connect the Swiss quantum ecosystem globally.",
         "source_document": "GlobalQuantumStrategies26.pdf"
       }
     ],
     "needs_review": false,
     "review_reason": "",
-    "helix": "Unknown",
-    "sphere": "Unknown",
-    "r_and_d": "Assessed",
-    "classification_rule_source": "unknown_category",
-    "classification_needs_review": true,
-    "classification_review_reason": "unmapped_category:individual; individual_requires_role_classification"
+    "helix": "Intermediary",
+    "sphere": "Multi",
+    "r_and_d": "Non-R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
   },
   {
     "entity": "Canada",
     "status": "entity",
     "excluded_reason": "Null",
     "category": "country",
-    "role_in_text": "country with a quantum strategy",
-    "technology_area": "quantum computing",
-    "occurrence_sentence": "These priorities suggest that an overarching Swiss Quantum Strategy, if developed, may entail a “lighter touch” system of support for ongoing research and innovation, similar to the Canadian model",
+    "role_in_text": "Government acting as policy and funding actor in its national quantum strategy, including quantum security, international collaboration and science outreach",
+    "technology_area": "quantum communication",
+    "occurrence_sentence": "Quantum security is a major pillar of the Canadian Strategy. Canada hopes to identify vulnerable communications and assets, work with researchers o n post-quantum cryptography solutions, and also potentially build a quantum secure network [7].",
     "source_document": "GlobalQuantumStrategies26.pdf",
-    "page": 10,
+    "page": 4,
+    "confidence": "high",
     "canonical_actor_key": "canada",
     "aliases": [
       "Canada"
     ],
     "pages": [
       1,
+      2,
+      3,
+      4,
+      8,
+      9,
       10,
       11
     ],
@@ -93,41 +144,76 @@
       {
         "entity": "Canada",
         "page": 1,
-        "role_in_text": "",
-        "occurrence_sentence": "",
+        "role_in_text": "Country whose national quantum strategy is comparatively analyzed in the chapter.",
+        "occurrence_sentence": "This chapter comparatively analyzes four national quantum strategies from Canada, Denmark, the Netherlands, and the UK.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Canada",
+        "page": 2,
+        "role_in_text": "Country whose national quantum strategy is described in detail as a case study",
+        "occurrence_sentence": "Canada's National Quantum Strategy (short: “Canadian Strategy”), created by the Canadian Ministry of Innovation, Science, and Industry, debuted in January 2023, although spending had begun in 2021.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Canada",
+        "page": 3,
+        "role_in_text": "Country pursuing a national quantum strategy with funding, commercialization and talent policies; optimistic about the future quantum economy",
+        "occurrence_sentence": "Given these strengths, Canada is highly optimistic about the scale of quantum technologies in its long-term future economy.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Canada",
+        "page": 4,
+        "role_in_text": "Government acting as policy and funding actor in its national quantum strategy, including quantum security, international collaboration and science outreach",
+        "occurrence_sentence": "Quantum security is a major pillar of the Canadian Strategy. Canada hopes to identify vulnerable communications and assets, work with researchers o n post-quantum cryptography solutions, and also potentially build a quantum secure network [7].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Canada",
+        "page": 8,
+        "role_in_text": "Country with a national quantum strategy featuring modest public investment, a light-touch government coordination model, and strong early private sector quantum investment.",
+        "occurrence_sentence": "Canada and the UK are both notable for their very strong, early private sector investments in quantum research and innovation.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Canada",
+        "page": 9,
+        "role_in_text": "Country that pledged significant funds for international research collaborations through Alliance Quantum grants and benefits from EU framework funding",
+        "occurrence_sentence": "Canada has also pledged signiﬁcant funds for international research collaborations through “Alliance Quantum” grants.",
         "source_document": "GlobalQuantumStrategies26.pdf"
       },
       {
         "entity": "Canada",
         "page": 10,
-        "role_in_text": "country with a quantum strategy",
-        "occurrence_sentence": "These priorities suggest that an overarching Swiss Quantum Strategy, if developed, may entail a “lighter touch” system of support for ongoing research and innovation, similar to the Canadian model",
+        "role_in_text": "Referred to as a country with dispersed regional quantum hubs and as the reference point for the lighter-touch Canadian model.",
+        "occurrence_sentence": "As in Denmark and the Netherlands, the geographic density of Switzerland also lends itself to greater coordination of clusters, as opposed to dispersed regional hubs in countries like Canada.",
         "source_document": "GlobalQuantumStrategies26.pdf"
       },
       {
         "entity": "Canada",
         "page": 11,
-        "role_in_text": "has a national quantum strategy",
-        "occurrence_sentence": "2. Canada's National Quantum Strategy. https://ised-isde.canada.ca/site/national-quantum-strategy/en/canadas-national-quantum-strategy (2",
+        "role_in_text": "Country that officially joins Horizon Europe, acting as a policy and international collaboration actor",
+        "occurrence_sentence": "8. D. Matthews, Canada Ofﬁcially Joins Horizon Europe, in Science|Business (2024)",
         "source_document": "GlobalQuantumStrategies26.pdf"
       }
     ],
     "needs_review": false,
     "review_reason": "",
-    "helix": "Unknown",
-    "sphere": "Unknown",
+    "helix": "Government",
+    "sphere": "Single",
     "r_and_d": "Assessed",
-    "classification_rule_source": "unknown_category",
-    "classification_needs_review": true,
-    "classification_review_reason": "unmapped_category:country"
+    "classification_rule_source": "name_heuristic_government",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
   },
   {
     "entity": "Canada First Research Excellence Fund (CFREF)",
     "status": "entity",
     "excluded_reason": "Null",
     "category": "financial support institutions",
-    "role_in_text": "Major funders for research and development of quantum technologies",
-    "technology_area": "deep tech general",
+    "role_in_text": "Major funder for research and development of quantum technologies",
+    "technology_area": "quantum computing",
     "occurrence_sentence": "Major funders for research and development of quantum technologies include the Canada First Research Excellence Fund (CFREF) and Natural Sciences and Engineering Research Council (NSERC).",
     "source_document": "GlobalQuantumStrategies26.pdf",
     "page": 3,
@@ -145,7 +231,7 @@
       {
         "entity": "Canada First Research Excellence Fund (CFREF)",
         "page": 3,
-        "role_in_text": "Major funders for research and development of quantum technologies",
+        "role_in_text": "Major funder for research and development of quantum technologies",
         "occurrence_sentence": "Major funders for research and development of quantum technologies include the Canada First Research Excellence Fund (CFREF) and Natural Sciences and Engineering Research Council (NSERC).",
         "source_document": "GlobalQuantumStrategies26.pdf"
       }
@@ -160,28 +246,173 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "House of Quantum",
+    "entity": "Canadian Ministry of Innovation, Science, and Industry",
     "status": "entity",
     "excluded_reason": "Null",
-    "category": "business support institutions",
-    "role_in_text": "supporting research, startup space, and facilities",
-    "technology_area": "quantum computing | quantum communication | quantum sensing",
-    "occurrence_sentence": "This center was designed to support research, startup space, and facilities and programs that inspire interaction and collaboration among quantum players.",
+    "category": "national government institutions",
+    "role_in_text": "Ministry that created Canada's National Quantum Strategy",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "Canada's National Quantum Strategy (short: “Canadian Strategy”), created by the Canadian Ministry of Innovation, Science, and Industry, debuted in January 2023, although spending had begun in 2021.",
     "source_document": "GlobalQuantumStrategies26.pdf",
-    "page": 6,
-    "canonical_actor_key": "house of quantum",
+    "page": 2,
+    "confidence": "high",
+    "canonical_actor_key": "canadian ministry of innovation science and industry",
     "aliases": [
-      "House of Quantum"
+      "Canadian Ministry of Innovation, Science, and Industry"
     ],
     "pages": [
-      6
+      2
     ],
     "mentions": [
       {
-        "entity": "House of Quantum",
-        "page": 6,
-        "role_in_text": "supporting research, startup space, and facilities",
-        "occurrence_sentence": "This center was designed to support research, startup space, and facilities and programs that inspire interaction and collaboration among quantum players.",
+        "entity": "Canadian Ministry of Innovation, Science, and Industry",
+        "page": 2,
+        "role_in_text": "Ministry that created Canada's National Quantum Strategy",
+        "occurrence_sentence": "Canada's National Quantum Strategy (short: “Canadian Strategy”), created by the Canadian Ministry of Innovation, Science, and Industry, debuted in January 2023, although spending had begun in 2021.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Canadian National Research Council",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "Estimated that the national quantum industry would be valued at CAD 139 billion by 2045",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "The Canadian National Research Council estimated that by 2045 the national quantum industry would be valued at CAD 139 billion (CHF 88 billion) and constitute 3% of the country's GDP [2, 5].",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 3,
+    "confidence": "high",
+    "canonical_actor_key": "canadian national research council",
+    "aliases": [
+      "Canadian National Research Council"
+    ],
+    "pages": [
+      3
+    ],
+    "mentions": [
+      {
+        "entity": "Canadian National Research Council",
+        "page": 3,
+        "role_in_text": "Estimated that the national quantum industry would be valued at CAD 139 billion by 2045",
+        "occurrence_sentence": "The Canadian National Research Council estimated that by 2045 the national quantum industry would be valued at CAD 139 billion (CHF 88 billion) and constitute 3% of the country's GDP [2, 5].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "China",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "country",
+    "role_in_text": "Global leader in quantum technologies whose public information is lacking and whose national autonomy is a primary aim",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "While the two global leaders in quantum technologies, the USA and China, are also important, it is more difﬁcult to draw useful comparisons given their large size and very different models—especially in the case of China, where public information is lacking and national autonomy is a primary aim.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 2,
+    "confidence": "medium",
+    "canonical_actor_key": "china",
+    "aliases": [
+      "China"
+    ],
+    "pages": [
+      2
+    ],
+    "mentions": [
+      {
+        "entity": "China",
+        "page": 2,
+        "role_in_text": "Global leader in quantum technologies whose public information is lacking and whose national autonomy is a primary aim",
+        "occurrence_sentence": "While the two global leaders in quantum technologies, the USA and China, are also important, it is more difﬁcult to draw useful comparisons given their large size and very different models—especially in the case of China, where public information is lacking and national autonomy is a primary aim.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Unknown",
+    "sphere": "Unknown",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "unknown_category",
+    "classification_needs_review": true,
+    "classification_review_reason": "unmapped_category:country"
+  },
+  {
+    "entity": "Copenhagen Center for Biomedical Quantum Sensing",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "Centre established with DKK 150 million pledged by Novo Nordisk Foundation in February 2024 for biomedical quantum sensing",
+    "technology_area": "quantum sensing",
+    "occurrence_sentence": "More recently, in February 2024, Novo Nordisk Foundation also pledged DKK 150 million ( CHF 18.9 million) to establish a Copenhagen Center for Biomedical Quantum Sensing [12].",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 4,
+    "confidence": "medium",
+    "canonical_actor_key": "copenhagen center for biomedical quantum sensing",
+    "aliases": [
+      "Copenhagen Center for Biomedical Quantum Sensing"
+    ],
+    "pages": [
+      4
+    ],
+    "mentions": [
+      {
+        "entity": "Copenhagen Center for Biomedical Quantum Sensing",
+        "page": 4,
+        "role_in_text": "Centre established with DKK 150 million pledged by Novo Nordisk Foundation in February 2024 for biomedical quantum sensing",
+        "occurrence_sentence": "More recently, in February 2024, Novo Nordisk Foundation also pledged DKK 150 million ( CHF 18.9 million) to establish a Copenhagen Center for Biomedical Quantum Sensing [12].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Creative Destruction Lab",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "business support institutions",
+    "role_in_text": "Incubator that has helped launch more than 50 quantum-related companies",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Incubators have played a large role, especially the Creative Destruction Lab from the University of Toronto, which has helped launch more than 50 quantum-related companies.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 3,
+    "confidence": "high",
+    "canonical_actor_key": "creative destruction lab",
+    "aliases": [
+      "Creative Destruction Lab"
+    ],
+    "pages": [
+      3
+    ],
+    "mentions": [
+      {
+        "entity": "Creative Destruction Lab",
+        "page": 3,
+        "role_in_text": "Incubator that has helped launch more than 50 quantum-related companies",
+        "occurrence_sentence": "Incubators have played a large role, especially the Creative Destruction Lab from the University of Toronto, which has helped launch more than 50 quantum-related companies.",
         "source_document": "GlobalQuantumStrategies26.pdf"
       }
     ],
@@ -195,28 +426,917 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "Invest in Denmark",
+    "entity": "Denmark",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "country",
+    "role_in_text": "Government committing funding through its national quantum strategy for research, innovation, commercialization, security and international collaboration",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "Denmark's National Strategy for Quantum Technology (short: “Danish Strategy”) was published in two parts by the Ministry of Higher Education and Science in June and September 2023.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 4,
+    "confidence": "high",
+    "canonical_actor_key": "denmark",
+    "aliases": [
+      "Denmark"
+    ],
+    "pages": [
+      1,
+      2,
+      4,
+      5,
+      8,
+      9,
+      10
+    ],
+    "mentions": [
+      {
+        "entity": "Denmark",
+        "page": 1,
+        "role_in_text": "Country whose national quantum strategy is comparatively analyzed in the chapter.",
+        "occurrence_sentence": "This chapter comparatively analyzes four national quantum strategies from Canada, Denmark, the Netherlands, and the UK.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Denmark",
+        "page": 2,
+        "role_in_text": "Country whose quantum strategy is described as one of four case studies",
+        "occurrence_sentence": "The aim of this chapter is to describe in detail the quantum strategies of four countries—Canada, Denmark, the Netherlands, and the United Kingdom—and then analytically compare their strategies and provide preliminary recommendations for Switzerland or other countries that may be considering creating their own strategy.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Denmark",
+        "page": 4,
+        "role_in_text": "Government committing funding through its national quantum strategy for research, innovation, commercialization, security and international collaboration",
+        "occurrence_sentence": "Denmark's National Strategy for Quantum Technology (short: “Danish Strategy”) was published in two parts by the Ministry of Higher Education and Science in June and September 2023.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Denmark",
+        "page": 5,
+        "role_in_text": "Pledges to establish Quantum House Denmark and a new Quantum Fund, and selects NATO collaboration and an International Quantum Hub as strategic measures.",
+        "occurrence_sentence": "Denmark pledges to establish a Quantum House Denmark with approximately DKK 16 million (CHF 2 million) yearly funding.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Denmark",
+        "page": 8,
+        "role_in_text": "Country with a quantum strategy pledging around CHF 6.4 per person per annum, building a quantum commercial ecosystem from a less robust base.",
+        "occurrence_sentence": "The UK and Netherlands each hav e pledged slightly over CHF 4 pp/pa in their strategies, while Denmark has pledged around CHF 6.4 pp/pa.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Denmark",
+        "page": 9,
+        "role_in_text": "Country that pledged to establish an International Hub as a single open door for international collaborators and is an EU member state integrated into the EU Quantum Flagship",
+        "occurrence_sentence": "In a different vein, Denmark has pledged to establish an International Hub that serves as a single “open door” for international collaborators.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Denmark",
+        "page": 10,
+        "role_in_text": "Cited as a comparison case where geographic density supports coordination of clusters.",
+        "occurrence_sentence": "As in Denmark and the Netherlands, the geographic density of Switzerland also lends itself to greater coordination of clusters, as opposed to dispersed regional hubs in countries like Canada.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "name_heuristic_government",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Denmark's Export and Investment Fund",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "financial support institutions",
+    "role_in_text": "Administers the new Quantum Fund.",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "The second concrete measure is a new Quantum Fund administered by Denmark's Export and Investment Fund—although exact funding will be dependent on private co-investment and leftover funds from other initiatives [9].",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 5,
+    "confidence": "high",
+    "canonical_actor_key": "denmark s export and investment fund",
+    "aliases": [
+      "Denmark's Export and Investment Fund"
+    ],
+    "pages": [
+      5
+    ],
+    "mentions": [
+      {
+        "entity": "Denmark's Export and Investment Fund",
+        "page": 5,
+        "role_in_text": "Administers the new Quantum Fund.",
+        "occurrence_sentence": "The second concrete measure is a new Quantum Fund administered by Denmark's Export and Investment Fund—although exact funding will be dependent on private co-investment and leftover funds from other initiatives [9].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Intermediary",
+    "sphere": "Multi",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "DistriQ",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "business support institutions",
+    "role_in_text": "Regional innovation cluster in Sherbrooke supporting commercialization",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "The government has pursued commercialization through large grants and investments directly in companies, as well as challenge programs and regional innovation clusters such as Quantum City in Calgary or DistriQ in Sherbrooke [2, 5].",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 3,
+    "confidence": "high",
+    "canonical_actor_key": "distriq",
+    "aliases": [
+      "DistriQ"
+    ],
+    "pages": [
+      3
+    ],
+    "mentions": [
+      {
+        "entity": "DistriQ",
+        "page": 3,
+        "role_in_text": "Regional innovation cluster in Sherbrooke supporting commercialization",
+        "occurrence_sentence": "The government has pursued commercialization through large grants and investments directly in companies, as well as challenge programs and regional innovation clusters such as Quantum City in Calgary or DistriQ in Sherbrooke [2, 5].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Intermediary",
+    "sphere": "Multi",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Dutch government",
     "status": "entity",
     "excluded_reason": "Null",
     "category": "national government institutions",
-    "role_in_text": "information provider",
-    "technology_area": "quantum technology",
-    "occurrence_sentence": "13. New Danish NATO Center for Quantum Technology. https://investindk.com/ins",
+    "role_in_text": "Invested initial and additional funding in QDNL to coordinate the Dutch quantum ecosystem.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "To this end, the Dutch government in 2020 invested an initial EUR 23 million, followed in 2021 by an additional EUR 615 million over seven years, in QDNL to coordinate the Dutch quantum ecosystem.",
     "source_document": "GlobalQuantumStrategies26.pdf",
-    "page": 12,
-    "canonical_actor_key": "invest in denmark",
+    "page": 5,
+    "confidence": "medium",
+    "canonical_actor_key": "dutch government",
     "aliases": [
-      "Invest in Denmark"
+      "Dutch government"
     ],
     "pages": [
+      5
+    ],
+    "mentions": [
+      {
+        "entity": "Dutch government",
+        "page": 5,
+        "role_in_text": "Invested initial and additional funding in QDNL to coordinate the Dutch quantum ecosystem.",
+        "occurrence_sentence": "To this end, the Dutch government in 2020 invested an initial EUR 23 million, followed in 2021 by an additional EUR 615 million over seven years, in QDNL to coordinate the Dutch quantum ecosystem.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "EU",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "supranational government institutions",
+    "role_in_text": "Supranational body whose framework programs and funding instruments support Denmark's quantum projects.",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "As part of the EU, Denmark benefits significantly from EU funding instruments such as Horizon Europe and the EU Quantum Flagship.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 5,
+    "confidence": "high",
+    "canonical_actor_key": "eu",
+    "aliases": [
+      "EU",
+      "European Union",
+      "European Union (EU)"
+    ],
+    "pages": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "mentions": [
+      {
+        "entity": "EU",
+        "page": 5,
+        "role_in_text": "Supranational body whose framework programs and funding instruments support Denmark's quantum projects.",
+        "occurrence_sentence": "As part of the EU, Denmark benefits significantly from EU funding instruments such as Horizon Europe and the EU Quantum Flagship.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "EU",
+        "page": 6,
+        "role_in_text": "Supranational body with which Dutch international quantum activities have largely focused on cooperation.",
+        "occurrence_sentence": "Dutch international activities in quantum have largely focused on EU cooperation.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "European Union (EU)",
+        "page": 9,
+        "role_in_text": "Supranational body whose framework funding Canada and the UK are set to benefit from and whose member states include the Netherlands and Denmark",
+        "occurrence_sentence": "Canada and the UK are also set to beneﬁt from EU framework funding.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "EU",
+        "page": 10,
+        "role_in_text": "Supranational body whose core funding schemes previously excluded the UK from participation.",
+        "occurrence_sentence": "The UK provides a similar model to Switzerland: it is a European country with a strong foundation of research that has previously been excluded from core EU funding schemes and thus has been pushed to collaborate on a more bilateral basis internationally.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "France",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "country",
+    "role_in_text": "Country partner in a trilateral quantum research program with the Netherlands and Germany.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "In addition to being a core participant in Horizon Europe and EU Quantum Flagship programs, QDNL has set up a trilateral research program with Germany and France.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 6,
+    "confidence": "medium",
+    "canonical_actor_key": "france",
+    "aliases": [
+      "France"
+    ],
+    "pages": [
+      6
+    ],
+    "mentions": [
+      {
+        "entity": "France",
+        "page": 6,
+        "role_in_text": "Country partner in a trilateral quantum research program with the Netherlands and Germany.",
+        "occurrence_sentence": "In addition to being a core participant in Horizon Europe and EU Quantum Flagship programs, QDNL has set up a trilateral research program with Germany and France.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Unknown",
+    "sphere": "Unknown",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "unknown_category",
+    "classification_needs_review": true,
+    "classification_review_reason": "unmapped_category:country"
+  },
+  {
+    "entity": "Fraunhofer Centre for Applied Photonics",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "Part of the distributed network of UK research hubs, located in Glasgow, Scotland.",
+    "technology_area": "photonics",
+    "occurrence_sentence": "This preexisting Quantum Program touts the distributed network of research hubs across the country, which also includes the Fraunhofer Centre for Applied Photonics in Glasgow, Scotland.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 7,
+    "confidence": "high",
+    "canonical_actor_key": "fraunhofer centre for applied photonics",
+    "aliases": [
+      "Fraunhofer Centre for Applied Photonics"
+    ],
+    "pages": [
+      7
+    ],
+    "mentions": [
+      {
+        "entity": "Fraunhofer Centre for Applied Photonics",
+        "page": 7,
+        "role_in_text": "Part of the distributed network of UK research hubs, located in Glasgow, Scotland.",
+        "occurrence_sentence": "This preexisting Quantum Program touts the distributed network of research hubs across the country, which also includes the Fraunhofer Centre for Applied Photonics in Glasgow, Scotland.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Germany",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "country",
+    "role_in_text": "Country with which additional quantum MoUs or partnerships have been announced since 2021.",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "Since 2021, additional quantum MoUs or partnerships have been announced with several countries, including Australia, Canada, Denmark, South Korea, and Germany [20].",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 8,
+    "confidence": "high",
+    "canonical_actor_key": "germany",
+    "aliases": [
+      "Germany"
+    ],
+    "pages": [
+      6,
+      8,
+      9
+    ],
+    "mentions": [
+      {
+        "entity": "Germany",
+        "page": 6,
+        "role_in_text": "Country partner in a trilateral quantum research program with the Netherlands and France.",
+        "occurrence_sentence": "In addition to being a core participant in Horizon Europe and EU Quantum Flagship programs, QDNL has set up a trilateral research program with Germany and France.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Germany",
+        "page": 8,
+        "role_in_text": "Country with which additional quantum MoUs or partnerships have been announced since 2021.",
+        "occurrence_sentence": "Since 2021, additional quantum MoUs or partnerships have been announced with several countries, including Australia, Canada, Denmark, South Korea, and Germany [20].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Germany",
+        "page": 9,
+        "role_in_text": "Country with nearly CHF 5 billion in public quantum investment spent or pledged, cited as the starkest example of public-private imbalance",
+        "occurrence_sentence": "The German case may be the starkest example of this imbalance, with nearly CHF 5 billion in public investments spent or pledged, compared to around CHF 100 million in private investment [4].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Unknown",
+    "sphere": "Unknown",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "unknown_category",
+    "classification_needs_review": true,
+    "classification_review_reason": "unmapped_category:country"
+  },
+  {
+    "entity": "Global Quantum Hub",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "business support institutions",
+    "role_in_text": "Quantum hub opened at KPMG Denmark, functioning as an ecosystem platform",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "11. Global Quantum Hub Opens in Denmark—KPMG Denmark. https://kpmg.com/dk/en/home/ insights/2020/04/quantum-hub-at-kpmg-denmark.html (2023)",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 11,
+    "confidence": "medium",
+    "canonical_actor_key": "global quantum hub",
+    "aliases": [
+      "Global Quantum Hub"
+    ],
+    "pages": [
+      11
+    ],
+    "mentions": [
+      {
+        "entity": "Global Quantum Hub",
+        "page": 11,
+        "role_in_text": "Quantum hub opened at KPMG Denmark, functioning as an ecosystem platform",
+        "occurrence_sentence": "11. Global Quantum Hub Opens in Denmark—KPMG Denmark. https://kpmg.com/dk/en/home/ insights/2020/04/quantum-hub-at-kpmg-denmark.html (2023)",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Intermediary",
+    "sphere": "Multi",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Hamamatsu",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "International player that acquired NKT Photonics.",
+    "technology_area": "photonics",
+    "occurrence_sentence": "Two other Danish quantum companies were recently acquired by international players: QDevil by Quantum Machines and NKT Photonics by Hamamatsu.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 5,
+    "confidence": "medium",
+    "canonical_actor_key": "hamamatsu",
+    "aliases": [
+      "Hamamatsu"
+    ],
+    "pages": [
+      5
+    ],
+    "mentions": [
+      {
+        "entity": "Hamamatsu",
+        "page": 5,
+        "role_in_text": "International player that acquired NKT Photonics.",
+        "occurrence_sentence": "Two other Danish quantum companies were recently acquired by international players: QDevil by Quantum Machines and NKT Photonics by Hamamatsu.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "House of Quantum (Delft)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "business support institutions",
+    "role_in_text": "Physical center in Delft designed to support research, startup space, facilities, and interaction among quantum players; planned as part of a national campus.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "This center was designed to support research, startup space, and facilities and programs that inspire interaction and collaboration among quantum players [17].",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 6,
+    "confidence": "medium",
+    "canonical_actor_key": "house of quantum",
+    "aliases": [
+      "Delft",
+      "House of Quantum",
+      "House of Quantum (Delft)"
+    ],
+    "pages": [
+      6,
       12
     ],
     "mentions": [
       {
-        "entity": "Invest in Denmark",
+        "entity": "House of Quantum (Delft)",
+        "page": 6,
+        "role_in_text": "Physical center in Delft designed to support research, startup space, facilities, and interaction among quantum players; planned as part of a national campus.",
+        "occurrence_sentence": "This center was designed to support research, startup space, and facilities and programs that inspire interaction and collaboration among quantum players [17].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "House of Quantum",
         "page": 12,
-        "role_in_text": "information provider",
-        "occurrence_sentence": "13. New Danish NATO Center for Quantum Technology. https://investindk.com/ins",
+        "role_in_text": "Organisation with a public 'About' page, referenced as a quantum ecosystem actor",
+        "occurrence_sentence": "18. About the House of Quantum. https://houseofquantum.com/about (2024)",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Intermediary",
+    "sphere": "Multi",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "IBM",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "Collaborating partner on a National Centre for Digital Innovation that the UK Strategy hopes to attract.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "The UK Strategy also hopes to attract further quantum businesses to the UK, such as with the return of P siQuantum or the IBM collaboration on a National Centre for Digital Innovation [20, 23].",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 7,
+    "confidence": "high",
+    "canonical_actor_key": "ibm",
+    "aliases": [
+      "IBM"
+    ],
+    "pages": [
+      4,
+      7,
+      12
+    ],
+    "mentions": [
+      {
+        "entity": "IBM",
+        "page": 4,
+        "role_in_text": "Private-sector computing partner associated with the IBM Quantum Hub at the University of Copenhagen",
+        "occurrence_sentence": "To leverage private-sector computing expertise, part of the Novo Nordisk funding has been used to establish an IBM Quantum Hub at the University of Copenhagen [9].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "IBM",
+        "page": 7,
+        "role_in_text": "Collaborating partner on a National Centre for Digital Innovation that the UK Strategy hopes to attract.",
+        "occurrence_sentence": "The UK Strategy also hopes to attract further quantum businesses to the UK, such as with the return of P siQuantum or the IBM collaboration on a National Centre for Digital Innovation [20, 23].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "IBM",
+        "page": 12,
+        "role_in_text": "Partner with UK STFC Hartree Centre in a five-year partnership on AI and quantum computing",
+        "occurrence_sentence": "23. UK STFC Hartree Centre and IBM Begin Five-Year, $\\pounds210 Million Partnership to Accelerate Discovery and Innovation with AI and Quantum Computing.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "IBM Quantum Hub",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "business support institutions",
+    "role_in_text": "Hub established at the University of Copenhagen using part of the Novo Nordisk funding to leverage private-sector computing expertise",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "To leverage private-sector computing expertise, part of the Novo Nordisk funding has been used to establish an IBM Quantum Hub at the University of Copenhagen [9].",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 4,
+    "confidence": "medium",
+    "canonical_actor_key": "ibm quantum hub",
+    "aliases": [
+      "IBM Quantum Hub"
+    ],
+    "pages": [
+      4
+    ],
+    "mentions": [
+      {
+        "entity": "IBM Quantum Hub",
+        "page": 4,
+        "role_in_text": "Hub established at the University of Copenhagen using part of the Novo Nordisk funding to leverage private-sector computing expertise",
+        "occurrence_sentence": "To leverage private-sector computing expertise, part of the Novo Nordisk funding has been used to establish an IBM Quantum Hub at the University of Copenhagen [9].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Intermediary",
+    "sphere": "Multi",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Innovation Fund Denmark",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "financial support institutions",
+    "role_in_text": "Body mainly administering the Danish Strategy funding programmes and expected to shift focus toward demonstration and scale-up",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "The Danish Strategy funding programs are mainly administered via Innovation Fund Denmark.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 4,
+    "confidence": "high",
+    "canonical_actor_key": "innovation fund denmark",
+    "aliases": [
+      "Innovation Fund Denmark"
+    ],
+    "pages": [
+      4
+    ],
+    "mentions": [
+      {
+        "entity": "Innovation Fund Denmark",
+        "page": 4,
+        "role_in_text": "Body mainly administering the Danish Strategy funding programmes and expected to shift focus toward demonstration and scale-up",
+        "occurrence_sentence": "The Danish Strategy funding programs are mainly administered via Innovation Fund Denmark.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Intermediary",
+    "sphere": "Multi",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "International Hub",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "business support institutions",
+    "role_in_text": "Hub pledged by Denmark to serve as a single open door for international quantum collaborators",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "In a different vein, Denmark has pledged to establish an International Hub that serves as a single “open door” for international collaborators.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 9,
+    "confidence": "low",
+    "canonical_actor_key": "international hub",
+    "aliases": [
+      "International Hub"
+    ],
+    "pages": [
+      9
+    ],
+    "mentions": [
+      {
+        "entity": "International Hub",
+        "page": 9,
+        "role_in_text": "Hub pledged by Denmark to serve as a single open door for international quantum collaborators",
+        "occurrence_sentence": "In a different vein, Denmark has pledged to establish an International Hub that serves as a single “open door” for international collaborators.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Intermediary",
+    "sphere": "Multi",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "International Quantum Hub",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "business support institutions",
+    "role_in_text": "Primary entry point for international quantum collaborators to reach Danish authorities and the quantum ecosystem.",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "Denmark's key internationalization initiative will be a new International Quantum Hub funded with DKK 10 million (CHF 1.25 million) yearly through 2027.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 5,
+    "confidence": "high",
+    "canonical_actor_key": "international quantum hub",
+    "aliases": [
+      "International Quantum Hub"
+    ],
+    "pages": [
+      5
+    ],
+    "mentions": [
+      {
+        "entity": "International Quantum Hub",
+        "page": 5,
+        "role_in_text": "Primary entry point for international quantum collaborators to reach Danish authorities and the quantum ecosystem.",
+        "occurrence_sentence": "Denmark's key internationalization initiative will be a new International Quantum Hub funded with DKK 10 million (CHF 1.25 million) yearly through 2027.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Intermediary",
+    "sphere": "Multi",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "KPMG",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "Company that established its Global Quantum Hub in Denmark, collaborating with leading universities",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Moreover, KPMG established its Global Quantum Hub in Denmark, collaborating with leading universities [11].",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 4,
+    "confidence": "high",
+    "canonical_actor_key": "kpmg",
+    "aliases": [
+      "KPMG"
+    ],
+    "pages": [
+      4
+    ],
+    "mentions": [
+      {
+        "entity": "KPMG",
+        "page": 4,
+        "role_in_text": "Company that established its Global Quantum Hub in Denmark, collaborating with leading universities",
+        "occurrence_sentence": "Moreover, KPMG established its Global Quantum Hub in Denmark, collaborating with leading universities [11].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "KPMG Denmark",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "Company that hosts the Global Quantum Hub in Denmark",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "11. Global Quantum Hub Opens in Denmark—KPMG Denmark. https://kpmg.com/dk/en/home/ insights/2020/04/quantum-hub-at-kpmg-denmark.html (2023)",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 11,
+    "confidence": "medium",
+    "canonical_actor_key": "kpmg denmark",
+    "aliases": [
+      "KPMG Denmark"
+    ],
+    "pages": [
+      11
+    ],
+    "mentions": [
+      {
+        "entity": "KPMG Denmark",
+        "page": 11,
+        "role_in_text": "Company that hosts the Global Quantum Hub in Denmark",
+        "occurrence_sentence": "11. Global Quantum Hub Opens in Denmark—KPMG Denmark. https://kpmg.com/dk/en/home/ insights/2020/04/quantum-hub-at-kpmg-denmark.html (2023)",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "KPMG Global Quantum Hub",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "business support institutions",
+    "role_in_text": "Quantum hub established by KPMG in Denmark to collaborate with leading universities",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Moreover, KPMG established its Global Quantum Hub in Denmark, collaborating with leading universities [11].",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 4,
+    "confidence": "medium",
+    "canonical_actor_key": "kpmg global quantum hub",
+    "aliases": [
+      "KPMG Global Quantum Hub"
+    ],
+    "pages": [
+      4
+    ],
+    "mentions": [
+      {
+        "entity": "KPMG Global Quantum Hub",
+        "page": 4,
+        "role_in_text": "Quantum hub established by KPMG in Denmark to collaborate with leading universities",
+        "occurrence_sentence": "Moreover, KPMG established its Global Quantum Hub in Denmark, collaborating with leading universities [11].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Intermediary",
+    "sphere": "Multi",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Kvantify",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "small and medium-sized enterprises",
+    "role_in_text": "Notable Danish quantum company building hybrid software.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Sparrow Quantum, producer of single-photon chips, and Kvantify, a hybrid software builder, are among the most notable Danish players.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 5,
+    "confidence": "high",
+    "canonical_actor_key": "kvantify",
+    "aliases": [
+      "Kvantify"
+    ],
+    "pages": [
+      5
+    ],
+    "mentions": [
+      {
+        "entity": "Kvantify",
+        "page": 5,
+        "role_in_text": "Notable Danish quantum company building hybrid software.",
+        "occurrence_sentence": "Sparrow Quantum, producer of single-photon chips, and Kvantify, a hybrid software builder, are among the most notable Danish players.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "McKinsey",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "Source of the Digital Quantum Technology Monitor cited for public quantum investment figures",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "4. McKinsey Digital Quantum Technology Monitor. https://www.mckinsey.com/capabilities/ mckinsey-digital/our-insights/steady-progress-in-approaching-the-quantum-advantage (2024)",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 11,
+    "confidence": "medium",
+    "canonical_actor_key": "mckinsey",
+    "aliases": [
+      "McKinsey"
+    ],
+    "pages": [
+      3,
+      8,
+      11
+    ],
+    "mentions": [
+      {
+        "entity": "McKinsey",
+        "page": 3,
+        "role_in_text": "Source of the estimate of private and public quantum investment in Canada",
+        "occurrence_sentence": "Overall, estimated private funding in the last two decades into Canadian quantum technologies has totaled CAD 1.3 billion (CHF 825 million), close to the CAD 1.4 billion (CHF 888 million) in public investment, according to McKinsey.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "McKinsey",
+        "page": 8,
+        "role_in_text": "Consulting firm cited as the source of data on the UK's private investment in quantum.",
+        "occurrence_sentence": "According to McKinsey, the UK",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "McKinsey",
+        "page": 11,
+        "role_in_text": "Source of the Digital Quantum Technology Monitor cited for public quantum investment figures",
+        "occurrence_sentence": "4. McKinsey Digital Quantum Technology Monitor. https://www.mckinsey.com/capabilities/ mckinsey-digital/our-insights/steady-progress-in-approaching-the-quantum-advantage (2024)",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Ministry of Higher Education and Science",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "Ministry that published Denmark's National Strategy for Quantum Technology",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "Denmark's National Strategy for Quantum Technology (short: “Danish Strategy”) was published in two parts by the Ministry of Higher Education and Science in June and September 2023.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 4,
+    "confidence": "high",
+    "canonical_actor_key": "ministry of higher education and science",
+    "aliases": [
+      "Ministry of Higher Education and Science"
+    ],
+    "pages": [
+      4
+    ],
+    "mentions": [
+      {
+        "entity": "Ministry of Higher Education and Science",
+        "page": 4,
+        "role_in_text": "Ministry that published Denmark's National Strategy for Quantum Technology",
+        "occurrence_sentence": "Denmark's National Strategy for Quantum Technology (short: “Danish Strategy”) was published in two parts by the Ministry of Higher Education and Science in June and September 2023.",
         "source_document": "GlobalQuantumStrategies26.pdf"
       }
     ],
@@ -233,33 +1353,114 @@
     "entity": "Mitacs",
     "status": "entity",
     "excluded_reason": "Null",
-    "category": "research institutes",
-    "role_in_text": "receiving CAD 40 million for internship and professional development training in quantum",
-    "technology_area": "quantum computing",
-    "occurrence_sentence": "Strategy is also providing CAD 40 million (CHF 25 million) to Mitacs for internship and professional development training in quantum [6",
+    "category": "non-governmental and non-profit organizations",
+    "role_in_text": "Recipient of CAD 40 million (CHF 25 million) from the Canadian strategy for internship and professional development training in quantum",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "Strategy is also providing CAD 40 million (CHF 25 million) to Mitacs for internship and professional development training in quantum [6].",
     "source_document": "GlobalQuantumStrategies26.pdf",
     "page": 4,
+    "confidence": "medium",
     "canonical_actor_key": "mitacs",
     "aliases": [
       "Mitacs"
+    ],
+    "pages": [
+      4,
+      11
+    ],
+    "mentions": [
+      {
+        "entity": "Mitacs",
+        "page": 4,
+        "role_in_text": "Recipient of CAD 40 million (CHF 25 million) from the Canadian strategy for internship and professional development training in quantum",
+        "occurrence_sentence": "Strategy is also providing CAD 40 million (CHF 25 million) to Mitacs for internship and professional development training in quantum [6].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Mitacs",
+        "page": 11,
+        "role_in_text": "Organisation named in a reference on the National Quantum Strategy and Mitacs",
+        "occurrence_sentence": "6. National Quantum Strategy and Mitacs. https://www.mitacs.ca/our-events/national-quantum- strategy-and-mitacs/ (2024)",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Civil Society",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "National Forum for Quantum Technology",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "Established to advise the direction of programmes and allocation of funds in Denmark",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "In order to advise the direction of programs and allocation of funds, a National Forum for Quantum Technology has been established [10].",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 4,
+    "confidence": "medium",
+    "canonical_actor_key": "national forum for quantum technology",
+    "aliases": [
+      "National Forum for Quantum Technology"
     ],
     "pages": [
       4
     ],
     "mentions": [
       {
-        "entity": "Mitacs",
+        "entity": "National Forum for Quantum Technology",
         "page": 4,
-        "role_in_text": "receiving CAD 40 million for internship and professional development training in quantum",
-        "occurrence_sentence": "Strategy is also providing CAD 40 million (CHF 25 million) to Mitacs for internship and professional development training in quantum [6",
+        "role_in_text": "Established to advise the direction of programmes and allocation of funds in Denmark",
+        "occurrence_sentence": "In order to advise the direction of programs and allocation of funds, a National Forum for Quantum Technology has been established [10].",
         "source_document": "GlobalQuantumStrategies26.pdf"
       }
     ],
     "needs_review": false,
     "review_reason": "",
-    "helix": "Academia",
+    "helix": "Government",
     "sphere": "Single",
-    "r_and_d": "R&D",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "National Growth Fund",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "financial support institutions",
+    "role_in_text": "Funder that awarded EUR 60 million to Quantum Delta NL for an additional international programme",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "19. Quantum Delta NL Awarded e60 million by National Growth Fund for Additional International Programme.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 12,
+    "confidence": "medium",
+    "canonical_actor_key": "national growth fund",
+    "aliases": [
+      "National Growth Fund"
+    ],
+    "pages": [
+      12
+    ],
+    "mentions": [
+      {
+        "entity": "National Growth Fund",
+        "page": 12,
+        "role_in_text": "Funder that awarded EUR 60 million to Quantum Delta NL for an additional international programme",
+        "occurrence_sentence": "19. Quantum Delta NL Awarded e60 million by National Growth Fund for Additional International Programme.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Intermediary",
+    "sphere": "Multi",
+    "r_and_d": "Assessed",
     "classification_rule_source": "category_rule",
     "classification_needs_review": false,
     "classification_review_reason": ""
@@ -269,12 +1470,12 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "research institutes",
-    "role_in_text": "hosts the Quantum Metrology Lab",
-    "technology_area": "quantum computing",
+    "role_in_text": "Hosts the Quantum Metrology Lab, one of the UK's funded quantum research hubs.",
+    "technology_area": "quantum sensing",
     "occurrence_sentence": "Since 2014, the UK has funded a network of four Quantum Research Hubs at universities and institutions, such as the Quantum Metrology Lab at the National Physical Laboratory and the National Quantum Computing Centre (NQQC), focused on building a scalable device.",
     "source_document": "GlobalQuantumStrategies26.pdf",
     "page": 7,
-    "confidence": "high",
+    "confidence": "medium",
     "canonical_actor_key": "national physical laboratory",
     "aliases": [
       "National Physical Laboratory"
@@ -286,7 +1487,7 @@
       {
         "entity": "National Physical Laboratory",
         "page": 7,
-        "role_in_text": "hosts the Quantum Metrology Lab",
+        "role_in_text": "Hosts the Quantum Metrology Lab, one of the UK's funded quantum research hubs.",
         "occurrence_sentence": "Since 2014, the UK has funded a network of four Quantum Research Hubs at universities and institutions, such as the Quantum Metrology Lab at the National Physical Laboratory and the National Quantum Computing Centre (NQQC), focused on building a scalable device.",
         "source_document": "GlobalQuantumStrategies26.pdf"
       }
@@ -305,11 +1506,12 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "research institutes",
-    "role_in_text": "focused on building a scalable device",
+    "role_in_text": "Research and development hub focused on building a scalable quantum device; also to explore applications, standards, and regulations and act as a first purchaser for prototype platforms.",
     "technology_area": "quantum computing",
-    "occurrence_sentence": "Since 2014, the UK has funded a network of four Quantum",
+    "occurrence_sentence": "More broadly, the NQQC, in addition to serving as a research and development hub, will also explore critical applications, standards, and regulations and act as a first purchaser for prototype platforms [20].",
     "source_document": "GlobalQuantumStrategies26.pdf",
     "page": 7,
+    "confidence": "high",
     "canonical_actor_key": "national quantum computing centre",
     "aliases": [
       "NQQC",
@@ -317,14 +1519,30 @@
       "National Quantum Computing Centre (NQQC)"
     ],
     "pages": [
-      7
+      7,
+      8,
+      10
     ],
     "mentions": [
       {
         "entity": "National Quantum Computing Centre (NQQC)",
         "page": 7,
-        "role_in_text": "focused on building a scalable device",
-        "occurrence_sentence": "Since 2014, the UK has funded a network of four Quantum",
+        "role_in_text": "Research and development hub focused on building a scalable quantum device; also to explore applications, standards, and regulations and act as a first purchaser for prototype platforms.",
+        "occurrence_sentence": "More broadly, the NQQC, in addition to serving as a research and development hub, will also explore critical applications, standards, and regulations and act as a first purchaser for prototype platforms [20].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "National Quantum Computing Centre",
+        "page": 8,
+        "role_in_text": "UK centre being elevated into a robust institution for promoting strategic quantum priorities across sectors.",
+        "occurrence_sentence": "The UK sits in between these poles, investing heavily in regional clusters but also working to elevate the National Quantum Computing Centre into a robust institution for promoting its strategic priorities across sectors.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "National Quantum Computing Centre",
+        "page": 10,
+        "role_in_text": "UK national centre cited as an ambitious example of common quantum infrastructure that a Swiss strategy might stimulate.",
+        "occurrence_sentence": "One main area where a Swiss Strategy might play a more “generative” role is in stimulating common infrastructure, perhaps even reaching an ambitious scale such as the UK's National Quantum Computing Centre.",
         "source_document": "GlobalQuantumStrategies26.pdf"
       }
     ],
@@ -338,30 +1556,29 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "Natural Sciences and Engineering Research Council (NSERC)",
+    "entity": "NATO",
     "status": "entity",
     "excluded_reason": "Null",
-    "category": "national government institutions",
-    "role_in_text": "Major funders for research and development of quantum technologies",
+    "category": "supranational government institutions",
+    "role_in_text": "Allied international organisation with which Denmark prioritizes collaboration.",
     "technology_area": "deep tech general",
-    "occurrence_sentence": "Major funders for research and development of quantum technologies include the Canada First Research Excellence Fund (CFREF) and Natural Sciences",
+    "occurrence_sentence": "Denmark is establishing strong security guardrails in navigating the international environment, particularly with non-EU actors, and prioritizes collaboration with NATO and other strong allies [9].",
     "source_document": "GlobalQuantumStrategies26.pdf",
-    "page": 3,
-    "canonical_actor_key": "natural sciences and engineering research council",
+    "page": 5,
+    "confidence": "high",
+    "canonical_actor_key": "nato",
     "aliases": [
-      "NSERC",
-      "Natural Sciences and Engineering Research Council",
-      "Natural Sciences and Engineering Research Council (NSERC)"
+      "NATO"
     ],
     "pages": [
-      3
+      5
     ],
     "mentions": [
       {
-        "entity": "Natural Sciences and Engineering Research Council (NSERC)",
-        "page": 3,
-        "role_in_text": "Major funders for research and development of quantum technologies",
-        "occurrence_sentence": "Major funders for research and development of quantum technologies include the Canada First Research Excellence Fund (CFREF) and Natural Sciences",
+        "entity": "NATO",
+        "page": 5,
+        "role_in_text": "Allied international organisation with which Denmark prioritizes collaboration.",
+        "occurrence_sentence": "Denmark is establishing strong security guardrails in navigating the international environment, particularly with non-EU actors, and prioritizes collaboration with NATO and other strong allies [9].",
         "source_document": "GlobalQuantumStrategies26.pdf"
       }
     ],
@@ -375,37 +1592,251 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "Novo Nordisk",
+    "entity": "NATO Center for Quantum Technologies",
     "status": "entity",
     "excluded_reason": "Null",
-    "category": "large enterprises",
-    "role_in_text": "major corporate foundation",
+    "category": "joint research centers",
+    "role_in_text": "New NATO center for quantum technologies selected to be sited in Denmark.",
     "technology_area": "quantum computing",
-    "occurrence_sentence": "In Denmark specifically, government investment is exceeded by a single huge corporate foundation—Novo Nordisk—which exerts major influence to steer quantum technologies toward use cases in biopharma and the life sciences.",
+    "occurrence_sentence": "In 2023, Denmark was selected as the site of a new NATO Center for Quantum Technologies, hosted at the Niels Bohr Institute in Copenhagen [13].",
     "source_document": "GlobalQuantumStrategies26.pdf",
-    "page": 9,
+    "page": 5,
     "confidence": "high",
-    "canonical_actor_key": "novo nordisk",
+    "canonical_actor_key": "nato center for quantum technologies",
     "aliases": [
-      "Novo Nordisk"
+      "NATO Center for Quantum Technologies"
     ],
     "pages": [
-      5,
-      9
+      5
     ],
     "mentions": [
       {
-        "entity": "Novo Nordisk",
+        "entity": "NATO Center for Quantum Technologies",
         "page": 5,
-        "role_in_text": "funding a national test center",
-        "occurrence_sentence": "Closely connected will be a national test center, funded through Novo Nordisk.",
+        "role_in_text": "New NATO center for quantum technologies selected to be sited in Denmark.",
+        "occurrence_sentence": "In 2023, Denmark was selected as the site of a new NATO Center for Quantum Technologies, hosted at the Niels Bohr Institute in Copenhagen [13].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Intermediary",
+    "sphere": "Multi",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Natural Sciences and Engineering Research Council (NSERC)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "Major funder for quantum R&D; runs the new Alliance Quantum funding scheme",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Major funders for research and development of quantum technologies include the Canada First Research Excellence Fund (CFREF) and Natural Sciences and Engineering Research Council (NSERC). Through NSERC, a new “Alliance Quantum” funding scheme is devoting around CAD 130 million (CHF 82 million) over seven years to allow for greater research and development collaborations—with CAD 100 million (CHF 63 million) targeted for domestic collaborations and CAD 30 million (CHF 19 million) for international collaborations.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 3,
+    "confidence": "high",
+    "canonical_actor_key": "natural sciences and engineering research council",
+    "aliases": [
+      "NSERC",
+      "Natural Sciences and Engineering Research Council",
+      "Natural Sciences and Engineering Research Council (NSERC)"
+    ],
+    "pages": [
+      3
+    ],
+    "mentions": [
+      {
+        "entity": "Natural Sciences and Engineering Research Council (NSERC)",
+        "page": 3,
+        "role_in_text": "Major funder for quantum R&D; runs the new Alliance Quantum funding scheme",
+        "occurrence_sentence": "Major funders for research and development of quantum technologies include the Canada First Research Excellence Fund (CFREF) and Natural Sciences and Engineering Research Council (NSERC). Through NSERC, a new “Alliance Quantum” funding scheme is devoting around CAD 130 million (CHF 82 million) over seven years to allow for greater research and development collaborations—with CAD 100 million (CHF 63 million) targeted for domestic collaborations and CAD 30 million (CHF 19 million) for international collaborations.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Netherlands",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "country",
+    "role_in_text": "Country with a quantum strategy pledging slightly over CHF 4 per person per annum and a centralized quantum governance approach.",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "The UK and Netherlands each hav e pledged slightly over CHF 4 pp/pa in their strategies, while Denmark has pledged around CHF 6.4 pp/pa.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 8,
+    "confidence": "high",
+    "canonical_actor_key": "netherlands",
+    "aliases": [
+      "Netherlands"
+    ],
+    "pages": [
+      1,
+      2,
+      6,
+      8,
+      9,
+      10
+    ],
+    "mentions": [
+      {
+        "entity": "Netherlands",
+        "page": 1,
+        "role_in_text": "Country whose national quantum strategy is comparatively analyzed in the chapter.",
+        "occurrence_sentence": "This chapter comparatively analyzes four national quantum strategies from Canada, Denmark, the Netherlands, and the UK.",
         "source_document": "GlobalQuantumStrategies26.pdf"
       },
       {
-        "entity": "Novo Nordisk",
+        "entity": "Netherlands",
+        "page": 2,
+        "role_in_text": "Country whose quantum strategy is described as one of four case studies",
+        "occurrence_sentence": "The aim of this chapter is to describe in detail the quantum strategies of four countries—Canada, Denmark, the Netherlands, and the United Kingdom—and then analytically compare their strategies and provide preliminary recommendations for Switzerland or other countries that may be considering creating their own strategy.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Netherlands",
+        "page": 6,
+        "role_in_text": "Country acting as public funder, having pledged around EUR 1 billion in public quantum investments and a EUR 62 million contribution to a trilateral program.",
+        "occurrence_sentence": "As of 2024, the Netherlands has pledged a total of around EUR 1 billion in public investments.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Netherlands",
+        "page": 8,
+        "role_in_text": "Country with a quantum strategy pledging slightly over CHF 4 per person per annum and a centralized quantum governance approach.",
+        "occurrence_sentence": "The UK and Netherlands each hav e pledged slightly over CHF 4 pp/pa in their strategies, while Denmark has pledged around CHF 6.4 pp/pa.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Netherlands",
         "page": 9,
-        "role_in_text": "major corporate foundation",
-        "occurrence_sentence": "In Denmark specifically, government investment is exceeded by a single huge corporate foundation—Novo Nordisk—which exerts major influence to steer quantum technologies toward use cases in biopharma and the life sciences.",
+        "role_in_text": "Country whose government argues that urgent action is required because other countries are not standing still; engages in bilateral calls and is integrated into the EU Quantum Flagship",
+        "occurrence_sentence": "The Netherlands and Denmark also beneﬁt from being core EU member states and are well integrated into the EU Quantum Flagship.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Netherlands",
+        "page": 10,
+        "role_in_text": "Cited as a comparison case with a more centralized quantum programme and with geographic density favouring cluster coordination.",
+        "occurrence_sentence": "As in Denmark and the Netherlands, the geographic density of Switzerland also lends itself to greater coordination of clusters, as opposed to dispersed regional hubs in countries like Canada.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Unknown",
+    "sphere": "Unknown",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "unknown_category",
+    "classification_needs_review": true,
+    "classification_review_reason": "unmapped_category:country"
+  },
+  {
+    "entity": "New Danish NATO Center for Quantum Technology",
+    "status": "entity",
+    "excluded_reason": "insufficient_context",
+    "category": "joint research centers",
+    "role_in_text": "Named centre for quantum technology, appearing only as a reference title",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "13. New Danish NATO Center for Quantum Technology. https://investindk.com/insights/new-danish-nato-center-for-quantum-technology (2024)",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 12,
+    "confidence": "low",
+    "canonical_actor_key": "new danish nato center for quantum technology",
+    "aliases": [
+      "New Danish NATO Center for Quantum Technology"
+    ],
+    "pages": [
+      12
+    ],
+    "mentions": [
+      {
+        "entity": "New Danish NATO Center for Quantum Technology",
+        "page": 12,
+        "role_in_text": "Named centre for quantum technology, appearing only as a reference title",
+        "occurrence_sentence": "13. New Danish NATO Center for Quantum Technology. https://investindk.com/insights/new-danish-nato-center-for-quantum-technology (2024)",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Intermediary",
+    "sphere": "Multi",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Niels Bohr Institute",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "Host institution of the NATO Center for Quantum Technologies in Copenhagen.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "In 2023, Denmark was selected as the site of a new NATO Center for Quantum Technologies, hosted at the Niels Bohr Institute in Copenhagen [13].",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 5,
+    "confidence": "high",
+    "canonical_actor_key": "niels bohr institute",
+    "aliases": [
+      "Niels Bohr Institute"
+    ],
+    "pages": [
+      5
+    ],
+    "mentions": [
+      {
+        "entity": "Niels Bohr Institute",
+        "page": 5,
+        "role_in_text": "Host institution of the NATO Center for Quantum Technologies in Copenhagen.",
+        "occurrence_sentence": "In 2023, Denmark was selected as the site of a new NATO Center for Quantum Technologies, hosted at the Niels Bohr Institute in Copenhagen [13].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "NKT Photonics",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "small and medium-sized enterprises",
+    "role_in_text": "Danish quantum company recently acquired by Hamamatsu.",
+    "technology_area": "photonics",
+    "occurrence_sentence": "Two other Danish quantum companies were recently acquired by international players: QDevil by Quantum Machines and NKT Photonics by Hamamatsu.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 5,
+    "confidence": "medium",
+    "canonical_actor_key": "nkt photonics",
+    "aliases": [
+      "NKT Photonics"
+    ],
+    "pages": [
+      5
+    ],
+    "mentions": [
+      {
+        "entity": "NKT Photonics",
+        "page": 5,
+        "role_in_text": "Danish quantum company recently acquired by Hamamatsu.",
+        "occurrence_sentence": "Two other Danish quantum companies were recently acquired by international players: QDevil by Quantum Machines and NKT Photonics by Hamamatsu.",
         "source_document": "GlobalQuantumStrategies26.pdf"
       }
     ],
@@ -419,29 +1850,73 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "Novonordisk Foundation",
+    "entity": "Novo Nordisk",
     "status": "entity",
     "excluded_reason": "Null",
-    "category": "non-governmental and non-profit organizations",
-    "role_in_text": "funding",
-    "technology_area": "quantum sensing",
-    "occurrence_sentence": "12. Researchers Aim to Advance Quantum Sensing to Transform Disease Diagnosis and Prevention. https://novonordiskfonden.dk/en/news/researchers-aim-to-advance-quantum-sensing-to-transform-disease-diagnosis-and-prevention/ (2024)",
+    "category": "large enterprises",
+    "role_in_text": "Funds the national test center closely connected to Quantum House Denmark.",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "Closely connected will be a national test center, funded through Novo Nordisk.",
     "source_document": "GlobalQuantumStrategies26.pdf",
-    "page": 12,
+    "page": 5,
     "confidence": "high",
-    "canonical_actor_key": "novonordisk foundation",
+    "canonical_actor_key": "novo nordisk",
     "aliases": [
-      "Novonordisk Foundation"
+      "Novo Nordisk"
     ],
     "pages": [
-      12
+      5,
+      9
     ],
     "mentions": [
       {
-        "entity": "Novonordisk Foundation",
-        "page": 12,
-        "role_in_text": "funding",
-        "occurrence_sentence": "12. Researchers Aim to Advance Quantum Sensing to Transform Disease Diagnosis and Prevention. https://novonordiskfonden.dk/en/news/researchers-aim-to-advance-quantum-sensing-to-transform-disease-diagnosis-and-prevention/ (2024)",
+        "entity": "Novo Nordisk",
+        "page": 5,
+        "role_in_text": "Funds the national test center closely connected to Quantum House Denmark.",
+        "occurrence_sentence": "Closely connected will be a national test center, funded through Novo Nordisk.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Novo Nordisk",
+        "page": 9,
+        "role_in_text": "Corporate foundation that exceeds government investment in Denmark and exerts major influence to steer quantum technologies toward biopharma and life-science use cases",
+        "occurrence_sentence": "In Denmark speciﬁcally, government investment is exceeded by a single huge corporate foundation—Novo Nordisk—which exerts major inﬂuence to steer quantum technologies toward use cases in biopharma and the life sciences.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Novo Nordisk Foundation",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "non-governmental and non-profit organizations",
+    "role_in_text": "Private foundation that established a Quantum Computing Program at the University of Copenhagen and funded a Copenhagen Center for Biomedical Quantum Sensing",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Most notably, the Novo Nordisk Foundation has established a Quantum Computing Program at the University of Copenhagen, pledging DKK 1.5 billion (CHF 189 million) in 2022 for a 12-year program to build fault-tolerant quantum hardware and algorithms to solve life-science problems [10].",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 4,
+    "confidence": "high",
+    "canonical_actor_key": "novo nordisk foundation",
+    "aliases": [
+      "Novo Nordisk Foundation"
+    ],
+    "pages": [
+      4
+    ],
+    "mentions": [
+      {
+        "entity": "Novo Nordisk Foundation",
+        "page": 4,
+        "role_in_text": "Private foundation that established a Quantum Computing Program at the University of Copenhagen and funded a Copenhagen Center for Biomedical Quantum Sensing",
+        "occurrence_sentence": "Most notably, the Novo Nordisk Foundation has established a Quantum Computing Program at the University of Copenhagen, pledging DKK 1.5 billion (CHF 189 million) in 2022 for a 12-year program to build fault-tolerant quantum hardware and algorithms to solve life-science problems [10].",
         "source_document": "GlobalQuantumStrategies26.pdf"
       }
     ],
@@ -459,9 +1934,9 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "supranational government institutions",
-    "role_in_text": "organization that provides characteristics of national science, technology, and innovation strategies",
+    "role_in_text": "International organisation whose characteristics of national science, technology and innovation strategies are cited as the framework for the chapter's discussion",
     "technology_area": "deep tech general",
-    "occurrence_sentence": "According to the OECD, national science, technology, and innovation strategies generally incorporate the following characteristics:",
+    "occurrence_sentence": "According to the OECD, national science, technology, and innova tion strategies generally incorporate the following characteristics:",
     "source_document": "GlobalQuantumStrategies26.pdf",
     "page": 2,
     "confidence": "high",
@@ -477,14 +1952,14 @@
       {
         "entity": "OECD",
         "page": 2,
-        "role_in_text": "organization that provides characteristics of national science, technology, and innovation strategies",
-        "occurrence_sentence": "According to the OECD, national science, technology, and innovation strategies generally incorporate the following characteristics:",
+        "role_in_text": "International organisation whose characteristics of national science, technology and innovation strategies are cited as the framework for the chapter's discussion",
+        "occurrence_sentence": "According to the OECD, national science, technology, and innova tion strategies generally incorporate the following characteristics:",
         "source_document": "GlobalQuantumStrategies26.pdf"
       },
       {
         "entity": "OECD",
         "page": 11,
-        "role_in_text": "provides a reference for national strategies for STI",
+        "role_in_text": "Intergovernmental organisation cited as source of national strategies for science, technology and innovation",
         "occurrence_sentence": "1. OECD National Strategies for STI. https://doi.org/10.1787/sti_in_outlook-2016-8-en (2016)",
         "source_document": "GlobalQuantumStrategies26.pdf"
       }
@@ -499,31 +1974,227 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "Quantum Delta Netherlands (QDNL)",
+    "entity": "PsiQuantum",
     "status": "entity",
     "excluded_reason": "Null",
-    "category": "business support institutions",
-    "role_in_text": "developing technology catalyst programs and action lines",
-    "technology_area": "quantum computing | quantum communication | quantum sensing",
-    "occurrence_sentence": "QDNL has developed three specific technology catalyst programs in quantum computing and simulation, quantum networking, and quantum sensing.",
+    "category": "other",
+    "role_in_text": "Quantum business whose return to the UK the UK Strategy hopes to attract.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "The UK Strategy also hopes to attract further quantum businesses to the UK, such as with the return of P siQuantum or the IBM collaboration on a National Centre for Digital Innovation [20, 23].",
     "source_document": "GlobalQuantumStrategies26.pdf",
-    "page": 6,
-    "confidence": "high",
-    "canonical_actor_key": "quantum delta netherlands",
+    "page": 7,
+    "confidence": "medium",
+    "canonical_actor_key": "psiquantum",
+    "aliases": [
+      "PsiQuantum"
+    ],
+    "pages": [
+      7
+    ],
+    "mentions": [
+      {
+        "entity": "PsiQuantum",
+        "page": 7,
+        "role_in_text": "Quantum business whose return to the UK the UK Strategy hopes to attract.",
+        "occurrence_sentence": "The UK Strategy also hopes to attract further quantum businesses to the UK, such as with the return of P siQuantum or the IBM collaboration on a National Centre for Digital Innovation [20, 23].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Unknown",
+    "sphere": "Unknown",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "unknown_category",
+    "classification_needs_review": true,
+    "classification_review_reason": "unmapped_category:other"
+  },
+  {
+    "entity": "QDevil",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "small and medium-sized enterprises",
+    "role_in_text": "Danish quantum company recently acquired by Quantum Machines.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Two other Danish quantum companies were recently acquired by international players: QDevil by Quantum Machines and NKT Photonics by Hamamatsu.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 5,
+    "confidence": "medium",
+    "canonical_actor_key": "qdevil",
+    "aliases": [
+      "QDevil"
+    ],
+    "pages": [
+      5
+    ],
+    "mentions": [
+      {
+        "entity": "QDevil",
+        "page": 5,
+        "role_in_text": "Danish quantum company recently acquired by Quantum Machines.",
+        "occurrence_sentence": "Two other Danish quantum companies were recently acquired by international players: QDevil by Quantum Machines and NKT Photonics by Hamamatsu.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "QDNL",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "New centralized organization in the Netherlands providing a single platform for all strategic quantum funding and activities.",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "On the opposite end of the spectrum is the Netherlands, which has created a new centralized organization, QDNL, that provides a single platform for all strategic quantum funding and activities.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 8,
+    "confidence": "medium",
+    "canonical_actor_key": "qdnl",
     "aliases": [
       "QDNL",
       "Quantum Delta Netherlands",
       "Quantum Delta Netherlands (QDNL)"
     ],
     "pages": [
-      6
+      5,
+      6,
+      8
     ],
     "mentions": [
       {
         "entity": "Quantum Delta Netherlands (QDNL)",
+        "page": 5,
+        "role_in_text": "Distinct nonprofit agency mandated to execute the Dutch quantum strategy and coordinate the Dutch quantum ecosystem.",
+        "occurrence_sentence": "Uniquely among the countries covered, the Dutch Strategy created a single prominent institution, Quantum Delta Netherlands (QDNL), to execute the Dutch quantum strategy.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "QDNL",
         "page": 6,
-        "role_in_text": "developing technology catalyst programs and action lines",
-        "occurrence_sentence": "QDNL has developed three specific technology catalyst programs in quantum computing and simulation, quantum networking, and quantum sensing.",
+        "role_in_text": "National quantum ecosystem institution that develops technology catalyst programs, action lines, and a physical site (House of Quantum) to build research, talent, and ecosystem activity; operates distinctly from government ministries.",
+        "occurrence_sentence": "QDNL has developed three speciﬁc technology catalyst programs in quantum computing and simulation, quantum networking, and quantum sensing.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "QDNL",
+        "page": 8,
+        "role_in_text": "New centralized organization in the Netherlands providing a single platform for all strategic quantum funding and activities.",
+        "occurrence_sentence": "On the opposite end of the spectrum is the Netherlands, which has created a new centralized organization, QDNL, that provides a single platform for all strategic quantum funding and activities.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "QT/e",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "Preexisting main quantum research center located in Eindhoven, part of the geographic density of Dutch quantum expertise.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "The three main preexisting quantum research centers (QuTech in Delft, QuSoft in Amsterdam, and QT/e in Eindhoven) are within roughly two hours travel distance [14].",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 6,
+    "confidence": "high",
+    "canonical_actor_key": "qt e",
+    "aliases": [
+      "QT/e"
+    ],
+    "pages": [
+      6
+    ],
+    "mentions": [
+      {
+        "entity": "QT/e",
+        "page": 6,
+        "role_in_text": "Preexisting main quantum research center located in Eindhoven, part of the geographic density of Dutch quantum expertise.",
+        "occurrence_sentence": "The three main preexisting quantum research centers (QuTech in Delft, QuSoft in Amsterdam, and QT/e in Eindhoven) are within roughly two hours travel distance [14].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Quantum City",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "business support institutions",
+    "role_in_text": "Regional innovation cluster in Calgary supporting commercialization",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "The government has pursued commercialization through large grants and investments directly in companies, as well as challenge programs and regional innovation clusters such as Quantum City in Calgary or DistriQ in Sherbrooke [2, 5].",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 3,
+    "confidence": "high",
+    "canonical_actor_key": "quantum city",
+    "aliases": [
+      "Quantum City"
+    ],
+    "pages": [
+      3
+    ],
+    "mentions": [
+      {
+        "entity": "Quantum City",
+        "page": 3,
+        "role_in_text": "Regional innovation cluster in Calgary supporting commercialization",
+        "occurrence_sentence": "The government has pursued commercialization through large grants and investments directly in companies, as well as challenge programs and regional innovation clusters such as Quantum City in Calgary or DistriQ in Sherbrooke [2, 5].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Intermediary",
+    "sphere": "Multi",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Quantum Delta NL",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "business support institutions",
+    "role_in_text": "Dutch quantum ecosystem organisation that publishes Delta Hubs and the Quantum Delta Programme and received national funding",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "15. Quantum Delta NL. Delta Hubs. https://quantumdelta.nl/delta-hubs (2024)",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 12,
+    "confidence": "medium",
+    "canonical_actor_key": "quantum delta nl",
+    "aliases": [
+      "Quantum Delta NL"
+    ],
+    "pages": [
+      12
+    ],
+    "mentions": [
+      {
+        "entity": "Quantum Delta NL",
+        "page": 12,
+        "role_in_text": "Dutch quantum ecosystem organisation that publishes Delta Hubs and the Quantum Delta Programme and received national funding",
+        "occurrence_sentence": "15. Quantum Delta NL. Delta Hubs. https://quantumdelta.nl/delta-hubs (2024)",
         "source_document": "GlobalQuantumStrategies26.pdf"
       }
     ],
@@ -541,8 +2212,8 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "business support institutions",
-    "role_in_text": "physical hub providing lab and office space, business development guidance, and networks",
-    "technology_area": "deep tech general",
+    "role_in_text": "Physical hub providing lab and office space, business development guidance, and networks across universities, startups, funders, and corporations.",
+    "technology_area": "quantum computing",
     "occurrence_sentence": "Denmark pledges to establish a Quantum House Denmark with approximately DKK 16 million (CHF 2 million) yearly funding.",
     "source_document": "GlobalQuantumStrategies26.pdf",
     "page": 5,
@@ -558,7 +2229,7 @@
       {
         "entity": "Quantum House Denmark",
         "page": 5,
-        "role_in_text": "physical hub providing lab and office space, business development guidance, and networks",
+        "role_in_text": "Physical hub providing lab and office space, business development guidance, and networks across universities, startups, funders, and corporations.",
         "occurrence_sentence": "Denmark pledges to establish a Quantum House Denmark with approximately DKK 16 million (CHF 2 million) yearly funding.",
         "source_document": "GlobalQuantumStrategies26.pdf"
       }
@@ -573,29 +2244,377 @@
     "classification_review_reason": ""
   },
   {
+    "entity": "Quantum Machines",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "small and medium-sized enterprises",
+    "role_in_text": "International player that acquired QDevil.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Two other Danish quantum companies were recently acquired by international players: QDevil by Quantum Machines and NKT Photonics by Hamamatsu.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 5,
+    "confidence": "low",
+    "canonical_actor_key": "quantum machines",
+    "aliases": [
+      "Quantum Machines"
+    ],
+    "pages": [
+      5
+    ],
+    "mentions": [
+      {
+        "entity": "Quantum Machines",
+        "page": 5,
+        "role_in_text": "International player that acquired QDevil.",
+        "occurrence_sentence": "Two other Danish quantum companies were recently acquired by international players: QDevil by Quantum Machines and NKT Photonics by Hamamatsu.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Quantum Metrology Lab",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "Quantum research lab that is part of a funded network of Quantum Research Hubs, located at the National Physical Laboratory.",
+    "technology_area": "quantum sensing",
+    "occurrence_sentence": "Since 2014, the UK has funded a network of four Quantum Research Hubs at universities and institutions, such as the Quantum Metrology Lab at the National Physical Laboratory and the National Quantum Computing Centre (NQQC), focused on building a scalable device.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 7,
+    "confidence": "medium",
+    "canonical_actor_key": "quantum metrology lab",
+    "aliases": [
+      "Quantum Metrology Lab"
+    ],
+    "pages": [
+      7
+    ],
+    "mentions": [
+      {
+        "entity": "Quantum Metrology Lab",
+        "page": 7,
+        "role_in_text": "Quantum research lab that is part of a funded network of Quantum Research Hubs, located at the National Physical Laboratory.",
+        "occurrence_sentence": "Since 2014, the UK has funded a network of four Quantum Research Hubs at universities and institutions, such as the Quantum Metrology Lab at the National Physical Laboratory and the National Quantum Computing Centre (NQQC), focused on building a scalable device.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "QuSoft",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "Preexisting main quantum research center located in Amsterdam, part of the geographic density of Dutch quantum expertise.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "The three main preexisting quantum research centers (QuTech in Delft, QuSoft in Amsterdam, and QT/e in Eindhoven) are within roughly two hours travel distance [14].",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 6,
+    "confidence": "high",
+    "canonical_actor_key": "qusoft",
+    "aliases": [
+      "QuSoft"
+    ],
+    "pages": [
+      6
+    ],
+    "mentions": [
+      {
+        "entity": "QuSoft",
+        "page": 6,
+        "role_in_text": "Preexisting main quantum research center located in Amsterdam, part of the geographic density of Dutch quantum expertise.",
+        "occurrence_sentence": "The three main preexisting quantum research centers (QuTech in Delft, QuSoft in Amsterdam, and QT/e in Eindhoven) are within roughly two hours travel distance [14].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "QuTech",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "Preexisting main quantum research center located in Delft, part of the geographic density of Dutch quantum expertise.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "The three main preexisting quantum research centers (QuTech in Delft, QuSoft in Amsterdam, and QT/e in Eindhoven) are within roughly two hours travel distance [14].",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 6,
+    "confidence": "high",
+    "canonical_actor_key": "qutech",
+    "aliases": [
+      "QuTech"
+    ],
+    "pages": [
+      6
+    ],
+    "mentions": [
+      {
+        "entity": "QuTech",
+        "page": 6,
+        "role_in_text": "Preexisting main quantum research center located in Delft, part of the geographic density of Dutch quantum expertise.",
+        "occurrence_sentence": "The three main preexisting quantum research centers (QuTech in Delft, QuSoft in Amsterdam, and QT/e in Eindhoven) are within roughly two hours travel distance [14].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Science|Business",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "media and cultural institutions",
+    "role_in_text": "Publication in which the Canada and Horizon Europe article appeared",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "8. D. Matthews, Canada Ofﬁcially Joins Horizon Europe, in Science|Business (2024)",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 11,
+    "confidence": "medium",
+    "canonical_actor_key": "science business",
+    "aliases": [
+      "Science|Business"
+    ],
+    "pages": [
+      11
+    ],
+    "mentions": [
+      {
+        "entity": "Science|Business",
+        "page": 11,
+        "role_in_text": "Publication in which the Canada and Horizon Europe article appeared",
+        "occurrence_sentence": "8. D. Matthews, Canada Ofﬁcially Joins Horizon Europe, in Science|Business (2024)",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Civil Society",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "South Korea",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "country",
+    "role_in_text": "Country with which additional quantum MoUs or partnerships have been announced since 2021.",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "Since 2021, additional quantum MoUs or partnerships have been announced with several countries, including Australia, Canada, Denmark, South Korea, and Germany [20].",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 8,
+    "confidence": "high",
+    "canonical_actor_key": "south korea",
+    "aliases": [
+      "South Korea"
+    ],
+    "pages": [
+      8
+    ],
+    "mentions": [
+      {
+        "entity": "South Korea",
+        "page": 8,
+        "role_in_text": "Country with which additional quantum MoUs or partnerships have been announced since 2021.",
+        "occurrence_sentence": "Since 2021, additional quantum MoUs or partnerships have been announced with several countries, including Australia, Canada, Denmark, South Korea, and Germany [20].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Unknown",
+    "sphere": "Unknown",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "unknown_category",
+    "classification_needs_review": true,
+    "classification_review_reason": "unmapped_category:country"
+  },
+  {
+    "entity": "Sparrow Quantum",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "small and medium-sized enterprises",
+    "role_in_text": "Notable Danish quantum company producing single-photon chips.",
+    "technology_area": "photonics",
+    "occurrence_sentence": "Sparrow Quantum, producer of single-photon chips, and Kvantify, a hybrid software builder, are among the most notable Danish players.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 5,
+    "confidence": "high",
+    "canonical_actor_key": "sparrow quantum",
+    "aliases": [
+      "Sparrow Quantum"
+    ],
+    "pages": [
+      5
+    ],
+    "mentions": [
+      {
+        "entity": "Sparrow Quantum",
+        "page": 5,
+        "role_in_text": "Notable Danish quantum company producing single-photon chips.",
+        "occurrence_sentence": "Sparrow Quantum, producer of single-photon chips, and Kvantify, a hybrid software builder, are among the most notable Danish players.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Swiss government",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "National government that has signed agreements to promote advanced technologies, sometimes including quantum, with other countries.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "The Swiss government has also signed agreements to promote broader advanced technologies, sometimes including quantum, with several other countries.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 10,
+    "confidence": "high",
+    "canonical_actor_key": "swiss government",
+    "aliases": [
+      "Swiss government"
+    ],
+    "pages": [
+      10
+    ],
+    "mentions": [
+      {
+        "entity": "Swiss government",
+        "page": 10,
+        "role_in_text": "National government that has signed agreements to promote advanced technologies, sometimes including quantum, with other countries.",
+        "occurrence_sentence": "The Swiss government has also signed agreements to promote broader advanced technologies, sometimes including quantum, with several other countries.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Swiss Quantum Commission",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "Body that identified the core values and priorities of the Swiss quantum ecosystem",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "In the Swiss case, the role of the Swiss National Quantum Initiative (NQI) will likely entail strengthening the core values and priorities of the Swiss quantum ecosystem, as identiﬁed by the Swiss Quantum Commission to include:",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 9,
+    "confidence": "medium",
+    "canonical_actor_key": "swiss quantum commission",
+    "aliases": [
+      "Swiss Quantum Commission"
+    ],
+    "pages": [
+      9,
+      12
+    ],
+    "mentions": [
+      {
+        "entity": "Swiss Quantum Commission",
+        "page": 9,
+        "role_in_text": "Body that identified the core values and priorities of the Swiss quantum ecosystem",
+        "occurrence_sentence": "In the Swiss case, the role of the Swiss National Quantum Initiative (NQI) will likely entail strengthening the core values and priorities of the Swiss quantum ecosystem, as identiﬁed by the Swiss Quantum Commission to include:",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Swiss Quantum Commission",
+        "page": 12,
+        "role_in_text": "Commission that issued recommendations for allocation of public funding for the Swiss Quantum Initiative strategy",
+        "occurrence_sentence": "25. Swiss Quantum Commission. Swiss Quantum Initiative—Strategy for 2025-2028: Recommendations for the allocation of public funding.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
     "entity": "Swissnex",
     "status": "entity",
     "excluded_reason": "Null",
     "category": "business support institutions",
-    "role_in_text": "affiliation",
+    "role_in_text": "Existing international platform that could be used to invite outside collaboration on Swiss quantum research.",
     "technology_area": "quantum computing",
-    "occurrence_sentence": "Swissnex, B oston, MA, USA",
+    "occurrence_sentence": "This might include new funding schemes, an international hub, or programs and initiatives using preexisting international platforms such as Swissnex.",
     "source_document": "GlobalQuantumStrategies26.pdf",
-    "page": 1,
-    "confidence": "high",
+    "page": 10,
+    "confidence": "low",
     "canonical_actor_key": "swissnex",
     "aliases": [
       "Swissnex"
     ],
     "pages": [
-      1
+      1,
+      10,
+      12
     ],
     "mentions": [
       {
         "entity": "Swissnex",
         "page": 1,
-        "role_in_text": "affiliation",
-        "occurrence_sentence": "Swissnex, B oston, MA, USA",
+        "role_in_text": "Institutional affiliation of the chapter author (Brendan Karch) in Boston, MA, USA.",
+        "occurrence_sentence": "B. Karch ( ) Swissnex, B oston, MA, USA",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Swissnex",
+        "page": 10,
+        "role_in_text": "Existing international platform that could be used to invite outside collaboration on Swiss quantum research.",
+        "occurrence_sentence": "This might include new funding schemes, an international hub, or programs and initiatives using preexisting international platforms such as Swissnex.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Swissnex",
+        "page": 12,
+        "role_in_text": "Global network of science and technology consulates connecting Switzerland with the world; employer of Brendan Karch",
+        "occurrence_sentence": "Swissnex is a global network of science and technology consulates connecting Switzerland and the world in education, research, and innovation.",
         "source_document": "GlobalQuantumStrategies26.pdf"
       }
     ],
@@ -613,11 +2632,11 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "country",
-    "role_in_text": "country with a quantum strategy",
-    "technology_area": "quantum computing",
-    "occurrence_sentence": "These priorities suggest that an overarching Swiss Quantum Strategy, if developed, may entail a “lighter touch” system of support for ongoing research and innovation, similar to the Canadian model, rather than a more centralized program as in the Dutch case.",
+    "role_in_text": "Country that has launched a national quantum initiative but has not yet created a national quantum strategy; the chapter's target for recommendations",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "Switzerland, while recently launching a Swiss National Quantum Initiative (NQI), has yet to create or deploy a national quantum strategy.",
     "source_document": "GlobalQuantumStrategies26.pdf",
-    "page": 10,
+    "page": 2,
     "confidence": "high",
     "canonical_actor_key": "switzerland",
     "aliases": [
@@ -625,21 +2644,37 @@
     ],
     "pages": [
       2,
-      10
+      9,
+      10,
+      11
     ],
     "mentions": [
       {
         "entity": "Switzerland",
         "page": 2,
-        "role_in_text": "country that has launched a Swiss National Quantum Initiative (NQI) but has yet to create or deploy a national quantum strategy",
+        "role_in_text": "Country that has launched a national quantum initiative but has not yet created a national quantum strategy; the chapter's target for recommendations",
         "occurrence_sentence": "Switzerland, while recently launching a Swiss National Quantum Initiative (NQI), has yet to create or deploy a national quantum strategy.",
         "source_document": "GlobalQuantumStrategies26.pdf"
       },
       {
         "entity": "Switzerland",
+        "page": 9,
+        "role_in_text": "Country for which the text discusses possible policy recommendations and the role of the Swiss National Quantum Initiative",
+        "occurrence_sentence": "It is not feasible to make any speciﬁc policy recommendations for Switzerland or other countries without quantum strategies, based solely on this survey of several other countries' national quantum strategies.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Switzerland",
         "page": 10,
-        "role_in_text": "country with a quantum strategy",
-        "occurrence_sentence": "These priorities suggest that an overarching Swiss Quantum Strategy, if developed, may entail a “lighter touch” system of support for ongoing research and innovation, similar to the Canadian model, rather than a more centralized program as in the Dutch case.",
+        "role_in_text": "Country whose research, talent, and innovation ecosystem and possible national quantum strategy are discussed; acts as a strategic ecosystem actor.",
+        "occurrence_sentence": "Preexisting initiatives such as new master's programs in quantum engineering and bachelor's programs at multiple universities of applied sciences are already creating a growing workforce, and Switzerland can build on its strength as a world-leading talent factory.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "Switzerland",
+        "page": 11,
+        "role_in_text": "Country whose quantum ecosystem and possible national quantum strategy are discussed as a policy and ecosystem actor",
+        "occurrence_sentence": "Nonetheless, given the competitive landscape as countries struggle to make large quantum breakthroughs, Switzerland will want to consider carefully whether a national quantum strategy can secure its future continued leading position and relevance in the emerging global quantum economy.",
         "source_document": "GlobalQuantumStrategies26.pdf"
       }
     ],
@@ -653,13 +2688,459 @@
     "classification_review_reason": "unmapped_category:country"
   },
   {
+    "entity": "Technical University of Denmark",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "universities",
+    "role_in_text": "Strong academic research cluster supporting Denmark's quantum ecosystem",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "The strongest academic research clusters to support this ecosystem are located at the University of Copenhagen, Technical University of Denmark, and Aarhus University.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 4,
+    "confidence": "high",
+    "canonical_actor_key": "technical university of denmark",
+    "aliases": [
+      "Technical University of Denmark"
+    ],
+    "pages": [
+      4
+    ],
+    "mentions": [
+      {
+        "entity": "Technical University of Denmark",
+        "page": 4,
+        "role_in_text": "Strong academic research cluster supporting Denmark's quantum ecosystem",
+        "occurrence_sentence": "The strongest academic research clusters to support this ecosystem are located at the University of Copenhagen, Technical University of Denmark, and Aarhus University.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Technology Magazine",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "media and cultural institutions",
+    "role_in_text": "Publication cited as source of article on UK quantum companies",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "22. K. Wheeler, Technology Magazine (2024). WhytheUKisWorldLeadingforQuantumCompanies",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 12,
+    "confidence": "medium",
+    "canonical_actor_key": "technology magazine",
+    "aliases": [
+      "Technology Magazine"
+    ],
+    "pages": [
+      12
+    ],
+    "mentions": [
+      {
+        "entity": "Technology Magazine",
+        "page": 12,
+        "role_in_text": "Publication cited as source of article on UK quantum companies",
+        "occurrence_sentence": "22. K. Wheeler, Technology Magazine (2024). WhytheUKisWorldLeadingforQuantumCompanies",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Civil Society",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "UK",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "country",
+    "role_in_text": "Acts as a funding and policy actor that has funded quantum research hubs, announced new hubs with GBP 160 million, and runs a national quantum strategy.",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "Since 2014, the UK has funded a network of four Quantum Research Hubs at universities and institutions, such as the Quantum Metrology Lab at the National Physical Laboratory and the National Quantum Computing Centre (NQQC), focused on building a scalable device.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 7,
+    "confidence": "high",
+    "canonical_actor_key": "uk",
+    "aliases": [
+      "UK",
+      "United Kingdom",
+      "United Kingdom (UK)"
+    ],
+    "pages": [
+      1,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "mentions": [
+      {
+        "entity": "UK",
+        "page": 1,
+        "role_in_text": "Country whose national quantum strategy is comparatively analyzed in the chapter.",
+        "occurrence_sentence": "This chapter comparatively analyzes four national quantum strategies from Canada, Denmark, the Netherlands, and the UK.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "UK",
+        "page": 7,
+        "role_in_text": "Acts as a funding and policy actor that has funded quantum research hubs, announced new hubs with GBP 160 million, and runs a national quantum strategy.",
+        "occurrence_sentence": "Since 2014, the UK has funded a network of four Quantum Research Hubs at universities and institutions, such as the Quantum Metrology Lab at the National Physical Laboratory and the National Quantum Computing Centre (NQQC), focused on building a scalable device.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "UK",
+        "page": 8,
+        "role_in_text": "Country pursuing international quantum partnerships and publishing a national quantum strategy with pledged public investment.",
+        "occurrence_sentence": "The UK has made notable advances in international partnerships.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "United Kingdom (UK)",
+        "page": 9,
+        "role_in_text": "Country that explicitly mentions competitive pressure from other governments and engages in bilateral or trilateral calls with other countries; set to benefit from EU framework funding",
+        "occurrence_sentence": "The UK, Canada, and the Netherlands have all engaged in bilateral (or trilateral) calls to build up speciﬁc relationships with other countries based on perceived mutual strengths and geographic proximity.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "UK",
+        "page": 10,
+        "role_in_text": "Country presented as a model for Switzerland, pursuing bilateral international quantum agreements and operating a large national quantum computing centre.",
+        "occurrence_sentence": "The UK provides a similar model to Switzerland: it is a European country with a strong foundation of research that has previously been excluded from core EU funding schemes and thus has been pushed to collaborate on a more bilateral basis internationally.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "UK",
+        "page": 12,
+        "role_in_text": "Country whose national quantum strategy and hubs are referenced",
+        "occurrence_sentence": "20. UK National Quantum Strategy.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "name_heuristic_research_institute",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "UK government",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "Government that signed the first major joint statement for bilateral quantum cooperation with the USA in 2021.",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "The government signed its first major joint statement for bilateral cooperation with the USA in 2021.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 8,
+    "confidence": "medium",
+    "canonical_actor_key": "uk government",
+    "aliases": [
+      "UK government"
+    ],
+    "pages": [
+      8
+    ],
+    "mentions": [
+      {
+        "entity": "UK government",
+        "page": 8,
+        "role_in_text": "Government that signed the first major joint statement for bilateral quantum cooperation with the USA in 2021.",
+        "occurrence_sentence": "The government signed its first major joint statement for bilateral cooperation with the USA in 2021.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "UK STFC Hartree Centre",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "Partner in five-year partnership with IBM to accelerate discovery and innovation with AI and quantum computing",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "23. UK STFC Hartree Centre and IBM Begin Five-Year, $\\pounds210 Million Partnership to Accelerate Discovery and Innovation with AI and Quantum Computing.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 12,
+    "confidence": "high",
+    "canonical_actor_key": "uk stfc hartree centre",
+    "aliases": [
+      "UK STFC Hartree Centre"
+    ],
+    "pages": [
+      12
+    ],
+    "mentions": [
+      {
+        "entity": "UK STFC Hartree Centre",
+        "page": 12,
+        "role_in_text": "Partner in five-year partnership with IBM to accelerate discovery and innovation with AI and quantum computing",
+        "occurrence_sentence": "23. UK STFC Hartree Centre and IBM Begin Five-Year, $\\pounds210 Million Partnership to Accelerate Discovery and Innovation with AI and Quantum Computing.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "United Kingdom",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "country",
+    "role_in_text": "Country acting as policy and funding actor, publishing a National Quantum Strategy and committing public funding to quantum technologies.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "The UK published its National Quantum Strategy (short: \"UK Strategy\") in March 2023.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 6,
+    "confidence": "high",
+    "canonical_actor_key": "united kingdom",
+    "aliases": [
+      "United Kingdom"
+    ],
+    "pages": [
+      2,
+      6
+    ],
+    "mentions": [
+      {
+        "entity": "United Kingdom",
+        "page": 2,
+        "role_in_text": "Country whose quantum strategy is described as one of four case studies",
+        "occurrence_sentence": "The aim of this chapter is to describe in detail the quantum strategies of four countries—Canada, Denmark, the Netherlands, and the United Kingdom—and then analytically compare their strategies and provide preliminary recommendations for Switzerland or other countries that may be considering creating their own strategy.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "United Kingdom",
+        "page": 6,
+        "role_in_text": "Country acting as policy and funding actor, publishing a National Quantum Strategy and committing public funding to quantum technologies.",
+        "occurrence_sentence": "The UK published its National Quantum Strategy (short: \"UK Strategy\") in March 2023.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Unknown",
+    "sphere": "Unknown",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "unknown_category",
+    "classification_needs_review": true,
+    "classification_review_reason": "unmapped_category:country"
+  },
+  {
+    "entity": "United States",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "country",
+    "role_in_text": "Bilateral partner with Switzerland in the Joint Statement of Cooperation in Quantum Technologies.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "The UK strategy of developing several bilateral agreements has been mirrored in early Swiss efforts, such as the Joint Statement of Cooperation in Quantum Technologies with the United States.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 10,
+    "confidence": "high",
+    "canonical_actor_key": "united states",
+    "aliases": [
+      "United States"
+    ],
+    "pages": [
+      10
+    ],
+    "mentions": [
+      {
+        "entity": "United States",
+        "page": 10,
+        "role_in_text": "Bilateral partner with Switzerland in the Joint Statement of Cooperation in Quantum Technologies.",
+        "occurrence_sentence": "The UK strategy of developing several bilateral agreements has been mirrored in early Swiss efforts, such as the Joint Statement of Cooperation in Quantum Technologies with the United States.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Unknown",
+    "sphere": "Unknown",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "unknown_category",
+    "classification_needs_review": true,
+    "classification_review_reason": "unmapped_category:country"
+  },
+  {
+    "entity": "Université de Sherbrooke",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "universities",
+    "role_in_text": "Offers a new Bachelor's in Quantum Science as part of talent development",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Much of the national initiative for talent development comes from individual university programs, such as a new Bachelor's in Quantum Science at Université de Sherbrooke or a new Master's at the University of Waterloo.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 3,
+    "confidence": "high",
+    "canonical_actor_key": "universit de sherbrooke",
+    "aliases": [
+      "Université de Sherbrooke"
+    ],
+    "pages": [
+      3
+    ],
+    "mentions": [
+      {
+        "entity": "Université de Sherbrooke",
+        "page": 3,
+        "role_in_text": "Offers a new Bachelor's in Quantum Science as part of talent development",
+        "occurrence_sentence": "Much of the national initiative for talent development comes from individual university programs, such as a new Bachelor's in Quantum Science at Université de Sherbrooke or a new Master's at the University of Waterloo.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "University of Copenhagen",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "universities",
+    "role_in_text": "Strong academic research cluster supporting Denmark's quantum ecosystem; host of Novo Nordisk Foundation Quantum Computing Program and IBM Quantum Hub",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "The strongest academic research clusters to support this ecosystem are located at the University of Copenhagen, Technical University of Denmark, and Aarhus University.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 4,
+    "confidence": "high",
+    "canonical_actor_key": "university of copenhagen",
+    "aliases": [
+      "University of Copenhagen"
+    ],
+    "pages": [
+      4
+    ],
+    "mentions": [
+      {
+        "entity": "University of Copenhagen",
+        "page": 4,
+        "role_in_text": "Strong academic research cluster supporting Denmark's quantum ecosystem; host of Novo Nordisk Foundation Quantum Computing Program and IBM Quantum Hub",
+        "occurrence_sentence": "The strongest academic research clusters to support this ecosystem are located at the University of Copenhagen, Technical University of Denmark, and Aarhus University.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "University of Toronto",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "universities",
+    "role_in_text": "Host university of the Creative Destruction Lab incubator",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "Incubators have played a large role, especially the Creative Destruction Lab from the University of Toronto, which has helped launch more than 50 quantum-related companies.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 3,
+    "confidence": "high",
+    "canonical_actor_key": "university of toronto",
+    "aliases": [
+      "University of Toronto"
+    ],
+    "pages": [
+      3
+    ],
+    "mentions": [
+      {
+        "entity": "University of Toronto",
+        "page": 3,
+        "role_in_text": "Host university of the Creative Destruction Lab incubator",
+        "occurrence_sentence": "Incubators have played a large role, especially the Creative Destruction Lab from the University of Toronto, which has helped launch more than 50 quantum-related companies.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "University of Waterloo",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "universities",
+    "role_in_text": "Offers a new Master's in quantum as part of talent development",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Much of the national initiative for talent development comes from individual university programs, such as a new Bachelor's in Quantum Science at Université de Sherbrooke or a new Master's at the University of Waterloo.",
+    "source_document": "GlobalQuantumStrategies26.pdf",
+    "page": 3,
+    "confidence": "high",
+    "canonical_actor_key": "university of waterloo",
+    "aliases": [
+      "University of Waterloo"
+    ],
+    "pages": [
+      3
+    ],
+    "mentions": [
+      {
+        "entity": "University of Waterloo",
+        "page": 3,
+        "role_in_text": "Offers a new Master's in quantum as part of talent development",
+        "occurrence_sentence": "Much of the national initiative for talent development comes from individual university programs, such as a new Bachelor's in Quantum Science at Université de Sherbrooke or a new Master's at the University of Waterloo.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
     "entity": "USA",
     "status": "entity",
     "excluded_reason": "Null",
     "category": "country",
-    "role_in_text": "international partner",
-    "technology_area": "quantum computing",
-    "occurrence_sentence": "The UK has made notable advances in international partnerships. The government signed its first major joint statement for bilateral cooperation with the USA in 2021.",
+    "role_in_text": "Country that signed a bilateral cooperation joint statement with the UK in 2021.",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "The government signed its first major joint statement for bilateral cooperation with the USA in 2021.",
     "source_document": "GlobalQuantumStrategies26.pdf",
     "page": 8,
     "confidence": "high",
@@ -668,14 +3149,30 @@
       "USA"
     ],
     "pages": [
+      2,
+      7,
       8
     ],
     "mentions": [
       {
         "entity": "USA",
+        "page": 2,
+        "role_in_text": "Global leader in quantum technologies, noted as important but difficult to compare given its size and model",
+        "occurrence_sentence": "While the two global leaders in quantum technologies, the USA and China, are also important, it is more difﬁcult to draw useful comparisons given their large size and very different models—especially in the case of China, where public information is lacking and national autonomy is a primary aim.",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "USA",
+        "page": 7,
+        "role_in_text": "Competitor country that ranks first in private equity investment in quantum and is a source of higher salaries that draw UK talent.",
+        "occurrence_sentence": "At least 160 companies are active in the UK quantum sector, which ranks second globally in private equity investment after the USA [20, 22].",
+        "source_document": "GlobalQuantumStrategies26.pdf"
+      },
+      {
+        "entity": "USA",
         "page": 8,
-        "role_in_text": "international partner",
-        "occurrence_sentence": "The UK has made notable advances in international partnerships. The government signed its first major joint statement for bilateral cooperation with the USA in 2021.",
+        "role_in_text": "Country that signed a bilateral cooperation joint statement with the UK in 2021.",
+        "occurrence_sentence": "The government signed its first major joint statement for bilateral cooperation with the USA in 2021.",
         "source_document": "GlobalQuantumStrategies26.pdf"
       }
     ],

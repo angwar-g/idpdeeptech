@@ -1,5 +1,65 @@
 [
   {
+    "interaction_phrase": "work with many partners such as Bluefors",
+    "occurrence_sentence": "Our engineers work with many partners such as Bluefors and QM to co-develop our systems.",
+    "page": 13,
+    "source_actor": "Alice-Bob",
+    "source_document": "https://alice-bob.com/engineering",
+    "target_actor": "Bluefors",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "work with many partners such as QM",
+    "occurrence_sentence": "Our engineers work with many partners such as Bluefors and QM to co-develop our systems.",
+    "page": 13,
+    "source_actor": "Alice-Bob",
+    "source_document": "https://alice-bob.com/engineering",
+    "target_actor": "QM",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Alice-Bob",
+    "target_actor": "Bluefors",
+    "interaction_phrase": "work with many partners such as Bluefors",
+    "occurrence_sentence": "Our engineers work with many partners such as Bluefors and QM to co-develop our systems.",
+    "source_document": "https://alice-bob.com/engineering",
+    "page": 14,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Alice-Bob",
+    "target_actor": "QM",
+    "interaction_phrase": "work with many partners such as QM",
+    "occurrence_sentence": "Our engineers work with many partners such as Bluefors and QM to co-develop our systems.",
+    "source_document": "https://alice-bob.com/engineering",
+    "page": 14,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "together with Hyperion Research, we published a report",
+    "occurrence_sentence": "This is why, together with Hyperion Research, we published a report to explore what's next: early fault-tolerant quantum computers (eFTQC).",
+    "page": 10,
+    "source_actor": "Alice-Bob",
+    "source_document": "https://alice-bob.com/blog/beyond-moore-harnessing-quantum-for-the-next-era-of-hpc",
+    "target_actor": "Hyperion Research",
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Alice-Bob",
+    "target_actor": "Hyperion Research",
+    "interaction_phrase": "together with Hyperion Research",
+    "occurrence_sentence": "This is why, together with Hyperion Research, we published a report to explore what's next: early fault-tolerant quantum computers (eFTQC).",
+    "source_document": "https://alice-bob.com/blog/beyond-moore-harnessing-quantum-for-the-next-era-of-hpc",
+    "page": 11,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Alice-Bob",
     "target_actor": "Google Cloud",
     "interaction_phrase": "was launched on Google Cloud",
@@ -10,46 +70,6 @@
     "relation_label_confidence": "high"
   },
   {
-    "interaction_phrase": "Helium is available for research partnerships. Contact us: partnership@alice-bob.com",
-    "occurrence_sentence": "If you're a national lab, an HPC center, or a research team working on quantum error correction, we'd like to talk. Helium is available for research partnerships. Contact us: partnership@alice-bob.com",
-    "page": 11,
-    "source_actor": "Alice-Bob",
-    "source_document": "https://alice-bob.com/blog/this-is-not-a-product-launch",
-    "target_actor": "Helium",
-    "relation_label": "networking",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Helium",
-    "target_actor": "Alice-Bob",
-    "interaction_phrase": "Contact us: partnership@alice-bob.com",
-    "occurrence_sentence": "Helium is available for research partnerships. Contact us: partnership@alice-bob.com",
-    "source_document": "https://alice-bob.com/blog/this-is-not-a-product-launch",
-    "page": 12,
-    "relation_label": "networking",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Alice-Bob",
-    "target_actor": "Alice",
-    "interaction_phrase": "Alice & Bob",
-    "occurrence_sentence": "EU SUPREME Quantum Manufacturing Project Kicks Off in Helsinki with Alice & Bob as Consortium Partner",
-    "source_document": "https://alice-bob.com/newsroom",
-    "page": 10,
-    "relation_label": "technology_transfer",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Alice-Bob",
-    "target_actor": "Bob",
-    "interaction_phrase": "Alice & Bob",
-    "occurrence_sentence": "EU SUPREME Quantum Manufacturing Project Kicks Off in Helsinki with Alice & Bob as Consortium Partner",
-    "source_document": "https://alice-bob.com/newsroom",
-    "page": 10,
-    "relation_label": "technology_transfer",
-    "relation_label_confidence": "high"
-  },
-  {
     "interaction_phrase": "led by Future French Champions",
     "occurrence_sentence": "Alice & Bob Closes €100M Series B Led by Future French Champions (FFC), AVP and Bpifrance to Advance Towards a Useful Quantum Computer",
     "page": 9,
@@ -107,6 +127,26 @@
     "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release",
     "target_actor": "Bpifrance",
     "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "Alice & Bob founders: Théau Peronnin and Raphael Lescanne",
+    "occurrence_sentence": "Alice & Bob founders: Théau Peronnin and Raphael Lescanne",
+    "page": 9,
+    "source_actor": "Alice-Bob",
+    "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release",
+    "target_actor": "Raphaël Lescanne",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "interaction_phrase": "FFC is a partnership between QIA and Bpifrance",
+    "occurrence_sentence": "FFC is a partnership between QIA and Bpifrance.",
+    "page": 9,
+    "source_actor": "Future French Champions",
+    "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release",
+    "target_actor": "Bpifrance",
+    "relation_label": "networking",
     "relation_label_confidence": "high"
   },
   {
@@ -146,7 +186,7 @@
     "occurrence_sentence": "All Series A investors, Elaia Partners, Breega, Supernova Invest and Bpifrance, returned for the Series B round, joined by new institutional investors, FFC, AVP, and the EIC (European Innovation Council), reflecting broad market confidence in Alice & Bob's approach and future impact.",
     "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release",
     "page": 10,
-    "relation_label": "networking",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -156,7 +196,17 @@
     "occurrence_sentence": "All Series A investors, Elaia Partners, Breega, Supernova Invest and Bpifrance, returned for the Series B round, joined by new institutional investors, FFC, AVP, and the EIC (European Innovation Council), reflecting broad market confidence in Alice & Bob's approach and future impact.",
     "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release",
     "page": 10,
-    "relation_label": "networking",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Future French Champions",
+    "target_actor": "Alice-Bob",
+    "interaction_phrase": "joined by new institutional investors, FFC",
+    "occurrence_sentence": "All Series A investors, Elaia Partners, Breega, Supernova Invest and Bpifrance, returned for the Series B round, joined by new institutional investors, FFC, AVP, and the EIC (European Innovation Council), reflecting broad market confidence in Alice & Bob's approach and future impact.",
+    "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release",
+    "page": 10,
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -166,7 +216,17 @@
     "occurrence_sentence": "All Series A investors, Elaia Partners, Breega, Supernova Invest and Bpifrance, returned for the Series B round, joined by new institutional investors, FFC, AVP, and the EIC (European Innovation Council), reflecting broad market confidence in Alice & Bob's approach and future impact.",
     "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release",
     "page": 10,
-    "relation_label": "networking",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Raphaël Lescanne",
+    "target_actor": "Alice-Bob",
+    "interaction_phrase": "Alice & Bob founders",
+    "occurrence_sentence": "Alice & Bob founders: Théau Peronnin and Raphael Lescanne",
+    "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release",
+    "page": 10,
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -176,7 +236,7 @@
     "occurrence_sentence": "All Series A investors, Elaia Partners, Breega, Supernova Invest and Bpifrance, returned for the Series B round, joined by new institutional investors, FFC, AVP, and the EIC (European Innovation Council), reflecting broad market confidence in Alice & Bob's approach and future impact.",
     "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release",
     "page": 11,
-    "relation_label": "networking",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -186,7 +246,17 @@
     "occurrence_sentence": "All Series A investors, Elaia Partners, Breega, Supernova Invest and Bpifrance, returned for the Series B round, joined by new institutional investors, FFC, AVP, and the EIC (European Innovation Council), reflecting broad market confidence in Alice & Bob's approach and future impact.",
     "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release",
     "page": 11,
-    "relation_label": "networking",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Alice-Bob",
+    "target_actor": "Future French Champions",
+    "interaction_phrase": "joined by new institutional investors, FFC, AVP, and the EIC (European Innovation",
+    "occurrence_sentence": "All Series A investors, Elaia Partners, Breega, Supernova Invest and Bpifrance, returned for the Series B round, joined by new institutional investors, FFC, AVP, and the EIC (European Innovation Council), reflecting broad market confidence in Alice & Bob's approach and future impact.",
+    "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release",
+    "page": 11,
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -196,7 +266,27 @@
     "occurrence_sentence": "All Series A investors, Elaia Partners, Breega, Supernova Invest and Bpifrance, returned for the Series B round, joined by new institutional investors, FFC, AVP, and the EIC (European Innovation Council), reflecting broad market confidence in Alice & Bob's approach and future impact.",
     "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release",
     "page": 11,
-    "relation_label": "networking",
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "Future French Champions",
+    "target_actor": "Alice-Bob",
+    "interaction_phrase": "investing in Alice & Bob",
+    "occurrence_sentence": "In investing in Alice & Bob, Future French Champions recognizes the company as a French leader in quantum computing.",
+    "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release",
+    "page": 12,
+    "relation_label": "collaborative_leadership",
+    "relation_label_confidence": "high"
+  },
+  {
+    "source_actor": "AVP",
+    "target_actor": "Alice-Bob",
+    "interaction_phrase": "support the company",
+    "occurrence_sentence": "AVP is therefore proud to support the company in their mission to reduce the hardware requirements for building a practical, large-scale quantum computer.",
+    "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release",
+    "page": 12,
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -210,33 +300,23 @@
     "relation_label_confidence": "high"
   },
   {
-    "interaction_phrase": "stand behind the company",
-    "occurrence_sentence": "Since Alice & Bob's inception, Elaia Partners has been proud to stand behind the company as it strives to achieve energy, and hardware-efficient fault-tolerant quantum computers using cat qubits.",
+    "interaction_phrase": "support the company",
+    "occurrence_sentence": "AVP is therefore proud to support the company in their mission to reduce the hardware requirements for building a practical, large-scale quantum computer.",
     "page": 13,
-    "source_actor": "Elaia Partners",
+    "source_actor": "AVP",
     "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release",
     "target_actor": "Alice-Bob",
-    "relation_label": "networking",
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
-    "source_actor": "Future French Champions",
+    "source_actor": "Bpifrance Investissement",
     "target_actor": "Bpifrance",
-    "interaction_phrase": "the partnership between QIA and Bpifrance",
-    "occurrence_sentence": "Future French Champions is the partnership between QIA and Bpifrance, initiated in 2014.",
+    "interaction_phrase": "handles Bpifrance's equity investments",
+    "occurrence_sentence": "Bpifrance Investissement is the management company that handles Bpifrance's equity investments.",
     "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release",
-    "page": 14,
-    "relation_label": "networking",
-    "relation_label_confidence": "high"
-  },
-  {
-    "source_actor": "Future French Champions",
-    "target_actor": "Bpifrance",
-    "interaction_phrase": "the partnership between QIA and Bpifrance",
-    "occurrence_sentence": "Future French Champions is the partnership between QIA and Bpifrance, initiated in 2014.",
-    "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release",
-    "page": 15,
-    "relation_label": "networking",
+    "page": 16,
+    "relation_label": "collaborative_leadership",
     "relation_label_confidence": "high"
   },
   {
@@ -280,6 +360,16 @@
     "relation_label_confidence": "high"
   },
   {
+    "source_actor": "Raphaël Lescanne",
+    "target_actor": "Alice-Bob",
+    "interaction_phrase": "start Alice & Bob",
+    "occurrence_sentence": "Raphaël's fellow PhD student, Théau, convinces him to start Alice & Bob and, together, to bring cat qubits from the lab to industry.",
+    "source_document": "https://alice-bob.com/thats-us",
+    "page": 10,
+    "relation_label": "networking",
+    "relation_label_confidence": "high"
+  },
+  {
     "source_actor": "Théau",
     "target_actor": "Alice-Bob",
     "interaction_phrase": "start Alice & Bob",
@@ -294,26 +384,6 @@
     "occurrence_sentence": "Raphaël's fellow PhD student, Théau, convinces him to start Alice & Bob and, together, to bring cat qubits from the lab to industry.",
     "page": 11,
     "source_actor": "Théau",
-    "source_document": "https://alice-bob.com/thats-us",
-    "target_actor": "Alice-Bob",
-    "relation_label": "networking",
-    "relation_label_confidence": "high"
-  },
-  {
-    "interaction_phrase": "Alice & Bob",
-    "occurrence_sentence": "Raphaël's fellow PhD student, Théau, convinces him to start Alice & Bob and, together, to bring cat qubits from the lab to industry.",
-    "page": 11,
-    "source_actor": "Alice",
-    "source_document": "https://alice-bob.com/thats-us",
-    "target_actor": "Alice-Bob",
-    "relation_label": "networking",
-    "relation_label_confidence": "high"
-  },
-  {
-    "interaction_phrase": "Alice & Bob",
-    "occurrence_sentence": "Raphaël's fellow PhD student, Théau, convinces him to start Alice & Bob and, together, to bring cat qubits from the lab to industry.",
-    "page": 11,
-    "source_actor": "Bob",
     "source_document": "https://alice-bob.com/thats-us",
     "target_actor": "Alice-Bob",
     "relation_label": "networking",

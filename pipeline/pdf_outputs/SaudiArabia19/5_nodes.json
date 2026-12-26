@@ -3,13 +3,13 @@
     "entity": "Alfonso Rubio Manzanares",
     "status": "entity",
     "excluded_reason": "Null",
-    "category": "individual",
-    "role_in_text": "Co-founder and CEO of Entanglement Partners and President of Barcelonaqbit-bqb, the Quantum Information & CyberseQurity Think Tank",
+    "category": "innovation organizer",
+    "role_in_text": "Co-founder and CEO of Entanglement Partners and President of Barcelonaqbit-bqb; interviewee acknowledged for contributions",
     "technology_area": "quantum computing",
     "occurrence_sentence": "Alfonso Rubio Manzanares, Co-founder and CEO of Entanglement Partners and President of Barcelonaqbit-bqb, the Quantum Information & CyberseQurity Think Tank",
     "source_document": "SaudiArabia19.pdf",
     "page": 14,
-    "confidence": "high",
+    "confidence": "medium",
     "canonical_actor_key": "alfonso rubio manzanares",
     "aliases": [
       "Alfonso Rubio Manzanares"
@@ -21,52 +21,44 @@
       {
         "entity": "Alfonso Rubio Manzanares",
         "page": 14,
-        "role_in_text": "Co-founder and CEO of Entanglement Partners and President of Barcelonaqbit-bqb, the Quantum Information & CyberseQurity Think Tank",
+        "role_in_text": "Co-founder and CEO of Entanglement Partners and President of Barcelonaqbit-bqb; interviewee acknowledged for contributions",
         "occurrence_sentence": "Alfonso Rubio Manzanares, Co-founder and CEO of Entanglement Partners and President of Barcelonaqbit-bqb, the Quantum Information & CyberseQurity Think Tank",
         "source_document": "SaudiArabia19.pdf"
       }
     ],
     "needs_review": false,
     "review_reason": "",
-    "helix": "Industry",
-    "sphere": "Single",
-    "r_and_d": "Assessed",
-    "classification_rule_source": "name_heuristic_industry",
-    "classification_needs_review": true,
-    "classification_review_reason": "individual_requires_role_classification"
+    "helix": "Intermediary",
+    "sphere": "Multi",
+    "r_and_d": "Non-R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
   },
   {
-    "entity": "Arthur D. Little",
+    "entity": "Alibaba",
     "status": "entity",
     "excluded_reason": "Null",
     "category": "large enterprises",
-    "role_in_text": "provided estimates based on scientific publications",
+    "role_in_text": "National technology champion supporting the QC efforts of the United States and China",
     "technology_area": "quantum computing",
-    "occurrence_sentence": "4 Arthur D, Little estimates based on scientific publications, December 2019",
+    "occurrence_sentence": "Both countries have the financial muscle to back QC R&D with billions of dollars and are also supported in their efforts by national technology champions such as Alibaba, Microsoft and IBM.",
     "source_document": "SaudiArabia19.pdf",
-    "page": 6,
+    "page": 12,
     "confidence": "high",
-    "canonical_actor_key": "arthur d little",
+    "canonical_actor_key": "alibaba",
     "aliases": [
-      "Arthur D. Little"
+      "Alibaba"
     ],
     "pages": [
-      6,
-      15
+      12
     ],
     "mentions": [
       {
-        "entity": "Arthur D. Little",
-        "page": 6,
-        "role_in_text": "provided estimates based on scientific publications",
-        "occurrence_sentence": "4 Arthur D, Little estimates based on scientific publications, December 2019",
-        "source_document": "SaudiArabia19.pdf"
-      },
-      {
-        "entity": "Arthur D. Little",
-        "page": 15,
-        "role_in_text": "consulting firm",
-        "occurrence_sentence": "Arthur D. Little has been at the forefront of innovation since 1886.",
+        "entity": "Alibaba",
+        "page": 12,
+        "role_in_text": "National technology champion supporting the QC efforts of the United States and China",
+        "occurrence_sentence": "Both countries have the financial muscle to back QC R&D with billions of dollars and are also supported in their efforts by national technology champions such as Alibaba, Microsoft and IBM.",
         "source_document": "SaudiArabia19.pdf"
       }
     ],
@@ -80,13 +72,212 @@
     "classification_review_reason": ""
   },
   {
+    "entity": "Arthur D. Little (ADL)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "Consulting firm describing itself as a thought leader linking strategy, innovation and transformation, serving Fortune 1000 companies and public sector organizations",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "ADL is present in the most important business centers around the world.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 15,
+    "confidence": "medium",
+    "canonical_actor_key": "arthur d little",
+    "aliases": [
+      "ADL",
+      "Arthur D, Little",
+      "Arthur D. Little",
+      "Arthur D. Little (ADL)"
+    ],
+    "pages": [
+      2,
+      6,
+      15
+    ],
+    "mentions": [
+      {
+        "entity": "Arthur D. Little",
+        "page": 2,
+        "role_in_text": "Author/consultant of the report; its conclusions are based on its professional judgement, secondary research and expert interviews; liability limited under commissioning terms.",
+        "occurrence_sentence": "Our conclusions are the results of the exercise of our best professional judgement, based in part upon materials and information provided to us by MCIT, secondary research, and expert interviews conducted by Arthur D. Little.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "Arthur D, Little",
+        "page": 6,
+        "role_in_text": "Source of estimates on quantum computer scaling, based on scientific publications (December 2019), cited in a footnote.",
+        "occurrence_sentence": "4 Arthur D, Little estimates based on scientific publications, December 2019",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "Arthur D. Little (ADL)",
+        "page": 15,
+        "role_in_text": "Consulting firm describing itself as a thought leader linking strategy, innovation and transformation, serving Fortune 1000 companies and public sector organizations",
+        "occurrence_sentence": "ADL is present in the most important business centers around the world.",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Arthur D. Little Japan",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "Employer of Tomoyo Matsuoka, Manager",
+    "technology_area": "unknown",
+    "occurrence_sentence": "Tomoyo Matsuoka, Manager at Arthur D. Little Japan, speaker at Quantum Summit \"q-summit\" in Tokyo in 2019",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 14,
+    "confidence": "low",
+    "canonical_actor_key": "arthur d little japan",
+    "aliases": [
+      "Arthur D. Little Japan"
+    ],
+    "pages": [
+      14
+    ],
+    "mentions": [
+      {
+        "entity": "Arthur D. Little Japan",
+        "page": 14,
+        "role_in_text": "Employer of Tomoyo Matsuoka, Manager",
+        "occurrence_sentence": "Tomoyo Matsuoka, Manager at Arthur D. Little Japan, speaker at Quantum Summit \"q-summit\" in Tokyo in 2019",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Barcelonaqbit-bqb",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "non-governmental and non-profit organizations",
+    "role_in_text": "Quantum Information & CyberseQurity Think Tank; Alfonso Rubio Manzanares is its President",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Alfonso Rubio Manzanares, Co-founder and CEO of Entanglement Partners and President of Barcelonaqbit-bqb, the Quantum Information & CyberseQurity Think Tank",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 14,
+    "confidence": "medium",
+    "canonical_actor_key": "barcelonaqbit bqb",
+    "aliases": [
+      "Barcelonaqbit-bqb"
+    ],
+    "pages": [
+      14
+    ],
+    "mentions": [
+      {
+        "entity": "Barcelonaqbit-bqb",
+        "page": 14,
+        "role_in_text": "Quantum Information & CyberseQurity Think Tank; Alfonso Rubio Manzanares is its President",
+        "occurrence_sentence": "Alfonso Rubio Manzanares, Co-founder and CEO of Entanglement Partners and President of Barcelonaqbit-bqb, the Quantum Information & CyberseQurity Think Tank",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Civil Society",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Bhagvan Kommadi",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "entrepreneurial scientist",
+    "role_in_text": "Founder of Quantica Computacao, the first Indian QC start-up; interviewee acknowledged",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Bhagvan Kommadi, Founder of Quantica Computacao, the first Indian QC start-up",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 14,
+    "confidence": "medium",
+    "canonical_actor_key": "bhagvan kommadi",
+    "aliases": [
+      "Bhagvan Kommadi"
+    ],
+    "pages": [
+      14
+    ],
+    "mentions": [
+      {
+        "entity": "Bhagvan Kommadi",
+        "page": 14,
+        "role_in_text": "Founder of Quantica Computacao, the first Indian QC start-up; interviewee acknowledged",
+        "occurrence_sentence": "Bhagvan Kommadi, Founder of Quantica Computacao, the first Indian QC start-up",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Intermediary",
+    "sphere": "Multi",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Canada",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "country",
+    "role_in_text": "Leading country that recently announced additional QC investments",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Other leading countries (including the United Kingdom, the Netherlands, Germany, Singapore, Canada and the European Union as a whole) have recently announced additional QC investments.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 7,
+    "confidence": "high",
+    "canonical_actor_key": "canada",
+    "aliases": [
+      "Canada"
+    ],
+    "pages": [
+      7
+    ],
+    "mentions": [
+      {
+        "entity": "Canada",
+        "page": 7,
+        "role_in_text": "Leading country that recently announced additional QC investments",
+        "occurrence_sentence": "Other leading countries (including the United Kingdom, the Netherlands, Germany, Singapore, Canada and the European Union as a whole) have recently announced additional QC investments.",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Unknown",
+    "sphere": "Unknown",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "unknown_category",
+    "classification_needs_review": true,
+    "classification_review_reason": "unmapped_category:country"
+  },
+  {
     "entity": "China",
     "status": "entity",
     "excluded_reason": "Null",
     "category": "country",
-    "role_in_text": "Investing in quantum computing",
+    "role_in_text": "Public funder committing USD 11.4 billion to the National Laboratory for Quantum Information Services in 2017, dwarfing other countries' QC spending",
     "technology_area": "quantum computing",
-    "occurrence_sentence": "China's 2017 commitment to spending USD 11.4 billion of public investment on the National Laboratory for Quantum Information Services, which is currently under construction in the Anhui province",
+    "occurrence_sentence": "China's 2017 commitment to spending USD 11.4 billion of public investment on the National Laboratory for Quantum Information Services, which is currently under construction in the Anhui province9, dwarfs the spend of other countries.",
     "source_document": "SaudiArabia19.pdf",
     "page": 7,
     "confidence": "high",
@@ -96,20 +287,28 @@
     ],
     "pages": [
       7,
+      10,
       12
     ],
     "mentions": [
       {
         "entity": "China",
         "page": 7,
-        "role_in_text": "Investing in quantum computing",
-        "occurrence_sentence": "China's 2017 commitment to spending USD 11.4 billion of public investment on the National Laboratory for Quantum Information Services, which is currently under construction in the Anhui province",
+        "role_in_text": "Public funder committing USD 11.4 billion to the National Laboratory for Quantum Information Services in 2017, dwarfing other countries' QC spending",
+        "occurrence_sentence": "China's 2017 commitment to spending USD 11.4 billion of public investment on the National Laboratory for Quantum Information Services, which is currently under construction in the Anhui province9, dwarfs the spend of other countries.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "China",
+        "page": 10,
+        "role_in_text": "Country fostering academic dialogue and collaboration between quantum-focused researchers and engaging the broader scientific community, acting as an ecosystem and policy actor.",
+        "occurrence_sentence": "Meanwhile, China is fostering academic dialogue and collaboration between quantum-focused researchers across scientific disciplines and institutions, engaging the broader scientific community to highlight and share relevant benefits.",
         "source_document": "SaudiArabia19.pdf"
       },
       {
         "entity": "China",
         "page": 12,
-        "role_in_text": "country with full-fledged QC strategy",
+        "role_in_text": "Country pursuing full-fledged QC strategies and funding QC R&D across the stack, acting as a strategic and funding actor",
         "occurrence_sentence": "Full-fledged strategies, which are followed by countries such as the US and China, cover initiatives across the entire QC stack.",
         "source_document": "SaudiArabia19.pdf"
       }
@@ -124,28 +323,45 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "Entanglement Partners",
+    "entity": "D-Wave Systems",
     "status": "entity",
     "excluded_reason": "Null",
-    "category": "small and medium-sized enterprises",
-    "role_in_text": "Co-founder and CEO of Entanglement Partners",
+    "category": "large enterprises",
+    "role_in_text": "Company that combined quantum computing and AI with Volkswagen to develop a traffic management system for real-time passenger number prediction and route optimization.",
     "technology_area": "quantum computing",
-    "occurrence_sentence": "Alfonso Rubio Manzanares, Co-founder and",
+    "occurrence_sentence": "For example, Volkswagen and D-Wave systems have combined both technologies to develop a traffic management system which allows real-time passenger number prediction and route optimization.",
     "source_document": "SaudiArabia19.pdf",
-    "page": 14,
-    "canonical_actor_key": "entanglement partners",
+    "page": 4,
+    "confidence": "medium",
+    "canonical_actor_key": "d wave systems",
     "aliases": [
-      "Entanglement Partners"
+      "D-Wave Systems"
     ],
     "pages": [
-      14
+      4,
+      6,
+      8
     ],
     "mentions": [
       {
-        "entity": "Entanglement Partners",
-        "page": 14,
-        "role_in_text": "Co-founder and CEO of Entanglement Partners",
-        "occurrence_sentence": "Alfonso Rubio Manzanares, Co-founder and",
+        "entity": "D-Wave Systems",
+        "page": 4,
+        "role_in_text": "Company that combined quantum computing and AI with Volkswagen to develop a traffic management system for real-time passenger number prediction and route optimization.",
+        "occurrence_sentence": "For example, Volkswagen and D-Wave systems have combined both technologies to develop a traffic management system which allows real-time passenger number prediction and route optimization.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "D-Wave Systems",
+        "page": 6,
+        "role_in_text": "Quantum computing hardware company; founded by Geordie Rose and cited as source for the 'Introduction to the D-Wave Quantum Hardware' document (2019), which states the scaling limit of about 10,000 qubits.",
+        "occurrence_sentence": "7 “Introduction to the D-Wave Quantum Hardware”, D-Wave Systems, \n2019",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "D-Wave Systems",
+        "page": 8,
+        "role_in_text": "Specialized Canadian QC company that received a cumulative investment of USD 177 million since 2012 from venture capitalists; currently the world leader in number of QC patents filed; partner in the Museum of the Future quantum computer",
+        "occurrence_sentence": "Moreover, venture capitalists are investing in specialized QC players such as Canadian company D-Wave Systems, which has received a cumulative investment of USD 177 million since 201211.",
         "source_document": "SaudiArabia19.pdf"
       }
     ],
@@ -159,28 +375,273 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "European Union",
+    "entity": "Dr. Arun Kumar Pati",
     "status": "entity",
     "excluded_reason": "Null",
-    "category": "country",
-    "role_in_text": "leading QC markets",
+    "category": "individual",
+    "role_in_text": "Professor of Quantum Information Theory, Quantum Computation, General Quantum Theory, and Foundations of Quantum Theory at the Harish Chandra Research Institute; interviewee acknowledged",
     "technology_area": "quantum computing",
-    "occurrence_sentence": "Countries such as Singapore are looking to attract of foreign talent for QC technological roles by reducing red tape. This happens at a time when leading QC markets such as the US and EU are facing talent acquisition challenges given stricter immigration policies.",
+    "occurrence_sentence": "Dr. Arun Kumar Pati, Professor of Quantum Information Theory, Quantum Computation, General Quantum Theory, and Foundations of Quantum Theory at the Harish Chandra Research Institute",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 14,
+    "confidence": "high",
+    "canonical_actor_key": "dr arun kumar pati",
+    "aliases": [
+      "Dr. Arun Kumar Pati"
+    ],
+    "pages": [
+      14
+    ],
+    "mentions": [
+      {
+        "entity": "Dr. Arun Kumar Pati",
+        "page": 14,
+        "role_in_text": "Professor of Quantum Information Theory, Quantum Computation, General Quantum Theory, and Foundations of Quantum Theory at the Harish Chandra Research Institute; interviewee acknowledged",
+        "occurrence_sentence": "Dr. Arun Kumar Pati, Professor of Quantum Information Theory, Quantum Computation, General Quantum Theory, and Foundations of Quantum Theory at the Harish Chandra Research Institute",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "name_heuristic_research_institute",
+    "classification_needs_review": true,
+    "classification_review_reason": "individual_requires_role_classification"
+  },
+  {
+    "entity": "Dr. Kevin Cullen",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "innovation organizer",
+    "role_in_text": "Vice President of Innovation and Economic Development at King Abdullah University of Science and Technology (KAUST); interviewee acknowledged",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "Dr. Kevin Cullen, Vice President of Innovation and Economic Development at King Abdullah University of Science and Technology (KAUST)",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 14,
+    "confidence": "medium",
+    "canonical_actor_key": "dr kevin cullen",
+    "aliases": [
+      "Dr. Kevin Cullen"
+    ],
+    "pages": [
+      14
+    ],
+    "mentions": [
+      {
+        "entity": "Dr. Kevin Cullen",
+        "page": 14,
+        "role_in_text": "Vice President of Innovation and Economic Development at King Abdullah University of Science and Technology (KAUST); interviewee acknowledged",
+        "occurrence_sentence": "Dr. Kevin Cullen, Vice President of Innovation and Economic Development at King Abdullah University of Science and Technology (KAUST)",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Intermediary",
+    "sphere": "Multi",
+    "r_and_d": "Non-R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Dubai Electricity and Water Authority (DEWA)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "sub-national government institutions",
+    "role_in_text": "Dubai public authority that announced plans in June 2018 to work with Microsoft to develop quantum-based energy optimization products; first organization outside the US to participate in Microsoft's Quantum program",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Additionally, in June 2018 the Dubai Electricity and Water Authority (DEWA) announced plans to work with Microsoft to develop quantum-based products to address energy optimization – an area where classical computers have serious limitations.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 8,
+    "confidence": "high",
+    "canonical_actor_key": "dubai electricity and water authority",
+    "aliases": [
+      "DEWA",
+      "Dubai Electricity and Water Authority",
+      "Dubai Electricity and Water Authority (DEWA)"
+    ],
+    "pages": [
+      8,
+      13,
+      15
+    ],
+    "mentions": [
+      {
+        "entity": "Dubai Electricity and Water Authority (DEWA)",
+        "page": 8,
+        "role_in_text": "Dubai public authority that announced plans in June 2018 to work with Microsoft to develop quantum-based energy optimization products; first organization outside the US to participate in Microsoft's Quantum program",
+        "occurrence_sentence": "Additionally, in June 2018 the Dubai Electricity and Water Authority (DEWA) announced plans to work with Microsoft to develop quantum-based products to address energy optimization – an area where classical computers have serious limitations.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "DEWA",
+        "page": 13,
+        "role_in_text": "Energy organisation allied with Microsoft to develop energy optimization solutions and to program and test quantum algorithms on Azure Quantum",
+        "occurrence_sentence": "Collaborations in place in other parts of the world include Volkswagen's and Google's work to develop batteries for electric vehicles, JP Morgan's and IBM's joint development of solutions related to risk assessment and portfolio optimization, and DEWA's alliance with Microsoft to develop energy optimization solutions.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "Dubai Electricity and Water Authority (DEWA)",
+        "page": 15,
+        "role_in_text": "Listed in the abbreviations as a public authority",
+        "occurrence_sentence": "DEWA – Dubai Electricity and Water Authority",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Entanglement Partners",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "small and medium-sized enterprises",
+    "role_in_text": "Company co-founded and led (as CEO) by Alfonso Rubio Manzanares",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Alfonso Rubio Manzanares, Co-founder and CEO of Entanglement Partners and President of Barcelonaqbit-bqb, the Quantum Information & CyberseQurity Think Tank",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 14,
+    "confidence": "medium",
+    "canonical_actor_key": "entanglement partners",
+    "aliases": [
+      "Entanglement Partners"
+    ],
+    "pages": [
+      14
+    ],
+    "mentions": [
+      {
+        "entity": "Entanglement Partners",
+        "page": 14,
+        "role_in_text": "Company co-founded and led (as CEO) by Alfonso Rubio Manzanares",
+        "occurrence_sentence": "Alfonso Rubio Manzanares, Co-founder and CEO of Entanglement Partners and President of Barcelonaqbit-bqb, the Quantum Information & CyberseQurity Think Tank",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "EU",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "supranational government institutions",
+    "role_in_text": "Leading QC market facing talent acquisition challenges given stricter immigration policies",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "This happens at a time when leading QC markets such as the US and EU are facing talent acquisition challenges given stricter immigration policies.",
     "source_document": "SaudiArabia19.pdf",
     "page": 11,
-    "canonical_actor_key": "european union",
+    "confidence": "medium",
+    "canonical_actor_key": "eu",
     "aliases": [
-      "European Union"
+      "EU"
     ],
     "pages": [
       11
     ],
     "mentions": [
       {
-        "entity": "European Union",
+        "entity": "EU",
         "page": 11,
-        "role_in_text": "leading QC markets",
-        "occurrence_sentence": "Countries such as Singapore are looking to attract of foreign talent for QC technological roles by reducing red tape. This happens at a time when leading QC markets such as the US and EU are facing talent acquisition challenges given stricter immigration policies.",
+        "role_in_text": "Leading QC market facing talent acquisition challenges given stricter immigration policies",
+        "occurrence_sentence": "This happens at a time when leading QC markets such as the US and EU are facing talent acquisition challenges given stricter immigration policies.",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "European Union",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "supranational government institutions",
+    "role_in_text": "Supranational body that recently announced additional QC investments as a whole",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Other leading countries (including the United Kingdom, the Netherlands, Germany, Singapore, Canada and the European Union as a whole) have recently announced additional QC investments.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 7,
+    "confidence": "high",
+    "canonical_actor_key": "european union",
+    "aliases": [
+      "EU",
+      "European Union",
+      "European Union (EU)"
+    ],
+    "pages": [
+      7,
+      15
+    ],
+    "mentions": [
+      {
+        "entity": "European Union",
+        "page": 7,
+        "role_in_text": "Supranational body that recently announced additional QC investments as a whole",
+        "occurrence_sentence": "Other leading countries (including the United Kingdom, the Netherlands, Germany, Singapore, Canada and the European Union as a whole) have recently announced additional QC investments.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "European Union (EU)",
+        "page": 15,
+        "role_in_text": "Listed in the abbreviations as a supranational bloc",
+        "occurrence_sentence": "EU – European Union",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "France",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "country",
+    "role_in_text": "Country acting as a policy actor by launching awareness campaigns and nurturing adoption of quantum technologies",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "France is launching campaigns to drive awareness of how the QC revolution may impact its economy and different industries, as well as looking to nurture the adoption of quantum technologies.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 11,
+    "confidence": "high",
+    "canonical_actor_key": "france",
+    "aliases": [
+      "France"
+    ],
+    "pages": [
+      11
+    ],
+    "mentions": [
+      {
+        "entity": "France",
+        "page": 11,
+        "role_in_text": "Country acting as a policy actor by launching awareness campaigns and nurturing adoption of quantum technologies",
+        "occurrence_sentence": "France is launching campaigns to drive awareness of how the QC revolution may impact its economy and different industries, as well as looking to nurture the adoption of quantum technologies.",
         "source_document": "SaudiArabia19.pdf"
       }
     ],
@@ -197,56 +658,120 @@
     "entity": "Gartner",
     "status": "entity",
     "excluded_reason": "Null",
-    "category": "business support institutions",
-    "role_in_text": "emerging technologies hype cycle",
-    "technology_area": "deep tech general",
+    "category": "large enterprises",
+    "role_in_text": "Research and advisory firm whose Emerging Technologies Hype Cycle first included quantum computing in 2005",
+    "technology_area": "quantum computing",
     "occurrence_sentence": "First included in Gartner's Emerging Technologies Hype Cycle in 2005, the quantum promise has been growing steadily.",
     "source_document": "SaudiArabia19.pdf",
     "page": 4,
-    "confidence": "high",
+    "confidence": "medium",
     "canonical_actor_key": "gartner",
     "aliases": [
       "Gartner"
     ],
     "pages": [
-      4,
-      9
+      4
     ],
     "mentions": [
       {
         "entity": "Gartner",
         "page": 4,
-        "role_in_text": "emerging technologies hype cycle",
+        "role_in_text": "Research and advisory firm whose Emerging Technologies Hype Cycle first included quantum computing in 2005",
         "occurrence_sentence": "First included in Gartner's Emerging Technologies Hype Cycle in 2005, the quantum promise has been growing steadily.",
-        "source_document": "SaudiArabia19.pdf"
-      },
-      {
-        "entity": "Gartner",
-        "page": 9,
-        "role_in_text": "published a strategy guide on quantum computing",
-        "occurrence_sentence": "As of 2019, there are over 1",
         "source_document": "SaudiArabia19.pdf"
       }
     ],
     "needs_review": false,
     "review_reason": "",
-    "helix": "Intermediary",
-    "sphere": "Multi",
+    "helix": "Industry",
+    "sphere": "Single",
     "r_and_d": "Assessed",
     "classification_rule_source": "category_rule",
     "classification_needs_review": false,
     "classification_review_reason": ""
   },
   {
+    "entity": "Geordie Rose",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "individual",
+    "role_in_text": "Founder of D-Wave Systems; coined the term 'Rose's law' for the growth pattern of quantum computing power.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "6 Term coined by Geordie Rose, founder of D-Wave Systems",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 6,
+    "confidence": "medium",
+    "canonical_actor_key": "geordie rose",
+    "aliases": [
+      "Geordie Rose"
+    ],
+    "pages": [
+      6
+    ],
+    "mentions": [
+      {
+        "entity": "Geordie Rose",
+        "page": 6,
+        "role_in_text": "Founder of D-Wave Systems; coined the term 'Rose's law' for the growth pattern of quantum computing power.",
+        "occurrence_sentence": "6 Term coined by Geordie Rose, founder of D-Wave Systems",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Unknown",
+    "sphere": "Unknown",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "unknown_category",
+    "classification_needs_review": true,
+    "classification_review_reason": "unmapped_category:individual; individual_requires_role_classification"
+  },
+  {
+    "entity": "Germany",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "country",
+    "role_in_text": "Leading country that recently announced additional QC investments",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Other leading countries (including the United Kingdom, the Netherlands, Germany, Singapore, Canada and the European Union as a whole) have recently announced additional QC investments.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 7,
+    "confidence": "high",
+    "canonical_actor_key": "germany",
+    "aliases": [
+      "Germany"
+    ],
+    "pages": [
+      7
+    ],
+    "mentions": [
+      {
+        "entity": "Germany",
+        "page": 7,
+        "role_in_text": "Leading country that recently announced additional QC investments",
+        "occurrence_sentence": "Other leading countries (including the United Kingdom, the Netherlands, Germany, Singapore, Canada and the European Union as a whole) have recently announced additional QC investments.",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Unknown",
+    "sphere": "Unknown",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "unknown_category",
+    "classification_needs_review": true,
+    "classification_review_reason": "unmapped_category:country"
+  },
+  {
     "entity": "Google",
     "status": "entity",
     "excluded_reason": "Null",
     "category": "large enterprises",
-    "role_in_text": "investing in QC",
+    "role_in_text": "Partner with Volkswagen in developing batteries for electric vehicles",
     "technology_area": "quantum computing",
-    "occurrence_sentence": "Leading tech companies such as Google, IBM, Intel and Microsoft are betting significantly on the development of QC, with undisclosed cumulative investments reaching billions of dollars.",
+    "occurrence_sentence": "Collaborations in place in other parts of the world include Volkswagen's and Google's work to develop batteries for electric vehicles, JP Morgan's and IBM's joint development of solutions related to risk assessment and portfolio optimization, and DEWA's alliance with Microsoft to develop energy optimization solutions.",
     "source_document": "SaudiArabia19.pdf",
-    "page": 8,
+    "page": 13,
     "confidence": "high",
     "canonical_actor_key": "google",
     "aliases": [
@@ -254,28 +779,36 @@
     ],
     "pages": [
       4,
-      8
+      8,
+      13
     ],
     "mentions": [
       {
         "entity": "Google",
         "page": 4,
-        "role_in_text": "claimed quantum supremacy",
-        "occurrence_sentence": "In October 2019 Google claimed “quantum supremacy” – solving in 200 seconds with a quantum computer a specific problem that would have required a significantly higher time to address with the most powerful available supercomputer.",
+        "role_in_text": "Company that claimed 'quantum supremacy' with a quantum computer solving a specific problem in 200 seconds",
+        "occurrence_sentence": "In October 2019 Google claimed “quantum supremacy” – solving in 200 seconds with a quantum computer a specific problem that would have required a significantly higher time1 to address with the most powerful available supercomputer.",
         "source_document": "SaudiArabia19.pdf"
       },
       {
         "entity": "Google",
         "page": 4,
-        "role_in_text": "Quantum computing technology provider",
+        "role_in_text": "Cited as the source of the estimate of about 10,000 years for solving a quantum supremacy problem.",
         "occurrence_sentence": "Between 2.5 days (according to IBM) and 10,000 years (according to Google), based on article “On Quantum Supremacy”, IBM, October 2019",
         "source_document": "SaudiArabia19.pdf"
       },
       {
         "entity": "Google",
         "page": 8,
-        "role_in_text": "investing in QC",
+        "role_in_text": "Leading tech company betting significantly on the development of QC, with undisclosed cumulative investments reaching billions of dollars",
         "occurrence_sentence": "Leading tech companies such as Google, IBM, Intel and Microsoft are betting significantly on the development of QC, with undisclosed cumulative investments reaching billions of dollars.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "Google",
+        "page": 13,
+        "role_in_text": "Partner with Volkswagen in developing batteries for electric vehicles",
+        "occurrence_sentence": "Collaborations in place in other parts of the world include Volkswagen's and Google's work to develop batteries for electric vehicles, JP Morgan's and IBM's joint development of solutions related to risk assessment and portfolio optimization, and DEWA's alliance with Microsoft to develop energy optimization solutions.",
         "source_document": "SaudiArabia19.pdf"
       }
     ],
@@ -293,9 +826,9 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "universities",
-    "role_in_text": "offers courses of QC cryptography",
+    "role_in_text": "University in Barcelona offering QC cryptography courses, sponsored by the Moscow Institute of Technology",
     "technology_area": "quantum cryptography",
-    "occurrence_sentence": "For example, Japanese telco NTT data has recently established a QC research center in Silicon Valley, and Harbour. Space University in Barcelona, which offers courses of QC cryptography, is sponsored by the Moscow Institute of Technology.",
+    "occurrence_sentence": "Harbour. Space University in Barcelona, which offers courses of QC cryptography, is sponsored by the Moscow Institute of Technology.",
     "source_document": "SaudiArabia19.pdf",
     "page": 13,
     "confidence": "high",
@@ -310,8 +843,44 @@
       {
         "entity": "Harbour. Space University",
         "page": 13,
-        "role_in_text": "offers courses of QC cryptography",
-        "occurrence_sentence": "For example, Japanese telco NTT data has recently established a QC research center in Silicon Valley, and Harbour. Space University in Barcelona, which offers courses of QC cryptography, is sponsored by the Moscow Institute of Technology.",
+        "role_in_text": "University in Barcelona offering QC cryptography courses, sponsored by the Moscow Institute of Technology",
+        "occurrence_sentence": "Harbour. Space University in Barcelona, which offers courses of QC cryptography, is sponsored by the Moscow Institute of Technology.",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Harish Chandra Research Institute",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "Institution where Dr. Arun Kumar Pati is a professor",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Dr. Arun Kumar Pati, Professor of Quantum Information Theory, Quantum Computation, General Quantum Theory, and Foundations of Quantum Theory at the Harish Chandra Research Institute",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 14,
+    "confidence": "high",
+    "canonical_actor_key": "harish chandra research institute",
+    "aliases": [
+      "Harish Chandra Research Institute"
+    ],
+    "pages": [
+      14
+    ],
+    "mentions": [
+      {
+        "entity": "Harish Chandra Research Institute",
+        "page": 14,
+        "role_in_text": "Institution where Dr. Arun Kumar Pati is a professor",
+        "occurrence_sentence": "Dr. Arun Kumar Pati, Professor of Quantum Information Theory, Quantum Computation, General Quantum Theory, and Foundations of Quantum Theory at the Harish Chandra Research Institute",
         "source_document": "SaudiArabia19.pdf"
       }
     ],
@@ -328,13 +897,13 @@
     "entity": "Hybridan LLP",
     "status": "entity",
     "excluded_reason": "Null",
-    "category": "small and medium-sized enterprises",
-    "role_in_text": "published a sector review on quantum computing",
+    "category": "other",
+    "role_in_text": "Author of the cited 'Sector Review: Quantum Computing' report (February 2019), used as a source for the text.",
     "technology_area": "quantum computing",
     "occurrence_sentence": "3 “Sector Review: Quantum Computing”, Hybridan LLP, February 2019",
     "source_document": "SaudiArabia19.pdf",
     "page": 6,
-    "confidence": "high",
+    "confidence": "medium",
     "canonical_actor_key": "hybridan llp",
     "aliases": [
       "Hybridan LLP"
@@ -346,8 +915,68 @@
       {
         "entity": "Hybridan LLP",
         "page": 6,
-        "role_in_text": "published a sector review on quantum computing",
+        "role_in_text": "Author of the cited 'Sector Review: Quantum Computing' report (February 2019), used as a source for the text.",
         "occurrence_sentence": "3 “Sector Review: Quantum Computing”, Hybridan LLP, February 2019",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Unknown",
+    "sphere": "Unknown",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "unknown_category",
+    "classification_needs_review": true,
+    "classification_review_reason": "unmapped_category:other"
+  },
+  {
+    "entity": "IBM",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "Partner with JP Morgan in joint development of solutions for risk assessment and portfolio optimization",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Collaborations in place in other parts of the world include Volkswagen's and Google's work to develop batteries for electric vehicles, JP Morgan's and IBM's joint development of solutions related to risk assessment and portfolio optimization, and DEWA's alliance with Microsoft to develop energy optimization solutions.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 13,
+    "confidence": "high",
+    "canonical_actor_key": "ibm",
+    "aliases": [
+      "IBM"
+    ],
+    "pages": [
+      4,
+      8,
+      12,
+      13
+    ],
+    "mentions": [
+      {
+        "entity": "IBM",
+        "page": 4,
+        "role_in_text": "Cited as the source of the estimate of about 2.5 days for solving a quantum supremacy problem and as the author of the article 'On Quantum Supremacy' (October 2019).",
+        "occurrence_sentence": "Between 2.5 days (according to IBM) and 10,000 years (according to Google), based on article “On Quantum Supremacy”, IBM, October 2019",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "IBM",
+        "page": 8,
+        "role_in_text": "Leading tech company betting significantly on the development of QC, with undisclosed cumulative investments reaching billions of dollars",
+        "occurrence_sentence": "Leading tech companies such as Google, IBM, Intel and Microsoft are betting significantly on the development of QC, with undisclosed cumulative investments reaching billions of dollars.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "IBM",
+        "page": 12,
+        "role_in_text": "National technology champion supporting the QC efforts of the United States and China",
+        "occurrence_sentence": "Both countries have the financial muscle to back QC R&D with billions of dollars and are also supported in their efforts by national technology champions such as Alibaba, Microsoft and IBM.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "IBM",
+        "page": 13,
+        "role_in_text": "Partner with JP Morgan in joint development of solutions for risk assessment and portfolio optimization",
+        "occurrence_sentence": "Collaborations in place in other parts of the world include Volkswagen's and Google's work to develop batteries for electric vehicles, JP Morgan's and IBM's joint development of solutions related to risk assessment and portfolio optimization, and DEWA's alliance with Microsoft to develop energy optimization solutions.",
         "source_document": "SaudiArabia19.pdf"
       }
     ],
@@ -361,36 +990,28 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "IBM",
+    "entity": "Intel",
     "status": "entity",
     "excluded_reason": "Null",
     "category": "large enterprises",
-    "role_in_text": "Quantum computing technology provider",
+    "role_in_text": "Leading tech company betting significantly on the development of QC, with undisclosed cumulative investments reaching billions of dollars",
     "technology_area": "quantum computing",
-    "occurrence_sentence": "Between 2.5 days (according to IBM) and 10,000 years (according to Google), based on article “On Quantum Supremacy”, IBM, October 2019",
+    "occurrence_sentence": "Leading tech companies such as Google, IBM, Intel and Microsoft are betting significantly on the development of QC, with undisclosed cumulative investments reaching billions of dollars.",
     "source_document": "SaudiArabia19.pdf",
-    "page": 4,
+    "page": 8,
     "confidence": "high",
-    "canonical_actor_key": "ibm",
+    "canonical_actor_key": "intel",
     "aliases": [
-      "IBM"
+      "Intel"
     ],
     "pages": [
-      4,
       8
     ],
     "mentions": [
       {
-        "entity": "IBM",
-        "page": 4,
-        "role_in_text": "Quantum computing technology provider",
-        "occurrence_sentence": "Between 2.5 days (according to IBM) and 10,000 years (according to Google), based on article “On Quantum Supremacy”, IBM, October 2019",
-        "source_document": "SaudiArabia19.pdf"
-      },
-      {
-        "entity": "IBM",
+        "entity": "Intel",
         "page": 8,
-        "role_in_text": "investing in QC",
+        "role_in_text": "Leading tech company betting significantly on the development of QC, with undisclosed cumulative investments reaching billions of dollars",
         "occurrence_sentence": "Leading tech companies such as Google, IBM, Intel and Microsoft are betting significantly on the development of QC, with undisclosed cumulative investments reaching billions of dollars.",
         "source_document": "SaudiArabia19.pdf"
       }
@@ -405,15 +1026,161 @@
     "classification_review_reason": ""
   },
   {
+    "entity": "Investopedia",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "media and cultural institutions",
+    "role_in_text": "Cited publisher of the definition of Moore's Law (September 2019) used as a source in a footnote.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "5 Moore's Law refers to the perception that the number of transistors \non a microchip doubles every two years, though the cost of computers \nis halved, Investopedia, September 2019",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 6,
+    "confidence": "medium",
+    "canonical_actor_key": "investopedia",
+    "aliases": [
+      "Investopedia"
+    ],
+    "pages": [
+      6
+    ],
+    "mentions": [
+      {
+        "entity": "Investopedia",
+        "page": 6,
+        "role_in_text": "Cited publisher of the definition of Moore's Law (September 2019) used as a source in a footnote.",
+        "occurrence_sentence": "5 Moore's Law refers to the perception that the number of transistors \non a microchip doubles every two years, though the cost of computers \nis halved, Investopedia, September 2019",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Civil Society",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Japan",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "country",
+    "role_in_text": "Country acting as a policy actor by promoting joint quantum technology research centers between industry and academia",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Japan is promoting joint quantum technology research centers between industry leaders and academia, to accelerate pre-competitive quantum research and development.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 11,
+    "confidence": "high",
+    "canonical_actor_key": "japan",
+    "aliases": [
+      "Japan"
+    ],
+    "pages": [
+      11
+    ],
+    "mentions": [
+      {
+        "entity": "Japan",
+        "page": 11,
+        "role_in_text": "Country acting as a policy actor by promoting joint quantum technology research centers between industry and academia",
+        "occurrence_sentence": "Japan is promoting joint quantum technology research centers between industry leaders and academia, to accelerate pre-competitive quantum research and development.",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "name_heuristic_industry",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "JP Morgan",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "Partner with IBM in joint development of solutions for risk assessment and portfolio optimization",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Collaborations in place in other parts of the world include Volkswagen's and Google's work to develop batteries for electric vehicles, JP Morgan's and IBM's joint development of solutions related to risk assessment and portfolio optimization, and DEWA's alliance with Microsoft to develop energy optimization solutions.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 13,
+    "confidence": "high",
+    "canonical_actor_key": "jp morgan",
+    "aliases": [
+      "JP Morgan"
+    ],
+    "pages": [
+      13
+    ],
+    "mentions": [
+      {
+        "entity": "JP Morgan",
+        "page": 13,
+        "role_in_text": "Partner with IBM in joint development of solutions for risk assessment and portfolio optimization",
+        "occurrence_sentence": "Collaborations in place in other parts of the world include Volkswagen's and Google's work to develop batteries for electric vehicles, JP Morgan's and IBM's joint development of solutions related to risk assessment and portfolio optimization, and DEWA's alliance with Microsoft to develop energy optimization solutions.",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "King Abdulaziz City for Science and Technology (KACST)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "Existing initiative with which the proposed quantum computing council should be coordinated.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Additionally, this project should be coordinated with existing initiatives such as King Abdulaziz City for Science and Technology (KACST).",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 13,
+    "confidence": "high",
+    "canonical_actor_key": "king abdulaziz city for science and technology",
+    "aliases": [
+      "KACST",
+      "King Abdulaziz City for Science and Technology",
+      "King Abdulaziz City for Science and Technology (KACST)"
+    ],
+    "pages": [
+      13
+    ],
+    "mentions": [
+      {
+        "entity": "King Abdulaziz City for Science and Technology (KACST)",
+        "page": 13,
+        "role_in_text": "Existing initiative with which the proposed quantum computing council should be coordinated.",
+        "occurrence_sentence": "Additionally, this project should be coordinated with existing initiatives such as King Abdulaziz City for Science and Technology (KACST).",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
     "entity": "King Abdullah University of Science and Technology (KAUST)",
     "status": "entity",
     "excluded_reason": "Null",
     "category": "universities",
-    "role_in_text": "university",
-    "technology_area": "unknown",
-    "occurrence_sentence": "KAUST – King Abdullah University of Science and Technology",
+    "role_in_text": "Employer of Dr. Kevin Cullen, Vice President of Innovation and Economic Development",
+    "technology_area": "deep tech general",
+    "occurrence_sentence": "Dr. Kevin Cullen, Vice President of Innovation and Economic Development at King Abdullah University of Science and Technology (KAUST)",
     "source_document": "SaudiArabia19.pdf",
-    "page": 15,
+    "page": 14,
     "confidence": "high",
     "canonical_actor_key": "king abdullah university of science and technology",
     "aliases": [
@@ -422,21 +1189,37 @@
       "King Abdullah University of Science and Technology (KAUST)"
     ],
     "pages": [
+      8,
       13,
+      14,
       15
     ],
     "mentions": [
       {
         "entity": "King Abdullah University of Science and Technology (KAUST)",
+        "page": 8,
+        "role_in_text": "Saudi institution that has begun QC research",
+        "occurrence_sentence": "In KSA, King Abdullah University of Science and Technology (KAUST), has begun QC research.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "KAUST",
         "page": 13,
-        "role_in_text": "academic institutions",
+        "role_in_text": "Academic institution proposed as a member of the quantum computing council and as a leading university that could create a specific quantum computing institute; hosts the Shaheen Supercomputing Laboratory.",
         "occurrence_sentence": "As well as public entities such as MCIT, this should include academic institutions such as KAUST and industry leaders.",
         "source_document": "SaudiArabia19.pdf"
       },
       {
         "entity": "King Abdullah University of Science and Technology (KAUST)",
+        "page": 14,
+        "role_in_text": "Employer of Dr. Kevin Cullen, Vice President of Innovation and Economic Development",
+        "occurrence_sentence": "Dr. Kevin Cullen, Vice President of Innovation and Economic Development at King Abdullah University of Science and Technology (KAUST)",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "King Abdullah University of Science and Technology (KAUST)",
         "page": 15,
-        "role_in_text": "university",
+        "role_in_text": "Listed in the abbreviations as a university",
         "occurrence_sentence": "KAUST – King Abdullah University of Science and Technology",
         "source_document": "SaudiArabia19.pdf"
       }
@@ -451,39 +1234,159 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "Kingdom of Saudi Arabia (KSA)",
+    "entity": "KSA",
     "status": "entity",
     "excluded_reason": "Null",
     "category": "country",
-    "role_in_text": "commissioned the report",
-    "technology_area": "deep tech general",
-    "occurrence_sentence": "This report was commissioned by the Ministry of Communications and Information Technology (MCIT), Kingdom of Saudi Arabia (KSA) on terms specifically limiting the liability of Arthur D. Little.",
+    "role_in_text": "Acts as a strategic actor that should focus on QCaaS opportunities, develop QC software and services capabilities, develop talent, and encourage Saudi companies to obtain QC tools.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "For this reason, KSA should focus on quantum computing-as-a-service (QCaaS) opportunities and prioritize development of QC software and services capabilities.",
     "source_document": "SaudiArabia19.pdf",
-    "page": 2,
-    "canonical_actor_key": "kingdom of saudi arabia",
+    "page": 3,
+    "confidence": "high",
+    "canonical_actor_key": "ksa",
     "aliases": [
       "KSA",
       "Kingdom of Saudi Arabia",
       "Kingdom of Saudi Arabia (KSA)"
     ],
     "pages": [
-      2
+      2,
+      3,
+      12,
+      13
     ],
     "mentions": [
       {
         "entity": "Kingdom of Saudi Arabia (KSA)",
         "page": 2,
-        "role_in_text": "commissioned the report",
+        "role_in_text": "Country for which the report's quantum computing policy options are developed; the commissioning government context.",
         "occurrence_sentence": "This report was commissioned by the Ministry of Communications and Information Technology (MCIT), Kingdom of Saudi Arabia (KSA) on terms specifically limiting the liability of Arthur D. Little.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "KSA",
+        "page": 3,
+        "role_in_text": "Acts as a strategic actor that should focus on QCaaS opportunities, develop QC software and services capabilities, develop talent, and encourage Saudi companies to obtain QC tools.",
+        "occurrence_sentence": "For this reason, KSA should focus on quantum computing-as-a-service (QCaaS) opportunities and prioritize development of QC software and services capabilities.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "KSA",
+        "page": 12,
+        "role_in_text": "Country that should develop its own QC policy and strategy, acting as the policy subject of the recommendations",
+        "occurrence_sentence": "KSA's strategy should be driven by the specific growth opportunities it wishes to pursue and the resources it wants to commit to this endeavor.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "KSA",
+        "page": 13,
+        "role_in_text": "Country acting as a policy actor that should define a quantum computing coordination body, encourage quantum computing talent development, and attract professionals through national policies.",
+        "occurrence_sentence": "n order to ensure that KSA takes full advantage of the QC wave, the country should define a formal QC coordination body.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "KSA",
+        "page": 13,
+        "role_in_text": "Country pursuing national policies to attract scientific and technological talent and positioned to lead quantum computing initiatives in the Middle East",
+        "occurrence_sentence": "This measure is aligned with KSA's recent national policies around attracting top scientific and technological talent.",
         "source_document": "SaudiArabia19.pdf"
       }
     ],
     "needs_review": false,
     "review_reason": "",
-    "helix": "Government",
+    "helix": "Unknown",
+    "sphere": "Unknown",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "unknown_category",
+    "classification_needs_review": true,
+    "classification_review_reason": "unmapped_category:country"
+  },
+  {
+    "entity": "Linköping University",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "universities",
+    "role_in_text": "University that announced a quantum simulation logic system deployable over a classical supercomputer, enabling organizations to test QC algorithms",
+    "technology_area": "quantum simulation",
+    "occurrence_sentence": "Moreover, as recently announced by Linköping University14, a quantum simulation logic system can be deployed over a classical supercomputer.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 9,
+    "confidence": "high",
+    "canonical_actor_key": "link ping university",
+    "aliases": [
+      "Linköping University"
+    ],
+    "pages": [
+      9
+    ],
+    "mentions": [
+      {
+        "entity": "Linköping University",
+        "page": 9,
+        "role_in_text": "University that announced a quantum simulation logic system deployable over a classical supercomputer, enabling organizations to test QC algorithms",
+        "occurrence_sentence": "Moreover, as recently announced by Linköping University14, a quantum simulation logic system can be deployed over a classical supercomputer.",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Microsoft",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "National technology champion supporting the QC efforts of the United States and China",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Both countries have the financial muscle to back QC R&D with billions of dollars and are also supported in their efforts by national technology champions such as Alibaba, Microsoft and IBM.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 12,
+    "confidence": "high",
+    "canonical_actor_key": "microsoft",
+    "aliases": [
+      "Microsoft"
+    ],
+    "pages": [
+      8,
+      12,
+      13
+    ],
+    "mentions": [
+      {
+        "entity": "Microsoft",
+        "page": 8,
+        "role_in_text": "Leading tech company betting significantly on QC development; also partner of DEWA in developing quantum-based energy optimization products through Microsoft's Quantum program",
+        "occurrence_sentence": "Leading tech companies such as Google, IBM, Intel and Microsoft are betting significantly on the development of QC, with undisclosed cumulative investments reaching billions of dollars.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "Microsoft",
+        "page": 12,
+        "role_in_text": "National technology champion supporting the QC efforts of the United States and China",
+        "occurrence_sentence": "Both countries have the financial muscle to back QC R&D with billions of dollars and are also supported in their efforts by national technology champions such as Alibaba, Microsoft and IBM.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "Microsoft",
+        "page": 13,
+        "role_in_text": "Technology partner of DEWA providing the Azure Quantum platform and a future quantum computer",
+        "occurrence_sentence": "As part of the deal, DEWA will be able to program and test quantum algorithms on Microsoft's “Azure Quantum” platform, which can be deployed on classical infrastructure.",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
     "sphere": "Single",
     "r_and_d": "Assessed",
-    "classification_rule_source": "name_heuristic_government",
+    "classification_rule_source": "category_rule",
     "classification_needs_review": false,
     "classification_review_reason": ""
   },
@@ -492,8 +1395,8 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "national government institutions",
-    "role_in_text": "commissioned the report",
-    "technology_area": "deep tech general",
+    "role_in_text": "Commissioned the report and provided materials and information used in it; co-disclaimer party with the Technology Foresight Center and Arthur D. Little.",
+    "technology_area": "quantum computing",
     "occurrence_sentence": "This report was commissioned by the Ministry of Communications and Information Technology (MCIT), Kingdom of Saudi Arabia (KSA) on terms specifically limiting the liability of Arthur D. Little.",
     "source_document": "SaudiArabia19.pdf",
     "page": 2,
@@ -506,21 +1409,29 @@
     ],
     "pages": [
       2,
-      13
+      13,
+      15
     ],
     "mentions": [
       {
         "entity": "Ministry of Communications and Information Technology (MCIT)",
         "page": 2,
-        "role_in_text": "commissioned the report",
+        "role_in_text": "Commissioned the report and provided materials and information used in it; co-disclaimer party with the Technology Foresight Center and Arthur D. Little.",
         "occurrence_sentence": "This report was commissioned by the Ministry of Communications and Information Technology (MCIT), Kingdom of Saudi Arabia (KSA) on terms specifically limiting the liability of Arthur D. Little.",
         "source_document": "SaudiArabia19.pdf"
       },
       {
-        "entity": "Ministry of Communications and Information Technology (MCIT)",
+        "entity": "MCIT",
         "page": 13,
-        "role_in_text": "public entities",
+        "role_in_text": "Public entity that should be part of the proposed quantum computing coordination council alongside academic institutions and industry leaders.",
         "occurrence_sentence": "As well as public entities such as MCIT, this should include academic institutions such as KAUST and industry leaders.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "Ministry of Communications and Information Technology (MCIT)",
+        "page": 15,
+        "role_in_text": "Listed in the abbreviations as a ministry",
+        "occurrence_sentence": "MCIT – Ministry of Communications and Information Technology",
         "source_document": "SaudiArabia19.pdf"
       }
     ],
@@ -537,12 +1448,13 @@
     "entity": "Moscow Institute of Technology",
     "status": "entity",
     "excluded_reason": "Null",
-    "category": "research institutes",
-    "role_in_text": "sponsors Harbour. Space University",
+    "category": "universities",
+    "role_in_text": "Sponsor of Harbour. Space University in Barcelona",
     "technology_area": "quantum cryptography",
-    "occurrence_sentence": "For example, Japanese telco NTT data has recently established a QC research center in Silicon Valley, and Harbour. Space University in Barcelona",
+    "occurrence_sentence": "Harbour. Space University in Barcelona, which offers courses of QC cryptography, is sponsored by the Moscow Institute of Technology.",
     "source_document": "SaudiArabia19.pdf",
     "page": 13,
+    "confidence": "high",
     "canonical_actor_key": "moscow institute of technology",
     "aliases": [
       "Moscow Institute of Technology"
@@ -554,8 +1466,8 @@
       {
         "entity": "Moscow Institute of Technology",
         "page": 13,
-        "role_in_text": "sponsors Harbour. Space University",
-        "occurrence_sentence": "For example, Japanese telco NTT data has recently established a QC research center in Silicon Valley, and Harbour. Space University in Barcelona",
+        "role_in_text": "Sponsor of Harbour. Space University in Barcelona",
+        "occurrence_sentence": "Harbour. Space University in Barcelona, which offers courses of QC cryptography, is sponsored by the Moscow Institute of Technology.",
         "source_document": "SaudiArabia19.pdf"
       }
     ],
@@ -569,37 +1481,37 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "National Academy of Sciences",
+    "entity": "Museum of the Future",
     "status": "entity",
     "excluded_reason": "Null",
-    "category": "research institutes",
-    "role_in_text": "published a report on quantum computing",
+    "category": "media and cultural institutions",
+    "role_in_text": "Dubai museum that will house the region's first quantum computer, in partnership with D-Wave",
     "technology_area": "quantum computing",
-    "occurrence_sentence": "As of 2019, there are over 100 academic groups and government-affiliated research teams involved in the various aspects of QC hardware – each with their own features and designs11. Promising models currently being explored include superconducting systems, ion traps, nitrogen vacancy, quantum dots and topological qubits.",
+    "occurrence_sentence": "The Museum of the Future in Dubai will house the region's first quantum computer, in partnership with D-Wave.",
     "source_document": "SaudiArabia19.pdf",
-    "page": 9,
+    "page": 8,
     "confidence": "high",
-    "canonical_actor_key": "national academy of sciences",
+    "canonical_actor_key": "museum of the future",
     "aliases": [
-      "National Academy of Sciences"
+      "Museum of the Future"
     ],
     "pages": [
-      9
+      8
     ],
     "mentions": [
       {
-        "entity": "National Academy of Sciences",
-        "page": 9,
-        "role_in_text": "published a report on quantum computing",
-        "occurrence_sentence": "As of 2019, there are over 100 academic groups and government-affiliated research teams involved in the various aspects of QC hardware – each with their own features and designs11. Promising models currently being explored include superconducting systems, ion traps, nitrogen vacancy, quantum dots and topological qubits.",
+        "entity": "Museum of the Future",
+        "page": 8,
+        "role_in_text": "Dubai museum that will house the region's first quantum computer, in partnership with D-Wave",
+        "occurrence_sentence": "The Museum of the Future in Dubai will house the region's first quantum computer, in partnership with D-Wave.",
         "source_document": "SaudiArabia19.pdf"
       }
     ],
     "needs_review": false,
     "review_reason": "",
-    "helix": "Academia",
+    "helix": "Civil Society",
     "sphere": "Single",
-    "r_and_d": "R&D",
+    "r_and_d": "Assessed",
     "classification_rule_source": "category_rule",
     "classification_needs_review": false,
     "classification_review_reason": ""
@@ -609,11 +1521,12 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "research institutes",
-    "role_in_text": "Receiving public investment",
+    "role_in_text": "Publicly funded national laboratory under construction in Anhui province, receiving USD 11.4 billion of public investment from China",
     "technology_area": "quantum computing",
-    "occurrence_sentence": "China's 2017 commitment to spending USD 11.4 billion of public investment on the National Laboratory for Quantum Information Services, which is currently under construction in the Anhui province",
+    "occurrence_sentence": "China's 2017 commitment to spending USD 11.4 billion of public investment on the National Laboratory for Quantum Information Services, which is currently under construction in the Anhui province9, dwarfs the spend of other countries.",
     "source_document": "SaudiArabia19.pdf",
     "page": 7,
+    "confidence": "high",
     "canonical_actor_key": "national laboratory for quantum information services",
     "aliases": [
       "National Laboratory for Quantum Information Services"
@@ -625,8 +1538,8 @@
       {
         "entity": "National Laboratory for Quantum Information Services",
         "page": 7,
-        "role_in_text": "Receiving public investment",
-        "occurrence_sentence": "China's 2017 commitment to spending USD 11.4 billion of public investment on the National Laboratory for Quantum Information Services, which is currently under construction in the Anhui province",
+        "role_in_text": "Publicly funded national laboratory under construction in Anhui province, receiving USD 11.4 billion of public investment from China",
+        "occurrence_sentence": "China's 2017 commitment to spending USD 11.4 billion of public investment on the National Laboratory for Quantum Information Services, which is currently under construction in the Anhui province9, dwarfs the spend of other countries.",
         "source_document": "SaudiArabia19.pdf"
       }
     ],
@@ -640,34 +1553,43 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "private companies",
+    "entity": "Nature Magazine",
     "status": "entity",
-    "excluded_reason": "not_specific",
-    "category": "large enterprises",
-    "role_in_text": "adopted different approaches to QC science development",
-    "technology_area": "quantum computing",
-    "occurrence_sentence": "Universities and private companies across the globe have adopted different approaches to QC science development, ranging from a “full stack” approach to specializing in specific areas.",
+    "excluded_reason": "Null",
+    "category": "media and cultural institutions",
+    "role_in_text": "Publisher of the cited article 'Simulating quantum many-body dynamics on a digital quantum computer' (November 2019).",
+    "technology_area": "quantum simulation",
+    "occurrence_sentence": "2 “Simulating quantum many-body dynamics on a digital quantum computer”, Nature Magazine, November 2019",
     "source_document": "SaudiArabia19.pdf",
-    "page": 9,
-    "canonical_actor_key": "private companies",
+    "page": 4,
+    "confidence": "medium",
+    "canonical_actor_key": "nature magazine",
     "aliases": [
-      "private companies"
+      "Nature Magazine"
     ],
     "pages": [
-      9
+      4,
+      8
     ],
     "mentions": [
       {
-        "entity": "private companies",
-        "page": 9,
-        "role_in_text": "adopted different approaches to QC science development",
-        "occurrence_sentence": "Universities and private companies across the globe have adopted different approaches to QC science development, ranging from a “full stack” approach to specializing in specific areas.",
+        "entity": "Nature Magazine",
+        "page": 4,
+        "role_in_text": "Publisher of the cited article 'Simulating quantum many-body dynamics on a digital quantum computer' (November 2019).",
+        "occurrence_sentence": "2 “Simulating quantum many-body dynamics on a digital quantum computer”, Nature Magazine, November 2019",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "Nature Magazine",
+        "page": 8,
+        "role_in_text": "Publication cited as the source of the global private QC funding figures (footnote 10)",
+        "occurrence_sentence": "10 “The quantum gold rush”, Nature Magazine, October 2019",
         "source_document": "SaudiArabia19.pdf"
       }
     ],
     "needs_review": false,
     "review_reason": "",
-    "helix": "Industry",
+    "helix": "Civil Society",
     "sphere": "Single",
     "r_and_d": "Assessed",
     "classification_rule_source": "category_rule",
@@ -675,36 +1597,29 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "Saudi Arabia",
+    "entity": "Netherlands",
     "status": "entity",
     "excluded_reason": "Null",
     "category": "country",
-    "role_in_text": "KSA should therefore not be a bystander and earn the “right to play” in this emerging field.",
+    "role_in_text": "Leading country that recently announced additional QC investments",
     "technology_area": "quantum computing",
-    "occurrence_sentence": "KSA should therefore not be a bystander and earn the “right to play” in this emerging field.",
+    "occurrence_sentence": "Other leading countries (including the United Kingdom, the Netherlands, Germany, Singapore, Canada and the European Union as a whole) have recently announced additional QC investments.",
     "source_document": "SaudiArabia19.pdf",
-    "page": 3,
+    "page": 7,
     "confidence": "high",
-    "canonical_actor_key": "saudi arabia",
+    "canonical_actor_key": "netherlands",
     "aliases": [
-      "Saudi Arabia"
+      "Netherlands"
     ],
     "pages": [
-      3
+      7
     ],
     "mentions": [
       {
-        "entity": "Saudi Arabia",
-        "page": 3,
-        "role_in_text": "KSA should therefore not be a bystander and earn the “right to play” in this emerging field.",
-        "occurrence_sentence": "KSA should therefore not be a bystander and earn the “right to play” in this emerging field.",
-        "source_document": "SaudiArabia19.pdf"
-      },
-      {
-        "entity": "Saudi Arabia",
-        "page": 3,
-        "role_in_text": "KSA should focus on quantum computing-as-a-service (QCaaS) opportunities and prioritize development of QC software and services capabilities.",
-        "occurrence_sentence": "KSA should focus on quantum computing-as-a-service (QCaaS) opportunities and prioritize development of QC software and services capabilities",
+        "entity": "Netherlands",
+        "page": 7,
+        "role_in_text": "Leading country that recently announced additional QC investments",
+        "occurrence_sentence": "Other leading countries (including the United Kingdom, the Netherlands, Germany, Singapore, Canada and the European Union as a whole) have recently announced additional QC investments.",
         "source_document": "SaudiArabia19.pdf"
       }
     ],
@@ -718,27 +1633,412 @@
     "classification_review_reason": "unmapped_category:country"
   },
   {
-    "entity": "Singapore",
+    "entity": "New York Times",
     "status": "entity",
-    "excluded_reason": "Null",
-    "category": "country",
-    "role_in_text": "Government promoting government-funded core research programs",
+    "excluded_reason": "other",
+    "category": "media and cultural institutions",
+    "role_in_text": "Cited as the publisher of a 2018 article on the shortage of quantum computing researchers in a footnote; appears only as a source reference.",
     "technology_area": "quantum computing",
-    "occurrence_sentence": "Other countries, such as Singapore and the UK, are promoting government-funded core research programs with different approaches, ranging from distributing small grants to funding projects that support long-term QC research.",
+    "occurrence_sentence": "15 “The Next Talent Shortage: Quantum Computing Researchers” – The New York Times, 2018",
     "source_document": "SaudiArabia19.pdf",
     "page": 10,
-    "canonical_actor_key": "singapore",
+    "confidence": "low",
+    "canonical_actor_key": "new york times",
     "aliases": [
-      "Singapore"
+      "New York Times"
     ],
     "pages": [
       10
     ],
     "mentions": [
       {
+        "entity": "New York Times",
+        "page": 10,
+        "role_in_text": "Cited as the publisher of a 2018 article on the shortage of quantum computing researchers in a footnote; appears only as a source reference.",
+        "occurrence_sentence": "15 “The Next Talent Shortage: Quantum Computing Researchers” – The New York Times, 2018",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Civil Society",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "NTT data",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "Japanese telco that has recently established a QC research center in Silicon Valley",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "For example, Japanese telco NTT data has recently established a QC research center in Silicon Valley, and Harbour.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 13,
+    "confidence": "high",
+    "canonical_actor_key": "ntt data",
+    "aliases": [
+      "NTT data"
+    ],
+    "pages": [
+      13
+    ],
+    "mentions": [
+      {
+        "entity": "NTT data",
+        "page": 13,
+        "role_in_text": "Japanese telco that has recently established a QC research center in Silicon Valley",
+        "occurrence_sentence": "For example, Japanese telco NTT data has recently established a QC research center in Silicon Valley, and Harbour.",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Quantica Computacao",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "small and medium-sized enterprises",
+    "role_in_text": "First Indian quantum computing start-up, founded by Bhagvan Kommadi",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Bhagvan Kommadi, Founder of Quantica Computacao, the first Indian QC start-up",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 14,
+    "confidence": "high",
+    "canonical_actor_key": "quantica computacao",
+    "aliases": [
+      "Quantica Computacao"
+    ],
+    "pages": [
+      14
+    ],
+    "mentions": [
+      {
+        "entity": "Quantica Computacao",
+        "page": 14,
+        "role_in_text": "First Indian quantum computing start-up, founded by Bhagvan Kommadi",
+        "occurrence_sentence": "Bhagvan Kommadi, Founder of Quantica Computacao, the first Indian QC start-up",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Saudi Aramco",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "Leading private sector player that already uses supercomputer systems and could be a potential QC investor",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Leading private sector players such as Saudi Aramco, which already uses supercomputer systems, could be potential QC investors.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 8,
+    "confidence": "high",
+    "canonical_actor_key": "saudi aramco",
+    "aliases": [
+      "Saudi Aramco"
+    ],
+    "pages": [
+      8
+    ],
+    "mentions": [
+      {
+        "entity": "Saudi Aramco",
+        "page": 8,
+        "role_in_text": "Leading private sector player that already uses supercomputer systems and could be a potential QC investor",
+        "occurrence_sentence": "Leading private sector players such as Saudi Aramco, which already uses supercomputer systems, could be potential QC investors.",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Science Business Magazine",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "media and cultural institutions",
+    "role_in_text": "Publication cited in footnote 8 as source of the article on governments pledging more cash for QC",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "8 “EU runs to catch up as governments pledge more cash for QC”, Science Business Magazine, November 2018",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 7,
+    "confidence": "low",
+    "canonical_actor_key": "science business magazine",
+    "aliases": [
+      "Science Business Magazine"
+    ],
+    "pages": [
+      7
+    ],
+    "mentions": [
+      {
+        "entity": "Science Business Magazine",
+        "page": 7,
+        "role_in_text": "Publication cited in footnote 8 as source of the article on governments pledging more cash for QC",
+        "occurrence_sentence": "8 “EU runs to catch up as governments pledge more cash for QC”, Science Business Magazine, November 2018",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Civil Society",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Shaheen Supercomputing Laboratory",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "Existing center at KAUST cited as a strength that could support a specific quantum computing institute.",
+    "technology_area": "other",
+    "occurrence_sentence": "Leading universities such as KAUST, which already possesses centers including the Shaheen Supercomputing Laboratory, could create a specific QC institute.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 13,
+    "confidence": "medium",
+    "canonical_actor_key": "shaheen supercomputing laboratory",
+    "aliases": [
+      "Shaheen Supercomputing Laboratory"
+    ],
+    "pages": [
+      13
+    ],
+    "mentions": [
+      {
+        "entity": "Shaheen Supercomputing Laboratory",
+        "page": 13,
+        "role_in_text": "Existing center at KAUST cited as a strength that could support a specific quantum computing institute.",
+        "occurrence_sentence": "Leading universities such as KAUST, which already possesses centers including the Shaheen Supercomputing Laboratory, could create a specific QC institute.",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Singapore",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "country",
+    "role_in_text": "Country promoting government-funded core research programs for QC, including distributing small grants, as a funding and policy actor.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Other countries, such as Singapore and the UK, are promoting government-funded core research programs with different approaches, ranging from distributing small grants to funding projects that support long-term QC research.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 10,
+    "confidence": "high",
+    "canonical_actor_key": "singapore",
+    "aliases": [
+      "Singapore"
+    ],
+    "pages": [
+      7,
+      10,
+      11,
+      12
+    ],
+    "mentions": [
+      {
+        "entity": "Singapore",
+        "page": 7,
+        "role_in_text": "Leading country that recently announced additional QC investments",
+        "occurrence_sentence": "Other leading countries (including the United Kingdom, the Netherlands, Germany, Singapore, Canada and the European Union as a whole) have recently announced additional QC investments.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
         "entity": "Singapore",
         "page": 10,
-        "role_in_text": "Government promoting government-funded core research programs",
+        "role_in_text": "Country promoting government-funded core research programs for QC, including distributing small grants, as a funding and policy actor.",
+        "occurrence_sentence": "Other countries, such as Singapore and the UK, are promoting government-funded core research programs with different approaches, ranging from distributing small grants to funding projects that support long-term QC research.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "Singapore",
+        "page": 11,
+        "role_in_text": "Country acting as a policy actor by reducing red tape to attract foreign talent for QC technological roles",
+        "occurrence_sentence": "Countries such as Singapore are looking to attract of foreign talent for QC technological roles by reducing red tape.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "Singapore",
+        "page": 12,
+        "role_in_text": "Country adopting a lean QC approach focused on QC capabilities and algorithms, acting as a policy actor",
+        "occurrence_sentence": "For this reason, a “lean QC approach” is being adopted by countries such as Singapore, focusing on developing QC capabilities and algorithms rather than heavily investing in QC hardware.",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "name_heuristic_government",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Technology Foresight Center",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "Unit within MCIT that, together with MCIT and Arthur D. Little, accepts no liability for third-party use of the report.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "The Ministry of Communications and Information Technology (MCIT) and the Technology Foresight Center within MCIT and Arthur D. Little accepts no duty of care or liability of any kind whatsoever to any such third party, and no responsibility for damages, if any, suffered by any third party as a result of decisions made, or not made, or actions taken, or not taken, based on this document.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 2,
+    "confidence": "high",
+    "canonical_actor_key": "technology foresight center",
+    "aliases": [
+      "Technology Foresight Center"
+    ],
+    "pages": [
+      2
+    ],
+    "mentions": [
+      {
+        "entity": "Technology Foresight Center",
+        "page": 2,
+        "role_in_text": "Unit within MCIT that, together with MCIT and Arthur D. Little, accepts no liability for third-party use of the report.",
+        "occurrence_sentence": "The Ministry of Communications and Information Technology (MCIT) and the Technology Foresight Center within MCIT and Arthur D. Little accepts no duty of care or liability of any kind whatsoever to any such third party, and no responsibility for damages, if any, suffered by any third party as a result of decisions made, or not made, or actions taken, or not taken, based on this document.",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Tomoyo Matsuoka",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "individual",
+    "role_in_text": "Manager at Arthur D. Little Japan and speaker at Quantum Summit in Tokyo in 2019; interviewee acknowledged",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Tomoyo Matsuoka, Manager at Arthur D. Little Japan, speaker at Quantum Summit \"q-summit\" in Tokyo in 2019",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 14,
+    "confidence": "medium",
+    "canonical_actor_key": "tomoyo matsuoka",
+    "aliases": [
+      "Tomoyo Matsuoka"
+    ],
+    "pages": [
+      14
+    ],
+    "mentions": [
+      {
+        "entity": "Tomoyo Matsuoka",
+        "page": 14,
+        "role_in_text": "Manager at Arthur D. Little Japan and speaker at Quantum Summit in Tokyo in 2019; interviewee acknowledged",
+        "occurrence_sentence": "Tomoyo Matsuoka, Manager at Arthur D. Little Japan, speaker at Quantum Summit \"q-summit\" in Tokyo in 2019",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Unknown",
+    "sphere": "Unknown",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "unknown_category",
+    "classification_needs_review": true,
+    "classification_review_reason": "unmapped_category:individual; individual_requires_role_classification"
+  },
+  {
+    "entity": "UAE",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "country",
+    "role_in_text": "First mover in launching QC-related initiatives in the Middle East",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "The Middle East is also starting to take its first steps towards developing QC capabilities, with the UAE a first mover in launching QC-related initiatives.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 8,
+    "confidence": "high",
+    "canonical_actor_key": "uae",
+    "aliases": [
+      "UAE"
+    ],
+    "pages": [
+      8
+    ],
+    "mentions": [
+      {
+        "entity": "UAE",
+        "page": 8,
+        "role_in_text": "First mover in launching QC-related initiatives in the Middle East",
+        "occurrence_sentence": "The Middle East is also starting to take its first steps towards developing QC capabilities, with the UAE a first mover in launching QC-related initiatives.",
+        "source_document": "SaudiArabia19.pdf"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Unknown",
+    "sphere": "Unknown",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "unknown_category",
+    "classification_needs_review": true,
+    "classification_review_reason": "unmapped_category:country"
+  },
+  {
+    "entity": "UK",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "country",
+    "role_in_text": "Country promoting government-funded core research programs for QC, as a funding and policy actor.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Other countries, such as Singapore and the UK, are promoting government-funded core research programs with different approaches, ranging from distributing small grants to funding projects that support long-term QC research.",
+    "source_document": "SaudiArabia19.pdf",
+    "page": 10,
+    "confidence": "high",
+    "canonical_actor_key": "uk",
+    "aliases": [
+      "UK"
+    ],
+    "pages": [
+      10
+    ],
+    "mentions": [
+      {
+        "entity": "UK",
+        "page": 10,
+        "role_in_text": "Country promoting government-funded core research programs for QC, as a funding and policy actor.",
         "occurrence_sentence": "Other countries, such as Singapore and the UK, are promoting government-funded core research programs with different approaches, ranging from distributing small grants to funding projects that support long-term QC research.",
         "source_document": "SaudiArabia19.pdf"
       }
@@ -753,45 +2053,29 @@
     "classification_review_reason": ""
   },
   {
-    "entity": "United States",
+    "entity": "United Kingdom",
     "status": "entity",
     "excluded_reason": "Null",
     "category": "country",
-    "role_in_text": "leading QC markets",
+    "role_in_text": "Leading country that recently announced additional QC investments",
     "technology_area": "quantum computing",
-    "occurrence_sentence": "Countries such as Singapore are looking to attract of foreign talent for QC technological roles by reducing red tape. This happens at a time when leading QC markets such as the US and EU are facing talent acquisition challenges given stricter immigration policies.",
+    "occurrence_sentence": "Other leading countries (including the United Kingdom, the Netherlands, Germany, Singapore, Canada and the European Union as a whole) have recently announced additional QC investments.",
     "source_document": "SaudiArabia19.pdf",
-    "page": 11,
+    "page": 7,
     "confidence": "high",
-    "canonical_actor_key": "united states",
+    "canonical_actor_key": "united kingdom",
     "aliases": [
-      "United States"
+      "United Kingdom"
     ],
     "pages": [
-      10,
-      11,
-      12
+      7
     ],
     "mentions": [
       {
-        "entity": "United States",
-        "page": 10,
-        "role_in_text": "Government creating national QC coordination bodies",
-        "occurrence_sentence": "The US and others have created national QC coordination bodies, identifying and prioritizing fundamental scientific or technology problems whose solutions will have major economic and scientific impact.",
-        "source_document": "SaudiArabia19.pdf"
-      },
-      {
-        "entity": "United States",
-        "page": 11,
-        "role_in_text": "leading QC markets",
-        "occurrence_sentence": "Countries such as Singapore are looking to attract of foreign talent for QC technological roles by reducing red tape. This happens at a time when leading QC markets such as the US and EU are facing talent acquisition challenges given stricter immigration policies.",
-        "source_document": "SaudiArabia19.pdf"
-      },
-      {
-        "entity": "United States",
-        "page": 12,
-        "role_in_text": "country with full-fledged QC strategy",
-        "occurrence_sentence": "Full-fledged strategies, which are followed by countries such as the US and China, cover initiatives across the entire QC stack.",
+        "entity": "United Kingdom",
+        "page": 7,
+        "role_in_text": "Leading country that recently announced additional QC investments",
+        "occurrence_sentence": "Other leading countries (including the United Kingdom, the Netherlands, Germany, Singapore, Canada and the European Union as a whole) have recently announced additional QC investments.",
         "source_document": "SaudiArabia19.pdf"
       }
     ],
@@ -805,38 +2089,62 @@
     "classification_review_reason": "unmapped_category:country"
   },
   {
-    "entity": "universities",
+    "entity": "US",
     "status": "entity",
-    "excluded_reason": "not_specific",
-    "category": "universities",
-    "role_in_text": "adopted different approaches to QC science development",
+    "excluded_reason": "Null",
+    "category": "country",
+    "role_in_text": "Country acting as a policy actor that has created a national consortium to coordinate QC industry engagement, and as a leading QC market facing talent challenges under stricter immigration policies",
     "technology_area": "quantum computing",
-    "occurrence_sentence": "Universities and private companies across the globe have adopted different approaches to QC science development, ranging from a “full stack” approach to specializing in specific areas.",
+    "occurrence_sentence": "In the US, a national consortium with participants from industry, academia and the government has been created to forecast and establish consensus on needs and roadblocks, coordinate efforts in pre-competitive research, address IP concerns and streamline technology-transfer mechanisms.",
     "source_document": "SaudiArabia19.pdf",
-    "page": 9,
+    "page": 11,
     "confidence": "high",
-    "canonical_actor_key": "universities",
+    "canonical_actor_key": "us",
     "aliases": [
-      "universities"
+      "US"
     ],
     "pages": [
-      9
+      7,
+      10,
+      11,
+      12
     ],
     "mentions": [
       {
-        "entity": "universities",
-        "page": 9,
-        "role_in_text": "adopted different approaches to QC science development",
-        "occurrence_sentence": "Universities and private companies across the globe have adopted different approaches to QC science development, ranging from a “full stack” approach to specializing in specific areas.",
+        "entity": "US",
+        "page": 7,
+        "role_in_text": "Policy actor that approved the National Quantum Initiative Act to accelerate its QC efforts and maintain scientific and technological leadership",
+        "occurrence_sentence": "The US, cognizant of the vital need to accelerate its QC efforts to maintain scientific and technological leadership, approved the “National Quantum Initiative Act” in late 2018, which sees an investment of USD 1.275 billion over 10 years 9.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "US",
+        "page": 10,
+        "role_in_text": "Country that has created national QC coordination bodies to identify and prioritize fundamental scientific or technology problems, acting as a policy actor in QC development.",
+        "occurrence_sentence": "The US and others have created national QC coordination bodies, identifying and prioritizing fundamental scientific or technology problems whose solutions will have major economic and scientific impact.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "US",
+        "page": 11,
+        "role_in_text": "Country acting as a policy actor that has created a national consortium to coordinate QC industry engagement, and as a leading QC market facing talent challenges under stricter immigration policies",
+        "occurrence_sentence": "In the US, a national consortium with participants from industry, academia and the government has been created to forecast and establish consensus on needs and roadblocks, coordinate efforts in pre-competitive research, address IP concerns and streamline technology-transfer mechanisms.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "US",
+        "page": 12,
+        "role_in_text": "Country pursuing full-fledged QC strategies and funding QC R&D across the stack, acting as a strategic and funding actor",
+        "occurrence_sentence": "Full-fledged strategies, which are followed by countries such as the US and China, cover initiatives across the entire QC stack.",
         "source_document": "SaudiArabia19.pdf"
       }
     ],
     "needs_review": false,
     "review_reason": "",
-    "helix": "Academia",
+    "helix": "Government",
     "sphere": "Single",
-    "r_and_d": "R&D",
-    "classification_rule_source": "category_rule",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "name_heuristic_government",
     "classification_needs_review": false,
     "classification_review_reason": ""
   },
@@ -845,25 +2153,41 @@
     "status": "entity",
     "excluded_reason": "Null",
     "category": "large enterprises",
-    "role_in_text": "intends to launch a quantum computing project commercially",
+    "role_in_text": "Partner with Google in developing batteries for electric vehicles, cited as an example of industry collaboration",
     "technology_area": "quantum computing",
-    "occurrence_sentence": "Currently at a pilot phase, Volkswagen intends to launch it commercially in the near term.",
+    "occurrence_sentence": "Collaborations in place in other parts of the world include Volkswagen's and Google's work to develop batteries for electric vehicles, JP Morgan's and IBM's joint development of solutions related to risk assessment and portfolio optimization, and DEWA's alliance with Microsoft to develop energy optimization solutions.",
     "source_document": "SaudiArabia19.pdf",
-    "page": 5,
+    "page": 13,
     "confidence": "high",
     "canonical_actor_key": "volkswagen",
     "aliases": [
       "Volkswagen"
     ],
     "pages": [
-      5
+      4,
+      5,
+      13
     ],
     "mentions": [
       {
         "entity": "Volkswagen",
+        "page": 4,
+        "role_in_text": "Leading company that combined quantum computing and AI with D-Wave systems to develop a traffic management system for real-time passenger number prediction and route optimization.",
+        "occurrence_sentence": "For example, Volkswagen and D-Wave systems have combined both technologies to develop a traffic management system which allows real-time passenger number prediction and route optimization.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "Volkswagen",
         "page": 5,
-        "role_in_text": "intends to launch a quantum computing project commercially",
+        "role_in_text": "Company at a pilot phase of a quantum computing application that intends to launch it commercially in the near term",
         "occurrence_sentence": "Currently at a pilot phase, Volkswagen intends to launch it commercially in the near term.",
+        "source_document": "SaudiArabia19.pdf"
+      },
+      {
+        "entity": "Volkswagen",
+        "page": 13,
+        "role_in_text": "Partner with Google in developing batteries for electric vehicles, cited as an example of industry collaboration",
+        "occurrence_sentence": "Collaborations in place in other parts of the world include Volkswagen's and Google's work to develop batteries for electric vehicles, JP Morgan's and IBM's joint development of solutions related to risk assessment and portfolio optimization, and DEWA's alliance with Microsoft to develop energy optimization solutions.",
         "source_document": "SaudiArabia19.pdf"
       }
     ],

@@ -1,0 +1,321 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        
+            <script>function neighbourhoodHighlight(params) {
+  // console.log("in nieghbourhoodhighlight");
+  allNodes = nodes.get({ returnType: "Object" });
+  // originalNodes = JSON.parse(JSON.stringify(allNodes));
+  // if something is selected:
+  if (params.nodes.length > 0) {
+    highlightActive = true;
+    var i, j;
+    var selectedNode = params.nodes[0];
+    var degrees = 2;
+
+    // mark all nodes as hard to read.
+    for (let nodeId in allNodes) {
+      // nodeColors[nodeId] = allNodes[nodeId].color;
+      allNodes[nodeId].color = "rgba(200,200,200,0.5)";
+      if (allNodes[nodeId].hiddenLabel === undefined) {
+        allNodes[nodeId].hiddenLabel = allNodes[nodeId].label;
+        allNodes[nodeId].label = undefined;
+      }
+    }
+    var connectedNodes = network.getConnectedNodes(selectedNode);
+    var allConnectedNodes = [];
+
+    // get the second degree nodes
+    for (i = 1; i < degrees; i++) {
+      for (j = 0; j < connectedNodes.length; j++) {
+        allConnectedNodes = allConnectedNodes.concat(
+          network.getConnectedNodes(connectedNodes[j])
+        );
+      }
+    }
+
+    // all second degree nodes get a different color and their label back
+    for (i = 0; i < allConnectedNodes.length; i++) {
+      // allNodes[allConnectedNodes[i]].color = "pink";
+      allNodes[allConnectedNodes[i]].color = "rgba(150,150,150,0.75)";
+      if (allNodes[allConnectedNodes[i]].hiddenLabel !== undefined) {
+        allNodes[allConnectedNodes[i]].label =
+          allNodes[allConnectedNodes[i]].hiddenLabel;
+        allNodes[allConnectedNodes[i]].hiddenLabel = undefined;
+      }
+    }
+
+    // all first degree nodes get their own color and their label back
+    for (i = 0; i < connectedNodes.length; i++) {
+      // allNodes[connectedNodes[i]].color = undefined;
+      allNodes[connectedNodes[i]].color = nodeColors[connectedNodes[i]];
+      if (allNodes[connectedNodes[i]].hiddenLabel !== undefined) {
+        allNodes[connectedNodes[i]].label =
+          allNodes[connectedNodes[i]].hiddenLabel;
+        allNodes[connectedNodes[i]].hiddenLabel = undefined;
+      }
+    }
+
+    // the main node gets its own color and its label back.
+    // allNodes[selectedNode].color = undefined;
+    allNodes[selectedNode].color = nodeColors[selectedNode];
+    if (allNodes[selectedNode].hiddenLabel !== undefined) {
+      allNodes[selectedNode].label = allNodes[selectedNode].hiddenLabel;
+      allNodes[selectedNode].hiddenLabel = undefined;
+    }
+  } else if (highlightActive === true) {
+    // console.log("highlightActive was true");
+    // reset all nodes
+    for (let nodeId in allNodes) {
+      // allNodes[nodeId].color = "purple";
+      allNodes[nodeId].color = nodeColors[nodeId];
+      // delete allNodes[nodeId].color;
+      if (allNodes[nodeId].hiddenLabel !== undefined) {
+        allNodes[nodeId].label = allNodes[nodeId].hiddenLabel;
+        allNodes[nodeId].hiddenLabel = undefined;
+      }
+    }
+    highlightActive = false;
+  }
+
+  // transform the object into an array
+  var updateArray = [];
+  if (params.nodes.length > 0) {
+    for (let nodeId in allNodes) {
+      if (allNodes.hasOwnProperty(nodeId)) {
+        // console.log(allNodes[nodeId]);
+        updateArray.push(allNodes[nodeId]);
+      }
+    }
+    nodes.update(updateArray);
+  } else {
+    // console.log("Nothing was selected");
+    for (let nodeId in allNodes) {
+      if (allNodes.hasOwnProperty(nodeId)) {
+        // console.log(allNodes[nodeId]);
+        // allNodes[nodeId].color = {};
+        updateArray.push(allNodes[nodeId]);
+      }
+    }
+    nodes.update(updateArray);
+  }
+}
+
+function filterHighlight(params) {
+  allNodes = nodes.get({ returnType: "Object" });
+  // if something is selected:
+  if (params.nodes.length > 0) {
+    filterActive = true;
+    let selectedNodes = params.nodes;
+
+    // hiding all nodes and saving the label
+    for (let nodeId in allNodes) {
+      allNodes[nodeId].hidden = true;
+      if (allNodes[nodeId].savedLabel === undefined) {
+        allNodes[nodeId].savedLabel = allNodes[nodeId].label;
+        allNodes[nodeId].label = undefined;
+      }
+    }
+
+    for (let i=0; i < selectedNodes.length; i++) {
+      allNodes[selectedNodes[i]].hidden = false;
+      if (allNodes[selectedNodes[i]].savedLabel !== undefined) {
+        allNodes[selectedNodes[i]].label = allNodes[selectedNodes[i]].savedLabel;
+        allNodes[selectedNodes[i]].savedLabel = undefined;
+      }
+    }
+
+  } else if (filterActive === true) {
+    // reset all nodes
+    for (let nodeId in allNodes) {
+      allNodes[nodeId].hidden = false;
+      if (allNodes[nodeId].savedLabel !== undefined) {
+        allNodes[nodeId].label = allNodes[nodeId].savedLabel;
+        allNodes[nodeId].savedLabel = undefined;
+      }
+    }
+    filterActive = false;
+  }
+
+  // transform the object into an array
+  var updateArray = [];
+  if (params.nodes.length > 0) {
+    for (let nodeId in allNodes) {
+      if (allNodes.hasOwnProperty(nodeId)) {
+        updateArray.push(allNodes[nodeId]);
+      }
+    }
+    nodes.update(updateArray);
+  } else {
+    for (let nodeId in allNodes) {
+      if (allNodes.hasOwnProperty(nodeId)) {
+        updateArray.push(allNodes[nodeId]);
+      }
+    }
+    nodes.update(updateArray);
+  }
+}
+
+function selectNode(nodes) {
+  network.selectNodes(nodes);
+  neighbourhoodHighlight({ nodes: nodes });
+  return nodes;
+}
+
+function selectNodes(nodes) {
+  network.selectNodes(nodes);
+  filterHighlight({nodes: nodes});
+  return nodes;
+}
+
+function highlightFilter(filter) {
+  let selectedNodes = []
+  let selectedProp = filter['property']
+  if (filter['item'] === 'node') {
+    let allNodes = nodes.get({ returnType: "Object" });
+    for (let nodeId in allNodes) {
+      if (allNodes[nodeId][selectedProp] && filter['value'].includes((allNodes[nodeId][selectedProp]).toString())) {
+        selectedNodes.push(nodeId)
+      }
+    }
+  }
+  else if (filter['item'] === 'edge'){
+    let allEdges = edges.get({returnType: 'object'});
+    // check if the selected property exists for selected edge and select the nodes connected to the edge
+    for (let edge in allEdges) {
+      if (allEdges[edge][selectedProp] && filter['value'].includes((allEdges[edge][selectedProp]).toString())) {
+        selectedNodes.push(allEdges[edge]['from'])
+        selectedNodes.push(allEdges[edge]['to'])
+      }
+    }
+  }
+  selectNodes(selectedNodes)
+}</script>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/dist/vis-network.min.css" integrity="sha512-WgxfT5LWjfszlPHXRmBWHkV2eceiWTOBvrKCNbdgDYTHrT2AeLCGbF4sZlZw3UMN3WtL0tGUoIAKsu8mllg/XA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/vis-network.min.js" integrity="sha512-LnvoEWDFrqGHlHmDD2101OrLcbsfkrzoSpvtSQtxK3RMnRV0eOkhhBN2dXHKRrUU8p2DGRTk35n4O8nWSVe1mQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+            
+            
+            
+            
+            
+            
+
+        
+<center>
+<h1></h1>
+</center>
+
+<!-- <link rel="stylesheet" href="../node_modules/vis/dist/vis.min.css" type="text/css" />
+<script type="text/javascript" src="../node_modules/vis/dist/vis.js"> </script>-->
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
+          crossorigin="anonymous"
+        />
+        <script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+          crossorigin="anonymous"
+        ></script>
+
+
+        <center>
+          <h1></h1>
+        </center>
+        <style type="text/css">
+
+             #mynetwork {
+                 width: 100%;
+                 height: 850px;
+                 background-color: #ffffff;
+                 border: 1px solid lightgray;
+                 position: relative;
+                 float: left;
+             }
+
+             
+
+             
+
+             
+        </style>
+    </head>
+
+
+    <body>
+        <div class="card" style="width: 100%">
+            
+            
+            <div id="mynetwork" class="card-body"></div>
+        </div>
+
+        
+        
+
+        <script type="text/javascript">
+
+              // initialize global variables.
+              var edges;
+              var nodes;
+              var allNodes;
+              var allEdges;
+              var nodeColors;
+              var originalNodes;
+              var network;
+              var container;
+              var options, data;
+              var filter = {
+                  item : '',
+                  property : '',
+                  value : []
+              };
+
+              
+
+              
+
+              // This method is responsible for drawing the graph, returns the drawn network
+              function drawGraph() {
+                  var container = document.getElementById('mynetwork');
+
+                  
+
+                  // parsing and collecting nodes and edges from the python
+                  nodes = new vis.DataSet([{"category": "small and medium-sized enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "alice bob", "label": "Alice \u0026 Bob", "shape": "dot", "size": 18, "title": "\u003cb\u003eAlice \u0026 Bob\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: small and medium-sized enterprises\u003cbr\u003eReview: False"}, {"category": "large enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "nvidia", "label": "NVIDIA", "shape": "dot", "size": 18, "title": "\u003cb\u003eNVIDIA\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: large enterprises\u003cbr\u003eReview: False"}, {"category": "small and medium-sized enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "pasqal", "label": "Pasqal", "shape": "dot", "size": 18, "title": "\u003cb\u003ePasqal\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: small and medium-sized enterprises\u003cbr\u003eReview: False"}, {"category": "large enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "attocube systems gmbh", "label": "attocube systems GmbH", "shape": "dot", "size": 18, "title": "\u003cb\u003eattocube systems GmbH\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: large enterprises\u003cbr\u003eReview: False"}, {"category": "small and medium-sized enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "quandela", "label": "Quandela", "shape": "dot", "size": 18, "title": "\u003cb\u003eQuandela\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: small and medium-sized enterprises\u003cbr\u003eReview: False"}, {"category": "large enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "wittenstein group", "label": "WITTENSTEIN group", "shape": "dot", "size": 18, "title": "\u003cb\u003eWITTENSTEIN group\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: large enterprises\u003cbr\u003eReview: False"}, {"category": "research institutes", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "cea", "label": "CEA", "shape": "dot", "size": 18, "title": "\u003cb\u003eCEA\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: research institutes\u003cbr\u003eReview: False"}, {"category": "other", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "euroqcs france consortium", "label": "EuroQCS-France consortium", "shape": "dot", "size": 18, "title": "\u003cb\u003eEuroQCS-France consortium\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: other\u003cbr\u003eReview: False"}, {"category": "research institutes", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "centre automatique et syst mes", "label": "Centre Automatique et Syst\u00e8mes (CAS)", "shape": "dot", "size": 18, "title": "\u003cb\u003eCentre Automatique et Syst\u00e8mes (CAS)\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: research institutes\u003cbr\u003eReview: False"}, {"category": "universities", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "mines paris psl", "label": "Mines Paris \u2013 PSL", "shape": "dot", "size": 18, "title": "\u003cb\u003eMines Paris \u2013 PSL\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: universities\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "eif", "label": "EIF", "shape": "dot", "size": 18, "title": "\u003cb\u003eEIF\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "quantonation ii", "label": "Quantonation II", "shape": "dot", "size": 18, "title": "\u003cb\u003eQuantonation II\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "country", "color": "#999999", "font": {"size": 18}, "helix": "Unknown", "id": "france", "label": "France", "shape": "dot", "size": 18, "title": "\u003cb\u003eFrance\u003c/b\u003e\u003cbr\u003eHelix: Unknown\u003cbr\u003eCategory: country\u003cbr\u003eReview: True"}, {"category": "country", "color": "#999999", "font": {"size": 18}, "helix": "Unknown", "id": "singapore", "label": "Singapore", "shape": "dot", "size": 18, "title": "\u003cb\u003eSingapore\u003c/b\u003e\u003cbr\u003eHelix: Unknown\u003cbr\u003eCategory: country\u003cbr\u003eReview: True"}, {"category": "national government institutions", "color": "#54A24B", "font": {"size": 18}, "helix": "Government", "id": "genci", "label": "GENCI", "shape": "dot", "size": 18, "title": "\u003cb\u003eGENCI\u003c/b\u003e\u003cbr\u003eHelix: Government\u003cbr\u003eCategory: national government institutions\u003cbr\u003eReview: False"}, {"category": "research institutes", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "inria", "label": "Inria", "shape": "dot", "size": 18, "title": "\u003cb\u003eInria\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: research institutes\u003cbr\u003eReview: False"}, {"category": "business support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "nine ai clusters", "label": "nine AI-Clusters", "shape": "dot", "size": 18, "title": "\u003cb\u003enine AI-Clusters\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: business support institutions\u003cbr\u003eReview: False"}, {"category": "individual", "color": "#999999", "font": {"size": 18}, "helix": "Unknown", "id": "josephine teo", "label": "Josephine Teo", "shape": "dot", "size": 18, "title": "\u003cb\u003eJosephine Teo\u003c/b\u003e\u003cbr\u003eHelix: Unknown\u003cbr\u003eCategory: individual\u003cbr\u003eReview: True"}, {"category": "national government institutions", "color": "#54A24B", "font": {"size": 18}, "helix": "Government", "id": "mission french tech", "label": "Mission French Tech", "shape": "dot", "size": 18, "title": "\u003cb\u003eMission French Tech\u003c/b\u003e\u003cbr\u003eHelix: Government\u003cbr\u003eCategory: national government institutions\u003cbr\u003eReview: False"}, {"category": "large enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "orange business", "label": "Orange Business", "shape": "dot", "size": 18, "title": "\u003cb\u003eOrange Business\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: large enterprises\u003cbr\u003eReview: False"}, {"category": "large enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "toshiba", "label": "Toshiba", "shape": "dot", "size": 18, "title": "\u003cb\u003eToshiba\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: large enterprises\u003cbr\u003eReview: False"}, {"category": "large enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "toshiba europe", "label": "Toshiba Europe", "shape": "dot", "size": 18, "title": "\u003cb\u003eToshiba Europe\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: large enterprises\u003cbr\u003eReview: False"}, {"category": "business support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "distriq", "label": "Distriq", "shape": "dot", "size": 18, "title": "\u003cb\u003eDistriq\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: business support institutions\u003cbr\u003eReview: False"}, {"category": "small and medium-sized enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "aeponyx", "label": "AEPONYX", "shape": "dot", "size": 18, "title": "\u003cb\u003eAEPONYX\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: small and medium-sized enterprises\u003cbr\u003eReview: False"}, {"category": "business support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "quantum innovation zone", "label": "Quantum Innovation Zone", "shape": "dot", "size": 18, "title": "\u003cb\u003eQuantum Innovation Zone\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: business support institutions\u003cbr\u003eReview: False"}, {"category": "individual", "color": "#999999", "font": {"size": 18}, "helix": "Unknown", "id": "pierre rouchon", "label": "Pierre Rouchon", "shape": "dot", "size": 18, "title": "\u003cb\u003ePierre Rouchon\u003c/b\u003e\u003cbr\u003eHelix: Unknown\u003cbr\u003eCategory: individual\u003cbr\u003eReview: True"}, {"category": "research institutes", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "ens inria mines quantic team", "label": "ENS-INRIA-Mines Quantic team", "shape": "dot", "size": 18, "title": "\u003cb\u003eENS-INRIA-Mines Quantic team\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: research institutes\u003cbr\u003eReview: False"}, {"category": "non-governmental and non-profit organizations", "color": "#B279A2", "font": {"size": 18}, "helix": "Civil Society", "id": "acad mie des sciences", "label": "Acad\u00e9mie des Sciences", "shape": "dot", "size": 18, "title": "\u003cb\u003eAcad\u00e9mie des Sciences\u003c/b\u003e\u003cbr\u003eHelix: Civil Society\u003cbr\u003eCategory: non-governmental and non-profit organizations\u003cbr\u003eReview: False"}, {"category": "research institutes", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "cnrs", "label": "CNRS", "shape": "dot", "size": 18, "title": "\u003cb\u003eCNRS\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: research institutes\u003cbr\u003eReview: False"}, {"category": "universities", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "ens", "label": "ENS", "shape": "dot", "size": 18, "title": "\u003cb\u003eENS\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: universities\u003cbr\u003eReview: False"}, {"category": "research institutes", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "french academy of sciences", "label": "French Academy of Sciences", "shape": "dot", "size": 18, "title": "\u003cb\u003eFrench Academy of Sciences\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: research institutes\u003cbr\u003eReview: False"}, {"category": "large enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "ovhcloud", "label": "OVHcloud", "shape": "dot", "size": 18, "title": "\u003cb\u003eOVHcloud\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: large enterprises\u003cbr\u003eReview: False"}, {"category": "sub-national government institutions", "color": "#54A24B", "font": {"size": 18}, "helix": "Government", "id": "paris region", "label": "Paris Region", "shape": "dot", "size": 18, "title": "\u003cb\u003eParis Region\u003c/b\u003e\u003cbr\u003eHelix: Government\u003cbr\u003eCategory: sub-national government institutions\u003cbr\u003eReview: False"}, {"category": "sub-national government institutions", "color": "#54A24B", "font": {"size": 18}, "helix": "Government", "id": "paris region council", "label": "Paris Region Council", "shape": "dot", "size": 18, "title": "\u003cb\u003eParis Region Council\u003c/b\u003e\u003cbr\u003eHelix: Government\u003cbr\u003eCategory: sub-national government institutions\u003cbr\u003eReview: False"}, {"category": "business support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "station f", "label": "Station F", "shape": "dot", "size": 18, "title": "\u003cb\u003eStation F\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: business support institutions\u003cbr\u003eReview: False"}, {"category": "individual", "color": "#54A24B", "font": {"size": 18}, "helix": "Government", "id": "val rie p cresse", "label": "Val\u00e9rie P\u00e9cresse", "shape": "dot", "size": 18, "title": "\u003cb\u003eVal\u00e9rie P\u00e9cresse\u003c/b\u003e\u003cbr\u003eHelix: Government\u003cbr\u003eCategory: individual\u003cbr\u003eReview: True"}]);
+                  edges = new vis.DataSet([{"arrows": "to", "color": "#2563EB", "from": "alice bob", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 4\u003cbr\u003ePhrase: the ongoing integration of the NVIDIA CUDA-Q platform", "to": "nvidia", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "alice bob", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 7\u003cbr\u003ePhrase: includes two quantum-focused firms \u2014 Alice \u0026 Bob and Pasqal \u2014 among", "to": "pasqal", "width": 2}, {"arrows": "to", "color": "#6B7280", "from": "attocube systems gmbh", "label": "networking", "title": "\u003cb\u003enetworking\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 6\u003cbr\u003ePhrase: are joining forces", "to": "quandela", "width": 2}, {"arrows": "to", "color": "#6B7280", "from": "attocube systems gmbh", "label": "networking", "title": "\u003cb\u003enetworking\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 6\u003cbr\u003ePhrase: a company of the WITTENSTEIN group", "to": "wittenstein group", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "cea", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 9\u003cbr\u003ePhrase: led by GENCI and CEA", "to": "euroqcs france consortium", "width": 2}, {"arrows": "to", "color": "#6B7280", "from": "centre automatique et syst mes", "label": "networking", "title": "\u003cb\u003enetworking\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 9\u003cbr\u003ePhrase: professor at the Centre Automatique et Syst\u00e8mes (CAS) at Mines Paris \u2013", "to": "mines paris psl", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "eif", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 8\u003cbr\u003ePhrase: EIF Invests \u20ac30 million in Quantum Technologies And Deep Physics with Quantonation", "to": "quantonation ii", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "euroqcs france consortium", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 8\u003cbr\u003ePhrase: access a 12-qubit Quandela photonic quantum computing system", "to": "quandela", "width": 2}, {"arrows": "to", "color": "#6B7280", "from": "france", "label": "networking", "title": "\u003cb\u003enetworking\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Unknown\u003cbr\u003ePage: 2\u003cbr\u003ePhrase: the two countries were committed to deepen collaboration", "to": "singapore", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "genci", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Consensus\u003cbr\u003ePage: 9\u003cbr\u003ePhrase: led by GENCI and CEA", "to": "euroqcs france consortium", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "inria", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 3\u003cbr\u003ePhrase: This mission is organised with key national research players, including Universities, other", "to": "cea", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "inria", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 3\u003cbr\u003ePhrase: This mission is organised with key national research players, including Universities, other", "to": "nine ai clusters", "width": 2}, {"arrows": "to", "color": "#6B7280", "from": "josephine teo", "label": "networking", "title": "\u003cb\u003enetworking\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Unknown\u003cbr\u003ePage: 3\u003cbr\u003ePhrase: Singapore\u0027s Minister for Digital Development and Information, Josephine Teo", "to": "singapore", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "mission french tech", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Unknown\u003cbr\u003ePage: 8\u003cbr\u003ePhrase: Inclusion on the list suggests France is not just investing in quantum", "to": "france", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "orange business", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 2\u003cbr\u003ePhrase: Orange Business and Toshiba launched a quantum-safe network service in Paris", "to": "toshiba", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "orange business", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 7\u003cbr\u003ePhrase: have partnered to launch the first quantum-safe networking service in Paris, France", "to": "toshiba europe", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "pasqal", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 5\u003cbr\u003ePhrase: the sale of a 100-qubit quantum processing unit (QPU) to Distriq", "to": "distriq", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "pasqal", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 5\u003cbr\u003ePhrase: the acquisition of AEPONYX", "to": "aeponyx", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "pasqal", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 5\u003cbr\u003ePhrase: the sale of a 100-qubit quantum processing unit (QPU) to Distriq, Quantum", "to": "quantum innovation zone", "width": 2}, {"arrows": "to", "color": "#6B7280", "from": "pierre rouchon", "label": "networking", "title": "\u003cb\u003enetworking\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Unknown\u003cbr\u003ePage: 9\u003cbr\u003ePhrase: professor at the Centre Automatique et Syst\u00e8mes (CAS)", "to": "centre automatique et syst mes", "width": 2}, {"arrows": "to", "color": "#6B7280", "from": "pierre rouchon", "label": "networking", "title": "\u003cb\u003enetworking\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Unknown\u003cbr\u003ePage: 8\u003cbr\u003ePhrase: professor at the Centre Automatique et Syst\u00e8mes (CAS) at Mines Paris \u2013", "to": "mines paris psl", "width": 2}, {"arrows": "to", "color": "#6B7280", "from": "pierre rouchon", "label": "networking", "title": "\u003cb\u003enetworking\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Unknown\u003cbr\u003ePage: 9\u003cbr\u003ePhrase: member of the ENS-INRIA-Mines Quantic team", "to": "ens inria mines quantic team", "width": 2}, {"arrows": "to", "color": "#6B7280", "from": "singapore", "label": "networking", "title": "\u003cb\u003enetworking\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Unknown\u003cbr\u003ePage: 3\u003cbr\u003ePhrase: the two countries were committed to deepen collaboration", "to": "france", "width": 2}, {"arrows": "to", "color": "#6B7280", "from": "wittenstein group", "label": "networking", "title": "\u003cb\u003enetworking\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 5\u003cbr\u003ePhrase: a company of the WITTENSTEIN group", "to": "attocube systems gmbh", "width": 2}, {"arrows": "to", "color": "#6B7280", "from": "wittenstein group", "label": "networking", "title": "\u003cb\u003enetworking\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 7\u003cbr\u003ePhrase: took advantage of a visit to Paris to meet with the Quandela", "to": "quandela", "width": 2}]);
+
+                  nodeColors = {};
+                  allNodes = nodes.get({ returnType: "Object" });
+                  for (nodeId in allNodes) {
+                    nodeColors[nodeId] = allNodes[nodeId].color;
+                  }
+                  allEdges = edges.get({ returnType: "Object" });
+                  // adding nodes and edges to the graph
+                  data = {nodes: nodes, edges: edges};
+
+                  var options = {"physics": {"barnesHut": {"gravitationalConstant": -8000, "centralGravity": 0.3, "springLength": 180, "springConstant": 0.04}, "minVelocity": 0.75}, "interaction": {"hover": true, "navigationButtons": true, "keyboard": true}};
+
+                  
+
+
+                  
+
+                  network = new vis.Network(container, data, options);
+
+                  
+
+                  
+
+                  
+
+
+                  
+
+                  return network;
+
+              }
+              drawGraph();
+        </script>
+    </body>
+</html>

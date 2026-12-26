@@ -4569,6 +4569,49 @@
     "classification_review_reason": "unmapped_category:individual; individual_requires_role_classification"
   },
   {
+    "entity": "Honda R&D Co., Ltd.",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "joint research project partner",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "This presentation will introduce a recent use case from a joint research project between Quemix and Honda R&D Co., Ltd",
+    "source_document": "https://q2b.qcware.com/conference/2025-tokyo",
+    "page": 43,
+    "canonical_actor_key": "honda r d co ltd",
+    "aliases": [
+      "Honda R&D Co., Ltd."
+    ],
+    "pages": [
+      43,
+      44
+    ],
+    "mentions": [
+      {
+        "entity": "Honda R&D Co., Ltd.",
+        "page": 43,
+        "role_in_text": "joint research project partner",
+        "occurrence_sentence": "This presentation will introduce a recent use case from a joint research project between Quemix and Honda R&D Co., Ltd",
+        "source_document": "https://q2b.qcware.com/conference/2025-tokyo"
+      },
+      {
+        "entity": "Honda R&D Co., Ltd.",
+        "page": 44,
+        "role_in_text": "joint research project partner",
+        "occurrence_sentence": "This presentation will introduce a recent use case from a joint research project between Quemix and Honda R&D Co., Ltd",
+        "source_document": "https://q2b.qcware.com/conference/2025-tokyo"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
     "entity": "Horizon Quantum",
     "status": "entity",
     "excluded_reason": "Null",
@@ -5325,6 +5368,43 @@
     "classification_review_reason": "individual_requires_role_classification"
   },
   {
+    "entity": "Japan's National Institute of Advanced Industrial Science and Technology (AIST)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "Received a quantum computer from QuEra.",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "In 2025, Qu",
+    "source_document": "https://q2b.qcware.com/conference/2025-tokyo",
+    "page": 25,
+    "canonical_actor_key": "japan s national institute of advanced industrial science and technology",
+    "aliases": [
+      "AIST",
+      "Japan's National Institute of Advanced Industrial Science and Technology",
+      "Japan's National Institute of Advanced Industrial Science and Technology (AIST)"
+    ],
+    "pages": [
+      25
+    ],
+    "mentions": [
+      {
+        "entity": "Japan's National Institute of Advanced Industrial Science and Technology (AIST)",
+        "page": 25,
+        "role_in_text": "Received a quantum computer from QuEra.",
+        "occurrence_sentence": "In 2025, Qu",
+        "source_document": "https://q2b.qcware.com/conference/2025-tokyo"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
     "entity": "Jean-Josef Strouken",
     "status": "entity",
     "excluded_reason": "Null",
@@ -5532,6 +5612,58 @@
         "page": 39,
         "role_in_text": "journal",
         "occurrence_sentence": "Journal of Chemical Physics",
+        "source_document": "https://www.qcware.com/research"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Journal of Chemical Theory and Computation",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "publication source",
+    "technology_area": "quantum simulation",
+    "occurrence_sentence": "Chemistry Simulation\n##### Reducing the runtime of fault-tolerant quantum simulations in chemistry through symmetry-compressed double factorization\nMarch 6, 2024\n[Journal of Chemical Theory and Computation",
+    "source_document": "https://www.qcware.com/research",
+    "page": 4,
+    "confidence": "high",
+    "canonical_actor_key": "journal of chemical theory and computation",
+    "aliases": [
+      "Journal of Chemical Theory and Computation"
+    ],
+    "pages": [
+      3,
+      4,
+      37
+    ],
+    "mentions": [
+      {
+        "entity": "Journal of Chemical Theory and Computation",
+        "page": 3,
+        "role_in_text": "",
+        "occurrence_sentence": "",
+        "source_document": "https://www.qcware.com/research"
+      },
+      {
+        "entity": "Journal of Chemical Theory and Computation",
+        "page": 4,
+        "role_in_text": "publication source",
+        "occurrence_sentence": "Chemistry Simulation\n##### Reducing the runtime of fault-tolerant quantum simulations in chemistry through symmetry-compressed double factorization\nMarch 6, 2024\n[Journal of Chemical Theory and Computation",
+        "source_document": "https://www.qcware.com/research"
+      },
+      {
+        "entity": "Journal of Chemical Theory and Computation",
+        "page": 37,
+        "role_in_text": "publication source",
+        "occurrence_sentence": "Reducing the runtime of fault-tolerant quantum simulations in chemistry through symmetry-compressed double factorization",
         "source_document": "https://www.qcware.com/research"
       }
     ],
@@ -6931,6 +7063,41 @@
     "classification_review_reason": "unmapped_category:individual; individual_requires_role_classification"
   },
   {
+    "entity": "National Quantum Science and Technology Institute",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "conducts competitive and innovative research in Quantum Science and Technology",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "The National Quantum Science and Technology Institute is a consortium that conducts competitive and innovative research in Quantum Science and Technology (QST).",
+    "source_document": "https://q2b.qcware.com/conference/2025-paris",
+    "page": 27,
+    "canonical_actor_key": "national quantum science and technology institute",
+    "aliases": [
+      "National Quantum Science and Technology Institute"
+    ],
+    "pages": [
+      27
+    ],
+    "mentions": [
+      {
+        "entity": "National Quantum Science and Technology Institute",
+        "page": 27,
+        "role_in_text": "conducts competitive and innovative research in Quantum Science and Technology",
+        "occurrence_sentence": "The National Quantum Science and Technology Institute is a consortium that conducts competitive and innovative research in Quantum Science and Technology (QST).",
+        "source_document": "https://q2b.qcware.com/conference/2025-paris"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
     "entity": "NATO",
     "status": "entity",
     "excluded_reason": "Null",
@@ -6954,6 +7121,51 @@
         "role_in_text": "NATO DIANA Accelerator Site",
         "occurrence_sentence": "BII Quantum Lab: A NATO DIANA acceleration program tailored for quantum-tech based start-ups with a dual-use strategy",
         "source_document": "https://q2b.qcware.com/conference/2025-silicon-valley"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "NATO Communications and Information Agency (NCIA)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "supranational government institutions",
+    "role_in_text": "joint work",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "This case study is joint work from TNO (The Netherlands Organisation for Applied Scientific Research) and NCIA (NATO Communications and Information Agency",
+    "source_document": "https://q2b.qcware.com/conference/2025-paris",
+    "page": 37,
+    "canonical_actor_key": "nato communications and information agency",
+    "aliases": [
+      "NATO Communications and Information Agency",
+      "NATO Communications and Information Agency (NCIA)",
+      "NCIA"
+    ],
+    "pages": [
+      37,
+      38
+    ],
+    "mentions": [
+      {
+        "entity": "NATO Communications and Information Agency (NCIA)",
+        "page": 37,
+        "role_in_text": "joint work",
+        "occurrence_sentence": "This case study is joint work from TNO (The Netherlands Organisation for Applied Scientific Research) and NCIA (NATO Communications and Information Agency",
+        "source_document": "https://q2b.qcware.com/conference/2025-paris"
+      },
+      {
+        "entity": "NATO Communications and Information Agency (NCIA)",
+        "page": 38,
+        "role_in_text": "joint work",
+        "occurrence_sentence": "This case study is joint work from TNO (The Netherlands Organisation for Applied Scientific Research) and NCIA (NATO Communications and Information Agency",
+        "source_document": "https://q2b.qcware.com/conference/2025-paris"
       }
     ],
     "needs_review": false,

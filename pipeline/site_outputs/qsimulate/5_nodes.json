@@ -239,6 +239,60 @@
     "classification_review_reason": ""
   },
   {
+    "entity": "Chemical & Engineering News",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "media and cultural institutions",
+    "role_in_text": "Covering QSimulate's recent financing and featuring a new version of their quantum simulation platform.",
+    "technology_area": "quantum simulation",
+    "occurrence_sentence": "We are excited to see Chemical & Engineering News (C&EN) covering QSimulate's recent financing and featuring a new version of our quantum simulation platform, QUELO.",
+    "source_document": "https://qsimulate.com/news/QSimulate_Highlighted_in_a_C&EN_Article",
+    "page": 1,
+    "confidence": "high",
+    "canonical_actor_key": "chemical engineering news",
+    "aliases": [
+      "C&EN",
+      "Chemical & Engineering News",
+      "Chemical & Engineering News (C&EN)"
+    ],
+    "pages": [
+      1,
+      2,
+      3
+    ],
+    "mentions": [
+      {
+        "entity": "Chemical & Engineering News",
+        "page": 1,
+        "role_in_text": "Covering QSimulate's recent financing and featuring a new version of their quantum simulation platform.",
+        "occurrence_sentence": "We are excited to see Chemical & Engineering News (C&EN) covering QSimulate's recent financing and featuring a new version of our quantum simulation platform, QUELO.",
+        "source_document": "https://qsimulate.com/news/QSimulate_Highlighted_in_a_C&EN_Article"
+      },
+      {
+        "entity": "Chemical & Engineering News",
+        "page": 2,
+        "role_in_text": "Covering QSimulate's recent financing and featuring a new version of their quantum simulation platform.",
+        "occurrence_sentence": "We are excited to see Chemical & Engineering News (C&EN) covering QSimulate's recent financing and featuring a new version of our quantum simulation platform, QUELO.",
+        "source_document": "https://qsimulate.com/news/QSimulate_Highlighted_in_a_C&EN_Article"
+      },
+      {
+        "entity": "Chemical & Engineering News (C&EN)",
+        "page": 3,
+        "role_in_text": "Article",
+        "occurrence_sentence": "QSimulate_Highlighted_in_a_C&EN_Article",
+        "source_document": "https://qsimulate.com/news/QSimulate_Highlighted_in_a_C&EN_Article"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Civil Society",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
     "entity": "David Reilley",
     "status": "entity",
     "excluded_reason": "Null",
@@ -636,7 +690,10 @@
     "confidence": "high",
     "canonical_actor_key": "mitsui",
     "aliases": [
-      "Mitsui"
+      "Mitsui",
+      "Mitsui & Co.",
+      "Mitsui & Co. (Mitsui-Q)",
+      "Mitsui-Q"
     ],
     "pages": [
       2,
@@ -656,6 +713,20 @@
         "role_in_text": "Launches “QIDO” with QSimulate and Quantinuum",
         "occurrence_sentence": "Mitsui, QSimulate, and Quantinuum Launch “QIDO”: A Quantum-Integrated Chemistry Platform Targeting Faster Drug and Materials Discovery",
         "source_document": "https://qsimulate.com/news/2"
+      },
+      {
+        "entity": "Mitsui & Co. (Mitsui-Q)",
+        "page": 2,
+        "role_in_text": "Integrated quantum mechanics/quantum computing product for reaction analysis",
+        "occurrence_sentence": "Integrated quantum mechanics/quantum computing product for reaction analysis",
+        "source_document": "https://qsimulate.com/products"
+      },
+      {
+        "entity": "Mitsui & Co. (Mitsui-Q)",
+        "page": 3,
+        "role_in_text": "Provider of QIDO product",
+        "occurrence_sentence": "Integrated quantum mechanics/quantum computing product for reaction analysis",
+        "source_document": "https://qsimulate.com/products"
       }
     ],
     "needs_review": false,

@@ -30,6 +30,7 @@ Exit codes used by the extraction scripts and pipelines:
     0                 everything processed
     EXIT_INCOMPLETE   finished, but some chunks failed; rerun to retry them
     EXIT_FATAL        aborted early on a hard quota/auth error (LLMFatalError)
+    EXIT_NO_CONTENT   the crawl has no usable text (site/news pipelines only)
 """
 
 from __future__ import annotations
@@ -103,6 +104,9 @@ def load_progress(data_path: Path) -> set[tuple[str, int]]:
 
 EXIT_INCOMPLETE = 3
 EXIT_FATAL = 4
+# The crawl produced no usable text (empty page, "None", an error page). The
+# pipeline stops after the crawl; a rerun crawls the source again.
+EXIT_NO_CONTENT = 5
 
 # Failure kinds. "not_attempted" marks the chunks of a page that were never
 # sent because the run aborted on a fatal error part-way through the page.
@@ -384,8 +388,10 @@ def classify_error(err: object) -> str:
 
 
 def pending_failures(out_dir: Path) -> int:
-    """Number of failed chunks recorded in a source's two progress sidecars."""
-    total = 0
+    """Number of failed chunks recorded in a source's two progress sidecars,
+    plus the edges that verify_edges.py got no answer for."""
+    from edge_verdicts import unanswered
+    total = unanswered(out_dir)
     for name in ("1_actor_results.json", "3_interaction_results.json"):
         for rec in load_failures(Path(out_dir) / name).values():
             total += len(rec.get("chunks", {}))

@@ -53,10 +53,7 @@ const GRAPH_EDGE_STYLE = Object.freeze({
   highlightColor: "#9fd2ff"
 });
 
-Promise.all([
-  fetch("data/combined_nodes.json").then(assertOk).then(r => r.json()),
-  fetch("data/combined_edges.json").then(assertOk).then(r => r.json())
-])
+loadGraphData()
   .then(([nodes, edges]) => {
     allNodes = nodes;
     allEdges = edges;
@@ -140,6 +137,41 @@ function assertOk(response) {
     throw new Error(`${response.status} ${response.statusText}: ${response.url}`);
   }
   return response;
+}
+
+// merge_all.py splits a combined list that is too large for GitHub into
+// combined_<kind>.partN.json files and lists them, in order, in
+// combined_manifest.json. The manifest is always revalidated; its content
+// version is added to every part URL so cached parts from an older run are
+// never combined with a newer manifest. Without a manifest (older data
+// folders) the single combined_<kind>.json files are read.
+function loadGraphData() {
+  return fetch("data/combined_manifest.json", { cache: "no-cache" })
+    .then(response => (response.status === 404 ? null : assertOk(response).json()))
+    .then(manifest => Promise.all([
+      loadCombinedList(manifest, "nodes"),
+      loadCombinedList(manifest, "edges")
+    ]));
+}
+
+function loadCombinedList(manifest, kind) {
+  const entry = manifest ? manifest[kind] : { files: [`combined_${kind}.json`] };
+  if (!entry || !Array.isArray(entry.files) || !entry.files.length) {
+    return Promise.reject(new Error(`combined_manifest.json lists no ${kind} files`));
+  }
+  const query = manifest && manifest.version ? `?v=${encodeURIComponent(manifest.version)}` : "";
+  return Promise.all(entry.files.map(name =>
+    fetch(`data/${name}${query}`).then(assertOk).then(r => r.json())
+  )).then(parts => {
+    if (!parts.every(Array.isArray)) {
+      throw new Error(`Unexpected ${kind} data: not a JSON array`);
+    }
+    const list = [].concat(...parts);
+    if (typeof entry.count === "number" && list.length !== entry.count) {
+      throw new Error(`Expected ${entry.count} ${kind}, loaded ${list.length}`);
+    }
+    return list;
+  });
 }
 
 // Year handling: edges now carry `first_seen` / `last_seen` (from news article

@@ -37,6 +37,58 @@
     "classification_review_reason": "unmapped_category:country"
   },
   {
+    "entity": "Alice & Bob",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "small and medium-sized enterprises",
+    "role_in_text": "selected startup",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "France's defense-procurement agency selected Alice & Bob, C12, Pasqal, Quandela and Quobly for the project.",
+    "source_document": "https://thequantuminsider.com/2024/03/09/french-defense-agency-to-award-startups-e500-million-plus-to-build-universal-quantum-computers",
+    "page": 12,
+    "confidence": "high",
+    "canonical_actor_key": "alice bob",
+    "aliases": [
+      "Alice & Bob"
+    ],
+    "pages": [
+      11,
+      12,
+      16
+    ],
+    "mentions": [
+      {
+        "entity": "Alice & Bob",
+        "page": 11,
+        "role_in_text": "quantum computer-research startup",
+        "occurrence_sentence": "France's defense-procurement agency selected Alice & Bob, C12, Pasqal, Quandela and Quobly for the project.",
+        "source_document": "https://thequantuminsider.com/2024/03/09/french-defense-agency-to-award-startups-e500-million-plus-to-build-universal-quantum-computers"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 12,
+        "role_in_text": "selected startup",
+        "occurrence_sentence": "France's defense-procurement agency selected Alice & Bob, C12, Pasqal, Quandela and Quobly for the project.",
+        "source_document": "https://thequantuminsider.com/2024/03/09/french-defense-agency-to-award-startups-e500-million-plus-to-build-universal-quantum-computers"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 16,
+        "role_in_text": "Tagged as a topic",
+        "occurrence_sentence": "Topics * [Alice & Bob",
+        "source_document": "https://thequantuminsider.com/2024/03/09/french-defense-agency-to-award-startups-e500-million-plus-to-build-universal-quantum-computers"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Industry",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
     "entity": "C12",
     "status": "entity",
     "excluded_reason": "Null",
@@ -100,6 +152,43 @@
     "needs_review": false,
     "review_reason": "",
     "helix": "Civil Society",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
+    "entity": "Defense Acquisition and Technology Office (DEVCOM)",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "Launches QuantumEAGLe initiative",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "NSA Introduces QuantumEAGLe",
+    "source_document": "https://thequantuminsider.com/2024/03/09/french-defense-agency-to-award-startups-e500-million-plus-to-build-universal-quantum-computers",
+    "page": 24,
+    "canonical_actor_key": "defense acquisition and technology office",
+    "aliases": [
+      "DEVCOM",
+      "Defense Acquisition and Technology Office",
+      "Defense Acquisition and Technology Office (DEVCOM)"
+    ],
+    "pages": [
+      24
+    ],
+    "mentions": [
+      {
+        "entity": "Defense Acquisition and Technology Office (DEVCOM)",
+        "page": 24,
+        "role_in_text": "Launches QuantumEAGLe initiative",
+        "occurrence_sentence": "NSA Introduces QuantumEAGLe",
+        "source_document": "https://thequantuminsider.com/2024/03/09/french-defense-agency-to-award-startups-e500-million-plus-to-build-universal-quantum-computers"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
     "sphere": "Single",
     "r_and_d": "Assessed",
     "classification_rule_source": "category_rule",
@@ -217,14 +306,14 @@
         "source_document": "https://thequantuminsider.com/2024/03/09/french-defense-agency-to-award-startups-e500-million-plus-to-build-universal-quantum-computers"
       }
     ],
-    "needs_review": true,
-    "review_reason": "possible_composite_actor",
+    "needs_review": false,
+    "review_reason": "",
     "helix": "Government",
     "sphere": "Single",
     "r_and_d": "Assessed",
     "classification_rule_source": "category_rule",
-    "classification_needs_review": true,
-    "classification_review_reason": "possible_composite_actor"
+    "classification_needs_review": false,
+    "classification_review_reason": ""
   },
   {
     "entity": "Digital Twin Insider",
@@ -927,49 +1016,6 @@
     "review_reason": "",
     "helix": "Intermediary",
     "sphere": "Multi",
-    "r_and_d": "Assessed",
-    "classification_rule_source": "category_rule",
-    "classification_needs_review": false,
-    "classification_review_reason": ""
-  },
-  {
-    "entity": "startups",
-    "status": "entity",
-    "excluded_reason": "not_specific",
-    "category": "small and medium-sized enterprises",
-    "role_in_text": "to build universal quantum computers",
-    "technology_area": "quantum computing",
-    "occurrence_sentence": "French Defense Agency to award startups €500 million plus to build universal quantum computers",
-    "source_document": "https://thequantuminsider.com/2024/03/09/french-defense-agency-to-award-startups-e500-million-plus-to-build-universal-quantum-computers",
-    "page": 5,
-    "canonical_actor_key": "startups",
-    "aliases": [
-      "startups"
-    ],
-    "pages": [
-      5,
-      33
-    ],
-    "mentions": [
-      {
-        "entity": "startups",
-        "page": 5,
-        "role_in_text": "to build universal quantum computers",
-        "occurrence_sentence": "French Defense Agency to award startups €500 million plus to build universal quantum computers",
-        "source_document": "https://thequantuminsider.com/2024/03/09/french-defense-agency-to-award-startups-e500-million-plus-to-build-universal-quantum-computers"
-      },
-      {
-        "entity": "startups",
-        "page": 33,
-        "role_in_text": "to build universal quantum computers",
-        "occurrence_sentence": "French Defense Agency to award startups €500 million plus to build universal quantum",
-        "source_document": "https://thequantuminsider.com/2024/03/09/french-defense-agency-to-award-startups-e500-million-plus-to-build-universal-quantum-computers"
-      }
-    ],
-    "needs_review": false,
-    "review_reason": "",
-    "helix": "Industry",
-    "sphere": "Single",
     "r_and_d": "Assessed",
     "classification_rule_source": "category_rule",
     "classification_needs_review": false,

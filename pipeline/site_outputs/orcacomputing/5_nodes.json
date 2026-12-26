@@ -1056,6 +1056,41 @@
     "classification_review_reason": "unmapped_category:individual; individual_requires_role_classification"
   },
   {
+    "entity": "Department for Environment, Food and Rural Affairs",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "national government institutions",
+    "role_in_text": "partnered with ORCA",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "ORCA worked with the UK Ministry of Defence and Department for Environment, Food and Rural Affairs and RAL Space to demonstrate the applicability of applying",
+    "source_document": "https://orcacomputing.com/applications",
+    "page": 12,
+    "canonical_actor_key": "department for environment food and rural affairs",
+    "aliases": [
+      "Department for Environment, Food and Rural Affairs"
+    ],
+    "pages": [
+      12
+    ],
+    "mentions": [
+      {
+        "entity": "Department for Environment, Food and Rural Affairs",
+        "page": 12,
+        "role_in_text": "partnered with ORCA",
+        "occurrence_sentence": "ORCA worked with the UK Ministry of Defence and Department for Environment, Food and Rural Affairs and RAL Space to demonstrate the applicability of applying",
+        "source_document": "https://orcacomputing.com/applications"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Government",
+    "sphere": "Single",
+    "r_and_d": "Assessed",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
     "entity": "Digital Catapult",
     "status": "entity",
     "excluded_reason": "Null",
@@ -5069,6 +5104,59 @@
     "classification_review_reason": ""
   },
   {
+    "entity": "Poznan Supercomputing and Networking Center",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "research institutes",
+    "role_in_text": "research center",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "\"ORCA Computing has enhanced our scientific research and development by providing on-premises access to quantum computing technologies and extending our advanced photonic",
+    "source_document": "https://orcacomputing.com/orca-computing-leaps-forward-in-quantum-computing-race-with-acquisition",
+    "page": 10,
+    "canonical_actor_key": "poznan supercomputing and networking center",
+    "aliases": [
+      "PSNC",
+      "Poznan Supercomputing and Networking Center",
+      "Poznań Supercomputing and Networking Center",
+      "Poznań Supercomputing and Networking Center (PSNC)"
+    ],
+    "pages": [
+      9,
+      10
+    ],
+    "mentions": [
+      {
+        "entity": "Poznan Supercomputing and Networking Center",
+        "page": 10,
+        "role_in_text": "research center",
+        "occurrence_sentence": "\"ORCA Computing has enhanced our scientific research and development by providing on-premises access to quantum computing technologies and extending our advanced photonic",
+        "source_document": "https://orcacomputing.com/orca-computing-leaps-forward-in-quantum-computing-race-with-acquisition"
+      },
+      {
+        "entity": "Poznań Supercomputing and Networking Center (PSNC)",
+        "page": 9,
+        "role_in_text": "recipient of quantum photonic systems",
+        "occurrence_sentence": "In 2023",
+        "source_document": "https://orcacomputing.com/orca-pt-1"
+      },
+      {
+        "entity": "PSNC",
+        "page": 10,
+        "role_in_text": "Building higher resolution",
+        "occurrence_sentence": "![PSNC building higher res",
+        "source_document": "https://orcacomputing.com/orca-pt-1"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": "",
+    "helix": "Academia",
+    "sphere": "Single",
+    "r_and_d": "R&D",
+    "classification_rule_source": "category_rule",
+    "classification_needs_review": false,
+    "classification_review_reason": ""
+  },
+  {
     "entity": "Pragmatic Semiconductor Ltd",
     "status": "entity",
     "excluded_reason": "Null",
@@ -5803,41 +5891,6 @@
     "review_reason": "",
     "helix": "Intermediary",
     "sphere": "Multi",
-    "r_and_d": "R&D",
-    "classification_rule_source": "category_rule",
-    "classification_needs_review": false,
-    "classification_review_reason": ""
-  },
-  {
-    "entity": "PSNC",
-    "status": "entity",
-    "excluded_reason": "Null",
-    "category": "research institutes",
-    "role_in_text": "Building higher resolution",
-    "technology_area": "quantum computing",
-    "occurrence_sentence": "![PSNC building higher res",
-    "source_document": "https://orcacomputing.com/orca-pt-1",
-    "page": 10,
-    "canonical_actor_key": "psnc",
-    "aliases": [
-      "PSNC"
-    ],
-    "pages": [
-      10
-    ],
-    "mentions": [
-      {
-        "entity": "PSNC",
-        "page": 10,
-        "role_in_text": "Building higher resolution",
-        "occurrence_sentence": "![PSNC building higher res",
-        "source_document": "https://orcacomputing.com/orca-pt-1"
-      }
-    ],
-    "needs_review": false,
-    "review_reason": "",
-    "helix": "Academia",
-    "sphere": "Single",
     "r_and_d": "R&D",
     "classification_rule_source": "category_rule",
     "classification_needs_review": false,
@@ -7115,42 +7168,6 @@
     "helix": "Academia",
     "sphere": "Single",
     "r_and_d": "R&D",
-    "classification_rule_source": "category_rule",
-    "classification_needs_review": false,
-    "classification_review_reason": ""
-  },
-  {
-    "entity": "venture-backed startups",
-    "status": "entity",
-    "excluded_reason": "not_specific",
-    "category": "small and medium-sized enterprises",
-    "role_in_text": "experience in research-driven or deep tech environments",
-    "technology_area": "deep tech general",
-    "occurrence_sentence": "Experience in research-driven or deep tech environments (e.g., venture-backed startups) where speed, iteration, and customer delivery matter.",
-    "source_document": "https://orcacomputing.com/optical-systems-product-engineer-photonic-quantum-computing",
-    "page": 10,
-    "confidence": "medium",
-    "canonical_actor_key": "venture backed startups",
-    "aliases": [
-      "venture-backed startups"
-    ],
-    "pages": [
-      10
-    ],
-    "mentions": [
-      {
-        "entity": "venture-backed startups",
-        "page": 10,
-        "role_in_text": "experience in research-driven or deep tech environments",
-        "occurrence_sentence": "Experience in research-driven or deep tech environments (e.g., venture-backed startups) where speed, iteration, and customer delivery matter.",
-        "source_document": "https://orcacomputing.com/optical-systems-product-engineer-photonic-quantum-computing"
-      }
-    ],
-    "needs_review": false,
-    "review_reason": "",
-    "helix": "Industry",
-    "sphere": "Single",
-    "r_and_d": "Assessed",
     "classification_rule_source": "category_rule",
     "classification_needs_review": false,
     "classification_review_reason": ""

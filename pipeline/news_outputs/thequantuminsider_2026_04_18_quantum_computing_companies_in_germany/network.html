@@ -1,0 +1,321 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        
+            <script>function neighbourhoodHighlight(params) {
+  // console.log("in nieghbourhoodhighlight");
+  allNodes = nodes.get({ returnType: "Object" });
+  // originalNodes = JSON.parse(JSON.stringify(allNodes));
+  // if something is selected:
+  if (params.nodes.length > 0) {
+    highlightActive = true;
+    var i, j;
+    var selectedNode = params.nodes[0];
+    var degrees = 2;
+
+    // mark all nodes as hard to read.
+    for (let nodeId in allNodes) {
+      // nodeColors[nodeId] = allNodes[nodeId].color;
+      allNodes[nodeId].color = "rgba(200,200,200,0.5)";
+      if (allNodes[nodeId].hiddenLabel === undefined) {
+        allNodes[nodeId].hiddenLabel = allNodes[nodeId].label;
+        allNodes[nodeId].label = undefined;
+      }
+    }
+    var connectedNodes = network.getConnectedNodes(selectedNode);
+    var allConnectedNodes = [];
+
+    // get the second degree nodes
+    for (i = 1; i < degrees; i++) {
+      for (j = 0; j < connectedNodes.length; j++) {
+        allConnectedNodes = allConnectedNodes.concat(
+          network.getConnectedNodes(connectedNodes[j])
+        );
+      }
+    }
+
+    // all second degree nodes get a different color and their label back
+    for (i = 0; i < allConnectedNodes.length; i++) {
+      // allNodes[allConnectedNodes[i]].color = "pink";
+      allNodes[allConnectedNodes[i]].color = "rgba(150,150,150,0.75)";
+      if (allNodes[allConnectedNodes[i]].hiddenLabel !== undefined) {
+        allNodes[allConnectedNodes[i]].label =
+          allNodes[allConnectedNodes[i]].hiddenLabel;
+        allNodes[allConnectedNodes[i]].hiddenLabel = undefined;
+      }
+    }
+
+    // all first degree nodes get their own color and their label back
+    for (i = 0; i < connectedNodes.length; i++) {
+      // allNodes[connectedNodes[i]].color = undefined;
+      allNodes[connectedNodes[i]].color = nodeColors[connectedNodes[i]];
+      if (allNodes[connectedNodes[i]].hiddenLabel !== undefined) {
+        allNodes[connectedNodes[i]].label =
+          allNodes[connectedNodes[i]].hiddenLabel;
+        allNodes[connectedNodes[i]].hiddenLabel = undefined;
+      }
+    }
+
+    // the main node gets its own color and its label back.
+    // allNodes[selectedNode].color = undefined;
+    allNodes[selectedNode].color = nodeColors[selectedNode];
+    if (allNodes[selectedNode].hiddenLabel !== undefined) {
+      allNodes[selectedNode].label = allNodes[selectedNode].hiddenLabel;
+      allNodes[selectedNode].hiddenLabel = undefined;
+    }
+  } else if (highlightActive === true) {
+    // console.log("highlightActive was true");
+    // reset all nodes
+    for (let nodeId in allNodes) {
+      // allNodes[nodeId].color = "purple";
+      allNodes[nodeId].color = nodeColors[nodeId];
+      // delete allNodes[nodeId].color;
+      if (allNodes[nodeId].hiddenLabel !== undefined) {
+        allNodes[nodeId].label = allNodes[nodeId].hiddenLabel;
+        allNodes[nodeId].hiddenLabel = undefined;
+      }
+    }
+    highlightActive = false;
+  }
+
+  // transform the object into an array
+  var updateArray = [];
+  if (params.nodes.length > 0) {
+    for (let nodeId in allNodes) {
+      if (allNodes.hasOwnProperty(nodeId)) {
+        // console.log(allNodes[nodeId]);
+        updateArray.push(allNodes[nodeId]);
+      }
+    }
+    nodes.update(updateArray);
+  } else {
+    // console.log("Nothing was selected");
+    for (let nodeId in allNodes) {
+      if (allNodes.hasOwnProperty(nodeId)) {
+        // console.log(allNodes[nodeId]);
+        // allNodes[nodeId].color = {};
+        updateArray.push(allNodes[nodeId]);
+      }
+    }
+    nodes.update(updateArray);
+  }
+}
+
+function filterHighlight(params) {
+  allNodes = nodes.get({ returnType: "Object" });
+  // if something is selected:
+  if (params.nodes.length > 0) {
+    filterActive = true;
+    let selectedNodes = params.nodes;
+
+    // hiding all nodes and saving the label
+    for (let nodeId in allNodes) {
+      allNodes[nodeId].hidden = true;
+      if (allNodes[nodeId].savedLabel === undefined) {
+        allNodes[nodeId].savedLabel = allNodes[nodeId].label;
+        allNodes[nodeId].label = undefined;
+      }
+    }
+
+    for (let i=0; i < selectedNodes.length; i++) {
+      allNodes[selectedNodes[i]].hidden = false;
+      if (allNodes[selectedNodes[i]].savedLabel !== undefined) {
+        allNodes[selectedNodes[i]].label = allNodes[selectedNodes[i]].savedLabel;
+        allNodes[selectedNodes[i]].savedLabel = undefined;
+      }
+    }
+
+  } else if (filterActive === true) {
+    // reset all nodes
+    for (let nodeId in allNodes) {
+      allNodes[nodeId].hidden = false;
+      if (allNodes[nodeId].savedLabel !== undefined) {
+        allNodes[nodeId].label = allNodes[nodeId].savedLabel;
+        allNodes[nodeId].savedLabel = undefined;
+      }
+    }
+    filterActive = false;
+  }
+
+  // transform the object into an array
+  var updateArray = [];
+  if (params.nodes.length > 0) {
+    for (let nodeId in allNodes) {
+      if (allNodes.hasOwnProperty(nodeId)) {
+        updateArray.push(allNodes[nodeId]);
+      }
+    }
+    nodes.update(updateArray);
+  } else {
+    for (let nodeId in allNodes) {
+      if (allNodes.hasOwnProperty(nodeId)) {
+        updateArray.push(allNodes[nodeId]);
+      }
+    }
+    nodes.update(updateArray);
+  }
+}
+
+function selectNode(nodes) {
+  network.selectNodes(nodes);
+  neighbourhoodHighlight({ nodes: nodes });
+  return nodes;
+}
+
+function selectNodes(nodes) {
+  network.selectNodes(nodes);
+  filterHighlight({nodes: nodes});
+  return nodes;
+}
+
+function highlightFilter(filter) {
+  let selectedNodes = []
+  let selectedProp = filter['property']
+  if (filter['item'] === 'node') {
+    let allNodes = nodes.get({ returnType: "Object" });
+    for (let nodeId in allNodes) {
+      if (allNodes[nodeId][selectedProp] && filter['value'].includes((allNodes[nodeId][selectedProp]).toString())) {
+        selectedNodes.push(nodeId)
+      }
+    }
+  }
+  else if (filter['item'] === 'edge'){
+    let allEdges = edges.get({returnType: 'object'});
+    // check if the selected property exists for selected edge and select the nodes connected to the edge
+    for (let edge in allEdges) {
+      if (allEdges[edge][selectedProp] && filter['value'].includes((allEdges[edge][selectedProp]).toString())) {
+        selectedNodes.push(allEdges[edge]['from'])
+        selectedNodes.push(allEdges[edge]['to'])
+      }
+    }
+  }
+  selectNodes(selectedNodes)
+}</script>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/dist/vis-network.min.css" integrity="sha512-WgxfT5LWjfszlPHXRmBWHkV2eceiWTOBvrKCNbdgDYTHrT2AeLCGbF4sZlZw3UMN3WtL0tGUoIAKsu8mllg/XA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/vis-network.min.js" integrity="sha512-LnvoEWDFrqGHlHmDD2101OrLcbsfkrzoSpvtSQtxK3RMnRV0eOkhhBN2dXHKRrUU8p2DGRTk35n4O8nWSVe1mQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+            
+            
+            
+            
+            
+            
+
+        
+<center>
+<h1></h1>
+</center>
+
+<!-- <link rel="stylesheet" href="../node_modules/vis/dist/vis.min.css" type="text/css" />
+<script type="text/javascript" src="../node_modules/vis/dist/vis.js"> </script>-->
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
+          crossorigin="anonymous"
+        />
+        <script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+          crossorigin="anonymous"
+        ></script>
+
+
+        <center>
+          <h1></h1>
+        </center>
+        <style type="text/css">
+
+             #mynetwork {
+                 width: 100%;
+                 height: 850px;
+                 background-color: #ffffff;
+                 border: 1px solid lightgray;
+                 position: relative;
+                 float: left;
+             }
+
+             
+
+             
+
+             
+        </style>
+    </head>
+
+
+    <body>
+        <div class="card" style="width: 100%">
+            
+            
+            <div id="mynetwork" class="card-body"></div>
+        </div>
+
+        
+        
+
+        <script type="text/javascript">
+
+              // initialize global variables.
+              var edges;
+              var nodes;
+              var allNodes;
+              var allEdges;
+              var nodeColors;
+              var originalNodes;
+              var network;
+              var container;
+              var options, data;
+              var filter = {
+                  item : '',
+                  property : '',
+                  value : []
+              };
+
+              
+
+              
+
+              // This method is responsible for drawing the graph, returns the drawn network
+              function drawGraph() {
+                  var container = document.getElementById('mynetwork');
+
+                  
+
+                  // parsing and collecting nodes and edges from the python
+                  nodes = new vis.DataSet([{"category": "sub-national government institutions", "color": "#54A24B", "font": {"size": 18}, "helix": "Government", "id": "baden w rttemberg ministry of economic affairs", "label": "Baden-W\u00fcrttemberg Ministry of Economic Affairs", "shape": "dot", "size": 18, "title": "\u003cb\u003eBaden-W\u00fcrttemberg Ministry of Economic Affairs\u003c/b\u003e\u003cbr\u003eHelix: Government\u003cbr\u003eCategory: sub-national government institutions\u003cbr\u003eReview: False"}, {"category": "research institutes", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "competence center quantum computing baden w rttemberg", "label": "Competence Center Quantum Computing Baden-W\u00fcrttemberg (KQCBW)", "shape": "dot", "size": 18, "title": "\u003cb\u003eCompetence Center Quantum Computing Baden-W\u00fcrttemberg (KQCBW)\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: research institutes\u003cbr\u003eReview: False"}, {"category": "individual", "color": "#999999", "font": {"size": 18}, "helix": "Unknown", "id": "bettina stark watzinger", "label": "Bettina Stark-Watzinger", "shape": "dot", "size": 18, "title": "\u003cb\u003eBettina Stark-Watzinger\u003c/b\u003e\u003cbr\u003eHelix: Unknown\u003cbr\u003eCategory: individual\u003cbr\u003eReview: True"}, {"category": "country", "color": "#999999", "font": {"size": 18}, "helix": "Unknown", "id": "germany", "label": "Germany", "shape": "dot", "size": 18, "title": "\u003cb\u003eGermany\u003c/b\u003e\u003cbr\u003eHelix: Unknown\u003cbr\u003eCategory: country\u003cbr\u003eReview: True"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "cherry ventures", "label": "Cherry Ventures", "shape": "dot", "size": 18, "title": "\u003cb\u003eCherry Ventures\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "small and medium-sized enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "q ant", "label": "Q.ANT", "shape": "dot", "size": 18, "title": "\u003cb\u003eQ.ANT\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: small and medium-sized enterprises\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "uvc partners", "label": "UVC Partners", "shape": "dot", "size": 18, "title": "\u003cb\u003eUVC Partners\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "imec xpand", "label": "imec.xpand", "shape": "dot", "size": 18, "title": "\u003cb\u003eimec.xpand\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "supranational government institutions", "color": "#54A24B", "font": {"size": 18}, "helix": "Government", "id": "eurohpc", "label": "EuroHPC", "shape": "dot", "size": 18, "title": "\u003cb\u003eEuroHPC\u003c/b\u003e\u003cbr\u003eHelix: Government\u003cbr\u003eCategory: supranational government institutions\u003cbr\u003eReview: False"}, {"category": "research institutes", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "leibniz supercomputing centre", "label": "Leibniz Supercomputing Centre", "shape": "dot", "size": 18, "title": "\u003cb\u003eLeibniz Supercomputing Centre\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: research institutes\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "exf alpha", "label": "EXF Alpha", "shape": "dot", "size": 18, "title": "\u003cb\u003eEXF Alpha\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "supranational government institutions", "color": "#54A24B", "font": {"size": 18}, "helix": "Government", "id": "eu", "label": "EU", "shape": "dot", "size": 18, "title": "\u003cb\u003eEU\u003c/b\u003e\u003cbr\u003eHelix: Government\u003cbr\u003eCategory: supranational government institutions\u003cbr\u003eReview: False"}, {"category": "country", "color": "#999999", "font": {"size": 18}, "helix": "Unknown", "id": "france", "label": "France", "shape": "dot", "size": 18, "title": "\u003cb\u003eFrance\u003c/b\u003e\u003cbr\u003eHelix: Unknown\u003cbr\u003eCategory: country\u003cbr\u003eReview: True"}, {"category": "country", "color": "#999999", "font": {"size": 18}, "helix": "Unknown", "id": "netherlands", "label": "Netherlands", "shape": "dot", "size": 18, "title": "\u003cb\u003eNetherlands\u003c/b\u003e\u003cbr\u003eHelix: Unknown\u003cbr\u003eCategory: country\u003cbr\u003eReview: True"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "grazia equity", "label": "Grazia Equity", "shape": "dot", "size": 18, "title": "\u003cb\u003eGrazia Equity\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "large enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "ibm", "label": "IBM", "shape": "dot", "size": 18, "title": "\u003cb\u003eIBM\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: large enterprises\u003cbr\u003eReview: False"}, {"category": "large enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "cr dit mutuel", "label": "Cr\u00e9dit Mutuel", "shape": "dot", "size": 18, "title": "\u003cb\u003eCr\u00e9dit Mutuel\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: large enterprises\u003cbr\u003eReview: False"}, {"category": "large enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "bosch", "label": "Bosch", "shape": "dot", "size": 18, "title": "\u003cb\u003eBosch\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: large enterprises\u003cbr\u003eReview: False"}, {"category": "large enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "e on", "label": "E.ON", "shape": "dot", "size": 18, "title": "\u003cb\u003eE.ON\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: large enterprises\u003cbr\u003eReview: False"}, {"category": "large enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "volkswagen group", "label": "Volkswagen Group", "shape": "dot", "size": 18, "title": "\u003cb\u003eVolkswagen Group\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: large enterprises\u003cbr\u003eReview: False"}, {"category": "research institutes", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "fraunhofer", "label": "Fraunhofer", "shape": "dot", "size": 18, "title": "\u003cb\u003eFraunhofer\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: research institutes\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "l bank", "label": "L-Bank", "shape": "dot", "size": 18, "title": "\u003cb\u003eL-Bank\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "lea partners", "label": "LEA Partners", "shape": "dot", "size": 18, "title": "\u003cb\u003eLEA Partners\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "sub-national government institutions", "color": "#54A24B", "font": {"size": 18}, "helix": "Government", "id": "lower saxony ministry of science and culture", "label": "Lower Saxony Ministry of Science and Culture", "shape": "dot", "size": 18, "title": "\u003cb\u003eLower Saxony Ministry of Science and Culture\u003c/b\u003e\u003cbr\u003eHelix: Government\u003cbr\u003eCategory: sub-national government institutions\u003cbr\u003eReview: False"}, {"category": "business support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "quantum valley lower saxony", "label": "Quantum Valley Lower Saxony (QVLS)", "shape": "dot", "size": 18, "title": "\u003cb\u003eQuantum Valley Lower Saxony (QVLS)\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: business support institutions\u003cbr\u003eReview: False"}, {"category": "research institutes", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "max planck institute of quantum optics", "label": "Max Planck Institute of Quantum Optics", "shape": "dot", "size": 18, "title": "\u003cb\u003eMax Planck Institute of Quantum Optics\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: research institutes\u003cbr\u003eReview: False"}, {"category": "small and medium-sized enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "planqc", "label": "planqc", "shape": "dot", "size": 18, "title": "\u003cb\u003eplanqc\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: small and medium-sized enterprises\u003cbr\u003eReview: False"}, {"category": "business support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "munich quantum valley", "label": "Munich Quantum Valley", "shape": "dot", "size": 18, "title": "\u003cb\u003eMunich Quantum Valley\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: business support institutions\u003cbr\u003eReview: False"}, {"category": "sub-national government institutions", "color": "#54A24B", "font": {"size": 18}, "helix": "Government", "id": "bavarian government", "label": "Bavarian government", "shape": "dot", "size": 18, "title": "\u003cb\u003eBavarian government\u003c/b\u003e\u003cbr\u003eHelix: Government\u003cbr\u003eCategory: sub-national government institutions\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "novacapital", "label": "NovaCapital", "shape": "dot", "size": 18, "title": "\u003cb\u003eNovaCapital\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "55 north ventures", "label": "55 North Ventures", "shape": "dot", "size": 18, "title": "\u003cb\u003e55 North Ventures\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "small and medium-sized enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "nvision", "label": "NVision", "shape": "dot", "size": 18, "title": "\u003cb\u003eNVision\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: small and medium-sized enterprises\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "playground global", "label": "Playground Global", "shape": "dot", "size": 18, "title": "\u003cb\u003ePlayground Global\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "b to v", "label": "b-to-v", "shape": "dot", "size": 18, "title": "\u003cb\u003eb-to-v\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "pathena investments", "label": "Pathena Investments", "shape": "dot", "size": 18, "title": "\u003cb\u003ePathena Investments\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "entr e capital", "label": "Entr\u00e9e Capital", "shape": "dot", "size": 18, "title": "\u003cb\u003eEntr\u00e9e Capital\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "lauder family", "label": "Lauder Family", "shape": "dot", "size": 18, "title": "\u003cb\u003eLauder Family\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "es kapital", "label": "ES Kapital", "shape": "dot", "size": 18, "title": "\u003cb\u003eES Kapital\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "sparkassenkapital ulm", "label": "Sparkassenkapital Ulm", "shape": "dot", "size": 18, "title": "\u003cb\u003eSparkassenkapital Ulm\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "national government institutions", "color": "#54A24B", "font": {"size": 18}, "helix": "Government", "id": "german government", "label": "German government", "shape": "dot", "size": 18, "title": "\u003cb\u003eGerman government\u003c/b\u003e\u003cbr\u003eHelix: Government\u003cbr\u003eCategory: national government institutions\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "onsight ventures", "label": "Onsight Ventures", "shape": "dot", "size": 18, "title": "\u003cb\u003eOnsight Ventures\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "small and medium-sized enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "peak quantum", "label": "Peak Quantum", "shape": "dot", "size": 18, "title": "\u003cb\u003ePeak Quantum\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: small and medium-sized enterprises\u003cbr\u003eReview: False"}, {"category": "research institutes", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "german aerospace center", "label": "German Aerospace Center (DLR)", "shape": "dot", "size": 18, "title": "\u003cb\u003eGerman Aerospace Center (DLR)\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: research institutes\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "verve ventures", "label": "Verve Ventures", "shape": "dot", "size": 18, "title": "\u003cb\u003eVerve Ventures\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "large enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "trumpf", "label": "TRUMPF", "shape": "dot", "size": 18, "title": "\u003cb\u003eTRUMPF\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: large enterprises\u003cbr\u003eReview: False"}, {"category": "national government institutions", "color": "#54A24B", "font": {"size": 18}, "helix": "Government", "id": "bmbf", "label": "BMBF", "shape": "dot", "size": 18, "title": "\u003cb\u003eBMBF\u003c/b\u003e\u003cbr\u003eHelix: Government\u003cbr\u003eCategory: national government institutions\u003cbr\u003eReview: False"}, {"category": "non-governmental and non-profit organizations", "color": "#B279A2", "font": {"size": 18}, "helix": "Civil Society", "id": "volkswagen foundation", "label": "Volkswagen Foundation", "shape": "dot", "size": 18, "title": "\u003cb\u003eVolkswagen Foundation\u003c/b\u003e\u003cbr\u003eHelix: Civil Society\u003cbr\u003eCategory: non-governmental and non-profit organizations\u003cbr\u003eReview: False"}, {"category": "individual", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "stefan filipp", "label": "Stefan Filipp", "shape": "dot", "size": 18, "title": "\u003cb\u003eStefan Filipp\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: individual\u003cbr\u003eReview: True"}, {"category": "research institutes", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "walther mei ner institute", "label": "Walther-Mei\u00dfner-Institute (WMI)", "shape": "dot", "size": 18, "title": "\u003cb\u003eWalther-Mei\u00dfner-Institute (WMI)\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: research institutes\u003cbr\u003eReview: False"}, {"category": "research institutes", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "bavarian academy of sciences and humanities", "label": "Bavarian Academy of Sciences and Humanities", "shape": "dot", "size": 18, "title": "\u003cb\u003eBavarian Academy of Sciences and Humanities\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: research institutes\u003cbr\u003eReview: False"}, {"category": "entrepreneurial scientist", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "alexander gl tzle", "label": "Alexander Gl\u00e4tzle", "shape": "dot", "size": 18, "title": "\u003cb\u003eAlexander Gl\u00e4tzle\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: entrepreneurial scientist\u003cbr\u003eReview: False"}, {"category": "small and medium-sized enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "avanetix", "label": "Avanetix", "shape": "dot", "size": 18, "title": "\u003cb\u003eAvanetix\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: small and medium-sized enterprises\u003cbr\u003eReview: False"}, {"category": "large enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "bmw", "label": "BMW", "shape": "dot", "size": 18, "title": "\u003cb\u003eBMW\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: large enterprises\u003cbr\u003eReview: False"}, {"category": "country", "color": "#54A24B", "font": {"size": 18}, "helix": "Government", "id": "china", "label": "China", "shape": "dot", "size": 18, "title": "\u003cb\u003eChina\u003c/b\u003e\u003cbr\u003eHelix: Government\u003cbr\u003eCategory: country\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "cloudberry ventures", "label": "Cloudberry Ventures", "shape": "dot", "size": 18, "title": "\u003cb\u003eCloudberry Ventures\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "duquesne family office", "label": "Duquesne Family Office", "shape": "dot", "size": 18, "title": "\u003cb\u003eDuquesne Family Office\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "small and medium-sized enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "eleqtron", "label": "eleQtron", "shape": "dot", "size": 18, "title": "\u003cb\u003eeleQtron\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: small and medium-sized enterprises\u003cbr\u003eReview: False"}, {"category": "research institutes", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "forschungszentrum j lich", "label": "Forschungszentrum J\u00fclich", "shape": "dot", "size": 18, "title": "\u003cb\u003eForschungszentrum J\u00fclich\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: research institutes\u003cbr\u003eReview: False"}, {"category": "research institutes", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "fraunhofer iaf", "label": "Fraunhofer IAF", "shape": "dot", "size": 18, "title": "\u003cb\u003eFraunhofer IAF\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: research institutes\u003cbr\u003eReview: False"}, {"category": "research institutes", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "fraunhofer iao", "label": "Fraunhofer IAO", "shape": "dot", "size": 18, "title": "\u003cb\u003eFraunhofer IAO\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: research institutes\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "golden egg check", "label": "Golden Egg Check", "shape": "dot", "size": 18, "title": "\u003cb\u003eGolden Egg Check\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "high tech gr nderfonds", "label": "High-Tech Gr\u00fcnderfonds", "shape": "dot", "size": 18, "title": "\u003cb\u003eHigh-Tech Gr\u00fcnderfonds\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "business support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "hightech incubator", "label": "HighTech Incubator", "shape": "dot", "size": 18, "title": "\u003cb\u003eHighTech Incubator\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: business support institutions\u003cbr\u003eReview: False"}, {"category": "small and medium-sized enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "hqs quantum simulations", "label": "HQS Quantum Simulations (HQS)", "shape": "dot", "size": 18, "title": "\u003cb\u003eHQS Quantum Simulations (HQS)\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: small and medium-sized enterprises\u003cbr\u003eReview: False"}, {"category": "large enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "infineon technologies", "label": "Infineon Technologies", "shape": "dot", "size": 18, "title": "\u003cb\u003eInfineon Technologies\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: large enterprises\u003cbr\u003eReview: False"}, {"category": "research institutes", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "institutes of theoretical physics and quantum optics", "label": "Institutes of Theoretical Physics and Quantum Optics", "shape": "dot", "size": 18, "title": "\u003cb\u003eInstitutes of Theoretical Physics and Quantum Optics\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: research institutes\u003cbr\u003eReview: False"}, {"category": "small and medium-sized enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "iqm quantum computers", "label": "IQM Quantum Computers (IQM)", "shape": "dot", "size": 18, "title": "\u003cb\u003eIQM Quantum Computers (IQM)\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: small and medium-sized enterprises\u003cbr\u003eReview: False"}, {"category": "entrepreneurial scientist", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "johannes zeiher", "label": "Johannes Zeiher", "shape": "dot", "size": 18, "title": "\u003cb\u003eJohannes Zeiher\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: entrepreneurial scientist\u003cbr\u003eReview: False"}, {"category": "universities", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "karlsruhe institute of technology", "label": "Karlsruhe Institute of Technology (KIT)", "shape": "dot", "size": 18, "title": "\u003cb\u003eKarlsruhe Institute of Technology (KIT)\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: universities\u003cbr\u003eReview: False"}, {"category": "small and medium-sized enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "keequant", "label": "KEEQuant", "shape": "dot", "size": 18, "title": "\u003cb\u003eKEEQuant\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: small and medium-sized enterprises\u003cbr\u003eReview: False"}, {"category": "small and medium-sized enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "kiutra", "label": "Kiutra", "shape": "dot", "size": 18, "title": "\u003cb\u003eKiutra\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: small and medium-sized enterprises\u003cbr\u003eReview: False"}, {"category": "universities", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "ludwig maximilian university", "label": "Ludwig Maximilian University", "shape": "dot", "size": 18, "title": "\u003cb\u003eLudwig Maximilian University\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: universities\u003cbr\u003eReview: False"}, {"category": "individual", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "michael f rtsch", "label": "Michael F\u00f6rtsch", "shape": "dot", "size": 18, "title": "\u003cb\u003eMichael F\u00f6rtsch\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: individual\u003cbr\u003eReview: True"}, {"category": "supranational government institutions", "color": "#54A24B", "font": {"size": 18}, "helix": "Government", "id": "nato", "label": "NATO", "shape": "dot", "size": 18, "title": "\u003cb\u003eNATO\u003c/b\u003e\u003cbr\u003eHelix: Government\u003cbr\u003eCategory: supranational government institutions\u003cbr\u003eReview: False"}, {"category": "small and medium-sized enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "nvision imaging technologies", "label": "NVision Imaging Technologies", "shape": "dot", "size": 18, "title": "\u003cb\u003eNVision Imaging Technologies\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: small and medium-sized enterprises\u003cbr\u003eReview: False"}, {"category": "small and medium-sized enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "parityqc", "label": "ParityQC", "shape": "dot", "size": 18, "title": "\u003cb\u003eParityQC\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: small and medium-sized enterprises\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "qai ventures", "label": "QAI Ventures", "shape": "dot", "size": 18, "title": "\u003cb\u003eQAI Ventures\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "small and medium-sized enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "quanticor security", "label": "QuantiCor Security", "shape": "dot", "size": 18, "title": "\u003cb\u003eQuantiCor Security\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: small and medium-sized enterprises\u003cbr\u003eReview: False"}, {"category": "entrepreneurial scientist", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "sebastian blatt", "label": "Sebastian Blatt", "shape": "dot", "size": 18, "title": "\u003cb\u003eSebastian Blatt\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: entrepreneurial scientist\u003cbr\u003eReview: False"}, {"category": "large enterprises", "color": "#F58518", "font": {"size": 18}, "helix": "Industry", "id": "siemens", "label": "Siemens", "shape": "dot", "size": 18, "title": "\u003cb\u003eSiemens\u003c/b\u003e\u003cbr\u003eHelix: Industry\u003cbr\u003eCategory: large enterprises\u003cbr\u003eReview: False"}, {"category": "universities", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "technical university of darmstadt", "label": "Technical University of Darmstadt", "shape": "dot", "size": 18, "title": "\u003cb\u003eTechnical University of Darmstadt\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: universities\u003cbr\u003eReview: False"}, {"category": "universities", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "technical university of munich", "label": "Technical University of Munich (TUM)", "shape": "dot", "size": 18, "title": "\u003cb\u003eTechnical University of Munich (TUM)\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: universities\u003cbr\u003eReview: False"}, {"category": "universities", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "ulm university", "label": "Ulm University", "shape": "dot", "size": 18, "title": "\u003cb\u003eUlm University\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: universities\u003cbr\u003eReview: False"}, {"category": "financial support institutions", "color": "#E45756", "font": {"size": 18}, "helix": "Intermediary", "id": "united founders", "label": "United Founders", "shape": "dot", "size": 18, "title": "\u003cb\u003eUnited Founders\u003c/b\u003e\u003cbr\u003eHelix: Intermediary\u003cbr\u003eCategory: financial support institutions\u003cbr\u003eReview: False"}, {"category": "country", "color": "#999999", "font": {"size": 18}, "helix": "Unknown", "id": "united states", "label": "United States", "shape": "dot", "size": 18, "title": "\u003cb\u003eUnited States\u003c/b\u003e\u003cbr\u003eHelix: Unknown\u003cbr\u003eCategory: country\u003cbr\u003eReview: True"}, {"category": "universities", "color": "#4C78A8", "font": {"size": 18}, "helix": "Academia", "id": "university of ulm", "label": "University of Ulm", "shape": "dot", "size": 18, "title": "\u003cb\u003eUniversity of Ulm\u003c/b\u003e\u003cbr\u003eHelix: Academia\u003cbr\u003eCategory: universities\u003cbr\u003eReview: False"}]);
+                  edges = new vis.DataSet([{"arrows": "to", "color": "#2563EB", "from": "baden w rttemberg ministry of economic affairs", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Knowledge\u003cbr\u003ePage: 16\u003cbr\u003ePhrase: has provided up to \u20ac40 million in funding for the Competence Center", "to": "competence center quantum computing baden w rttemberg", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "bettina stark watzinger", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Unknown\u003cbr\u003ePage: 18\u003cbr\u003ePhrase: Federal Research Minister Bettina Stark-Watzinger", "to": "germany", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "cherry ventures", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 11\u003cbr\u003ePhrase: co-led by Cherry Ventures", "to": "q ant", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "cherry ventures", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 11\u003cbr\u003ePhrase: co-led by Cherry Ventures, UVC Partners, and imec.xpand", "to": "uvc partners", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "cherry ventures", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 11\u003cbr\u003ePhrase: co-led by Cherry Ventures, UVC Partners, and imec.xpand", "to": "imec xpand", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "competence center quantum computing baden w rttemberg", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Knowledge\u003cbr\u003ePage: 15\u003cbr\u003ePhrase: has provided up to \u20ac40 million in funding for the Competence Center", "to": "baden w rttemberg ministry of economic affairs", "width": 2}, {"arrows": "to", "color": "#D97706", "from": "eurohpc", "label": "technology_transfer", "title": "\u003cb\u003etechnology_transfer\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Knowledge\u003cbr\u003ePage: 14\u003cbr\u003ePhrase: entered operation at the Leibniz Supercomputing Centre", "to": "leibniz supercomputing centre", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "exf alpha", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 11\u003cbr\u003ePhrase: with participation from L-Bank, Verve Ventures, Grazia Equity, EXF Alpha", "to": "q ant", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "germany", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Unknown\u003cbr\u003ePage: 21\u003cbr\u003ePhrase: central participant in the EU Quantum Flagship", "to": "eu", "width": 2}, {"arrows": "to", "color": "#6B7280", "from": "germany", "label": "networking", "title": "\u003cb\u003enetworking\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Unknown\u003cbr\u003ePage: 3\u003cbr\u003ePhrase: alongside France", "to": "france", "width": 2}, {"arrows": "to", "color": "#6B7280", "from": "germany", "label": "networking", "title": "\u003cb\u003enetworking\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Unknown\u003cbr\u003ePage: 3\u003cbr\u003ePhrase: alongside France and the Netherlands", "to": "netherlands", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "grazia equity", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 11\u003cbr\u003ePhrase: with participation from L-Bank, Verve Ventures, Grazia Equity", "to": "q ant", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "ibm", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 18\u003cbr\u003ePhrase: serves more than 80 European organizations in IBM\u0027s Quantum Network, including Cr\u00e9dit", "to": "cr dit mutuel", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "ibm", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 18\u003cbr\u003ePhrase: serves more than 80 European organizations in IBM\u0027s Quantum Network, including Bosch", "to": "bosch", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "ibm", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 18\u003cbr\u003ePhrase: serves more than 80 European organizations in IBM\u0027s Quantum Network, including E.ON", "to": "e on", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "ibm", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 18\u003cbr\u003ePhrase: serves more than 80 European organizations in IBM\u0027s Quantum Network, including Volkswagen", "to": "volkswagen group", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "ibm", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 18\u003cbr\u003ePhrase: serves more than 80 European organizations in IBM\u0027s Quantum Network, including Fraunhofer", "to": "fraunhofer", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "imec xpand", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 11\u003cbr\u003ePhrase: co-led by Cherry Ventures, UVC Partners, and imec.xpand", "to": "q ant", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "l bank", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 11\u003cbr\u003ePhrase: with participation from L-Bank", "to": "q ant", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "lea partners", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 11\u003cbr\u003ePhrase: with participation from L-Bank, Verve Ventures, Grazia Equity, EXF Alpha, LEA Partners", "to": "q ant", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "lower saxony ministry of science and culture", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Consensus\u003cbr\u003ePage: 16\u003cbr\u003ePhrase: Funded by the Lower Saxony Ministry of Science and Culture and the", "to": "quantum valley lower saxony", "width": 2}, {"arrows": "to", "color": "#6B7280", "from": "max planck institute of quantum optics", "label": "networking", "title": "\u003cb\u003enetworking\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 8\u003cbr\u003ePhrase: working with planqc", "to": "planqc", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "munich quantum valley", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Consensus\u003cbr\u003ePage: 3\u003cbr\u003ePhrase: supported by the Bavarian government", "to": "bavarian government", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "novacapital", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 6\u003cbr\u003ePhrase: co-led by NovaCapital and 55 North Ventures", "to": "55 north ventures", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "nvision", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 10\u003cbr\u003ePhrase: led by Playground Global", "to": "playground global", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "nvision", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 10\u003cbr\u003ePhrase: with participation from b-to-v", "to": "b to v", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "nvision", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 10\u003cbr\u003ePhrase: with participation from b-to-v, Pathena Investments", "to": "pathena investments", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "nvision", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 10\u003cbr\u003ePhrase: Pathena Investments, Entr\u00e9e Capital", "to": "entr e capital", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "nvision", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 10\u003cbr\u003ePhrase: Entr\u00e9e Capital, Lauder Family", "to": "lauder family", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "nvision", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 10\u003cbr\u003ePhrase: Lauder Family, ES Kapital", "to": "es kapital", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "nvision", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 10\u003cbr\u003ePhrase: ES Kapital, and Sparkassenkapital Ulm", "to": "sparkassenkapital ulm", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "nvision", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Consensus\u003cbr\u003ePage: 10\u003cbr\u003ePhrase: an additional $19.5 million in German government funding", "to": "german government", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "onsight ventures", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 11\u003cbr\u003ePhrase: with participation from L-Bank, Verve Ventures, Grazia Equity, EXF Alpha, LEA Partners,", "to": "q ant", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "peak quantum", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Consensus\u003cbr\u003ePage: 9\u003cbr\u003ePhrase: selected to operate the SUPREME European quantum chip pilot line under the", "to": "eu", "width": 2}, {"arrows": "to", "color": "#6B7280", "from": "planqc", "label": "networking", "title": "\u003cb\u003enetworking\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 8\u003cbr\u003ePhrase: Together with the Leibniz Supercomputing Centre (LRZ) and the German Aerospace Center", "to": "leibniz supercomputing centre", "width": 2}, {"arrows": "to", "color": "#6B7280", "from": "planqc", "label": "networking", "title": "\u003cb\u003enetworking\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 8\u003cbr\u003ePhrase: Together with the Leibniz Supercomputing Centre (LRZ) and the German Aerospace Center", "to": "german aerospace center", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "q ant", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 12\u003cbr\u003ePhrase: co-led by Cherry Ventures", "to": "cherry ventures", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "q ant", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 12\u003cbr\u003ePhrase: co-led by Cherry Ventures, UVC Partners", "to": "uvc partners", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "q ant", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 12\u003cbr\u003ePhrase: and imec.xpand, with participation", "to": "imec xpand", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "q ant", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 12\u003cbr\u003ePhrase: with participation from L-Bank", "to": "l bank", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "q ant", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 12\u003cbr\u003ePhrase: with participation from L-Bank, Verve Ventures", "to": "verve ventures", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "q ant", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 12\u003cbr\u003ePhrase: Verve Ventures, Grazia Equity", "to": "grazia equity", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "q ant", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 12\u003cbr\u003ePhrase: Grazia Equity, EXF Alpha", "to": "exf alpha", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "q ant", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 12\u003cbr\u003ePhrase: EXF Alpha, LEA Partners", "to": "lea partners", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "q ant", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 12\u003cbr\u003ePhrase: LEA Partners, Onsight Ventures", "to": "onsight ventures", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "q ant", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 12\u003cbr\u003ePhrase: Onsight Ventures, and TRUMPF", "to": "trumpf", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "q ant", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Consensus\u003cbr\u003ePage: 13\u003cbr\u003ePhrase: coordinates the BMBF-funded PhoQuant consortium", "to": "bmbf", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "quantum valley lower saxony", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Consensus\u003cbr\u003ePage: 15\u003cbr\u003ePhrase: Funded by the Lower Saxony Ministry of Science and Culture and the", "to": "lower saxony ministry of science and culture", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "quantum valley lower saxony", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Public\u003cbr\u003ePage: 15\u003cbr\u003ePhrase: Funded by the Lower Saxony Ministry of Science and Culture and the", "to": "volkswagen foundation", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "stefan filipp", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 8\u003cbr\u003ePhrase: research group of Stefan Filipp at WMI", "to": "walther mei ner institute", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "trumpf", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 11\u003cbr\u003ePhrase: with participation from L-Bank, Verve Ventures, Grazia Equity, EXF Alpha, LEA Partners,", "to": "q ant", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "uvc partners", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 11\u003cbr\u003ePhrase: co-led by Cherry Ventures, UVC Partners, and imec.xpand", "to": "q ant", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "uvc partners", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 11\u003cbr\u003ePhrase: co-led by Cherry Ventures, UVC Partners, and imec.xpand", "to": "imec xpand", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "verve ventures", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Innovation\u003cbr\u003ePage: 11\u003cbr\u003ePhrase: with participation from L-Bank, Verve Ventures", "to": "q ant", "width": 2}, {"arrows": "to", "color": "#2563EB", "from": "volkswagen foundation", "label": "collaborative_leadership", "title": "\u003cb\u003ecollaborative_leadership\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Public\u003cbr\u003ePage: 16\u003cbr\u003ePhrase: Funded by the Lower Saxony Ministry of Science and Culture and the", "to": "quantum valley lower saxony", "width": 2}, {"arrows": "to", "color": "#D97706", "from": "walther mei ner institute", "label": "technology_transfer", "title": "\u003cb\u003etechnology_transfer\u003c/b\u003e\u003cbr\u003eConfidence: high\u003cbr\u003eFunctional Space: Intra-helix / Not classified\u003cbr\u003ePage: 8\u003cbr\u003ePhrase: part of the Bavarian Academy of Sciences and Humanities", "to": "bavarian academy of sciences and humanities", "width": 2}]);
+
+                  nodeColors = {};
+                  allNodes = nodes.get({ returnType: "Object" });
+                  for (nodeId in allNodes) {
+                    nodeColors[nodeId] = allNodes[nodeId].color;
+                  }
+                  allEdges = edges.get({ returnType: "Object" });
+                  // adding nodes and edges to the graph
+                  data = {nodes: nodes, edges: edges};
+
+                  var options = {"physics": {"barnesHut": {"gravitationalConstant": -8000, "centralGravity": 0.3, "springLength": 180, "springConstant": 0.04}, "minVelocity": 0.75}, "interaction": {"hover": true, "navigationButtons": true, "keyboard": true}};
+
+                  
+
+
+                  
+
+                  network = new vis.Network(container, data, options);
+
+                  
+
+                  
+
+                  
+
+
+                  
+
+                  return network;
+
+              }
+              drawGraph();
+        </script>
+    </body>
+</html>

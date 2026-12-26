@@ -326,3 +326,67 @@ def load_crawl_pages(crawl_dir: Path, *, log=print, data_dir: Path | None = None
     for entry, text in zip(entries, stripped):
         entry["markdown"] = text
     return entries
+
+
+# ---------------------------------------------------------------------------
+# Usable-text check for a crawl
+# ---------------------------------------------------------------------------
+# A crawl can "succeed" without any article text: crawl4ai writes the string
+# "None" when it got no markdown, and some hosts answer with a one-line error
+# page ("# Error establishing a database connection"). Such a page must not
+# count as processed. The check is deliberately conservative: a page is
+# unusable only when it is empty, "None", a known error/placeholder page, or
+# has fewer than MIN_USABLE_WORDS words. The shortest real article in the
+# news crawl has about 60 words (a podcast teaser), the longest error page 13,
+# so 20 leaves room on both sides. A known error text on a long page is not a
+# reason to reject it (an article may quote it).
+MIN_USABLE_WORDS = 20
+ERROR_PAGE_MAX_WORDS = 80
+ERROR_PAGE_RE = re.compile(
+    r"error establishing a database connection"
+    r"|isn'?t\s+connected to a website yet"
+    r"|\b(?:404|page|seite)\s+(?:not found|nicht gefunden)\b"
+    r"|\b(?:403\s+)?forbidden\b|\baccess denied\b"
+    r"|\b(?:502 bad gateway|503 service (?:temporarily )?unavailable|service unavailable)\b"
+    r"|\bjust a moment\.\.\.|\battention required\b|\bverify(?:ing)? you are (?:a )?human\b"
+    r"|\benable javascript (?:and cookies )?to continue\b",
+    re.I,
+)
+_WORD_RE = re.compile(r"[^\W\d_]{2,}")
+
+
+def page_text_problem(text: str) -> str | None:
+    """Why a page's (stripped) text is unusable, or None if it is usable."""
+    body = str(text or "").strip()
+    if not body or body.lower() in {"none", "null"}:
+        return "empty page"
+    # Count words outside link targets and image URLs.
+    words = len(_WORD_RE.findall(re.sub(r"\]\([^)]*\)|https?://\S+", " ", body)))
+    if words <= ERROR_PAGE_MAX_WORDS and ERROR_PAGE_RE.search(body):
+        return "error page: " + ERROR_PAGE_RE.search(body).group(0)
+    if words < MIN_USABLE_WORDS:
+        return f"almost no text ({words} words)"
+    return None
+
+
+def crawl_content_problem(crawl_dir: Path, *, data_dir: Path | None = None) -> str | None:
+    """None if at least one crawled page has usable text, else the reason.
+
+    A company site with many pages fails only when no page at all is usable;
+    a news article (one page) fails when its page is unusable.
+    """
+    crawl_dir = Path(crawl_dir)
+    if not crawl_dir.is_dir():
+        return "no crawl_output folder"
+    pages = load_crawl_pages(crawl_dir, log=lambda *_a, **_k: None, data_dir=data_dir)
+    if not pages:
+        return "no crawled pages"
+    problems = []
+    for page in pages:
+        problem = page_text_problem(page["markdown"])
+        if problem is None:
+            return None
+        problems.append(problem)
+    if len(problems) == 1:
+        return problems[0]
+    return f"none of {len(problems)} pages has usable text (first: {problems[0]})"

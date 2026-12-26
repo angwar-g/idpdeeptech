@@ -92,18 +92,60 @@
     "review_reason": ""
   },
   {
-    "entity": "Alice-Bob",
+    "entity": "Alice and Bob",
     "status": "entity",
     "excluded_reason": "Null",
     "category": "large enterprises",
-    "role_in_text": "developer of quantum computing technology",
+    "role_in_text": "Provider of quantum computing platform",
     "technology_area": "quantum computing",
-    "occurrence_sentence": "For example, we've shown that a quantum computer using cat qubits could run Shor's algorithm with up to [60 times fewer qubits than other approaches](https://doi.org/10.1103/PhysRevLett.131.040602), and 200 times fewer when employing [advanced error correction schemes](https://arxiv.org/abs/2401.09541).",
-    "source_document": "https://alice-bob.com/blog/alice-bob-2030-roadmap-to-useful-quantum-computers",
-    "page": 12,
+    "occurrence_sentence": "Download the Site preparation guide",
+    "source_document": "https://alice-bob.com/platform",
+    "page": 16,
+    "confidence": "high",
+    "canonical_actor_key": "alice and bob",
+    "aliases": [
+      "Alice and Bob"
+    ],
+    "pages": [
+      16,
+      17
+    ],
+    "mentions": [
+      {
+        "entity": "Alice and Bob",
+        "page": 16,
+        "role_in_text": "Provider of quantum computing platform",
+        "occurrence_sentence": "Download the Site preparation guide",
+        "source_document": "https://alice-bob.com/platform"
+      },
+      {
+        "entity": "Alice and Bob",
+        "page": 17,
+        "role_in_text": "Provider of quantum and deep-tech solutions",
+        "occurrence_sentence": "An end-to-end integration with HPC",
+        "source_document": "https://alice-bob.com/platform"
+      }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+  },
+  {
+    "entity": "Alice & Bob",
+    "status": "entity",
+    "excluded_reason": "Null",
+    "category": "large enterprises",
+    "role_in_text": "company",
+    "technology_area": "quantum computing",
+    "occurrence_sentence": "Select team  Any Building & Lab Facilities Cleanroom Operations Control Electronics & Characterization Data Foundries and Process Integration IT IT and AI Ops Marketing, Branding & Communication Nanofabrication People & Culture Performance Optimisation Pulse Quantum Error Correction Quantum HPC Quantum Platform Operations Spontaneous Application Strategy",
+    "source_document": "https://alice-bob.com/join-us",
+    "page": 5,
     "confidence": "high",
     "canonical_actor_key": "alice bob",
     "aliases": [
+      "A&B",
+      "ALICE & BOB",
+      "Alice & Bob",
+      "Alice & Bob (A&B)",
       "Alice Bob",
       "Alice-Bob"
     ],
@@ -111,17 +153,68 @@
       1,
       2,
       3,
+      4,
+      5,
+      6,
       7,
       8,
       9,
       10,
+      11,
       12,
+      13,
       14,
+      15,
       16,
+      17,
       18,
-      19
+      19,
+      20,
+      21
     ],
     "mentions": [
+      {
+        "entity": "Alice & Bob",
+        "page": 9,
+        "role_in_text": "Company",
+        "occurrence_sentence": "https://alice-bob.com/engineering",
+        "source_document": "https://alice-bob.com/engineering"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 11,
+        "role_in_text": "Alice & Bob chip",
+        "occurrence_sentence": "From Electronic Design Automation to Machine Learning, our researchers design the best Alice & Bob chip.",
+        "source_document": "https://alice-bob.com/engineering"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 11,
+        "role_in_text": "Alice & Bob's standards",
+        "occurrence_sentence": "Advanced lithography and precision instruments enable the refinement to Alice & Bob's standards.",
+        "source_document": "https://alice-bob.com/engineering"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 12,
+        "role_in_text": "Company designing and fabricating quantum chips.",
+        "occurrence_sentence": "From Electronic Design Automation to Machine Learning, our researchers design the best Alice & Bob chip.",
+        "source_document": "https://alice-bob.com/engineering"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 12,
+        "role_in_text": "Company designing and fabricating quantum chips.",
+        "occurrence_sentence": "The Chip design team uses simulation software to imagine how new generation of quantum chips could look.",
+        "source_document": "https://alice-bob.com/engineering"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 13,
+        "role_in_text": "Company developing quantum circuits and quantum computers",
+        "occurrence_sentence": "A lot of smarts are packed into an Alice & Bob quantum circuit.",
+        "source_document": "https://alice-bob.com/engineering"
+      },
       {
         "entity": "Alice-Bob",
         "page": 16,
@@ -130,10 +223,73 @@
         "source_document": "https://alice-bob.com/engineering"
       },
       {
+        "entity": "Alice & Bob",
+        "page": 17,
+        "role_in_text": "company",
+        "occurrence_sentence": "©2026, ALICE & BOB. ALL RIGHTS RESERVED.",
+        "source_document": "https://alice-bob.com/engineering"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 17,
+        "role_in_text": "company",
+        "occurrence_sentence": "By clicking on Subscribe, I accept to receive marketing emails from Alice & Bob.",
+        "source_document": "https://alice-bob.com/engineering"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 8,
+        "role_in_text": "website owner",
+        "occurrence_sentence": "Powered by [![Cookieyes logo",
+        "source_document": "https://alice-bob.com/blog/not-all-logical-qubits-are-created-equal-heres-how-to-benchmark-them"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 9,
+        "role_in_text": "Building toward fault-tolerant quantum computing (FTQC)",
+        "occurrence_sentence": "Alice & Bob has been building toward fault-tolerant quantum computing (FTQC) since day one.",
+        "source_document": "https://alice-bob.com/blog/not-all-logical-qubits-are-created-equal-heres-how-to-benchmark-them"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 10,
+        "role_in_text": "Company developing fault-tolerant quantum computing",
+        "occurrence_sentence": "Alice & Bob has been building toward fault-tolerant quantum computing (FTQC) since day one.",
+        "source_document": "https://alice-bob.com/blog/not-all-logical-qubits-are-created-equal-heres-how-to-benchmark-them"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 11,
+        "role_in_text": "Company discussing FTQC and logical qubits",
+        "occurrence_sentence": "At Alice & Bob, we were talking about FTQC as the only path to useful quantum computing before it became industry vocabulary.",
+        "source_document": "https://alice-bob.com/blog/not-all-logical-qubits-are-created-equal-heres-how-to-benchmark-them"
+      },
+      {
         "entity": "Alice-Bob",
         "page": 14,
         "role_in_text": "Publisher of the article",
         "occurrence_sentence": "The finish line is further than what this framework covers. A fault-tolerant quantum computer must compute, not “just” store information, running logical gates and implementing magic states for universal quantum computation. That “computation” part will be the topic of a future report.",
+        "source_document": "https://alice-bob.com/blog/not-all-logical-qubits-are-created-equal-heres-how-to-benchmark-them"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 15,
+        "role_in_text": "Publisher of the article",
+        "occurrence_sentence": "https://alice-bob.com/blog/not-all-logical-qubits-are-created-equal-heres-how-to-benchmark-them",
+        "source_document": "https://alice-bob.com/blog/not-all-logical-qubits-are-created-equal-heres-how-to-benchmark-them"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 16,
+        "role_in_text": "Company that uses NVIDIA CUDA-Q to accelerate quantum error correction research",
+        "occurrence_sentence": "How Alice & Bob Uses NVIDIA CUDA-Q to Accelerate Quantum Error Correction Research",
+        "source_document": "https://alice-bob.com/blog/not-all-logical-qubits-are-created-equal-heres-how-to-benchmark-them"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 17,
+        "role_in_text": "Company",
+        "occurrence_sentence": "©2026, ALICE & BOB. ALL RIGHTS RESERVED.",
         "source_document": "https://alice-bob.com/blog/not-all-logical-qubits-are-created-equal-heres-how-to-benchmark-them"
       },
       {
@@ -151,6 +307,48 @@
         "source_document": "https://alice-bob.com/blog/beyond-moore-harnessing-quantum-for-the-next-era-of-hpc"
       },
       {
+        "entity": "Alice & Bob",
+        "page": 10,
+        "role_in_text": "pioneering quantum computing technology",
+        "occurrence_sentence": "Together with Hyperion Research, we published a report to explore what's next: early fault-tolerant quantum computers (eFTQC).",
+        "source_document": "https://alice-bob.com/blog/beyond-moore-harnessing-quantum-for-the-next-era-of-hpc"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 11,
+        "role_in_text": "aims to deliver first eFTQC quantum processing units (QPUs)",
+        "occurrence_sentence": "Building on recent breakthroughs in quantum error correction, Alice & Bob aims to deliver first eFT",
+        "source_document": "https://alice-bob.com/blog/beyond-moore-harnessing-quantum-for-the-next-era-of-hpc"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 14,
+        "role_in_text": "Developing cat qubit technology",
+        "occurrence_sentence": "At Alice & Bob, we change this equation.",
+        "source_document": "https://alice-bob.com/blog/beyond-moore-harnessing-quantum-for-the-next-era-of-hpc"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 15,
+        "role_in_text": "Developing cat qubit technology and Graphene QPU for HPC integration.",
+        "occurrence_sentence": "At Alice & Bob, we change this equation.",
+        "source_document": "https://alice-bob.com/blog/beyond-moore-harnessing-quantum-for-the-next-era-of-hpc"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 15,
+        "role_in_text": "Developing cat qubit technology and Graphene QPU for HPC integration.",
+        "occurrence_sentence": "Alice & Bob's Graphene QPU will be well suited for HPC integration.",
+        "source_document": "https://alice-bob.com/blog/beyond-moore-harnessing-quantum-for-the-next-era-of-hpc"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 16,
+        "role_in_text": "developer of Graphene QPU",
+        "occurrence_sentence": "Alice & Bob's Graphene QPU will be well suited for HPC integration.",
+        "source_document": "https://alice-bob.com/blog/beyond-moore-harnessing-quantum-for-the-next-era-of-hpc"
+      },
+      {
         "entity": "Alice-Bob",
         "page": 18,
         "role_in_text": "publisher of the article",
@@ -162,6 +360,13 @@
         "page": 19,
         "role_in_text": "Publisher of the article",
         "occurrence_sentence": "https://alice-bob.com/blog/beyond-moore-harnessing-quantum-for-the-next-era-of-hpc",
+        "source_document": "https://alice-bob.com/blog/beyond-moore-harnessing-quantum-for-the-next-era-of-hpc"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 21,
+        "role_in_text": "Company",
+        "occurrence_sentence": "©2026, ALICE & BOB. ALL RIGHTS RESERVED.",
         "source_document": "https://alice-bob.com/blog/beyond-moore-harnessing-quantum-for-the-next-era-of-hpc"
       },
       {
@@ -179,10 +384,59 @@
         "source_document": "https://alice-bob.com/blog"
       },
       {
+        "entity": "Alice & Bob",
+        "page": 5,
+        "role_in_text": "Company",
+        "occurrence_sentence": "How Alice & Bob Uses NVIDIA CUDA-Q to Accelerate Quantum Error Correction Research",
+        "source_document": "https://alice-bob.com/blog"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 6,
+        "role_in_text": "Company",
+        "occurrence_sentence": "How Alice & Bob Uses NVIDIA CUDA-Q to Accelerate Quantum Error Correction Research",
+        "source_document": "https://alice-bob.com/blog"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 7,
+        "role_in_text": "company",
+        "occurrence_sentence": "©2026, ALICE & BOB. ALL RIGHTS RESERVED.",
+        "source_document": "https://alice-bob.com/blog"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 8,
+        "role_in_text": "company",
+        "occurrence_sentence": "By clicking on Subscribe, I accept to receive marketing emails from Alice & Bob.",
+        "source_document": "https://alice-bob.com/blog"
+      },
+      {
         "entity": "Alice-Bob",
         "page": 8,
         "role_in_text": "company",
         "occurrence_sentence": "https://alice-bob.com/blog/alice-bob-2030-roadmap-to-useful-quantum-computers",
+        "source_document": "https://alice-bob.com/blog/alice-bob-2030-roadmap-to-useful-quantum-computers"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 9,
+        "role_in_text": "Company focusing on cat qubits for quantum computing",
+        "occurrence_sentence": "When Théau and I started Alice & Bob in 2020, quantum computing was already progressing rapidly.",
+        "source_document": "https://alice-bob.com/blog/alice-bob-2030-roadmap-to-useful-quantum-computers"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 10,
+        "role_in_text": "Company focusing on cat qubits for quantum computing.",
+        "occurrence_sentence": "When Théau and I started Alice & Bob in 2020, quantum computing was already progressing rapidly.",
+        "source_document": "https://alice-bob.com/blog/alice-bob-2030-roadmap-to-useful-quantum-computers"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 11,
+        "role_in_text": "talented team",
+        "occurrence_sentence": "Thanks to the collective efforts of the entire community, and especially our talented team at Alice & Bob and our close academic partners, cat qubits are no longer just a bet.",
         "source_document": "https://alice-bob.com/blog/alice-bob-2030-roadmap-to-useful-quantum-computers"
       },
       {
@@ -193,10 +447,115 @@
         "source_document": "https://alice-bob.com/blog/alice-bob-2030-roadmap-to-useful-quantum-computers"
       },
       {
+        "entity": "Alice & Bob",
+        "page": 13,
+        "role_in_text": "Company developing quantum computing technologies",
+        "occurrence_sentence": "The full roadmap (available for download) goes into the specifics of the technical milestones and challenges Alice & Bob is addressing.",
+        "source_document": "https://alice-bob.com/blog/alice-bob-2030-roadmap-to-useful-quantum-computers"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 14,
+        "role_in_text": "Developing quantum computing technology",
+        "occurrence_sentence": "The full roadmap (available for download) goes into the specifics of the technical milestones and challenges Alice & Bob is addressing.",
+        "source_document": "https://alice-bob.com/blog/alice-bob-2030-roadmap-to-useful-quantum-computers"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 18,
+        "role_in_text": "Company",
+        "occurrence_sentence": "Here's How to Benchmark Them.",
+        "source_document": "https://alice-bob.com/blog/alice-bob-2030-roadmap-to-useful-quantum-computers"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 19,
+        "role_in_text": "Company",
+        "occurrence_sentence": "©2026, ALICE & BOB. ALL RIGHTS RESERVED.",
+        "source_document": "https://alice-bob.com/blog/alice-bob-2030-roadmap-to-useful-quantum-computers"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 14,
+        "role_in_text": "Company name",
+        "occurrence_sentence": "©2026, ALICE & BOB. ALL RIGHTS RESERVED.",
+        "source_document": "https://alice-bob.com/blog/this-is-not-a-product-launch"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 15,
+        "role_in_text": "Company name",
+        "occurrence_sentence": "https://alice-bob.com/blog/who-are-alice-and-bob-the-story-behind-our-name",
+        "source_document": "https://alice-bob.com/blog/who-are-alice-and-bob-the-story-behind-our-name"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 16,
+        "role_in_text": "company",
+        "occurrence_sentence": "Feel like quantum physics and cats in your inbox?",
+        "source_document": "https://alice-bob.com/blog/who-are-alice-and-bob-the-story-behind-our-name"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 16,
+        "role_in_text": "company",
+        "occurrence_sentence": "©2026, ALICE & BOB. ALL RIGHTS RESERVED.",
+        "source_document": "https://alice-bob.com/blog/who-are-alice-and-bob-the-story-behind-our-name"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 9,
+        "role_in_text": "Quantum computing roadmap",
+        "occurrence_sentence": "The world is just a few years away from the greatest computing revolution of our time: quantum computing.",
+        "source_document": "https://alice-bob.com/roadmap"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 11,
+        "role_in_text": "Company developing quantum computing technology",
+        "occurrence_sentence": "How will we make it happen? Alice & Bob's detailed plan to build a useful quantum computer by 2030.",
+        "source_document": "https://alice-bob.com/roadmap"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 12,
+        "role_in_text": "Building a quantum computer",
+        "occurrence_sentence": "How will we make it happen? Alice & Bob's detailed plan to build a useful quantum computer by 2030.",
+        "source_document": "https://alice-bob.com/roadmap"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 13,
+        "role_in_text": "Company name",
+        "occurrence_sentence": "©2026, ALICE & BOB. ALL RIGHTS RESERVED.",
+        "source_document": "https://alice-bob.com/roadmap"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 13,
+        "role_in_text": "Company name",
+        "occurrence_sentence": "You are now part of our clowder! (it's what you call a group of cats according to the dictionary).",
+        "source_document": "https://alice-bob.com/roadmap"
+      },
+      {
         "entity": "Alice-Bob",
         "page": 8,
         "role_in_text": "website owner",
         "occurrence_sentence": "[ ](https://alice-bob.com)",
+        "source_document": "https://alice-bob.com/publications"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 14,
+        "role_in_text": "Company name",
+        "occurrence_sentence": "©2026, ALICE & BOB. ALL RIGHTS RESERVED.",
+        "source_document": "https://alice-bob.com/publications"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 14,
+        "role_in_text": "Company name",
+        "occurrence_sentence": "Subscribe to receive marketing emails from Alice & Bob.",
         "source_document": "https://alice-bob.com/publications"
       },
       {
@@ -207,10 +566,73 @@
         "source_document": "https://alice-bob.com/join-us"
       },
       {
+        "entity": "Alice & Bob",
+        "page": 3,
+        "role_in_text": "QPU Designers",
+        "occurrence_sentence": "QPU Designers from Alice & Bob developing new cat qubit chips",
+        "source_document": "https://alice-bob.com/join-us"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 4,
+        "role_in_text": "QPU Designers",
+        "occurrence_sentence": "QPU Designers from Alice & Bob developing new cat qubit chips",
+        "source_document": "https://alice-bob.com/join-us"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 4,
+        "role_in_text": "company",
+        "occurrence_sentence": "Select team  Any Building & Lab Facilities Cleanroom Operations Control Electronics & Characterization Data Foundries and Process Integration IT IT and AI Ops Marketing, Branding & Communication Nanofabrication People & Culture Performance Optimisation Pulse Quantum Error Correction Quantum HPC Quantum Platform Operations Spontaneous Application Strategy",
+        "source_document": "https://alice-bob.com/join-us"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 5,
+        "role_in_text": "company",
+        "occurrence_sentence": "Select team  Any Building & Lab Facilities Cleanroom Operations Control Electronics & Characterization Data Foundries and Process Integration IT IT and AI Ops Marketing, Branding & Communication Nanofabrication People & Culture Performance Optimisation Pulse Quantum Error Correction Quantum HPC Quantum Platform Operations Spontaneous Application Strategy",
+        "source_document": "https://alice-bob.com/join-us"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 6,
+        "role_in_text": "company",
+        "occurrence_sentence": "At Alice & Bob you can count on",
+        "source_document": "https://alice-bob.com/join-us"
+      },
+      {
         "entity": "Alice-Bob",
         "page": 7,
         "role_in_text": "Company offering various benefits and programs",
         "occurrence_sentence": "Explore our internship, working-student, PhD-student and graduate-program openings.",
+        "source_document": "https://alice-bob.com/join-us"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 8,
+        "role_in_text": "international company",
+        "occurrence_sentence": "As an international company with colleagues from various countries, we can assist you with the visa process by providing all the necessary documents and helpful information.",
+        "source_document": "https://alice-bob.com/join-us"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 9,
+        "role_in_text": "international company",
+        "occurrence_sentence": "As an international company with colleagues from various countries, we can assist you with the visa process by providing all the necessary documents and helpful information.",
+        "source_document": "https://alice-bob.com/join-us"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 10,
+        "role_in_text": "company",
+        "occurrence_sentence": "By clicking on Subscribe, I accept to receive marketing emails from Alice & Bob.",
+        "source_document": "https://alice-bob.com/join-us"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 10,
+        "role_in_text": "company",
+        "occurrence_sentence": "You are now part of our clowder! (it's what you call a group of cats according to the dictionary).",
         "source_document": "https://alice-bob.com/join-us"
       },
       {
@@ -221,6 +643,48 @@
         "source_document": "https://alice-bob.com"
       },
       {
+        "entity": "Alice & Bob",
+        "page": 3,
+        "role_in_text": "Building the first universal quantum computer",
+        "occurrence_sentence": "Building the first universal quantum computer",
+        "source_document": "https://alice-bob.com"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 4,
+        "role_in_text": "Building the first universal quantum computer",
+        "occurrence_sentence": "Building the first universal quantum computer",
+        "source_document": "https://alice-bob.com"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 5,
+        "role_in_text": "Company developing quantum computing technology",
+        "occurrence_sentence": "We raised €100M!",
+        "source_document": "https://alice-bob.com"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 5,
+        "role_in_text": "Company developing quantum computing technology",
+        "occurrence_sentence": "Beyond Moore: Harnessing Quantum for the Next Era of HPC",
+        "source_document": "https://alice-bob.com"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 6,
+        "role_in_text": "quantum computing startup",
+        "occurrence_sentence": "Alice & Bob",
+        "source_document": "https://alice-bob.com"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 7,
+        "role_in_text": "quantum computing startup",
+        "occurrence_sentence": "Alice & Bob",
+        "source_document": "https://alice-bob.com"
+      },
+      {
         "entity": "Alice Bob",
         "page": 8,
         "role_in_text": "",
@@ -228,10 +692,115 @@
         "source_document": "https://alice-bob.com"
       },
       {
+        "entity": "Alice & Bob",
+        "page": 9,
+        "role_in_text": "quantum computing startup",
+        "occurrence_sentence": "Alice & Bob is a quantum computing startup.",
+        "source_document": "https://alice-bob.com"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 10,
+        "role_in_text": "",
+        "occurrence_sentence": "",
+        "source_document": "https://alice-bob.com"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 11,
+        "role_in_text": "Company",
+        "occurrence_sentence": "Alice & Bob Talks at March Meeting 2026",
+        "source_document": "https://alice-bob.com"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 12,
+        "role_in_text": "company",
+        "occurrence_sentence": "By clicking on Subscribe, I accept to receive marketing emails from Alice & Bob.",
+        "source_document": "https://alice-bob.com"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 9,
+        "role_in_text": "quantum computing company",
+        "occurrence_sentence": "![Alice & Bob quantum computing researcher](https://alice-bob.com/wp-content/uploads/bf-advanced-images/3094/ALICE-BOB-SCIENCE-TOP-DESKTOP-QUANTUM-COMPUTING-scaled-e1715774581725-1920x0.jpg)",
+        "source_document": "https://alice-bob.com/science"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 10,
+        "role_in_text": "Quantum computing company",
+        "occurrence_sentence": "Alice & Bob's Cat Qubit does exactly that.",
+        "source_document": "https://alice-bob.com/science"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 11,
+        "role_in_text": "Company developing quantum computing technology",
+        "occurrence_sentence": "Alice & Bob's Cat Qubit does exactly that.",
+        "source_document": "https://alice-bob.com/science"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 13,
+        "role_in_text": "company",
+        "occurrence_sentence": "©2026, ALICE & BOB. ALL RIGHTS RESERVED.",
+        "source_document": "https://alice-bob.com/science"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 13,
+        "role_in_text": "company",
+        "occurrence_sentence": "By clicking on Subscribe, I accept to receive marketing emails from Alice & Bob.",
+        "source_document": "https://alice-bob.com/science"
+      },
+      {
         "entity": "Alice-Bob",
         "page": 9,
         "role_in_text": "Company",
         "occurrence_sentence": "https://alice-bob.com/newsroom",
+        "source_document": "https://alice-bob.com/newsroom"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 10,
+        "role_in_text": "CEO responds to President Macron's Strengthened Plan Quantique",
+        "occurrence_sentence": "CEO of Alice & Bob Responds to President Macron's Strengthened Plan Quantique",
+        "source_document": "https://alice-bob.com/newsroom"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 10,
+        "role_in_text": "announces Series B Extension",
+        "occurrence_sentence": "Alice & Bob announces Series B Extension",
+        "source_document": "https://alice-bob.com/newsroom"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 11,
+        "role_in_text": "CEO, Series B Extension, Consortium Partner, Hiring, Brand Identity, ARPA-E Award, Quantum Error Correction, Cat-Qubit Fault Tolerance",
+        "occurrence_sentence": "CEO of Alice & Bob Responds to President Macron's Strengthened Plan Quantique",
+        "source_document": "https://alice-bob.com/newsroom"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 11,
+        "role_in_text": "CEO, Series B Extension, Consortium Partner, Hiring, Brand Identity, ARPA-E Award, Quantum Error Correction, Cat-Qubit Fault Tolerance",
+        "occurrence_sentence": "Alice & Bob announces Series B Extension",
+        "source_document": "https://alice-bob.com/newsroom"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 13,
+        "role_in_text": "company",
+        "occurrence_sentence": "©2026, ALICE & BOB. ALL RIGHTS RESERVED.",
+        "source_document": "https://alice-bob.com/newsroom"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 14,
+        "role_in_text": "company",
+        "occurrence_sentence": "By clicking on Subscribe, I accept to receive marketing emails from Alice & Bob.",
         "source_document": "https://alice-bob.com/newsroom"
       },
       {
@@ -249,11 +818,235 @@
         "source_document": "https://alice-bob.com/glossary"
       },
       {
+        "entity": "ALICE & BOB",
+        "page": 15,
+        "role_in_text": "company",
+        "occurrence_sentence": "©2026, ALICE & BOB. ALL RIGHTS RESERVED.",
+        "source_document": "https://alice-bob.com/glossary"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 16,
+        "role_in_text": "company",
+        "occurrence_sentence": "You are now part of our clowder! (it's what you call a group of cats according to the dictionary).",
+        "source_document": "https://alice-bob.com/glossary"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 14,
+        "role_in_text": "hosting a Helium system",
+        "occurrence_sentence": "Helium is a compact and upgradeable system that has been thoroughly tested in Alice & Bob labs.",
+        "source_document": "https://alice-bob.com/platform"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 15,
+        "role_in_text": "Developer and provider of the Helium system",
+        "occurrence_sentence": "Helium is a compact and upgradeable system that has been thoroughly tested in Alice & Bob labs.",
+        "source_document": "https://alice-bob.com/platform"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 15,
+        "role_in_text": "Testing location for the Helium system",
+        "occurrence_sentence": "Helium is a compact and upgradeable system that has been thoroughly tested in Alice & Bob labs.",
+        "source_document": "https://alice-bob.com/platform"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 18,
+        "role_in_text": "Company name",
+        "occurrence_sentence": "©2026, ALICE & BOB. ALL RIGHTS RESERVED.",
+        "source_document": "https://alice-bob.com/platform"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 18,
+        "role_in_text": "Company name",
+        "occurrence_sentence": "By clicking on Subscribe, I accept to receive marketing emails from Alice & Bob.",
+        "source_document": "https://alice-bob.com/platform"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 9,
+        "role_in_text": "global frontrunner in the race for fault-tolerant quantum computing",
+        "occurrence_sentence": "Alice & Bob, a global frontrunner in the race for fault-tolerant quantum computing, today announced a raise of €100 million in its Series B funding round, led by Future French Champions (FFC), AVP (AXA Venture Partners) and Bpifrance.",
+        "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 10,
+        "role_in_text": "global frontrunner in the race for fault-tolerant quantum computing",
+        "occurrence_sentence": "Alice & Bob, a global frontrunner in the race for fault-tolerant quantum computing, today announced a raise of €100 million in its Series B funding round, led by Future French Champions (FFC), AVP (AXA Venture Partners) and Bpifrance.",
+        "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 11,
+        "role_in_text": "Developer of quantum computers using cat qubits",
+        "occurrence_sentence": "Alice & Bob is the only player developing quantum computers exclusively with this type of qubit, which the company has pioneered since its inception in 2020.",
+        "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 12,
+        "role_in_text": "Company",
+        "occurrence_sentence": "Nearly half of the funds will be used to finance the ongoing construction of a state-of-the-art lab and production facility, and additional funds will be used to further expand the team, which has doubled in the past year. Elie Girard, Executive Chairman of Alice & Bob, added, “Quantum computing is poised to transform industries, but the engineering complexity has remained a major hurdle. Alice & Bob's cat qubit innovation offers a clear path forward, combining efficiency and reliability to unlock quantum's full potential. This funding allows for Alice & Bob to continue to grow as a company and leading player in the industry.”",
+        "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 14,
+        "role_in_text": "quantum computing company",
+        "occurrence_sentence": "Alice & Bob's work in reducing the energy required for quantum computations aligns closely with our ESG goals, and we look forward to seeing how their technology can solve even greater energy problems in other sectors.",
+        "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 15,
+        "role_in_text": "Company offering quantum technology solutions",
+        "occurrence_sentence": "Alice & Bob cat qubit is available for anyone to [test through cloud access",
+        "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 19,
+        "role_in_text": "Company",
+        "occurrence_sentence": "©2026, ALICE & BOB. ALL RIGHTS RESERVED.",
+        "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 19,
+        "role_in_text": "Company",
+        "occurrence_sentence": "You are now part of our clowder! (it's what you call a group of cats according to the dictionary).",
+        "source_document": "https://alice-bob.com/newsroom/alice-bob-100m-series-b-fundraising-press-release"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 8,
+        "role_in_text": "company",
+        "occurrence_sentence": "https://alice-bob.com",
+        "source_document": "https://alice-bob.com/blog/scaling-the-cats-quantum-engineering-at-infrastructure-scale"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 9,
+        "role_in_text": "Company expanding quantum engineering infrastructure",
+        "occurrence_sentence": "Alice & Bob has reached that moment.",
+        "source_document": "https://alice-bob.com/blog/scaling-the-cats-quantum-engineering-at-infrastructure-scale"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 10,
+        "role_in_text": "Company that has built a quantum engineering lab.",
+        "occurrence_sentence": "Alice & Bob has reached that moment.",
+        "source_document": "https://alice-bob.com/blog/scaling-the-cats-quantum-engineering-at-infrastructure-scale"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 10,
+        "role_in_text": "Company that has built a quantum engineering lab.",
+        "occurrence_sentence": "We enter the factory phase. Alice & Bob has reached that moment.",
+        "source_document": "https://alice-bob.com/blog/scaling-the-cats-quantum-engineering-at-infrastructure-scale"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 11,
+        "role_in_text": "Company building quantum engineering infrastructure",
+        "occurrence_sentence": "This facility will enable Alice & Bob to triple its chip capacity, producing more chips at a wildly better quality, time after time.",
+        "source_document": "https://alice-bob.com/blog/scaling-the-cats-quantum-engineering-at-infrastructure-scale"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 12,
+        "role_in_text": "Company building quantum computers and related infrastructure.",
+        "occurrence_sentence": "do stay tuned as the merry month of June might hold some announcements in store for Alice & Bob.",
+        "source_document": "https://alice-bob.com/blog/scaling-the-cats-quantum-engineering-at-infrastructure-scale"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 13,
+        "role_in_text": "Company developing quantum systems",
+        "occurrence_sentence": "That being said, do stay tuned as the merry month of June might hold some announcements in store for Alice & Bob.",
+        "source_document": "https://alice-bob.com/blog/scaling-the-cats-quantum-engineering-at-infrastructure-scale"
+      },
+      {
         "entity": "Alice-Bob",
         "page": 14,
         "role_in_text": "The company is hiring and scaling quantum engineering at infrastructure scale.",
         "occurrence_sentence": "We've been hiring those people : mechanical engineers, electrical engineers, building managers, and we need more help. This is their place to work. The question is no longer _can we build a quantum computer?_ It is _how do we build them at scale?_",
         "source_document": "https://alice-bob.com/blog/scaling-the-cats-quantum-engineering-at-infrastructure-scale"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 15,
+        "role_in_text": "company",
+        "occurrence_sentence": "How Alice & Bob Uses NVIDIA CUDA-Q to Accelerate Quantum Error Correction Research",
+        "source_document": "https://alice-bob.com/blog/scaling-the-cats-quantum-engineering-at-infrastructure-scale"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 16,
+        "role_in_text": "Company",
+        "occurrence_sentence": "©2026, ALICE & BOB. ALL RIGHTS RESERVED.",
+        "source_document": "https://alice-bob.com/blog/scaling-the-cats-quantum-engineering-at-infrastructure-scale"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 16,
+        "role_in_text": "Company",
+        "occurrence_sentence": "By clicking on Subscribe, I accept to receive marketing emails from Alice & Bob.",
+        "source_document": "https://alice-bob.com/blog/scaling-the-cats-quantum-engineering-at-infrastructure-scale"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 10,
+        "role_in_text": "Company",
+        "occurrence_sentence": "We are Alice & Bob and...",
+        "source_document": "https://alice-bob.com/thats-us"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 11,
+        "role_in_text": "Startup company",
+        "occurrence_sentence": "Raphaël's fellow PhD student, Théau, convinces him to start Alice & Bob and, together, to bring cat qubits from the lab to industry.",
+        "source_document": "https://alice-bob.com/thats-us"
+      },
+      {
+        "entity": "Alice & Bob (A&B)",
+        "page": 12,
+        "role_in_text": "developing quantum technologies",
+        "occurrence_sentence": "Within the next few months, the first cat qubit chip, Boson 1, is 'cold' and ready for testing in Alice & Bob's new home.",
+        "source_document": "https://alice-bob.com/thats-us"
+      },
+      {
+        "entity": "Alice & Bob (A&B)",
+        "page": 12,
+        "role_in_text": "achieving a world record in quantum computing",
+        "occurrence_sentence": "In a successful experiment an Alice & Bob chip establishes a world record: 100 seconds without experiencing a bit-flip error.",
+        "source_document": "https://alice-bob.com/thats-us"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 13,
+        "role_in_text": "publishing theoretical evidences, performing qubit operations, expanding overseas, proposing error correction technique, closing Series B funding",
+        "occurrence_sentence": "Alice & Bob publishes theoretical evidences that using cats you would need 60 times fewer qubits to run powerful quantum algorithms compared to other state-of-the-art architectures.",
+        "source_document": "https://alice-bob.com/thats-us"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 20,
+        "role_in_text": "Company",
+        "occurrence_sentence": "©2026, ALICE & BOB. ALL RIGHTS RESERVED.",
+        "source_document": "https://alice-bob.com/thats-us"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 20,
+        "role_in_text": "Company",
+        "occurrence_sentence": "By clicking on Subscribe, I accept to receive marketing emails from Alice & Bob.",
+        "source_document": "https://alice-bob.com/thats-us"
       },
       {
         "entity": "Alice-Bob",
@@ -274,6 +1067,20 @@
         "page": 10,
         "role_in_text": "Publisher of the report",
         "occurrence_sentence": "High-performance computing centers must prepare to seize this potential.",
+        "source_document": "https://alice-bob.com/hpc-report"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 12,
+        "role_in_text": "Company name",
+        "occurrence_sentence": "©2026, ALICE & BOB. ALL RIGHTS RESERVED.",
+        "source_document": "https://alice-bob.com/hpc-report"
+      },
+      {
+        "entity": "Alice & Bob",
+        "page": 12,
+        "role_in_text": "Company name",
+        "occurrence_sentence": "You are now part of our clowder! (it's what you call a group of cats according to the dictionary).",
         "source_document": "https://alice-bob.com/hpc-report"
       }
     ],
@@ -1332,36 +2139,6 @@
         "role_in_text": "partner of Alice & Bob",
         "occurrence_sentence": "The following month, the first notebook to emulate a cat-qubit-based quantum system is distributed by Alice & Bob's new partners",
         "source_document": "https://alice-bob.com/thats-us"
-      }
-    ],
-    "needs_review": false,
-    "review_reason": ""
-  },
-  {
-    "entity": "error correction lab",
-    "status": "entity",
-    "excluded_reason": "Null",
-    "category": "research institutes",
-    "role_in_text": "The error correction lab",
-    "technology_area": "quantum computing",
-    "occurrence_sentence": "#  The error correction lab",
-    "source_document": "https://alice-bob.com/platform",
-    "page": 9,
-    "confidence": "medium",
-    "canonical_actor_key": "error correction lab",
-    "aliases": [
-      "error correction lab"
-    ],
-    "pages": [
-      9
-    ],
-    "mentions": [
-      {
-        "entity": "error correction lab",
-        "page": 9,
-        "role_in_text": "The error correction lab",
-        "occurrence_sentence": "#  The error correction lab",
-        "source_document": "https://alice-bob.com/platform"
       }
     ],
     "needs_review": false,

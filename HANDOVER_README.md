@@ -81,9 +81,14 @@ or selected.
 The UI reads these files:
 
 ```text
-docs/data/combined_nodes.json
-docs/data/combined_edges.json
+docs/data/combined_manifest.json
+docs/data/combined_nodes.json   (or combined_nodes.part1.json, .part2.json, ...)
+docs/data/combined_edges.json   (or combined_edges.part1.json, ...)
 ```
+
+GitHub rejects files over 100 MB, so `merge_all.py` splits a list whose JSON
+is larger than about 80 MB (`MAX_COMBINED_FILE_BYTES`) into numbered parts.
+`combined_manifest.json` lists the files in order and the UI reads them all.
 
 They are created automatically when the final merge is run:
 
@@ -114,7 +119,7 @@ Make sure:
 
 - the local server was started from the main project folder;
 - the address is `http://localhost:8000/docs/`;
-- both files exist in `docs/data/`.
+- `combined_manifest.json` and every file it lists exist in `docs/data/`.
 
 ### New pipeline results are not visible
 
@@ -351,7 +356,8 @@ Each processed source has its own output folder. The most useful files are:
 1_actor_results.json       Actors identified by the AI
 2_actor_nodes.json         Cleaned actors
 3_interaction_results.json Relationships identified by the AI
-4_edges.json               Cleaned relationships
+4_verdicts.json            Edge check: AI verdict per actor pair and sentence
+4_edges.json               Cleaned and checked relationships
 5_nodes.json               Final classified actors
 5_edges.json               Final classified relationships
 network.html               Network for checking this source
@@ -418,6 +424,7 @@ clear status instead of silently skipping them:
 | `OK` | 0 | Everything was processed. |
 | `INCOMPLETE` | 3 | Some calls failed (after automatic retries) or returned unreadable output. Run the same command again: only the failed parts are sent to the AI again. |
 | `ABORTED` | 4 | A hard quota or login error (for example the Cloudflare daily free allocation, or a wrong API key). The run stops at once instead of failing every remaining page. Fix the provider, then run the same command again. |
+| `FAILED` | 5 | Website and news pipelines only: the crawl has no usable text (empty page, "None", an error page such as "Error establishing a database connection", or fewer than 20 words). Nothing after the crawl runs. Run the same command again to crawl the source again. A company site fails only when none of its pages is usable. |
 
 If actor extraction is incomplete, the pipeline stops before relationship
 extraction, so relationships are not extracted against a partial actor list.
@@ -425,8 +432,12 @@ Pass `--allow-incomplete` to continue anyway. A source that is incomplete
 still gets a `network.html`, but it is not treated as finished: the single and
 batch pipelines resume it on the next run instead of skipping it.
 
-Batch runs write `INCOMPLETE: N failed chunk(s) ...` or `ABORTED: ...` lines to
-`batch_failures.log`. After an `ABORTED` item the batch stops starting new
+A finished source whose crawl has no usable text is not treated as done
+either: the next single or batch run crawls it again (and drops the AI results
+made from the empty page).
+
+Batch runs write `INCOMPLETE: N failed chunk(s) ...`, `FAILED: the crawl has no
+usable text ...` or `ABORTED: ...` lines to `batch_failures.log`. After an `ABORTED` item the batch stops starting new
 items.
 
 Cloudflare calls are retried automatically (3 times, with increasing waits) on
@@ -466,7 +477,126 @@ python tools/replay_clean.py --out /some/scratch/folder          # all PDFs, 100
 python -m pytest -q tests                                        # unit tests, no network
 ```
 
-`replay_clean.py` never writes into the `*_outputs` folders.
+Without `--apply`, `replay_clean.py` never writes into the `*_outputs` folders.
+
+## Applying cleaning changes to existing outputs
+
+After a change to `clean_actors.py`, `clean_interactions.py` or `helix.py`,
+the existing outputs can be re-cleaned in place, again without AI calls, and
+then merged:
+
+```bash
+cd pipeline
+python tools/replay_clean.py --apply     # all PDFs, news and sites; a few minutes
+python merge_all.py
+```
+
+`--apply` rewrites `2_actor_nodes.json`, `4_edges.json`, `5_nodes.json` and
+`5_edges.json` of every document folder that has `1_actor_results.json`
+(the AI results `1_*` and `3_*` are not touched, `network.html` is not
+regenerated) and adds one line to its `run.log`. Do not run it while a
+pipeline run is writing into the same folders.
+
+Note: most news and site outputs were cleaned before the cleaning code was
+hardened in December 2026, so the first `--apply` also brings in those older
+cleaning changes, not only the newest rules. Run `replay_clean.py --out ...`
+first to see the difference per document.
+
+Restored records: in 16 PDF folders, 47 relations and 13 actors that the
+earlier extraction (the version on `main`) had found and the Haiku rerun did
+not find again were appended to `3_interaction_results.json` and
+`1_actor_results.json`. They carry the field `restored_from`. A full rerun of
+such a PDF replaces these files, so the restored records are lost then.
+
+## Edge check (AI)
+
+Word rules cannot tell a place from a government, a product from its maker or
+a plan from a fact. After the cleaning rules, `verify_edges.py` (pipeline step
+4b) therefore shows the AI each actor pair with its sentence and, for web
+pages, the text around it. The answers are stored in `4_verdicts.json`:
+
+- `yes`: the text states a relation. The edge is kept.
+- `list`: both actors are only named in the same list, consortium or event.
+- `no`: no relation, or one side is not an actor. The field `r` gives the reason.
+
+`list` and `no` edges are dropped by `clean_interactions.py`, so re-cleaning
+needs no new AI calls. Edges without a record are kept. To keep or drop an
+edge by hand, set `"v"` in its record and add `"by": "manual"`; such records
+are never asked again.
+
+```bash
+cd pipeline
+python verify_edges.py --all --dry-run   # how many questions are open
+python verify_edges.py --all             # ask them (about 3 USD for 32,000 with Haiku 5.5)
+python tools/replay_clean.py --apply     # apply the verdicts to 4_ and 5_
+python merge_all.py
+```
+
+After changing the prompt in `verify_edges.py`, raise `PROMPT_VERSION` and run
+with `--refresh`.
+
+Known limits (December 2026): in a blind sample of 80 kept edges per source
+type, news were 100%, company sites 96% and PDFs 76% correct. PDFs still
+contain links between an institution and its own country, and plans read as
+facts. The check is also a little too strict: of 684 edges from the original
+`main` data that it dropped, 119 were correct. 111 of these are back as manual
+records; edges from newer sources were not reviewed one by one.
+
+## Cleaning rules (summary)
+
+Besides the older rules (vague endpoints such as "researchers" or "we",
+self-relations, country comparisons, media coverage, composite names):
+
+- **Generic class names** (`clean_actors.generic_class_reason`): names of a
+  class of actors are not actors and edges to them are dropped. Matched: a
+  single plural class noun in any case ("Partners", "SMBs"), an all-lower-case
+  name whose head noun is a plural class noun ("member states", "institutions
+  of higher education") or a singular one without an "of ..." tail ("the
+  office", "the executive committee"), and the phrases in
+  `GENERIC_CLASS_NAMES`. Capitalised multi-word names ("Legislative Budget
+  Board", "EQT Partners") are kept.
+- **Speaker line-ups** (`clean_interactions.is_speaker_list_pair`): two people
+  who are only listed together in a speaker / panel / talk line-up get no
+  edge. Person-to-own-organisation edges from the list stay. Organisations
+  listed as sponsors or attendees are not filtered (no safe rule).
+- **Mirror duplicates** (`clean_interactions.dedupe_edges`): A -> B and B -> A
+  with the same label from the same sentence (same document and page) become
+  one edge. Kept direction: the actor introduced by "by" ("set up by X") is
+  the source; otherwise the actor mentioned first in the sentence.
+- **Relation evidence** (`clean_interactions.should_drop`): an edge is kept
+  when the sentence has a relation word (agreements, deals, supply/delivery,
+  customers, investors and rounds, membership, "part of", "based at",
+  "operated by", subsidiaries; English and German) or states a position of a
+  person at an organisation (`affiliation_role`: "X, CEO of Y", "Y CTO X",
+  "said X, a professor at Y", former roles, board seats), or a unit of a
+  parent organisation (`unit_of_parent`: "Y's X lab", "X, a division of Y").
+  Being quoted by, speaking at or publishing in an outlet is not a position.
+  Both actors must be named in the sentence by full name, alias, a known
+  abbreviation or a distinctive short form ("Rigetti", a surname), or one by
+  a pronoun / "the company" of the right kind (person or organisation).
+- **Co-listed items** (`is_long_list_pair`): two items of one enumeration of
+  4 or more actors with no relation stated between them get no edge (on the
+  reviewed sample, 3-item lists were mostly correct pairs, 4+ items mostly
+  weak or wrong). Kept: lead-to-member pairs ("led by X, includes A, B, C"),
+  and all pairs of a list of up to 6 that is introduced as a partnership,
+  agreement or collaboration "between/among" them or followed by a joint verb
+  ("signed", "jointly", "announced", "launched", ...).
+- **Non-relations** (`non_relation_context`): rivalry, comparison and race
+  sentences, publication in a journal, a newspaper being told something, a
+  pure talk venue, and a relation a bill or proposal would only create are
+  dropped, unless the sentence also states a position of a person at the
+  organisation.
+- **Labels** (`infer_relation_label`): a stated position is
+  `collaborative_leadership` for founding, leading, chairing or directing
+  and `networking` for employment, membership and board seats; a unit of a
+  parent is `networking`; otherwise the first specific word in the relation
+  phrase decides (funding and organising: leadership; supply, delivery,
+  licensing, deployment, customers: `technology_transfer`; membership and
+  agreements: `networking`).
+- **Aliases** (`clean_actors.extract_aliases`, `should_merge`): a country in
+  brackets ("Kipu Quantum (Germany)") is not an alias of the actor, and
+  aliases in another script ("日本", "대한민국") are compared as written. Both
+  used to merge different actors and countries.
 
 ## Combining all completed sources
 
@@ -486,12 +616,15 @@ python merge_all.py
 This creates:
 
 ```text
-pipeline/merged_outputs/combined_nodes.json
-pipeline/merged_outputs/combined_edges.json
+pipeline/merged_outputs/combined_manifest.json
+pipeline/merged_outputs/combined_nodes.json  (or .part1.json, .part2.json, ... above ~80 MB)
+pipeline/merged_outputs/combined_edges.json  (or .part1.json, ... above ~80 MB)
 pipeline/merged_outputs/merge_report.json
 ```
 
-It also copies the combined nodes and edges into `docs/data/` for the UI.
+It also copies the manifest and the combined nodes and edges files into
+`docs/data/` for the UI, and removes old combined files that are no longer
+listed in the manifest.
 
 News article dates are taken from the `/YYYY/MM/DD/` part of the article URL
 when there is one, otherwise from the date at the start of the `news.json`
@@ -633,7 +766,8 @@ After processing and checking the sources:
 | Add an intentional manual record | `pipeline/merge_fixtures.json` |
 | Review a failed source | Its `run.log` and `*.progress.json` (failed calls) |
 | Website/news furniture lists | `pipeline/boilerplate_data/`, rebuilt by `pipeline/tools/build_boilerplate_chrome.py` |
-| Replay cleaning on existing outputs | `pipeline/tools/replay_clean.py` |
+| Replay cleaning on existing outputs (compare, or `--apply` in place) | `pipeline/tools/replay_clean.py` |
+| See why an edge was dropped by the AI check | `4_verdicts.json` in the document folder |
 | Review the final data quality | `pipeline/merged_outputs/merge_report.json` |
 
 ## Contact

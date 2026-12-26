@@ -135,6 +135,16 @@ def test_alias_aware_name_check():
     assert not ci.relation_phrase_links_actors(e)            # old behaviour: names not found
     assert ci.relation_phrase_links_actors(e, idx)           # aliases make it link
     assert kept(e, idx) is not None
+    # Since the relation-rules revision, an abbreviation given in the actor
+    # name ("(UKRI)") and a distinctive first word ("Hartree") count as the
+    # actor even without the index, so this sentence is kept either way ...
+    assert kept(e) is not None
+    # ... but a name that only the alias index knows still needs the index.
+    nodes[2]["aliases"].append("Daresbury supercomputer")
+    idx = ci.build_alias_index(nodes)
+    e = edge("UK Research and Innovation (UKRI)", "Hartree Centre",
+             "Funding from UKRI supports the Daresbury supercomputer.")
+    assert kept(e, idx) is not None
     assert kept(e) is None
 
 
